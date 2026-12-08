@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Berî %d saetê</item>
+        <item quantity="other">Berî %d saetan</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Berî nîv saetê</item>
+        <item quantity="other">Berî nîv saetê</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Di nav %d saetê de</item>
+        <item quantity="other">Di nav %d saetan de</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Di nav nîv saetê de</item>
+        <item quantity="other">Di nav nîv saetê de</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Tavilê</item>
+        <item quantity="other">Tavilê</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Di nav %d dq. de</item>
+        <item quantity="other">Di nav %d dq. de</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Niha</item>
+        <item quantity="other">Niha</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">Berî %d dq.</item>
+        <item quantity="other">Berî %d dq.</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">Berî nîv saetê</item>
+        <item quantity="other">Berî nîv saetê</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Di nav 1 saetê de</item>
+        <item quantity="other">Di nav 1 saetê de</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Di nav nîv saetê de</item>
+        <item quantity="other">Di nav nîv saetê de</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Tavilê</item>
+        <item quantity="other">Tavilê</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">di nav %d deqîqeyan de</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d hêman hat hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+</resources>

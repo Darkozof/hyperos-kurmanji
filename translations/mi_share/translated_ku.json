@@ -1,0 +1,1232 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": "Biçe malê",
+    "abc_action_bar_up_description": "Biçe jor",
+    "abc_action_mode_done": "Qediya",
+    "abc_capital_off": "Girtî",
+    "abc_capital_on": "Vekirî",
+    "abc_menu_alt_shortcut_label": "Alt+",
+    "abc_menu_ctrl_shortcut_label": "Ctrl+",
+    "abc_menu_delete_shortcut_label": "jê bibe",
+    "abc_menu_enter_shortcut_label": "enter",
+    "abc_menu_function_shortcut_label": "Function+",
+    "abc_menu_meta_shortcut_label": "Meta+",
+    "abc_menu_shift_shortcut_label": "Shift+",
+    "abc_menu_space_shortcut_label": "valahî",
+    "abc_menu_sym_shortcut_label": "Sym+",
+    "abc_prepend_shortcut_label": "Menû+",
+    "abc_search_hint": "Lêgerîn…",
+    "abc_searchview_description_clear": "Lêpirsînê paqij bike",
+    "abc_searchview_description_search": "Lêgerîn",
+    "abc_searchview_description_submit": "Lêpirsînê bişîne",
+    "abc_searchview_description_voice": "Lêgerîna bi deng",
+    "abc_toolbar_collapse_description": "Bide hev",
+    "accessibility_sliding_button_state_description_off": "Hat girtin",
+    "accessibility_sliding_button_state_description_on": "Hat vekirin",
+    "accessibility_tab_state_description_unselect": "Nehat hilbijartin",
+    "actionbar_button_up_description": "Paşve",
+    "afternoon": "Piştî nîvro",
+    "agree_desc": "Destûrên neçarî yên li jor hatine rêzkirin bide.",
+    "airdrop_apple_device_bluetooth_off_title": "Bluetoothê veke",
+    "airdrop_back": "Paşve",
+    "am": "BN",
+    "asus": "Asus",
+    "asus_phone": "Asus",
+    "background_wait": "Veşêre",
+    "blackshark": "Black Shark",
+    "blackshark_1": "Black Shark",
+    "blackshark_2": "Black Shark 2",
+    "blackshark_2_pro": "Black Shark 2 Pro",
+    "blackshark_3": "Black Shark 3",
+    "blackshark_3_pro": "Black Shark 3 Pro",
+    "blackshark_helo": "Black Shark Helo",
+    "blackshark_phone": "Black Shark",
+    "bottomsheet_action_collapse": "Rûpela jêrîn bide hev",
+    "bottomsheet_action_expand": "Rûpela jêrîn fireh bike",
+    "bottomsheet_action_expand_halfway": "Heta nîvî berfireh bike",
+    "bottomsheet_drag_handle_clicked": "Du caran li destika kişandinê hat tikandin",
+    "bottomsheet_drag_handle_content_description": "Destika kişandinê",
+    "btn_cancel": "Betal bike",
+    "btn_cancel_send": "Vê veguhastinê betal bike",
+    "btn_exit_send": "Derkeve",
+    "btn_sure": "Temam",
+    "calendar_date_picker_a11y_next_month": "Biguhere meha bê",
+    "calendar_date_picker_a11y_prev_month": "Biguhere meha berê",
+    "call_notification_answer_action": "Bersiv bide",
+    "call_notification_answer_video_action": "Vîdyo",
+    "call_notification_decline_action": "Red bike",
+    "call_notification_hang_up_action": "Bigire",
+    "call_notification_incoming_text": "Banga tê",
+    "call_notification_ongoing_text": "Banga berdewam",
+    "call_notification_screening_text": "Banga tê tê parzûnkirin",
+    "can_not_transfer_when_screening": "Di dema veguhastinan de dîmender nayê veguhastin",
+    "cancel": "Betal bike",
+    "cancel_receive": "Betal bike",
+    "cancel_send": "Veguhastin hat betalkirin",
+    "cancel_task": "Betal bike",
+    "canceled": "Betalkirî",
+    "character_counter_content_description": "Karakterên têketî %1$d ji %2$d",
+    "character_counter_overflowed_content_description": "Sînorê karakteran derbas bû %1$d ji %2$d",
+    "clear_text_end_icon_content_description": "Nivîsê paqij bike",
+    "clearable_edittext_clear_description": "Paqij bike",
+    "close": "Bigire",
+    "complete": "Qediya",
+    "confirm": "Temam",
+    "confirm_cancel_receive": "Heke tu veguhastinê niha betal bikî, tu yê nikaribî vê hêmanê bistînî. Dîsa jî betal bikî?",
+    "confirm_cancel_task_files": "Şandina pelan were betalkirin?",
+    "confirm_cancel_task_images": "Şandina wêneyan were betalkirin?",
+    "connect": "Girê bide",
+    "connected": "Girêdayî",
+    "copy": "Kopî bike",
+    "count_and_size_of_file": "%1$s %2$s",
+    "date_picker_lunar": "Salnameya Kevneşopî ya Çînî",
+    "date_time_picker_dialog_title": "Dîrok û demê saz bike",
+    "default_device_name": "Cîhaza nenas",
+    "device_list_all": "Hemû cîhaz",
+    "device_list_more": "Bêtir",
+    "device_name": "Navê cîhazê",
+    "device_name_with_ellipsize": "%1$s…",
+    "device_offline": "Cîhaza din derhêl e. Ji nû ve dest pê bike.",
+    "device_status_failed": "Nehat şandin",
+    "device_status_sending": "Tê şandin…",
+    "device_status_success": "Hat şandin",
+    "device_status_waiting": "Li bendê ye…",
+    "device_type_blackshark_phone": "Black Shark",
+    "device_type_meizu_phone": "Meizu",
+    "device_type_oneplus_phone": "OnePlus",
+    "device_type_oppo_phone": "OPPO",
+    "device_type_pc": "Komputer",
+    "device_type_realme_phone": "realme",
+    "device_type_vivo_phone": "vivo",
+    "device_type_xiaomi_phone": "Xiaomi",
+    "early_morning": "Sibeh",
+    "enable_midrop": "Veke",
+    "eras_ad": "P.Z.",
+    "eras_bc": "B.Z.",
+    "err_send_short_connect_error": "Nehate girêdan",
+    "err_send_short_remote_busy": "Cîhaz mijûl e",
+    "err_send_short_remote_cancel": "Betalkirî",
+    "err_send_short_remote_refuse": "Hat redkirin",
+    "err_send_short_remote_timeout": "Bersiv tune",
+    "err_send_short_send_cancel": "Veguhastin hat betalkirin",
+    "error_ap_or_screen_already_hosting": "Dema ku dîmender tê veguhastin an xala girêdanê ya veguhêzbar tê bikaranîn, hêman ji cîhazên din re nayên şandin.",
+    "error_ble_connect_failure": "Cîhaza wergir nekarî bi Bluetooth'ê ve were girêdan. Piştrast be ku dîmendera wê vekirî ye.",
+    "error_ble_connect_timeout": "Girêdana bi Bluetooth'ê re çênebû. Li ser her du cîhazan dîsa bi Bluetooth'ê ve girê bide û dîsa biceribîne.",
+    "error_device_lost": "Wisa dixuye ku cîhaza din bersivê nade. Deqeyekê an du deqeyan bisekine û dîsa biceribîne.",
+    "error_has_occurred": "Çewtiyek çêbû",
+    "error_icon_content_description": "Çewtî",
+    "error_local_ap_in_use": "Li ser vê cîhazê xala girêdanê bigire û dîsa biceribîne",
+    "error_local_easytether": "Li ser vê cîhazê girêdana parvekirî bigire û dîsa biceribîne",
+    "error_local_mirror": "Li ser vê cîhazê Screen Combo'yê bigire û dîsa biceribîne",
+    "error_local_p2p_in_use": "Taybetmendiyên navbera cîhazan bigire û dîsa biceribîne",
+    "error_local_screening": "Li ser vê cîhazê veguhastina dîmenderê rawestîne û dîsa biceribîne",
+    "error_msg_network_error": "Girêdana bi torê re çênebû. Girêdanên Wi-Fi û Bluetooth'ê yên her du cîhazan kontrol bike.",
+    "error_msg_wlan_error": "Girêdan çênebû. Dîsa bi Wi-Fi'yê ve girê bide û dîsa biceribîne.",
+    "error_p2p_create_group_failure": "Girêdan çênebû. Li ser her du cîhazan dîsa bi Wi-Fi'yê ve girê bide û dîsa biceribîne.",
+    "error_p2p_recv_connect_timeout": "Girêdan çênebû. Li ser her du cîhazan dîsa bi Wi-Fi'yê ve girê bide û dîsa biceribîne.",
+    "error_permission_denied": "Ji bo bikaranîna vê taybetmendiyê, di Mîhengan de hemû destûrên pêwîst bide Xiaomi Share'ê.",
+    "error_receive_file_cannot_read": "Pel nehat wergirtin",
+    "error_receive_file_changed": "Nayê wergirtin. Hêman guherî ye.",
+    "error_receive_file_file_opened": "Ev hêman nehat wergirtin. Wisa dixuye ku niha tê bikaranîn.",
+    "error_receive_file_no_enough_space": "Nayê wergirtin. Cihê depoyê têrê nake.",
+    "error_receive_file_service_disabled": "Veguhastina hatî hat betalkirin",
+    "error_receive_user_cancel": "Veguhastin hat betalkirin",
+    "error_receive_user_interrupted": "Kesê din veguhastin betal kir",
+    "error_refuse_receive": "Veguhastin hat betalkirin",
+    "error_remote_ap_in_use": "Li ser cîhaza din xala girêdanê bigire û dîsa biceribîne",
+    "error_remote_busy": "Wisa dixuye ku cîhaza din mijûl e. Deqeyekê an du deqeyan bisekine û dîsa biceribîne.",
+    "error_remote_easytether": "Li ser cîhaza din girêdana parvekirî bigire û dîsa biceribîne",
+    "error_remote_mirror": "Li ser cîhaza din Screen Combo'yê bigire û dîsa biceribîne",
+    "error_remote_p2p_in_use": "Li ser cîhaza din taybetmendiyên navbera cîhazan bigire û dîsa biceribîne",
+    "error_remote_screening": "Li ser cîhaza din veguhastina dîmenderê rawestîne û dîsa biceribîne",
+    "error_remote_wlan_off": "Li ser cîhaza din Wi-Fi'yê veke",
+    "error_self_busy": "Cîhaz mijûl e. Deqeyekê an du deqeyan bisekine û dîsa biceribîne.",
+    "error_send_file_cannot_read": "Pel nehat şandin. Dîsa biceribîne.",
+    "error_send_file_no_enough_space": "Nayê şandin. Li ser cîhaza din cihê depoyê têrê nake.",
+    "error_send_file_not_found": "Pel nehat dîtin. Dîsa biceribîne.",
+    "error_send_file_service_disabled": "Veguhastina çûyî hat betalkirin",
+    "error_send_transfer_error": "Hêman nehatin şandin. Deqeyekê an du deqeyan bisekine û dîsa biceribîne.",
+    "error_send_transfer_pc_error": "Dema veguhastinê bi dawî bû. Xiaomi PC Manager'ê bi guhertoya dawîn rojane bike û dîsa biceribîne.",
+    "error_slave_wifi_in_use": "Dema Wi-Fi'ya cot vekirî be Xiaomi Share naxebite. Di Mîhengan de Wi-Fi'ya cot bigire û dîsa biceribîne.",
+    "error_timeout": "Demê rûniştinê qediya. Xulekek an du xulekan bisekine û dîsa biceribîne.",
+    "error_user_refuse": "Nayê şandin. Veguhastin hat redkirin.",
+    "error_wifi_display_in_use": "Dema dîmender tê veguhastin pel ji cîhazên din re nayên şandin",
+    "evening": "Piştî nîvro",
+    "expand_button_title": "Pêşketî",
+    "exposed_dropdown_menu_content_description": "Menuya dakêşbar nîşan bide",
+    "fail_in_send": "Nehat şandin",
+    "file_cannot_print": "Ev hêman nayê çapkirin.",
+    "file_cannot_screen_throw": "Ev hêman nayê weşandin.",
+    "file_progress": "%1$s",
+    "file_receive_progress": "Pêşveçûn: %1$d%%",
+    "file_receive_progress_title": "Pêşveçûn",
+    "file_received_successfully_from_pc": "Ji %1$s zêdetirî %2$d pelan bi serkeftî hatin wergirtin",
+    "file_sending": "Pel tên veguhastin…",
+    "file_transfer_progress": "Pêşveçûn: %1$d%%",
+    "file_transfer_progress_title": "Pêşveçûn",
+    "file_transferring": "Hêman tên veguhastin. Paşê dîsa biceribîne.",
+    "fmt_chinese_date": "N月e",
+    "fmt_date": "D",
+    "fmt_date_day": "d",
+    "fmt_date_long_month": "MMMM",
+    "fmt_date_long_month_day": "d MMMM",
+    "fmt_date_long_year_month": "MMMM yyyy",
+    "fmt_date_long_year_month_day": "d MMMM, yyyy",
+    "fmt_date_numeric_day": "d",
+    "fmt_date_numeric_month": "M",
+    "fmt_date_numeric_month_day": "d-M",
+    "fmt_date_numeric_year": "yyyy",
+    "fmt_date_numeric_year_month": "M-yyyy",
+    "fmt_date_numeric_year_month_day": "d-M-yyyy",
+    "fmt_date_short_month": "MMM",
+    "fmt_date_short_month_day": "d MMM",
+    "fmt_date_short_year_month": "MMM yyyy",
+    "fmt_date_short_year_month_day": "d MMM, yyyy",
+    "fmt_date_time": "D T",
+    "fmt_date_time_timezone": "D T z",
+    "fmt_date_timezone": "D z",
+    "fmt_date_year": "yyyy",
+    "fmt_time": "T",
+    "fmt_time_12hour": "'saet' h",
+    "fmt_time_12hour_minute": "h:mm",
+    "fmt_time_12hour_minute_pm": "h:mm a",
+    "fmt_time_12hour_minute_second": "h:mm:ms",
+    "fmt_time_12hour_minute_second_millis": "h:mm:ss.S",
+    "fmt_time_12hour_minute_second_millis_pm": "h:mm:ss.S a",
+    "fmt_time_12hour_minute_second_pm": "h:mm:ss a",
+    "fmt_time_12hour_pm": "ha",
+    "fmt_time_24hour": "'saet' H",
+    "fmt_time_24hour_minute": "H:mm",
+    "fmt_time_24hour_minute_second": "H:mm:ss",
+    "fmt_time_24hour_minute_second_millis": "H:mm:ss.S",
+    "fmt_time_millis": "S'ms'",
+    "fmt_time_minute": "m'xlk'",
+    "fmt_time_minute_second": "m'xlk' s'çrk'",
+    "fmt_time_minute_second_millis": "m'xlk' s.S'çrk'",
+    "fmt_time_second": "s'çrk'",
+    "fmt_time_second_millis": "s.S'çrk'",
+    "fmt_time_timezone": "T z",
+    "fmt_timezone": "z",
+    "fmt_weekday": "W",
+    "fmt_weekday_date": "W, D",
+    "fmt_weekday_date_time": "W, D T",
+    "fmt_weekday_date_time_timezone": "W, D T z",
+    "fmt_weekday_date_timezone": "W, D z",
+    "fmt_weekday_long": "EEEE",
+    "fmt_weekday_short": "E",
+    "fmt_weekday_time": "W T",
+    "fmt_weekday_time_timezone": "W T z",
+    "fmt_weekday_timezone": "W z",
+    "friday": "Înî",
+    "friday_short": "Înî",
+    "friday_shortest": "Înî",
+    "global_help": "Cîhaz nayê dîtin",
+    "global_my": "Cîhaza min\n      %1$s",
+    "go_to_settings": "Mîheng",
+    "guide_page_view1": "Li ser her du cîhazan Xiaomi Share'ê veke. Kesê din dikare li Navenda kontrolê li bişkokê bixe. Rûpela %1$d ji %2$d. Ji bo guhertinê bi du tiliyan ber bi çepê an rastê ve bikişîne.",
+    "guide_page_view1_os3": "Ji bo wergirtina pelan li Navenda kontrolê Xiaomi Share'ê veke. Rûpela %1$d ji %2$d. Ji bo guhertinê bi du tiliyan ber bi çepê an rastê ve bikişîne.",
+    "guide_page_view2_os3": "Cîhaza ku tu dixwazî hêmanan jê re bişînî hilbijêre. Rûpela %1$d ji %2$d. Ji bo guhertinê bi du tiliyan ber bi çepê an rastê ve bikişîne.",
+    "guide_page_view3": "Ji bo destpêkirina parvekirinê qadên NFC yên paşiya her du cîhazan nêzî hev bike. Rûpela %1$d ji %2$d. Ji bo guhertinê bi du tiliyan ber bi çepê an rastê ve bikişîne.",
+    "guide_summary_1": "Kesê din dikare li Darika agahdariyan li bişkokê bixe",
+    "guide_summary_1_os3": "Tu dikarî Xiaomi Share'ê li Navenda kontrolê vekî",
+    "guide_summary_2_os3": "Cîhaza ku tu dixwazî hêmanan jê re bişînî hilbijêre",
+    "guide_summary_3": "Ji bo destpêkirina parvekirinê qadên NFC yên paşiya her du cîhazan nêzî hev bike",
+    "guide_title_1": "Li ser her du cîhazan Xiaomi Share'ê veke",
+    "guide_title_1_os3": "Ji bo wergirtina pelan Xiaomi Share'ê veke",
+    "guide_title_2_os3": "Ji bo şandina pelan cîhazekê hilbijêre",
+    "guide_title_3": "Ji bo parvekirinê dest lê bide",
+    "help": "Cîhaz nayên dîtin?",
+    "hide": "Veşêre",
+    "hisense": "Hisense",
+    "hisense_phone": "Hisense",
+    "honor_phone": "Telefona Honor",
+    "i_know": "Min fêm kir",
+    "icon_content_description": "Îkona diyalogê",
+    "international_privacy_dialog_agree": "Bipejirîne",
+    "international_privacy_dialog_content": "Dema ku tu vê sepanê bi kar tînî, ji bo em bikaribin bi cîhazan ve werin girêdan û pelan veguhêzin, pêwîst e em agahiyên pêwîst kom bikin. Heke tu hilbijêrî ku van agahiyan nedî, dibe ku em nikaribin xizmetên têkildar bidin te an bersiva pirsên te bidin. Tu dikarî her dem di Nepenî > Paşvekêşana razîbûnê de daxwaza paşvekêşana razîbûna xwe bişînî.",
+    "international_privacy_dialog_disagree": "Nepejirîne",
+    "international_privacy_dialog_title": "Parvekirina Xiaomi",
+    "item_view_role_description": "Hilpekîn",
+    "lenovo": "Lenovo",
+    "lenovo_phone": "Lenovo",
+    "location_enabled": "Xiaomi Share'ê ji bo dîtina cîhazên nêzîk xizmetên cihê vekir",
+    "material_clock_toggle_content_description": "BN an PN hilbijêre",
+    "material_timepicker_am": "BN",
+    "material_timepicker_pm": "PN",
+    "meizu": "Meizu",
+    "meizu_phone": "Meizu",
+    "menu_item_permission_manager_and_use_guide_title": "Hûrguliyên destûran",
+    "menu_item_permission_title": "Hûrguliyên destûran",
+    "menu_item_privacy_setting_title": "Nepenî",
+    "menu_item_privacy_title": "Siyaseta Nepeniyê",
+    "menu_item_support_device_title": "Cîhazên piştgirîkirî",
+    "menu_item_view_privacy_policy_title": "Siyaseta Nepeniyê bibîne",
+    "menu_item_view_user_protocol_title": "Peymana Bikarhêner bibîne",
+    "menu_item_withdraw_privacy_policy_consent_title": "Vekişandina razîbûnê",
+    "mi_9t": "Mi 9T",
+    "mi_9t_pro": "Mi 9T Pro",
+    "mi_drop": "Parvekirina Xiaomi",
+    "mi_pad_5_pro": "Xiaomi Pad 5 Pro",
+    "mi_pad_5_pro_5g": "Xiaomi Pad 5 Pro 5G",
+    "mi_pad_6": "Xiaomi Pad 6",
+    "mi_pad_6_pro": "Xiaomi Pad 6 Pro",
+    "mi_share_turbo_mode": "Veguhastina Turbo",
+    "midnight": "Şev",
+    "mini_pc_xiaomi_device_model_name": "Xiaomi Mini PC",
+    "mishare_device_find_conditions_comment": "Cîhaz tên keşfkirin",
+    "mishare_device_version_comment": "*Cîhazên ku bi heman Hesabê Xiaomi ve ketine hundir dikarin bi awayekî xweser baweriyê bi hev bînin û ji hev peyaman bistînin. Ji bo vê taybetmendiyê pêwîst e her du cîhaz Xiaomi HyperOS'ê bi kar bînin û Xiaomi Share bi guhertoya 3.0.0 an jî nûtir hatibe rojanekirin.",
+    "mishare_folder_in_file_explorer": "Rêveberê Pelan > Xiaomi Share",
+    "mishare_service_channel_desc": "Agahdariyên derbarê pêvajoyên Xiaomi Share'ê de",
+    "mishare_settings_summary_international": "Telefon û tabletên Xiaomi\n      Cîhazên din ên Android'ê: vivo, realme, OPPO û markayên din dibe ku piştgiriya vê taybetmendiyê bikin. Ji bo hûrguliyan li malpera fermî ya her markayê binêre.",
+    "mishare_settings_summary_international_ios": "Telefon û tabletên Xiaomi\n      Cîhazên Apple'ê: iPhone, iPad û Mac\n      Cîhazên din ên Android'ê: vivo, realme, OPPO û markayên din ên bijartî dibe ku piştgiriya vê taybetmendiyê bikin. Ji bo hûrguliyan li malpera fermî ya her markayê binêre.",
+    "mishare_state_protection": "Xiaomi Share'ê bi awayekî xweser veke",
+    "mishare_state_protection_summary": "Dema Bluetooth an Wi-Fi dîsa hat vekirin Xiaomi Share'ê bi awayekî xweser dîsa veke",
+    "mishare_state_protection_summary_china": "Dema ku Bluetooth an WLAN dîsa werin vekirin, Xiaomi Share bixweber veke",
+    "mishare_support_device_comment": "Cîhazên piştgirîkirî",
+    "mishare_support_device_summary": "Telefon, tablet û laptopên Xiaomi\n      Cîhazên Android'ê yên ji hilberînerên din: vivo, realme, OPPO, Honor, Black Shark, Meizu, OnePlus, ZTE, Hisense, ASUS, ROG, Samsung, Lenovo, Motorola, NIO",
+    "mishare_support_device_summary_ios": "Telefon, tablet û laptopên Xiaomi\n      Cîhazên Apple'ê: iPhone, iPad, Mac\n      Cîhazên Android'ê yên ji hilberînerên din: vivo, realme, OPPO, Honor, Black Shark, Meizu, OnePlus, ZTE, Hisense, ASUS, ROG, Samsung, Lenovo, Motorola, NIO",
+    "mishare_transefer_channel_desc": "Agahdariyên derbarê hêmanên ku bi Xiaomi Share'ê hatine şandin û wergirtin de",
+    "miuix_access_state_desc": "Hilbijartî",
+    "miuix_accessibility_title": "Sernav",
+    "miuix_appcompat_accessibility_collapse_state": "Komkirî",
+    "miuix_appcompat_accessibility_expand_state": "Berfirehkirî",
+    "miuix_appcompat_accessibility_finish_edit_action_mode": "Ji moda serrastkirinê derkeve",
+    "miuix_appcompat_accessibility_new_message": "Agahdariya nû",
+    "miuix_appcompat_accessibility_start_edit_action_mode": "Bikeve moda serrastkirinê",
+    "miuix_appcompat_action_mode_select_all": "Hemûyan hilbijêre",
+    "miuix_appcompat_action_sheet_default_message": "Hilbijêre",
+    "miuix_appcompat_actionbar_immersion_button_more_description": "Bêtir",
+    "miuix_appcompat_cancel_description": "Betal bike",
+    "miuix_appcompat_show_dialog_description": "Paceya hilpekîn",
+    "miuix_bottom_sheet_accessibility_scroll_down_to_close": "Ji bo girtinê ber bi jêr ve bikişîne",
+    "miuix_bottom_sheet_accessibility_scroll_down_to_half_screen": "Ji bo derbasbûna nîv dîmenderê ber bi jêr ve bikişîne",
+    "miuix_bottom_sheet_accessibility_scroll_down_to_minimized": "Ji bo biçûkkirinê ber bi jêr ve bikişîne",
+    "miuix_bottom_sheet_accessibility_scroll_up_to_half_screen": "Ji bo derbasbûna nîv dîmenderê ber bi jor ve bikişîne",
+    "miuix_bottom_sheet_accessibility_scroll_up_to_maximized": "Ji bo mezinkirinê ber bi jor ve bikişîne",
+    "miuix_bottom_sheet_accessibility_state_half_screen": "Nîv dîmender",
+    "miuix_bottom_sheet_accessibility_state_maximized": "Mezinkirî",
+    "miuix_bottom_sheet_accessibility_state_minimized": "Biçûkkirî",
+    "miuix_bottom_sheet_accessibility_switch_to_half_screen": "Derbasî nîv dîmenderê bibe",
+    "miuix_bottom_sheet_accessibility_switch_to_maximized": "Mezin bike",
+    "miuix_bottom_sheet_accessibility_switch_to_minimized": "Biçûk bike",
+    "miuix_popup_show_description": "Paceya hilpekîn",
+    "miuix_progressbar_loading": "Tenê çirkeyekê…",
+    "miuix_show_password": "Şîfreyê nîşan bide",
+    "monday": "Duşem",
+    "monday_short": "Duş",
+    "monday_shortest": "Duş",
+    "month_april": "Nîsan",
+    "month_april_short": "Nîs",
+    "month_april_shortest": "Nîs",
+    "month_august": "Tebax",
+    "month_august_short": "Teb",
+    "month_august_shortest": "Teb",
+    "month_december": "Berfanbar",
+    "month_december_short": "Ber",
+    "month_december_shortest": "Ber",
+    "month_february": "Sibat",
+    "month_february_short": "Sib",
+    "month_february_shortest": "Sib",
+    "month_january": "Rêbendan",
+    "month_january_short": "Rêb",
+    "month_january_shortest": "Rêb",
+    "month_july": "Tîrmeh",
+    "month_july_short": "Tîr",
+    "month_july_shortest": "Tîr",
+    "month_june": "Hezîran",
+    "month_june_short": "Hez",
+    "month_june_shortest": "Hez",
+    "month_march": "Adar",
+    "month_march_short": "Adar",
+    "month_march_shortest": "Adar",
+    "month_may": "Gulan",
+    "month_may_short": "Gulan",
+    "month_may_shortest": "Gulan",
+    "month_november": "Mijdar",
+    "month_november_short": "Mij",
+    "month_november_shortest": "Mij",
+    "month_october": "Cotmeh",
+    "month_october_short": "Cot",
+    "month_october_shortest": "Cot",
+    "month_september": "Îlon",
+    "month_september_short": "Îlo",
+    "month_september_shortest": "Îlo",
+    "more": "Bêtir",
+    "morning": "Sibeh",
+    "motorola": "Motorola",
+    "motorola_phone": "Telefona Motorola",
+    "mtrl_chip_close_icon_content_description": "%1$s rake",
+    "mtrl_picker_a11y_next_month": "Biguhere meha bê",
+    "mtrl_picker_a11y_prev_month": "Biguhere meha berê",
+    "mtrl_picker_cancel": "Betal bike",
+    "mtrl_picker_confirm": "Temam",
+    "mtrl_picker_day_of_week_column_header": "%1$s",
+    "mtrl_picker_end_date_description": "Dîroka dawîn %1$s",
+    "mtrl_picker_navigate_to_current_year_description": "Biçe sala niha %1$d",
+    "mtrl_picker_navigate_to_year_description": "Biçe sala %1$d",
+    "mtrl_picker_save": "Tomar bike",
+    "mtrl_picker_start_date_description": "Dîroka destpêkê %1$s",
+    "mtrl_picker_today_description": "Îro %1$s",
+    "mtrl_picker_toggle_to_calendar_input_mode": "Derbasî moda têketina salnameyê bibe",
+    "mtrl_picker_toggle_to_day_selection": "Ji bo derbasbûna dîtina salnameyê bitikîne",
+    "mtrl_picker_toggle_to_text_input_mode": "Derbasî moda têketina nivîsê bibe",
+    "mtrl_picker_toggle_to_year_selection": "Ji bo derbasbûna dîtina salê bitikîne",
+    "multi_file_name": "%1$s, %2$s",
+    "name_with_ellipsize": "%1$s … %2$s",
+    "nearby_share": "Parvekirina Nêzîk",
+    "nfc_check_the_touch_device": "Ji bo girêdana cîhazan, divê li ser cîhaza din jî Wi-Fi û Bluetooth vekirî bin. Li Mîheng > Girêdan û parvekirin > Cîhazên girêdayî kontrol bike ka destûra girêdanê ji bo cîhaza din hatiye dayîn an na û dîsa biceribîne.",
+    "nfc_check_the_touch_device_china": "Ji bo girêdana cîhazan, divê WLAN û Bluetooth li ser cîhaza din jî vekirî bin. Li Mîheng > Girêdan û parvekirin > Cîhazên girêdayî kontrol bike ka destûra girêdanê ji bo cîhaza din hatiye dayîn an na û dîsa biceribîne.",
+    "nfc_connect_fail_lyra_secure": "Tu dikarî Xiaomi Share di Navenda kontrolê ya cîhaza xwe de vekî.",
+    "nfc_connect_fail_lyra_secure_title": "Xiaomi Share girtî ye",
+    "nfc_connect_fail_pad": "Nehate girêdan",
+    "nfc_connecting": "Tê girêdan…",
+    "nfc_need_to_enable_your_bluetooth_and_wlan": "Ji bo girêdana cîhazan, pêşî li ser vê cîhazê Wi-Fi û Bluetoothê veke. Niha bê vekirin?",
+    "nfc_need_to_enable_your_bluetooth_and_wlan_china": "Ji bo girêdana cîhazan, pêşî li ser vê cîhazê WLAN û Bluetooth'ê veke. Niha were vekirin?",
+    "nfc_pc_need_to_enable_your_bluetooth_and_wlan": "Girêdan bi komputerê re çênebû. Piştrast be ku te li ser hem cîhaza xwe ya mobîl û hem jî komputerê Wi-Fi û Bluetooth vekirine û li ser komputera te Xiaomi PC Manager dixebite.",
+    "nfc_pc_need_to_enable_your_bluetooth_and_wlan_china": "Girêdan bi kompîterê re çênebû. Piştrast be ku te hem li ser cîhaza xwe ya mobîl û hem jî li ser kompîterê WLAN û Bluetooth vekiriye, û li ser kompîtera te Xiaomi PC Manager dixebite.",
+    "nfc_wifi_and_bluetooth": "Wi-Fi û Bluetoothê veke",
+    "nfc_wifi_and_bluetooth_china": "WLAN û Bluetooth'ê veke",
+    "night": "Êvar",
+    "nio": "NIO",
+    "nio_phone": "Telefona NIO",
+    "no_longer_prompt": "Asteng bike",
+    "no_longer_receive": "Ev cîhaz bê astengkirin? Tu yê nikaribî jê pelan wergirî.",
+    "noon": "Nîvro",
+    "not_set": "Nehatiye sazkirin",
+    "notification_channel_name": "Agahdariyên veguhastinê",
+    "nubia": "Nubia",
+    "nubia_phone": "Nubia",
+    "onehop_connecting_tips": "Tê girêdan…",
+    "onehop_empty_note_cannot_share": "Nîşeyên vala nayên parvekirin",
+    "onehop_file_security_tips": "Agahiyên kesane tên rakirin…",
+    "onehop_option_send_confirm": "Bişîne",
+    "onehop_recv_tips": "Li benda parvekirina hêmanan a kesê din e…",
+    "onehop_remote_cancel": "Kesê din veguhastin betal kir",
+    "onehop_remote_refuse": "Kesê din veguhastin red kir",
+    "onehop_wait_for_connect_ap": "Li benda girêdana cîhaza din bi xala girêdanê re ye…",
+    "oneplus": "OnePlus",
+    "oneplus_phone": "OnePlus",
+    "operate_too_fast": "Pir bilez e! Heta ku karên heyî biqedin bisekine.",
+    "oppo": "OPPO",
+    "oppo_phone": "OPPO",
+    "pad_device_model_name": "Xiaomi Pad",
+    "password_toggle_content_description": "Şîfreyê nîşan bide",
+    "pc_device_model_name": "Komputer",
+    "pc_redmi_device_model_name": "Laptopa Redmi",
+    "pc_xiaomi_device_model_name": "Laptopa Xiaomi",
+    "permdesc_mishare_all": "Destûrê bide sepanê ku bigihîje xizmetên bingehîn ên Xiaomi Share'ê",
+    "permdesc_mishare_guide": "Destûrê bide sepanê ku rûpela alîkariyê ya Xiaomi Share'ê bibîne",
+    "permdesc_mishare_nfc": "Destûrê bide sepanê ku ji bo veguhastina bilez a pelan di navbera cîhazan de bi rêya Xiaomi Share'ê xizmetên parvekirina NFC veke",
+    "permission_apply_purpose": "Destûrê bide Xiaomi Share ku cîhazên nêzîk bibîne û pê ve girê bide da ku bikaribe pelan veguhezîne.",
+    "permission_denied_hint": "Ji bo bikaranîna Xiaomi Share destûrên pêwîst bide",
+    "permission_related": "Destûr",
+    "permlab_mishare_all": "Gihîştina xizmetên parvekirinê",
+    "permlab_mishare_guide": "Gihîştina alîkariya Xiaomi Share'ê",
+    "permlab_mishare_nfc": "Parvekirina NFC veke",
+    "pm": "PN",
+    "preference_copied": "\"%1$s\" li panoyê hate kopîkirin.",
+    "privacy_authorize": "Destûrdayîn",
+    "progress_ratio": "%1$d%%",
+    "purpose": "Tu bi xêr hatî Xiaomi Share! Tu dikarî vê sepanê ji bo veguhastina pelan di navbera cîhazan de bi kar bînî. Em agahiyên te yên kesane li gorî qanûn, rêzikname û polîtîkayên têkildar diparêzin.\\n      Berî ku tu Xiaomi Share bi kar bînî, divê tu destûrên jêrîn bidî û destûrê bidî ku agahiyên kesane yên pêwîst berhev bike:",
+    "purpose_v12": "Tu bi xêr hatî Xiaomi Share! Tu dikarî vê sepanê ji bo veguhastina pelan di navbera cîhazan de bi kar bînî.",
+    "queue_full": "Berî ku tu yên nû lê zêde bikî, veguhastinên heyî biqedîne.",
+    "ratio": "%1$d%%",
+    "realme": "realme",
+    "realme_phone": "realme",
+    "receive_complete": "Bi serkeftî hat wergirtin",
+    "receive_error": "Nehat wergirtin",
+    "receive_file": "Qebûl bike",
+    "receive_only_from_contacts": "Pelan tenê ji kesan wergire",
+    "receiver_error": "Nehat wergirtin. Deqîqeyek an du deqîqeyan bisekine û dîsa biceribîne.",
+    "redmi_10x": "Redmi 10X",
+    "redmi_10x_4g": "Redmi 10X 4G",
+    "redmi_10x_pro": "Redmi 10X Pro",
+    "redmi_6": "Redmi 6",
+    "redmi_6_pro": "Redmi 6 Pro",
+    "redmi_6a": "Redmi 6A",
+    "redmi_7a": "Redmi 7A",
+    "redmi_8": "Redmi 8",
+    "redmi_8a": "Redmi 8A",
+    "redmi_9": "Redmi 9",
+    "redmi_k20": "Redmi K20",
+    "redmi_k20_pro": "Redmi K20 Pro",
+    "redmi_k30": "Redmi K30",
+    "redmi_k30_5g": "Redmi K30 5G",
+    "redmi_k30_pro": "Redmi K30 Pro",
+    "redmi_k30_ultra": "Redmi K30 Ultra",
+    "redmi_k30s": "Redmi K30S Ultra",
+    "redmi_k40": "Redmi K40",
+    "redmi_k40_g": "Redmi K40 Guhertoya Lîstikê",
+    "redmi_k40_pro": "Redmi K40 Pro",
+    "redmi_k70": "Redmi K70",
+    "redmi_note_10": "Redmi Note 10",
+    "redmi_note_10_pro": "Redmi Note 10 Pro",
+    "redmi_note_5": "Redmi Note 5",
+    "redmi_note_6_pro": "Redmi Note 6 Pro",
+    "redmi_note_7": "Redmi Note 7",
+    "redmi_note_7_pro": "Redmi Note 7 Pro",
+    "redmi_note_8": "Redmi Note 8",
+    "redmi_note_8_pro": "Redmi Note 8 Pro",
+    "redmi_note_9": "Redmi Note 9",
+    "redmi_note_9_pro": "Redmi Note 9 Pro",
+    "redmi_note_9_pro_max": "Redmi Note 9 Pro Max",
+    "redmi_note_9s": "Redmi Note 9S",
+    "refuse_file": "Red bike",
+    "refused": "Hat redkirin",
+    "required_permissions_desc": "Ji bo şandin û wergirtina pelan;Ji bo veguhastina pelan bi Bluetooth û WLAN'ê;Ji bo dîtina cîhazên berdest ên nêzîk bi Bluetooth'ê;Ji bo dîtina cîhazên berdest ên nêzîk û veguhastina pelan bi WLAN'ê;Ji bo kontrolkirina ku piştî wergirtina daneyan sepanên ji bo vekirina wan sazkirî ne an na",
+    "retry_task": "Dîsa bişîne",
+    "rog": "ROG",
+    "rog_phone": "ROG",
+    "samsung": "Samsung",
+    "samsung_phone": "Samsung",
+    "saturday": "Şemî",
+    "saturday_short": "Şem",
+    "saturday_shortest": "Şem",
+    "scanning_device_tips": "Ev hêman tenê dikare ji bo cîhazên Xiaomi an Black Sharkê were veguhastin",
+    "search_menu_title": "Lêgerîn",
+    "send": "bişîne",
+    "send_complete": "Bi serkeftî hat şandin",
+    "send_failed": "Şandin nehat temamkirin",
+    "send_files_by": "Pelan bi vê parve bike",
+    "send_files_to": "Hêmanan bişîne bo",
+    "send_files_to_remote_success": "Hêman bi serkeftî ji %1$s re hatin şandin",
+    "send_files_to_remote_success_title": "Bi serkeftî hat şandin",
+    "send_one_apk_dialog_desc": "%2$d APK \"%3$s\" ji %1$s",
+    "send_one_apk_dialog_desc_received": "%2$d APK \"%3$s\" ji %1$s hat wergirtin",
+    "send_one_apk_dialog_desc_receiving": "%2$d APK \"%3$s\" ji %1$s tê wergirtin",
+    "send_one_audio_dialog_desc": "%2$d pelê deng \"%3$s\" ji %1$s",
+    "send_one_audio_dialog_desc_received": "%2$d pelê deng \"%3$s\" ji %1$s hat wergirtin",
+    "send_one_audio_dialog_desc_receiving": "%2$d pelê deng \"%3$s\" ji %1$s tê wergirtin",
+    "send_one_file_dialog_desc": "%2$d pelê %3$s \"%4$s\" ji %1$s",
+    "send_one_file_dialog_desc_received": "%2$d pelê %3$s \"%4$s\" ji %1$s hat wergirtin",
+    "send_one_file_dialog_desc_receiving": "%2$d pelê %3$s \"%4$s\" ji %1$s tê wergirtin",
+    "send_one_zip_dialog_desc": "%2$d pelê ZIP \"%3$s\" ji %1$s",
+    "send_one_zip_dialog_desc_received": "%2$d pelê ZIP \"%3$s\" ji %1$s hat wergirtin",
+    "send_one_zip_dialog_desc_receiving": "%2$d pelê ZIP \"%3$s\" ji %1$s tê wergirtin",
+    "send_successfully": "Bi serkeftî hat şandin",
+    "sender_error": "Nehat şandin. Deqîqeyek an du deqîqeyan bisekine û dîsa biceribîne.",
+    "share_canceled": "Veguhastin hat betalkirin",
+    "share_complete": "Veguhastin bi serkeftî qediya",
+    "share_device_near_share": "Dema li nêzîk be parve bike",
+    "share_device_near_share_condition": "Mercên parvekirinê",
+    "share_device_near_share_condition_describe": "%1$d. Piştrast be ku NFC, Bluetooth û Wi-Fi li ser her du cîhazan vekirî ne.\\n      %2$d. Xiaomi Share bo guhertoya %3$s rojane bike.\\n      %4$d. Heke tu iPhone bi kar tînî, Xiaomi Interconnectivity saz bike.",
+    "share_device_near_share_condition_describe_china": "%1$d. Piştrast be ku NFC, Bluetooth û WLAN li ser her du cîhazan jî vekirî ne.\\n      %2$d. Xiaomi Share'ê bi guhertoya %3$s rojane bike.\\n      %4$d. Heke tu iPhone bi kar tînî, Xiaomi Interconnectivity saz bike.",
+    "share_device_near_share_content_describe": "Tu dikarî cureyên naverokê yên jêrîn bişînî:\\n      %d. Wêneyan parve bike: Di Galeriyê de, li kêleka wêneyekî pêl li \"Parve bike\" bike.\\n      %d. Pelan parve bike: Di Rêveberê Pelan de pelekî hilbijêre.",
+    "share_device_near_share_content_title": "Naverok tê parvekirin",
+    "share_device_near_share_image_describe": "Ji bo destpêkirina parvekirinê qadên NFC yên her du cîhazan nêzîkî hev bike",
+    "share_device_near_share_subtitle": "Ji bo parvekirinê her du cîhazan nêzîkî hev bike",
+    "share_failed": "Veguhastin temam nebû",
+    "share_file_timeout": "Daxwaz demborî bû. Bi kêmtir pelan dîsa biceribîne.",
+    "share_not_supported": "Nayê piştgirîkirin",
+    "share_notification_receive_confirm_content": "Ji %1$s",
+    "share_open_nfc_content": "Ji bo bikaranîna vê taybetmendiyê NFC veke. Niha bê vekirin?",
+    "share_open_nfc_title": "NFC veke",
+    "share_refuse": "Veguhastin hat redkirin",
+    "share_send_notification_describe": "Wergir: %1$s",
+    "share_show_nfc_position": "<a href=%1$s>Qada NFC ya telefona Xiaomi bibîne</a>",
+    "share_to_be_sent": "Li bendê ye",
+    "share_waiting_connect": "Li bendê ye",
+    "share_waiting_other_recv": "Pel tên şandin",
+    "share_waiting_recv": "Li bendê ye",
+    "size_of_B": "%d B",
+    "size_of_GB": "%d GB",
+    "size_of_KB": "%d KB",
+    "size_of_MB": "%d MB",
+    "size_of_one_float_GB": "%.1f GB",
+    "size_of_one_float_KB": "%.1f KB",
+    "size_of_one_float_MB": "%.1f MB",
+    "size_of_two_float_GB": "%.2f GB",
+    "size_of_two_float_KB": "%.2f KB",
+    "size_of_two_float_MB": "%.2f MB",
+    "size_of_two_float_TB": "%.2f TB",
+    "smartisan": "Smartisan",
+    "smartisan_phone": "Smartisan",
+    "some_files_receive_completed": "Pelên ku te berê wergirtine di %1$s de bibîne.",
+    "somepc_send_muchfile_files": "%1$s ji %2$d pelan zêdetir ji te re dişîne…",
+    "start_receive_much_files_from_pc": "Ji %1$s zêdetirî %2$d pel tên wergirtin…",
+    "status_bar_notification_info_overflow": "999+",
+    "sub_title_mishare_switch": "Ev taybetmendî piştî %d deqîqeyan dê bixweber bê girtin",
+    "sub_title_mishare_switch_mine_desc": "Berî ku tu rewşa wergirtinê bikî \"Ji vî hesabî\", piştrast be ku guhertoya sîstemê ya cîhaza din bo Xiaomi HyperOS an nûtir hatiye rojanekirin û Xiaomi Share bo guhertoya 3.0.0 an nûtir hatiye rojanekirin.",
+    "sub_title_mishare_switch_none_os3": "Ji hêla cîhazên nêzîk ve tê dîtin",
+    "sub_title_turbo_mode": "Dema ev taybetmendî vekirî be, di dema veguhastinê de girêdana torê dê qut bibe",
+    "sub_title_withdraw_privacy_policy_consent": "Vekişandina razîbûna ji Siyaseta Nepeniyê dê Xiaomi Share jî bigire",
+    "success_receive_much_file_from_pc": "Ji %1$s zêdetirî %2$d pel hatin wergirtin. Ji bo dîtinê pêl bike.",
+    "summary_collapsed_preference_list": "%1$s, %2$s",
+    "sunday": "Yekşem",
+    "sunday_short": "Yek",
+    "sunday_shortest": "Yek",
+    "switch_mode_all": "Ji her kesî (bo %d deq.)",
+    "switch_mode_close": "Girtî",
+    "switch_mode_close_os3": "Girtî",
+    "switch_mode_sameaccount": "Ji vî hesabî",
+    "tap_share_audio_transfer_describe": "Dema deng lêdide, karta Xiaomi Smart Play an sepaneke medyayê veke, paşê telefona xwe nêzîkî etîketa NFC ya wesayîtê bike",
+    "tap_share_audio_transfer_title": "Lêdana deng veguhezîne",
+    "tap_share_car_card_describe": "Dema deng lênade, telefona xwe nêzîkî etîketa NFC ya wesayîtê bike",
+    "tap_share_car_card_title": "Kontrolên wesayîtê",
+    "tap_share_condition_describe": "%1$d. Li ser her du cîhazan NFC, Bluetooth û Wi-Fi vekirî ne.\\n      %2$d. Li ser cîhaza xwe ya Xiaomi, Xiaomi Share bo guhertoya %3$s rojane bike.\\n      %4$d. Li ser iPhone-a xwe, sepana Xiaomi Interconnectivity saz bike.",
+    "tap_share_condition_describe_china": "%1$d. Li ser her du cîhazan NFC, Bluetooth û WLAN vekirî ne.\\n      %2$d. Li ser cîhaza xwe ya Xiaomi, Xiaomi Share'ê bi guhertoya %3$s rojane bike.\\n      %4$d. Li ser iPhone'a xwe, sepana Xiaomi Interconnectivity saz bike.",
+    "tap_share_condition_describe_os3": "%1$d. Telefona xwe ya Xiaomi bi Xiaomi HyperOS 3.0 an nûtir rojane bike. Bi lêgerîna Xiaomi Share li Mîhengan piştrast be ku cîhaza te piştgirî dide Ji bo parvekirinê dest bide.\\n      %2$d. Piştrast be ku guhertoya herî dawî ya Xiaomi Interconnectivity li ser iPhone 12 an nûtir a bi iOS 17 an nûtir dixebite sazkirî ye.\\n      %4$d. Piştrast be ku kilîta her du cîhazan vekirî ye û NFC, Bluetooth, Wi-Fi û Ji bo parvekirinê dest bide vekirî ne.",
+    "tap_share_condition_describe_os3_china": "%1$d. Telefona xwe ya Xiaomi bi Xiaomi HyperOS 3.0 an nûtir rojane bike. Bi lêgerîna Xiaomi Share li Mîhengan piştrast be ku cîhaza te piştgirî dide Ji bo parvekirinê dest bide.\\n      %2$d. Piştrast be ku guhertoya herî dawî ya Xiaomi Interconnectivity li ser iPhone 12 an nûtir a bi iOS 17 an nûtir dixebite sazkirî ye.\\n      %4$d. Piştrast be ku kilîta her du cîhazan vekirî ye û NFC, Bluetooth, WLAN û Ji bo parvekirinê dest bide vekirî ne.",
+    "tap_share_connecting_this_wifi": "Bi vê tora Wi-Fi ve tê girêdan",
+    "tap_share_connecting_this_wlan": "Bi vê tora WLAN'ê ve tê girêdan",
+    "tap_share_connecting_wifi": "Bi \"%1$s\" ve tê girêdan",
+    "tap_share_contact_person_describe": "Li ser rûpela hûrguliyên kesekî an li ser rûpela hilbijartinê \"Ji bo parvekirinê dest bide\" bi kar bîne, an jî ji bo vekirina pêşeka parvekirinê pêl li \"Parve bike\" bike.",
+    "tap_share_contact_person_title": "Kesî parve bike",
+    "tap_share_content_describe": "Şander dikare taybetmendiya Ji bo parvekirinê dest lê bide bi van awayan bi kar bîne:\n      %d. Bi dîtina wêneyekî tam di Galeriyê de, li ser rûpela hilbijartinê, an jî bi lêdana \"Bişîne\" ji bo vekirina paceyeke hilpekîn a parvekirinê wêne û vîdyoyan parve bike.\n      %d. Ji rûpela hilbijartinê ya Rêveberê Pelan, an jî bi lêdana \"Bişîne\" ji bo vekirina paceyeke hilpekîn a parvekirinê pelan parve bike.\n      %d. Ji bo parvekirina tora Wi-Fi ya ku tu pê ve girêdayî yî, lîsteya Wi-Fi veke an jî ji bo vekirina paceyeke hilpekîn a parvekirinê li tora Wi-Fi ya girêdayî bide.\n      %d. Bi dîtina rûpela hûrguliyan a kesekî, li ser rûpela hilbijartinê, an jî bi lêdana \"Parve bike\" ji bo vekirina paceyeke hilpekîn a parvekirinê kesan parve bike.\n      %d. Bi vekirina rûpelê di Geroka Mi de an jî bi lêdana \"Parve bike\" ji bo vekirina paceyeke hilpekîn a parvekirinê rûpeleke webê parve bike.",
+    "tap_share_content_describe_china": "Şander dikare bi van rêyan Ji bo parvekirinê dest bide bi kar bîne:\\n      %d. Bi dîtina wêneyekî tam di Galeriyê de, li ser rûpela hilbijartinê an bi destlêdana \"Bişîne\" re ji bo vekirina paceya hilpekîn a parvekirinê wêne û vîdyoyan parve bike.\\n      %d. Ji rûpela hilbijartinê ya Rêvebirê Pelan an bi destlêdana \"Bişîne\" re ji bo vekirina paceya hilpekîn a parvekirinê pelan parve bike.\\n      %d. Ji bo parvekirina tora WLAN'ê ya ku tu pê ve girêdayî yî, lîsteya WLAN'ê veke an dest bide tora WLAN'ê ya girêdayî ji bo vekirina paceya hilpekîn a parvekirinê.\\n      %d. Bi dîtina rûpela hûrguliyên kesekî, li ser rûpela hilbijartinê an bi destlêdana \"Parve bike\" re ji bo vekirina paceya hilpekîn a parvekirinê kesan parve bike.\\n      %d. Bi vekirina rûpelê di Mi Browserê de an bi destlêdana \"Parve bike\" re ji bo vekirina paceya hilpekîn a parvekirinê rûpeleke webê parve bike.\\n",
+    "tap_share_device_usage_condition": "Pêwîstî",
+    "tap_share_file_describe": "Ji rûpela hilbijartinê ya Rêveberê Pelan taybetmendiya Ji bo parvekirinê dest lê bide bi kar bîne, an jî ji bo vekirina menuya parvekirinê li \"Bişîne\" bide.",
+    "tap_share_file_title": "Pelan parve bike",
+    "tap_share_game_team_up_describe": "Ji bo bikaranîna Ji bo parvekirinê dest lê bide, di Mobile Legends: Bang Bang de bikeve jûreke komê. Pêşî Mobile Legends: Bang Bang bo guhertoya %1$s an nûtir rojane bike.",
+    "tap_share_game_team_up_title": "Koma lîstikê",
+    "tap_share_help_title": "Alîkarî",
+    "tap_share_help_with_car": "Parvekirina bi Xiaomi Auto re",
+    "tap_share_help_with_other_android_iphone": "Bi cîhazên din ên Androidê re Ji bo parvekirinê dest bide bi kar bîne",
+    "tap_share_help_with_phone_iphone": "Parvekirina bi telefona Xiaomi an iPhone'ê re",
+    "tap_share_image_and_video_comment": "Tu dikarî cureyên naverokê yên jêrîn bişînî:",
+    "tap_share_image_and_video_describe": "Ji bo bikaranîna Ji bo parvekirinê dest lê bide, di Galeriyê de wêneyekî tam bibîne an jî ji bo vekirina rûpela hilbijartinê pêlê bike û bigire, an ji bo vekirina menuya parvekirinê li \"Bişîne\" bide.",
+    "tap_share_image_and_video_title": "Wêne û vîdyoyan parve bike",
+    "tap_share_image_describe": "Ji bo parvekirina bilez a hêmanan, qadên NFC yên li pişta her du cîhazan bigihînin hev",
+    "tap_share_image_describe_with_car": "Ji bo veguhastina deng an gihîştina kontrolên wesayîtê, telefona xwe nêzîkî etîketa NFC ya wesayîta xwe bike",
+    "tap_share_is_connect_this_wifi": "Bila bi vê tora Wi-Fi ve were girêdan?",
+    "tap_share_is_connect_this_wlan": "Bi vê tora WLAN'ê ve bê girêdan?",
+    "tap_share_navigation_address_describe": "Ji bo bikaranîna Ji bo parvekirinê dest lê bide, di Baidu Maps de hûrguliyên cihekî veke, an jî ji bo vekirina menuya parvekirinê li \"Parve bike\" bide. Pêşî Baidu Maps bo guhertoya %1$s an nûtir rojane bike.",
+    "tap_share_navigation_address_title": "Navnîşana navîgasyonê parve bike",
+    "tap_share_network_page_describe": "Ji bo bikaranîna Ji bo parvekirinê dest lê bide, di Geroka Mi de rûpeleke webê veke, an jî ji bo vekirina menuya parvekirinê li \"Parve bike\" bide.",
+    "tap_share_network_page_title": "Rûpela webê parve bike",
+    "tap_share_no_content_to_share": "Ti hêmanên berdest ji bo parvekirinê tune ne",
+    "tap_share_note_describe": "Li ser rûpela hûrguliyên nîşeyekê an li ser rûpela hilbijartinê Ji bo parvekirinê dest bide bi kar bîne, an ji bo vekirina menuya parvekirinê dest bide \"Parve bike\".",
+    "tap_share_note_title": "Nîşeyan parve bike",
+    "tap_share_preparing": "Tê amadekirin",
+    "tap_share_preparing_file": "Pel tên amadekirin",
+    "tap_share_receive_from_device": "Ji aliyê %1$s ve hat parvekirin",
+    "tap_share_send_this_wifi": "Vê tora Wi-Fi parve bike",
+    "tap_share_send_this_wlan": "Vê tora WLAN'ê parve bike",
+    "tap_share_send_to_device": "Ji %1$s re bişîne",
+    "tap_share_sound_recorder_describe": "Li ser rûpela lêdanê an li ser rûpela hilbijartinê Ji bo parvekirinê dest bide bi kar bîne, an ji bo vekirina menuya parvekirinê dest bide \"Parve bike\".",
+    "tap_share_sound_recorder_title": "Tomaran parve bike",
+    "tap_share_subTitle": "Ji bo parvekirina hêmanan, pişta her du cîhazan bigihînin hev",
+    "tap_share_tips_desc_generic": "Ji bo parvekirina hêmanan, pişta telefonê nêzîkî qada NFC ya cîhaza din bigire",
+    "tap_share_tips_title": "Ji bo parvekirina hêmanan, pişta her du cîhazan bigihînin hev",
+    "tap_share_title": "Ji bo parvekirinê dest lê bide",
+    "tap_share_wifi_cannot_share": "Ev tor nayê parvekirin",
+    "tap_share_wifi_connect_cancel": "Girêdan hat betalkirin",
+    "tap_share_wifi_connect_success": "Girêdayî",
+    "tap_share_wifi_connected": "Bi \"%1$s\" ve hat girêdan",
+    "tap_share_wifi_fail": "Nehate girêdan",
+    "tap_share_wifi_password_describe": "Ji bo parvekirina tora Wi-Fi ya ku tu pê ve girêdayî yî, ji bo bikaranîna Ji bo parvekirinê dest lê bide lîsteya Wi-Fi veke, an jî ji bo vekirina menuya parvekirinê li tora Wi-Fi ya girêdayî bide.",
+    "tap_share_wifi_password_describe_china": "Ji bo parvekirina tora WLAN'ê ya ku tu pê ve girêdayî yî, ji bo bikaranîna Ji bo parvekirinê dest bide lîsteya WLAN'ê veke, an ji bo vekirina menuya parvekirinê dest bide tora WLAN'ê ya girêdayî.",
+    "tap_share_wifi_password_title": "Şîfreya Wi-Fi parve bike",
+    "tap_share_wifi_password_title_china": "Şîfreya WLAN'ê parve bike",
+    "tap_share_with_car_condition_describe_os4": "%1$d. Li gorî talîmatan etîketa NFC ya fermî di Xiaomi Auto ya xwe de saz bike û eyar bike.\\n      %2$d. Telefona xwe ya Xiaomi bi Xiaomi HyperOS 4.0.1 an nûtir rojane bike. Her wiha tu dikarî di Mîhengan de li \"Ji bo parvekirinê dest bide\" bigerî da ku kontrol bikî ka telefona te vê taybetmendiyê piştgirî dike an na.\\n      %4$d. Piştrast be ku dîmenderên telefon û wesayîtê vekirî ne û kilîta wan vekirî ye, paşê NFC, Bluetooth, Wi-Fi û Ji bo parvekirinê dest bide veke.",
+    "tap_share_with_car_condition_describe_os4_china": "%1$d. Li gorî talîmatan etîketa NFC ya fermî di Xiaomi Auto ya xwe de saz bike û eyar bike.\\n      %2$d. Telefona xwe ya Xiaomi bi Xiaomi HyperOS 4.0.1 an nûtir rojane bike. Her wiha tu dikarî di Mîhengan de li \"Ji bo parvekirinê dest bide\" bigerî da ku kontrol bikî ka telefona te vê taybetmendiyê piştgirî dike an na.\\n      %4$d. Piştrast be ku dîmenderên telefon û wesayîtê vekirî ne û kilîta wan vekirî ye, paşê NFC, Bluetooth, WLAN û Ji bo parvekirinê dest bide veke.",
+    "tap_share_with_other_android_phone_condition_describe_os4": "%1$d. Telefona xwe ya Xiaomi bi Xiaomi HyperOS 4.0.1 an nûtir rojane bike.\\n      %2$d. Telefonên xwe yên OPPO, vivo û Honor bi guhertoya herî dawî rojane bike. Ji bo dîtina qada NFC, Mîhengên telefona xwe kontrol bike.\\n      %4$d. Piştrast be ku kilîta her du cîhazan vekirî ye û NFC, Bluetooth, Wi-Fi û Ji bo parvekirinê dest bide vekirî ne.",
+    "tap_share_with_other_android_phone_condition_describe_os4_china": "%1$d. Telefona xwe ya Xiaomi bi Xiaomi HyperOS 4.0.1 an nûtir rojane bike.\\n      %2$d. Telefonên xwe yên OPPO, vivo û Honor bi guhertoya herî dawî rojane bike. Ji bo dîtina qada NFC, Mîhengên telefona xwe kontrol bike.\\n      %4$d. Piştrast be ku kilîta her du cîhazan vekirî ye û NFC, Bluetooth, WLAN û Ji bo parvekirinê dest bide vekirî ne.",
+    "tapshare_receive_describe_wifi": "Bi \"%1$s\" ve girêde",
+    "thursday": "Pêncşem",
+    "thursday_short": "Pên",
+    "thursday_shortest": "Pên",
+    "tile_state_active": "Vekirî",
+    "tile_state_inactive": "Girtî",
+    "tile_state_unavailable": "Ne berdest e",
+    "time_picker_dialog_title": "Demê saz bike",
+    "time_picker_label_hour": "S",
+    "time_picker_label_minute": "D",
+    "tips_p2p_support_use5g": "Ji bo encamên herî baş, toreke Wi-Fi ya 5 GHz bi kar bîne.",
+    "tips_p2p_support_use5g_china": "Ji bo encamên herî baş, tora WLAN'ê ya 5 GHz bi kar bîne.",
+    "tips_prompt_enable_midrop": "Ji bo parvekirina pelan bi cîhazên nêzîk re Xiaomi Share veke",
+    "to_feedback": "Rapor bike",
+    "toast_auto_close_in_minutes": "Xiaomi Share dê piştî %d deqîqeyan xweser were girtin",
+    "toast_or_desc_advert_all_close": "Xiaomi Share girtî ye",
+    "toast_or_desc_advert_all_open": "Xiaomi Share ji bo %d deqîqeyan vekirî ye",
+    "toast_transfering": "Hêman tên veguhastin. Paşê dîsa biceribîne.",
+    "today": "Îro",
+    "tomorrow": "Sibê",
+    "transfer_intercept_to_remote": "Nehat şandin: %1$s",
+    "transfer_to_different_account_summary": "Divê her du cîhaz (Xiaomi û cîhazên din ên Android) di Navenda kontrolê de Xiaomi Share vekin. Tu yê bikaribî %d deqîqeyan ji her kesî pelan werbigirî.",
+    "transfer_to_different_account_summary_ios": "%1$d. Divê her du cîhaz (Xiaomi û cîhazên din ên Android) di Navenda kontrolê de Xiaomi Share vekin. Tu yê bikaribî %2$d deqîqeyan ji her kesî pelan werbigirî.\n      %3$d. Divê iPhone û iPad taybetmendiya Xiaomi Interconnectivity vekin.",
+    "transfer_to_different_account_title": "Vedîtina telefon û tabletan",
+    "transfer_to_phone_summary": "Bi bişkoka di Darika agahdariyan de Xiaomi Share veke. Piştî wê, dema ku tu dest bi parvekirina wêneyekî an pelekî bikî, tu yê bikaribî cîhazên nêzîk bibînî. Ji bo şandina hêmana ku tu parve dikî, li cîhazê wergir bide.",
+    "transfer_to_phone_summary_new": "Ji bo şandin û wergirtina hêsan a hêmanan, di Navenda kontrolê de Xiaomi Share veke. Piştî vekirinê, berî ku xweser were girtin, tu dikarî %d deqîqeyan hêmanan bi cîhazên nêzîk re parve bikî.",
+    "transfer_to_phone_title": "Pelan ji telefonan re bişîne",
+    "transfer_to_same_account_summary": "Ji bo veguhastina hêmanan bo cîhazên ku têketî hesabê te ne, pêşî piştrast be ku guhertoya sîstemê ya cîhazê din bo Xiaomi HyperOS an nûtir hatiye rojanekirin û Xiaomi Share bo guhertoya 3.0.0 an nûtir hatiye rojanekirin. Rewşa wergirtinê wekî \"Ji vî hesabî\" mîheng bike. Nexwe, divê tu di Navenda kontrolê de Xiaomi Share vekî da ku bikaribî %d deqîqeyan ji her kesî pelan werbigirî.",
+    "transfer_to_same_account_title": "Vedîtina cîhazên di bin heman hesabî de",
+    "transfer_to_summary": "Bi bişkoka di Darika agahdariyan de Xiaomi Share veke. Piştî wê, dema ku tu dest bi parvekirina wêneyekî an pelekî bikî, tu yê bikaribî cîhazên nêzîk bibînî. Ji bo şandina hêmana ku tu parve dikî, li cîhazê wergir bide.",
+    "transfer_to_summary_new": "Ji bo şandin û wergirtina hêsan a hêmanan, di Navenda kontrolê de Xiaomi Share veke. Piştî vekirinê, berî ku xweser were girtin, tu dikarî %d deqîqeyan hêmanan bi cîhazên nêzîk re parve bikî.",
+    "transfer_to_title": "Pelan ji cîhazên mobîl re bişîne",
+    "tuesday": "Sêşem",
+    "tuesday_short": "Sêş",
+    "tuesday_shortest": "Sêş",
+    "unkonw_device": "Cîhaza nenas",
+    "unrecognized_manufacture": "Nenas",
+    "unrecognized_model": "Cîhaza nenas",
+    "user_instructions": "Baldarî",
+    "uwb_guide_summary_1": "Heke tu nikaribî cîhazê armanc bibînî, ji kesê din bixwaze ku di Navenda kontrolê ya xwe de li bişkoka Xiaomi Share bide.",
+    "uwb_guide_title_1": "Ji kesê din bixwaze ku Xiaomi Share veke",
+    "uwb_guide_title_2": "Bi Beamê cîhazê armanc zûtir bibîne",
+    "uwb_setting_guide_summary": "Beam ji bo naskirina bêtêl a cîhazên armanc teknolojiya UWB bi kar tîne. Gava cîhazê armanc hat naskirin, îkona wî dê were pêş.",
+    "uwb_summary": "Beam ji bo naskirina bêtêl a cîhazên armanc teknolojiya UWB bi kar tîne. Veguhastina hêmanan di navbera cîhazên bi teknolojiya UWB de zûtir û hêsantir e.",
+    "uwb_support_device": "Cîhazên guncaw:",
+    "uwb_title": "Tîrêj",
+    "v7_preference_off": "Girtî",
+    "v7_preference_on": "Vekirî",
+    "view_file": "Bibîne",
+    "vivo": "vivo",
+    "vivo_phone": "vivo",
+    "wait_receive_file": "Li benda wergirtinê ye…",
+    "wait_remote_receive_tips": "Piştrast be ku dîmenderên her du cîhazan vekirî ne û Wi-Fi û Bluetooth li wan vekirî ne.",
+    "wait_remote_receive_tips_china": "Piştrast be ku dîmenderên her du cîhazan vekirî ne û WLAN û Bluetooth li ser wan vekirî ne.",
+    "wednesday": "Çarşem",
+    "wednesday_short": "Çar",
+    "wednesday_shortest": "Çar",
+    "wifi_is_not_enabled": "Pêşî Wi-Fi veke",
+    "wifi_is_not_enabled_china": "Pêşî WLAN'ê veke",
+    "withdraw": "Paşve bikişîne",
+    "withdraw_consent_message": "Heke tu bidomînî, tu yê razîbûna xwe ya ji bo Siyaseta Nepeniyê ya Xiaomi Share paşve bikşînî. Agahiyên kesane yên ku jixwe hatine berhevkirin û hilanîn, heke bi awayekî din neyê xwestin, dê di nav dema diyarkirî de li gorî qanûn û rêziknameyên derbasdar werin jêbirin. Ji ber ku Xiaomi Share xizmetên xwe li ser bingeha berhevkirina agahiyên kesane yên pêwîst dide, paşvekêşana razîbûna te dê wekî redkirina pejirandina xizmetên Xiaomi Share were hesibandin.",
+    "withdraw_consent_title": "Vekişandina razîbûnê",
+    "withdraw_with_time": "Paşve bikşîne (%1$ds)",
+    "xiaomi": "Mi",
+    "xiaomi_10": "Mi 10",
+    "xiaomi_10_lite": "Mi 10 Lite",
+    "xiaomi_10_lite_5g": "Mi 10 Lite 5G",
+    "xiaomi_10_pro": "Mi 10 Pro",
+    "xiaomi_10_ultra": "Mi 10 Ultra",
+    "xiaomi_11": "Mi 11",
+    "xiaomi_11_lite": "Mi 11 Lite 5G",
+    "xiaomi_11_lite_ne": "Xiaomi 11 Lite 5G NE",
+    "xiaomi_11_pro": "Mi 11 Pro",
+    "xiaomi_11_ultra": "Mi 11 Ultra",
+    "xiaomi_12": "Xiaomi 12",
+    "xiaomi_12_pro": "Xiaomi 12 Pro",
+    "xiaomi_12x": "Xiaomi 12X",
+    "xiaomi_13": "Xiaomi 13",
+    "xiaomi_13t": "Xiaomi 13T",
+    "xiaomi_14": "Xiaomi 14",
+    "xiaomi_14_pro": "Xiaomi 14 Pro",
+    "xiaomi_14_ultra": "Xiaomi 14 Ultra",
+    "xiaomi_6": "Mi 6",
+    "xiaomi_6x": "Mi 6X",
+    "xiaomi_8": "Mi 8",
+    "xiaomi_8_exp": "Mi 8 Explorer Edition",
+    "xiaomi_8_se": "Mi 8 SE",
+    "xiaomi_8_ud": "Mi 8 Pro",
+    "xiaomi_8_young": "Mi 8 Lite",
+    "xiaomi_9": "Mi 9",
+    "xiaomi_9_pro": "Mi 9 Pro 5G",
+    "xiaomi_9_se": "Mi 9 SE",
+    "xiaomi_cc_9": "Mi CC9",
+    "xiaomi_cc_9_custom": "Mi CC9 Meitu Edition",
+    "xiaomi_cc_9_pro": "Mi CC9 Pro",
+    "xiaomi_cc_9e": "Mi CC9e",
+    "xiaomi_civi": "Xiaomi Civi",
+    "xiaomi_civi2": "Xiaomi Civi 2",
+    "xiaomi_max_3": "Mi MAX 3",
+    "xiaomi_mix_2": "Mi MIX 2",
+    "xiaomi_mix_2s": "Mi MIX 2S",
+    "xiaomi_mix_3": "Mi MIX 3",
+    "xiaomi_mix_3_5g": "Mi MIX 3 5G",
+    "xiaomi_mix_4": "Xiaomi MIX 4",
+    "xiaomi_mix_alpha": "Mi MIX Alpha",
+    "xiaomi_mix_fold": "Mi MIX FOLD",
+    "xiaomi_note_10_lite": "Mi Note 10 Lite",
+    "xiaomi_note_3": "Mi Note 3",
+    "xiaomi_phone": "Xiaomi",
+    "xiaomi_poco_f1": "POCO F1",
+    "xiaomi_poco_f2_pro": "POCO F2 Pro",
+    "xiaomi_poco_f3": "POCO F3",
+    "xiaomi_poco_f3_gt": "POCO F3 GT",
+    "xiaomi_poco_m2": "POCO M2",
+    "xiaomi_poco_m2_pro": "POCO M2 Pro",
+    "xiaomi_poco_x3": "POCO X3",
+    "xiaomi_poco_x3_gt": "POCO X3 GT",
+    "yesterday": "Doh",
+    "zte": "ZTE",
+    "zte_phone": "ZTE"
+  },
+  "plurals": {
+    "file_received_successfully": {
+      "other": "%2$d pel ji %1$s bi serkeftî hatin wergirtin",
+      "one": "%2$d pel ji %1$s bi serkeftî hat wergirtin"
+    },
+    "file_type_detail_count": {
+      "other": "%1$d pel",
+      "one": "%1$d pel"
+    },
+    "image_received_successfully": {
+      "other": "%2$d wêne ji %1$s bi serkeftî hatin wergirtin",
+      "one": "%2$d wêne ji %1$s bi serkeftî hat wergirtin"
+    },
+    "in_a_hour": {
+      "other": "Di nav 1 saetê de",
+      "one": "Di nav 1 saetê de"
+    },
+    "in_half_hour": {
+      "other": "Di nav nîv saetê de",
+      "one": "Di nav nîv saetê de"
+    },
+    "in_less_than_one_minute": {
+      "other": "Demildest",
+      "one": "Demildest"
+    },
+    "in_num_minutes": {
+      "other": "di nav %d xulekan de"
+    },
+    "onehop_receive_describe_file": {
+      "other": "%1$d pelan wergire",
+      "one": "%1$d pel wergire"
+    },
+    "onehop_receive_describe_image": {
+      "other": "%1$d wêneyan wergire",
+      "one": "%1$d wêne wergire"
+    },
+    "onehop_receive_describe_live_image": {
+      "other": "%1$d dîmenên zindî wergire",
+      "one": "%1$d dîmena zindî wergire"
+    },
+    "onehop_receive_describe_video": {
+      "other": "%1$d vîdyoyan wergire",
+      "one": "%1$d vîdyo wergire"
+    },
+    "onehop_receiving_describe_file": {
+      "other": "%1$d pel tên wergirtin",
+      "one": "%1$d pel tê wergirtin"
+    },
+    "onehop_receiving_describe_image": {
+      "other": "%1$d wêne tên wergirtin",
+      "one": "%1$d wêne tê wergirtin"
+    },
+    "onehop_receiving_describe_live_image": {
+      "other": "%1$d dîmenên zindî tên wergirtin…",
+      "one": "%1$d dîmena zindî tê wergirtin…"
+    },
+    "onehop_receiving_describe_video": {
+      "other": "%1$d vîdyo tên wergirtin",
+      "one": "%1$d vîdyo tê wergirtin"
+    },
+    "onehop_send_describe_file": {
+      "other": "Bi tevahî %1$d pel",
+      "one": "Bi tevahî %1$d pel"
+    },
+    "onehop_send_describe_image": {
+      "other": "Bi tevahî %1$d wêne",
+      "one": "Bi tevahî %1$d wêne"
+    },
+    "onehop_send_describe_live_image": {
+      "other": "%1$d dîmenên zindî",
+      "one": "%1$d dîmena zindî"
+    },
+    "onehop_send_describe_video": {
+      "other": "Bi tevahî %1$d vîdyo",
+      "one": "Bi tevahî %1$d vîdyo"
+    },
+    "onehop_sending_describe_file": {
+      "other": "%1$d pel tên şandin…",
+      "one": "%1$d pel tê şandin…"
+    },
+    "onehop_sending_describe_image": {
+      "other": "%1$d wêne tên şandin…",
+      "one": "%1$d wêne tê şandin…"
+    },
+    "onehop_sending_describe_live_image": {
+      "other": "%1$d dîmenên zindî tên şandin…",
+      "one": "%1$d dîmena zindî tê şandin…"
+    },
+    "onehop_sending_describe_video": {
+      "other": "%1$d vîdyo tên şandin…",
+      "one": "%1$d vîdyo tê şandin…"
+    },
+    "send_apk_dialog_desc": {
+      "other": "%2$d pakêtên sazkirinê (%3$s) ji %1$s",
+      "one": "%2$d pakêta sazkirinê (%3$s) ji %1$s"
+    },
+    "send_apk_dialog_desc_received": {
+      "other": "%2$d pakêtên sazkirinê (%3$s) ji %1$s hatin wergirtin",
+      "one": "%2$d pakêta sazkirinê (%3$s) ji %1$s hat wergirtin"
+    },
+    "send_apk_dialog_desc_receiving": {
+      "other": "%2$d pakêtên sazkirinê (%3$s) ji %1$s tên wergirtin…",
+      "one": "%2$d pakêta sazkirinê (%3$s) ji %1$s tê wergirtin…"
+    },
+    "send_audio_dialog_desc": {
+      "other": "%2$d pelên deng (%3$s) ji %1$s",
+      "one": "%2$d pela deng (%3$s) ji %1$s"
+    },
+    "send_audio_dialog_desc_received": {
+      "other": "%2$d pelên deng (%3$s) ji %1$s hatin wergirtin",
+      "one": "%2$d pela deng (%3$s) ji %1$s hat wergirtin"
+    },
+    "send_audio_dialog_desc_receiving": {
+      "other": "%2$d pelên deng (%3$s) ji %1$s tên wergirtin…",
+      "one": "%2$d pela deng (%3$s) ji %1$s tê wergirtin…"
+    },
+    "send_file_dialog_desc": {
+      "other": "%2$d pelên %3$s (%4$s) ji %1$s",
+      "one": "%2$d pela %3$s (%4$s) ji %1$s"
+    },
+    "send_file_dialog_desc_received": {
+      "other": "%2$d pelên %3$s (%4$s) ji %1$s hatin wergirtin",
+      "one": "%2$d pela %3$s (%4$s) ji %1$s hat wergirtin"
+    },
+    "send_file_dialog_desc_receiving": {
+      "other": "%2$d pelên %3$s (%4$s) ji %1$s tên wergirtin…",
+      "one": "%2$d pela %3$s (%4$s) ji %1$s tê wergirtin…"
+    },
+    "send_file_success_detail_files": {
+      "other": "%1$s pel bi serkeftî hatin şandin",
+      "one": "%1$s pel bi serkeftî hat şandin"
+    },
+    "send_file_success_detail_files_content": {
+      "other": "%1$d pel ji bo %2$s hatin veguhastin",
+      "one": "%1$d pel ji bo %2$s hat veguhastin"
+    },
+    "send_file_success_detail_images": {
+      "other": "%1$s wêne bi serkeftî hatin şandin",
+      "one": "%1$s wêne bi serkeftî hat şandin"
+    },
+    "send_file_success_detail_images_content": {
+      "other": "%1$d wêne ji bo %2$s hatin veguhastin",
+      "one": "%1$d wêne ji bo %2$s hat veguhastin"
+    },
+    "send_file_success_detail_live_photos_content": {
+      "other": "%1$d Wêneyên zindî ji %2$s re hatin şandin",
+      "one": "%1$d Wêneyê zindî ji %2$s re hat şandin"
+    },
+    "send_files_to_device_files": {
+      "other": "Amadekariya şandina %2$d pelan bo %1$s tê kirin…",
+      "one": "Amadekariya şandina %2$d pelî bo %1$s tê kirin…"
+    },
+    "send_files_to_device_images": {
+      "other": "Amadekariya şandina %2$d wêneyan bo %1$s tê kirin…",
+      "one": "Amadekariya şandina %2$d wêneyî bo %1$s tê kirin…"
+    },
+    "send_files_to_device_live_photos": {
+      "other": "Amadekariya şandina %2$d Wêneyên zindî bo %1$s tê kirin…",
+      "one": "Amadekariya şandina %2$d Wêneyê zindî bo %1$s tê kirin…"
+    },
+    "send_image_dialog_desc": {
+      "other": "%2$d wêne ji %1$s",
+      "one": "%2$d wêne ji %1$s"
+    },
+    "send_image_dialog_desc_received": {
+      "other": "%2$d wêne ji %1$s hatin wergirtin",
+      "one": "%2$d wêne ji %1$s hat wergirtin"
+    },
+    "send_image_dialog_desc_receiving": {
+      "other": "%2$d wêne ji %1$s tên wergirtin…",
+      "one": "%2$d wêne ji %1$s tê wergirtin…"
+    },
+    "send_image_video_dialog_desc": {
+      "other": "%2$d wêne û vîdyo ji %1$s",
+      "one": "%2$d wêne an vîdyo ji %1$s"
+    },
+    "send_image_video_dialog_desc_received": {
+      "other": "%2$d wêne û vîdyo ji %1$s hatin wergirtin",
+      "one": "%2$d wêne an vîdyo ji %1$s hat wergirtin"
+    },
+    "send_image_video_dialog_desc_receiving": {
+      "other": "%2$d wêne û vîdyo ji %1$s tên wergirtin…",
+      "one": "%2$d wêne an vîdyo ji %1$s tê wergirtin…"
+    },
+    "send_live_photo_dialog_desc": {
+      "other": "%1$s %2$d Wêneyên zindî ji te re şandin",
+      "one": "%1$s %2$d Wêneyê zindî ji te re şand"
+    },
+    "send_live_photo_dialog_desc_received": {
+      "other": "%2$d Wêneyên zindî ji %1$s hatin wergirtin",
+      "one": "%2$d Wêneyê zindî ji %1$s hat wergirtin"
+    },
+    "send_live_photo_dialog_desc_receiving": {
+      "other": "%2$d Wêneyên zindî ji %1$s tên wergirtin",
+      "one": "%2$d Wêneyê zindî ji %1$s tê wergirtin"
+    },
+    "send_more_type_file_dialog_desc": {
+      "other": "%2$d pel ji %1$s",
+      "one": "%2$d pel ji %1$s"
+    },
+    "send_more_type_file_dialog_desc_received": {
+      "other": "%2$d pel ji %1$s hatin wergirtin",
+      "one": "%2$d pel ji %1$s hat wergirtin"
+    },
+    "send_more_type_file_dialog_desc_receiving": {
+      "other": "%2$d pel ji %1$s tên wergirtin…",
+      "one": "%2$d pel ji %1$s tê wergirtin…"
+    },
+    "send_video_dialog_desc": {
+      "other": "%2$d vîdyo ji %1$s",
+      "one": "%2$d vîdyo ji %1$s"
+    },
+    "send_video_dialog_desc_received": {
+      "other": "%2$d vîdyo ji %1$s hatin wergirtin",
+      "one": "%2$d vîdyo ji %1$s hat wergirtin"
+    },
+    "send_video_dialog_desc_receiving": {
+      "other": "%2$d vîdyo ji %1$s tên wergirtin…",
+      "one": "%2$d vîdyo ji %1$s tê wergirtin…"
+    },
+    "send_zip_dialog_desc": {
+      "other": "%2$d arşîv (%3$s) ji %1$s",
+      "one": "%2$d arşîv (%3$s) ji %1$s"
+    },
+    "send_zip_dialog_desc_received": {
+      "other": "%2$d arşîv (%3$s) ji %1$s hatin wergirtin",
+      "one": "%2$d arşîv (%3$s) ji %1$s hat wergirtin"
+    },
+    "send_zip_dialog_desc_receiving": {
+      "other": "%2$d arşîv (%3$s) ji %1$s tên wergirtin…",
+      "one": "%2$d arşîv (%3$s) ji %1$s tê wergirtin…"
+    },
+    "share_notification_receive_confirm_title_file": {
+      "other": "%1$d pel hatin wergirtin",
+      "one": "%1$d pel hat wergirtin"
+    },
+    "share_notification_receive_confirm_title_image": {
+      "other": "%1$d wêne hatin wergirtin",
+      "one": "%1$d wêne hat wergirtin"
+    },
+    "share_notification_receive_confirm_title_live_photo": {
+      "other": "%1$d Wêneyên zindî werbigire",
+      "one": "%1$d Wêneyê zindî werbigire"
+    },
+    "share_notification_receive_confirm_title_video": {
+      "other": "%1$d vîdyo hatin wergirtin",
+      "one": "%1$d vîdyo hat wergirtin"
+    },
+    "share_notification_receiving_title_file": {
+      "other": "%1$d pel tên wergirtin",
+      "one": "%1$d pel tê wergirtin"
+    },
+    "share_notification_receiving_title_image": {
+      "other": "%1$d wêne tên wergirtin",
+      "one": "%1$d wêne tê wergirtin"
+    },
+    "share_notification_receiving_title_live_photo": {
+      "other": "%1$d Wêneyên zindî tên wergirtin",
+      "one": "%1$d Wêneyê zindî tê wergirtin"
+    },
+    "share_notification_receiving_title_video": {
+      "other": "%1$d vîdyo tên wergirtin",
+      "one": "%1$d vîdyo tê wergirtin"
+    },
+    "share_notification_sending_title_file": {
+      "other": "%1$d pel tên şandin",
+      "one": "%1$d pel tê şandin"
+    },
+    "share_notification_sending_title_image": {
+      "other": "%1$d wêne tên şandin",
+      "one": "%1$d wêne tê şandin"
+    },
+    "share_notification_sending_title_live_photo": {
+      "other": "%1$d Wêneyên zindî tên şandin",
+      "one": "%1$d Wêneyê zindî tê şandin"
+    },
+    "share_notification_sending_title_video": {
+      "other": "%1$d vîdyo tên şandin",
+      "one": "%1$d vîdyo tê şandin"
+    },
+    "share_received_describe_for_aod_status_bar_file": {
+      "other": "%1$d pel hatin wergirtin",
+      "one": "%1$d pel hat wergirtin"
+    },
+    "share_received_describe_for_aod_status_bar_image": {
+      "other": "%1$d wêne hatin wergirtin",
+      "one": "%1$d wêne hat wergirtin"
+    },
+    "share_received_describe_for_aod_status_bar_live_photo": {
+      "other": "%1$d Wêneyên zindî hatin wergirtin",
+      "one": "%1$d Wêneyê zindî hat wergirtin"
+    },
+    "share_received_describe_for_aod_status_bar_video": {
+      "other": "%1$d vîdyo hatin wergirtin",
+      "one": "%1$d vîdyo hat wergirtin"
+    },
+    "share_receiving_describe_file": {
+      "other": "%1$d pel",
+      "one": "%1$d pel"
+    },
+    "share_receiving_describe_image": {
+      "other": "%1$d wêne",
+      "one": "%1$d wêne"
+    },
+    "share_receiving_describe_live_photo": {
+      "other": "%1$d Wêneyên zindî",
+      "one": "%1$d Wêneyê zindî"
+    },
+    "share_receiving_describe_video": {
+      "other": "%1$d vîdyo",
+      "one": "%1$d vîdyo"
+    },
+    "someone_send_file_to_you_files": {
+      "other": "%1$s %2$d pelan ji te re dişîne…",
+      "one": "%1$s %2$d pelî ji te re dişîne…"
+    },
+    "someone_send_file_to_you_images": {
+      "other": "%1$s %2$d wêneyan ji te re dişîne…",
+      "one": "%1$s %2$d wêneyî ji te re dişîne…"
+    },
+    "someone_send_somefile_files": {
+      "other": "%1$s %2$d pelan ji te re dişîne…",
+      "one": "%1$s %2$d pelî ji te re dişîne…"
+    },
+    "someone_send_somefile_images": {
+      "other": "%1$s %2$d wêneyan ji te re dişîne…",
+      "one": "%1$s %2$d wêneyî ji te re dişîne…"
+    },
+    "start_receive_files_files": {
+      "other": "%2$d pel ji %1$s tên wergirtin…",
+      "one": "%2$d pel ji %1$s tê wergirtin…"
+    },
+    "start_receive_files_images": {
+      "other": "%2$d wêne ji %1$s tên wergirtin…",
+      "one": "%2$d wêne ji %1$s tê wergirtin…"
+    },
+    "start_send_files_to_device_files": {
+      "other": "%2$d pel bo %1$s tên şandin…",
+      "one": "%2$d pel bo %1$s tê şandin…"
+    },
+    "start_send_files_to_device_images": {
+      "other": "%2$d wêne bo %1$s tên şandin…",
+      "one": "%2$d wêne bo %1$s tê şandin…"
+    },
+    "start_send_files_to_device_live_photos": {
+      "other": "%2$d Wêneyên zindî bo %1$s tên şandin…",
+      "one": "%2$d Wêneyê zindî bo %1$s tê şandin…"
+    },
+    "success_receive_file_files": {
+      "other": "Ji %1$s %2$d pel hatin wergirtin. Ji bo dîtinê bitikîne.",
+      "one": "Ji %1$s %2$d pel hat wergirtin. Ji bo dîtinê bitikîne."
+    },
+    "success_receive_file_images": {
+      "other": "Ji %1$s %2$d wêne hatin wergirtin. Ji bo dîtinê bitikîne.",
+      "one": "Ji %1$s %2$d wêne hat wergirtin. Ji bo dîtinê bitikîne."
+    },
+    "successfully_sent_files": {
+      "other": "%2$d pel bi serkeftî ji %1$s re hatin şandin",
+      "one": "%2$d pel bi serkeftî ji %1$s re hat şandin"
+    },
+    "successfully_sent_images": {
+      "other": "%2$d wêne bi serkeftî ji %1$s re hatin şandin",
+      "one": "%2$d wêne bi serkeftî ji %1$s re hat şandin"
+    },
+    "tapshare_activity_send_describe_contact": {
+      "other": "%1$d kes",
+      "one": "%1$d kes"
+    },
+    "tapshare_activity_send_describe_note": {
+      "other": "%1$d nîşe",
+      "one": "%1$d nîşe"
+    },
+    "tapshare_activity_send_describe_soundrecord": {
+      "other": "%1$d tomar",
+      "one": "%1$d tomar"
+    },
+    "tapshare_describe_contact": {
+      "other": "%1$d kes",
+      "one": "%1$d kes"
+    },
+    "tapshare_describe_link": {
+      "other": "%1$d girêdan",
+      "one": "%1$d girêdan"
+    },
+    "tapshare_describe_note": {
+      "other": "%1$d nîşe",
+      "one": "%1$d nîşe"
+    },
+    "tapshare_describe_soundrecord": {
+      "other": "%1$d tomar",
+      "one": "%1$d tomar"
+    },
+    "tapshare_receive_describe_contact": {
+      "other": "%1$d kes wergire",
+      "one": "%1$d kes wergire"
+    },
+    "tapshare_receive_describe_link": {
+      "other": "%1$d girêdan wergire",
+      "one": "%1$d girêdan wergire"
+    },
+    "tapshare_receive_describe_note": {
+      "other": "%1$d nîşe wergire",
+      "one": "%1$d nîşe wergire"
+    },
+    "tapshare_receive_describe_soundrecord": {
+      "other": "%1$d tomar wergire",
+      "one": "%1$d tomar wergire"
+    },
+    "tapshare_receiving_describe_contact": {
+      "other": "%1$d kes tên wergirtin",
+      "one": "%1$d kes tê wergirtin"
+    },
+    "tapshare_receiving_describe_link": {
+      "other": "%1$d girêdan tên wergirtin",
+      "one": "%1$d girêdan tê wergirtin"
+    },
+    "tapshare_receiving_describe_note": {
+      "other": "%1$d nîşe tên wergirtin…",
+      "one": "%1$d nîşe tê wergirtin…"
+    },
+    "tapshare_receiving_describe_soundrecord": {
+      "other": "%1$d tomar tên wergirtin…",
+      "one": "%1$d tomar tê wergirtin…"
+    },
+    "tapshare_send_describe_contact": {
+      "other": "%1$d kes bişîne",
+      "one": "%1$d kes bişîne"
+    },
+    "tapshare_send_describe_file": {
+      "other": "%1$d pel bişîne",
+      "one": "%1$d pel bişîne"
+    },
+    "tapshare_send_describe_image": {
+      "other": "%1$d wêne bişîne",
+      "one": "%1$d wêne bişîne"
+    },
+    "tapshare_send_describe_link": {
+      "other": "%1$d girêdan bişîne",
+      "one": "%1$d girêdan bişîne"
+    },
+    "tapshare_send_describe_live_image": {
+      "other": "%1$d kêliyên zindî bişîne",
+      "one": "%1$d kêliya zindî bişîne"
+    },
+    "tapshare_send_describe_note": {
+      "other": "%1$d nîşe bişîne",
+      "one": "%1$d nîşe bişîne"
+    },
+    "tapshare_send_describe_soundrecord": {
+      "other": "%1$d tomar bişîne",
+      "one": "%1$d tomar bişîne"
+    },
+    "tapshare_send_describe_video": {
+      "other": "%1$d vîdyo bişîne",
+      "one": "%1$d vîdyo bişîne"
+    },
+    "tapshare_sending_describe_contact": {
+      "other": "%1$d kes tên şandin",
+      "one": "%1$d kes tê şandin"
+    },
+    "tapshare_sending_describe_link": {
+      "other": "%1$d girêdan tên şandin",
+      "one": "%1$d girêdan tê şandin"
+    },
+    "tapshare_sending_describe_note": {
+      "other": "%1$d nîşe tên şandin…",
+      "one": "%1$d nîşe tê şandin…"
+    },
+    "tapshare_sending_describe_soundrecord": {
+      "other": "%1$d tomar tên şandin…",
+      "one": "%1$d tomar tê şandin…"
+    }
+  },
+  "arrays": {
+    "permissions_desc_china": [
+      "Ji bo gihîştin û tomarkirina wêne, sepan û pelên din, û her wiha ji bo veguhastina wan",
+      "Ji bo veguhastina pelan bi karanîna Bluetooth û Wi-Fi"
+    ],
+    "permissions_desc_v12_china": [
+      "Ji bo şandin û wergirtina pelan",
+      "Ji bo veguhastina pelan bi karanîna Bluetooth û Wi-Fi",
+      "Ji bo dîtina cîhazên berdest ên nêzîk bi karanîna Bluetooth",
+      "Ji bo dîtina cîhazên berdest ên nêzîk û veguhastina pelan bi karanîna Wi-Fi",
+      "Ji bo kontrolkirina ku sepan sazkirî ne da ku piştî wergirtina daneyan werin vekirin"
+    ]
+  }
+}

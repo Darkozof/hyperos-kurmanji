@@ -1,0 +1,5288 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "accessibility_calllog_detail": {
+      "en": "Call history details",
+      "tr": "Arama geçmişi ayrıntıları"
+    },
+    "accessibility_contact_detail": {
+      "en": "Contact details",
+      "tr": "Kişi detayları"
+    },
+    "accessibility_sliding_button_state_description_off": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "accessibility_sliding_button_state_description_on": {
+      "en": "Turned on",
+      "tr": "Açıldı"
+    },
+    "accessibility_tab_state_description_unselect": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "account_container_title": {
+      "en": "Imported from",
+      "tr": "Şuradan içe aktarıldı"
+    },
+    "account_default": {
+      "en": "Local",
+      "tr": "Yerel"
+    },
+    "account_dual_sdn": {
+      "en": "SDN %s",
+      "tr": "SDN %s"
+    },
+    "account_dual_sim": {
+      "en": "SIM card %s",
+      "tr": "SIM kart %s"
+    },
+    "account_phone": {
+      "en": "Device-only, unsynced",
+      "tr": "Yalnızca cihaz, senkronize edilmemiş"
+    },
+    "account_sdn": {
+      "en": "SDN",
+      "tr": "SDN"
+    },
+    "account_sim": {
+      "en": "SIM card",
+      "tr": "SIM kart"
+    },
+    "account_type_format": {
+      "en": "%1$s contact",
+      "tr": "%1$s kişi"
+    },
+    "action_menu_overflow_description": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "activity_title_contacts_filter": {
+      "en": "Contacts to display",
+      "tr": "Görüntülenecek kişiler"
+    },
+    "add_account": {
+      "en": "Add account",
+      "tr": "Hesap ekle"
+    },
+    "add_blacklist": {
+      "en": "Block",
+      "tr": "Engelle"
+    },
+    "add_blacklist_dialog_message": {
+      "en": "Block calls and messages from this number?",
+      "tr": "Bu numaradan gelen arama ve mesajlar engellensin mi?"
+    },
+    "add_blacklist_dialog_text": {
+      "en": "Calls and messages from %s will be blocked.",
+      "tr": "%s kişisinden gelen aramalar ve mesajlar engellenecek."
+    },
+    "add_blacklist_dialog_title": {
+      "en": "Block this phone number?",
+      "tr": "Bu numara engellensin mi?"
+    },
+    "add_blacklist_success": {
+      "en": "Blocked successfully",
+      "tr": "Başarıyla engellendi"
+    },
+    "add_connection_button": {
+      "en": "Add connection",
+      "tr": "Bağlantı ekle"
+    },
+    "add_field": {
+      "en": "Add another field",
+      "tr": "Alan ekle"
+    },
+    "add_field_toast": {
+      "en": "No more fields to add.",
+      "tr": "Eklenecek daha fazla alan yok."
+    },
+    "add_google_account_dialog_btn": {
+      "en": "Use Google Account",
+      "tr": "Google Hesabı'nı kullan"
+    },
+    "add_new_account": {
+      "en": "Add new account",
+      "tr": "Yeni hesap ekle"
+    },
+    "add_xiaomi_account_dialog_btn": {
+      "en": "Use Xiaomi Account",
+      "tr": "Xiaomi Hesabı kullan"
+    },
+    "add_xiaomi_account_dialog_msg": {
+      "en": "Back up your contacts to your Xiaomi Account to access them from anywhere!",
+      "tr": "Kişileri Xiaomi Hesabınıza yedekleyin ve dilediğiniz yerden kişilerinize erişim sağlayın!"
+    },
+    "add_xiaomi_account_dialog_title": {
+      "en": "Choose account",
+      "tr": "Hesap seçin"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "aggregation_suggestion_edit_dialog_message": {
+      "en": "Switch to editing the same-name contact? Information you entered so far will be copied.",
+      "tr": "Aynı isme sahip kişiyi düzenlemeye geç? Şimdiye kadar girdiğiniz bilgiler kopyalanacaktır."
+    },
+    "aggregation_suggestion_edit_dialog_title": {
+      "en": "Same name",
+      "tr": "Aynı isim"
+    },
+    "aggregation_suggestion_join_dialog_message": {
+      "en": "Join the current contact with the selected contact?",
+      "tr": "Mevcut kişi ile seçili kişiyi birleştir?"
+    },
+    "ai_calllog_call_record_menu": {
+      "en": "AI call recording",
+      "tr": "AI Otomatik Yanıt"
+    },
+    "all_list_empty": {
+      "en": "No contacts",
+      "tr": "Kişi yok"
+    },
+    "all_selected": {
+      "en": "Selected all",
+      "tr": "Tümü seçildi"
+    },
+    "already_answered": {
+      "en": "Answered on iPhone",
+      "tr": "iPhone'da cevaplandı"
+    },
+    "already_xiaomi_answered": {
+      "en": "Answered on your other Xiaomi phone",
+      "tr": "Diğer Xiaomi telefonunuzda yanıtlandı"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "antispam_mark_my_contribution": {
+      "en": "Sharing flag info",
+      "tr": "İşaret bilgisi paylaşılıyor"
+    },
+    "attach_photo_dialog_title": {
+      "en": "Contact photo",
+      "tr": "Kişi fotoğrafı"
+    },
+    "audio_chat": {
+      "en": "Voice chat",
+      "tr": "Sesli sohbet"
+    },
+    "auto_nickname": {
+      "en": "Auto",
+      "tr": "Otomatik"
+    },
+    "auto_set_nickname": {
+      "en": "Auto",
+      "tr": "Otomatik"
+    },
+    "back_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "back_view_description": {
+      "en": "Go back",
+      "tr": "Geri git"
+    },
+    "batch_delete": {
+      "en": "Delete batch",
+      "tr": "Toplu sil"
+    },
+    "bind_simcard_default": {
+      "en": "Default SIM for calls",
+      "tr": "Çağrılar için varsayılan SİM"
+    },
+    "bind_simcard_menu": {
+      "en": "Set default SIM for calls",
+      "tr": "Çağrılar için varsayılan SİM'i ayarla"
+    },
+    "bind_simcard_no_dual": {
+      "en": "Couldn't find dual SIM",
+      "tr": "Çift SIM bulunamadı"
+    },
+    "bind_simcard_not_set": {
+      "en": "Not set",
+      "tr": "Ayarlı değil"
+    },
+    "bind_simcard_title": {
+      "en": "Default SIM for calls",
+      "tr": "Çağrılar için varsayılan SİM"
+    },
+    "bluetooth_chat": {
+      "en": "Xiaomi Offline Communication",
+      "tr": "Xiaomi Çevrim Dışı İletişim"
+    },
+    "bluetooth_connection_failed_toast": {
+      "en": "Bluetooth connection interrupted",
+      "tr": "Bluetooth bağlantısı kesildi"
+    },
+    "blurbJoinContactDataWith": {
+      "en": "Choose the contact you want to merge with %s:",
+      "tr": "%s adlı kişi ile birleştirmek istediğiniz kişiyi seçin:"
+    },
+    "bottomsheet_action_collapse": {
+      "en": "Collapse the bottom sheet",
+      "tr": "Alt sayfayı daralt"
+    },
+    "bottomsheet_action_expand": {
+      "en": "Expand the bottom sheet",
+      "tr": "Alt sayfayı genişlet"
+    },
+    "bottomsheet_action_expand_halfway": {
+      "en": "Expand halfway",
+      "tr": "Yarıya kadar genişlet"
+    },
+    "bottomsheet_drag_handle_clicked": {
+      "en": "Drag handle double-tapped",
+      "tr": "Sürükleme koluna çift dokunuldu"
+    },
+    "bottomsheet_drag_handle_content_description": {
+      "en": "Drag handle",
+      "tr": "Sürükleme kolu"
+    },
+    "btn_split_contact": {
+      "en": "Separate",
+      "tr": "Ayır"
+    },
+    "button_cancel_scan": {
+      "en": "Stop",
+      "tr": "Durdur"
+    },
+    "button_scan": {
+      "en": "Rescan",
+      "tr": "Yeniden tara"
+    },
+    "caching_vcard_message": {
+      "en": "Caching vCard to device…",
+      "tr": "vCard cihaz önbelleğine alınıyor…"
+    },
+    "calendar_date_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "calendar_date_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "callDetailTitle": {
+      "en": "Call details",
+      "tr": "Arama ayrıntıları"
+    },
+    "call_assistant": {
+      "en": "Call %s",
+      "tr": "Ara: %s"
+    },
+    "call_block_banner_text": {
+      "en": "Set your call blocklist preferences",
+      "tr": "Engellenen arama listesi tercihlerinizi ayarlayın"
+    },
+    "call_callback": {
+      "en": "Call callback",
+      "tr": "Geri ara"
+    },
+    "call_car": {
+      "en": "Call car",
+      "tr": "Araç telefonunu ara"
+    },
+    "call_company_main": {
+      "en": "Call company main",
+      "tr": "Şirket ana hattını ara"
+    },
+    "call_custom": {
+      "en": "Call %s",
+      "tr": "Ara: %s"
+    },
+    "call_disambig_title": {
+      "en": "Choose number",
+      "tr": "Numara seçin"
+    },
+    "call_fax_home": {
+      "en": "Call home fax",
+      "tr": "Ev faksını ara"
+    },
+    "call_fax_work": {
+      "en": "Call work fax",
+      "tr": "İş faksını ara"
+    },
+    "call_feature_vilte": {
+      "en": "ViLTE",
+      "tr": "ViLTE"
+    },
+    "call_feature_volte": {
+      "en": "VoLTE",
+      "tr": "VoLTE"
+    },
+    "call_feature_vowifi": {
+      "en": "VoWiFi",
+      "tr": "VoWiFi"
+    },
+    "call_home": {
+      "en": "Call home",
+      "tr": "Evi ara"
+    },
+    "call_isdn": {
+      "en": "Call ISDN",
+      "tr": "ISDN'yi ara"
+    },
+    "call_limit": {
+      "en": "Call restrictions",
+      "tr": "Arama kısıtlamaları"
+    },
+    "call_limit_content": {
+      "en": "Couldn't call “%s”. You can only call phone numbers that are on your approved contacts list.",
+      "tr": "''%s'' aranamadı. Yalnızca onaylanan kişiler listenizdeki telefon numaralarını arayabilirsiniz."
+    },
+    "call_main": {
+      "en": "Call main",
+      "tr": "Ana numarayı ara"
+    },
+    "call_mms": {
+      "en": "Call MMS",
+      "tr": "MMS'i ara"
+    },
+    "call_mobile": {
+      "en": "Call mobile",
+      "tr": "Cep telefonunu ara"
+    },
+    "call_other": {
+      "en": "Call",
+      "tr": "Ara"
+    },
+    "call_other_fax": {
+      "en": "Call fax",
+      "tr": "Faksı ara"
+    },
+    "call_pager": {
+      "en": "Call pager",
+      "tr": "Çağrı cihazını ara"
+    },
+    "call_radio": {
+      "en": "Call radio",
+      "tr": "Telsizi ara"
+    },
+    "call_record_ai_detail_title": {
+      "en": "AI answer details",
+      "tr": "AI yanıt ayrıntıları"
+    },
+    "call_recording_seekbar": {
+      "en": "Call recording progress bar",
+      "tr": "Arama kaydı ilerleme çubuğu"
+    },
+    "call_sim1_description": {
+      "en": "SIM 1",
+      "tr": "SIM 1"
+    },
+    "call_sim1_menu_title": {
+      "en": "Dial on SIM 1",
+      "tr": "SIM 1 ile ara"
+    },
+    "call_sim2_description": {
+      "en": "SIM 2",
+      "tr": "SIM 2"
+    },
+    "call_sim2_menu_title": {
+      "en": "Dial on SIM 2",
+      "tr": "SIM 2 ile ara"
+    },
+    "call_sim_menu_title_suffix": {
+      "en": "(Primary)",
+      "tr": "(Birincil)"
+    },
+    "call_telex": {
+      "en": "Call telex",
+      "tr": "Teleksi ara"
+    },
+    "call_tty_tdd": {
+      "en": "Call TTY/TDD",
+      "tr": "TTY/TDD'yi ara"
+    },
+    "call_work": {
+      "en": "Call work",
+      "tr": "İşi ara"
+    },
+    "call_work_mobile": {
+      "en": "Call work mobile",
+      "tr": "İş cep telefonunu ara"
+    },
+    "call_work_pager": {
+      "en": "Call work pager",
+      "tr": "İş çağrı cihazını ara"
+    },
+    "calllog_call_note_menu": {
+      "en": "Call notes",
+      "tr": "Arama notları"
+    },
+    "calllog_call_record_menu": {
+      "en": "Recorded calls",
+      "tr": "Kaydedilen aramalar"
+    },
+    "calllog_loading_all_data": {
+      "en": "Loading call history...",
+      "tr": "Arama geçmişi yükleniyor..."
+    },
+    "calllog_menu_blacklist": {
+      "en": "Block",
+      "tr": "Engelle"
+    },
+    "calllog_menu_edit_before_call": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "calllog_menu_send_sms": {
+      "en": "Send a message",
+      "tr": "Mesaj gönder"
+    },
+    "calllog_record_none_toast": {
+      "en": "No call recordings to show",
+      "tr": "Gösterilecek arama kaydı yok"
+    },
+    "calllog_record_searching_toast": {
+      "en": "Searching call recordings…",
+      "tr": "Arama kayıtları aranıyor…"
+    },
+    "callrecordview_item_op_time_ai_automatic_answer": {
+      "en": "AI auto-answer",
+      "tr": "AI otomatik cevaplama"
+    },
+    "callrecordview_item_op_time_ai_call": {
+      "en": "AI Call Assistant",
+      "tr": "AI Arama Asistanı"
+    },
+    "callrecordview_item_op_time_minutes_seconds": {
+      "en": "%1$dm %2$ds",
+      "tr": "%1$ddk %2$dsn"
+    },
+    "callrecordview_item_op_time_missed": {
+      "en": "Didn't connect",
+      "tr": "Bağlanmadı"
+    },
+    "callrecordview_item_op_time_only_minutes": {
+      "en": "%d min",
+      "tr": "%d dk"
+    },
+    "callrecordview_item_op_time_only_seconds": {
+      "en": "%d sec",
+      "tr": "%d sn"
+    },
+    "callrecordview_item_op_time_rejected": {
+      "en": "Rejected",
+      "tr": "Reddedildi"
+    },
+    "callrecordview_item_op_time_short_incoming": {
+      "en": "Incoming: ",
+      "tr": "Gelen: "
+    },
+    "callrecordview_item_op_time_short_outgoing": {
+      "en": "Outgoing: ",
+      "tr": "Giden: "
+    },
+    "callrecordview_item_op_time_xiaoai_automatic_answer": {
+      "en": "Auto-answer",
+      "tr": "Otomatik cevaplama"
+    },
+    "callrecordview_item_op_time_xiaoai_call": {
+      "en": "Mi AI Call Assistant",
+      "tr": "Mi AI Arama Asistanı"
+    },
+    "callrecordview_item_op_time_xiaoai_manual_answer": {
+      "en": "Manual pickup",
+      "tr": "Manuel alma"
+    },
+    "callrecordview_item_op_video": {
+      "en": "Video",
+      "tr": "Video"
+    },
+    "callrecordview_menu_add_call_note": {
+      "en": "Add call note",
+      "tr": "Arama notu ekle"
+    },
+    "callrecordview_menu_ai": {
+      "en": "AI Call Assistant",
+      "tr": "AI Arama Asistanı"
+    },
+    "callrecordview_menu_aiphone": {
+      "en": "AI calls",
+      "tr": "Al aramaları"
+    },
+    "callrecordview_menu_batch_delete": {
+      "en": "Clear batch",
+      "tr": "Toplu sil"
+    },
+    "callrecordview_menu_blocklist": {
+      "en": "Blocklist",
+      "tr": "Engellenenler listesi"
+    },
+    "callrecordview_menu_call_block_setting": {
+      "en": "Call blocklist",
+      "tr": "Engellenen arama listesi"
+    },
+    "callrecordview_menu_conference": {
+      "en": "Conference call",
+      "tr": "Konferans araması"
+    },
+    "callrecordview_menu_delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "callrecordview_menu_delete_accepted": {
+      "en": "Clear answered calls",
+      "tr": "Cevaplanan aramaları temizle"
+    },
+    "callrecordview_menu_delete_called": {
+      "en": "Clear outgoing calls",
+      "tr": "Giden aramaları temizle"
+    },
+    "callrecordview_menu_delete_missed": {
+      "en": "Clear missed calls",
+      "tr": "Cevapsız aramaları temizle"
+    },
+    "callrecordview_menu_delete_one": {
+      "en": "Remove from call history",
+      "tr": "Arama geçmişinden kaldır"
+    },
+    "callrecordview_menu_delete_sim": {
+      "en": "Clear call history records (%s)",
+      "tr": "Arama geçmiş kayıtlarını temizle (%s)"
+    },
+    "callrecordview_menu_delete_stranger": {
+      "en": "Clear unknown numbers",
+      "tr": "Bilinmeyen numaraları temizle"
+    },
+    "callrecordview_menu_identify_numbers": {
+      "en": "Identify phone numbers",
+      "tr": "Telefon numaralarını tanımla"
+    },
+    "callrecordview_menu_mobiledata": {
+      "en": "Purchase data",
+      "tr": "Veri satın al"
+    },
+    "callrecordview_menu_recharge": {
+      "en": "Top up",
+      "tr": "Bakiye yükle"
+    },
+    "callrecordview_menu_settings": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "callrecordview_menu_show_accepted": {
+      "en": "Answered calls",
+      "tr": "Cevaplanan aramalar"
+    },
+    "callrecordview_menu_show_all": {
+      "en": "All calls",
+      "tr": "Tüm aramalar"
+    },
+    "callrecordview_menu_show_called": {
+      "en": "Outgoing calls",
+      "tr": "Giden aramalar"
+    },
+    "callrecordview_menu_show_missed": {
+      "en": "Missed calls",
+      "tr": "Cevapsız aramalar"
+    },
+    "callrecordview_menu_show_sim": {
+      "en": "%s calls",
+      "tr": "%s arama"
+    },
+    "callrecordview_menu_show_stranger": {
+      "en": "Calls from unknown numbers",
+      "tr": "Bilinmeyen numaralardan gelen aramalar"
+    },
+    "callrecordview_menu_xiaoaiphone": {
+      "en": "Mi AI Call Assistant",
+      "tr": "Mi AI Arama Asistanı"
+    },
+    "cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "cancel_confirmation": {
+      "en": "Discard",
+      "tr": "Yok say"
+    },
+    "cancel_confirmation_dialog_message": {
+      "en": "Discard your changes?",
+      "tr": "Değişiklikler yok sayılsın mı?"
+    },
+    "cancel_confirmation_dialog_separate": {
+      "en": "Continue editing",
+      "tr": "Düzenlemeye devam et"
+    },
+    "cancel_confirmation_dialog_title": {
+      "en": "Discard changes",
+      "tr": "Değişiklikleri yok say"
+    },
+    "cancel_export_confirmation_message": {
+      "en": "Cancel export of %s?",
+      "tr": "%s dosyasının dışa aktarımı iptal edilsin mi?"
+    },
+    "cancel_import_confirmation_message": {
+      "en": "Cancel import of %s?",
+      "tr": "%s dosyasının içe aktarımı iptal edilsin mi?"
+    },
+    "cancel_import_dialog_message": {
+      "en": "Stop importing contacts?",
+      "tr": "Kişilerin içe aktarımı durdurulsun mu?"
+    },
+    "cancel_import_dialog_title": {
+      "en": "Stop",
+      "tr": "Dur"
+    },
+    "cancel_vcard_import_or_export_failed": {
+      "en": "Couldn't cancel vCard import/export",
+      "tr": "vCard içe/dışa aktrım işlemi iptal edilemedi"
+    },
+    "chat": {
+      "en": "Chat",
+      "tr": "Sohbet"
+    },
+    "chat_aim": {
+      "en": "Chat using AIM",
+      "tr": "AIM kullanarak sohbet et"
+    },
+    "chat_gtalk": {
+      "en": "Chat using Google Talk",
+      "tr": "Google Talk kullanarak sohbet et"
+    },
+    "chat_icq": {
+      "en": "Chat using ICQ",
+      "tr": "ICQ kullanarak sohbet et"
+    },
+    "chat_jabber": {
+      "en": "Chat using Jabber",
+      "tr": "Jabber kullanarak sohbet et"
+    },
+    "chat_msn": {
+      "en": "Chat using Windows Live",
+      "tr": "Windows Live kullanarak sohbet et"
+    },
+    "chat_qq": {
+      "en": "Chat using QQ",
+      "tr": "QQ kullanarak sohbet et"
+    },
+    "chat_skype": {
+      "en": "Chat using Skype",
+      "tr": "Skype kullanarak sohbet et"
+    },
+    "chat_yahoo": {
+      "en": "Chat using Yahoo",
+      "tr": "Yahoo kullanarak sohbet et"
+    },
+    "clearCallLogProgress_title": {
+      "en": "Clearing call log…",
+      "tr": "Arama kayıtları temizleniyor…"
+    },
+    "clear_default": {
+      "en": "Clear default",
+      "tr": "Varsayılanları temizle"
+    },
+    "clear_digits": {
+      "en": "Delete phone number",
+      "tr": "Telefon numarasını sil"
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": "Temizle"
+    },
+    "close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "close_dial_pad_description": {
+      "en": "Close dial pad",
+      "tr": "Tuş takımını kapat"
+    },
+    "cloud_antispam_mark": {
+      "en": "Flag",
+      "tr": "İşaretle"
+    },
+    "cloud_antispam_marked": {
+      "en": "Flagged",
+      "tr": "İşaretli"
+    },
+    "cloud_state_disabled": {
+      "en": "Sync contacts with Xiaomi Cloud",
+      "tr": "Kişileri Xiaomi Cloud ile senkronize et"
+    },
+    "cloud_state_loading": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "cloud_upgrade_recommend": {
+      "en": "Can't sync contacts due to insufficient cloud storage space. Upgrade your cloud storage plan.",
+      "tr": "Yetersiz cloud depolama alanından dolayı kişiler senkronize edilemiyor. Cloud depolama planınızı yükseltin."
+    },
+    "combined_title_and_miprofile_swaped": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "combined_title_and_miprofile_swaped_huge_mode": {
+      "en": "%1$s\n      %2$s",
+      "tr": "%1$s\n      %2$s"
+    },
+    "comma": {
+      "en": "Comma",
+      "tr": "Virgül"
+    },
+    "composer_failed_to_get_database_infomation": {
+      "en": "Couldn't get database information.",
+      "tr": "Veri tabanı bilgileri alınamadı."
+    },
+    "composer_has_no_exportable_contact": {
+      "en": "There are no exportable contacts. If you do have contacts on your device, some data providers may not allow the contacts to be exported from the device.",
+      "tr": "Dışa aktarabilir kişi bulunmamaktadır. Cihazınızda kayıtlı kişileriniz varsa, bazı veri sağlayıcıları kişilerin cihazınızdan dışa aktarılmasına izin vermiyor olabilir."
+    },
+    "composer_not_initialized": {
+      "en": "The vCard composer didn't start properly.",
+      "tr": "vCard oluşturucu düzgün bir şekilde başlayamadı."
+    },
+    "conference_call_disable_tip": {
+      "en": "Can't make calls. Make sure your device is connected to a 4G network with VoLTE support.",
+      "tr": "Arama yapılamıyor. Cihazınızın VoLTE destekli 4G ağına bağlı olduğundan emin olun."
+    },
+    "confirm_delete_contact_all_call_logs": {
+      "en": "Clear all %s's history?",
+      "tr": "%s geçmişinin tamamı silinsin mi?"
+    },
+    "confirm_delete_selected_all_call_logs": {
+      "en": "Clear call history?",
+      "tr": "Arama geçmişi temizlensin mi?"
+    },
+    "confirm_delete_sim_entry_miui_title": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "confirm_export_message": {
+      "en": "Your contact list will be exported to file: %s.",
+      "tr": "Kişi listeniz şu dosyaya aktarılacak: %s."
+    },
+    "confirm_export_title": {
+      "en": "Export contacts?",
+      "tr": "Kişiler dışa aktarılsın mı?"
+    },
+    "connections": {
+      "en": "Connections",
+      "tr": "Bağlantılar"
+    },
+    "contactPickerActivityTitle": {
+      "en": "Choose a contact",
+      "tr": "Bir kişi seçin"
+    },
+    "contactSavedErrorToast": {
+      "en": "Couldn't save contact changes",
+      "tr": "Kişi değişiklikleri kaydedilemedi"
+    },
+    "contactSavedToast": {
+      "en": "Contact saved",
+      "tr": "Kişi kaydedildi"
+    },
+    "contact_clear_search_history": {
+      "en": "Clear history",
+      "tr": "Geçmişi temizle"
+    },
+    "contact_delete_toast": {
+      "en": "Deleted contact successfully",
+      "tr": "Kişi başarıyla silindi"
+    },
+    "contact_detail_action_item_calllog": {
+      "en": "Call history",
+      "tr": "Arama geçmişi"
+    },
+    "contact_detail_calllog_call_note_tips": {
+      "en": "Notes",
+      "tr": "Notlar"
+    },
+    "contact_detail_calllog_call_record_tips": {
+      "en": "Recorded call",
+      "tr": "Kaydedilen aramalar"
+    },
+    "contact_detail_calllog_correct_yellow_page": {
+      "en": "Correct or report",
+      "tr": "Düzelt veya bildir"
+    },
+    "contact_detail_calllog_empty": {
+      "en": "No history",
+      "tr": "Geçmiş yok"
+    },
+    "contact_detail_entry_pay": {
+      "en": "Send money",
+      "tr": "Para gönder"
+    },
+    "contact_detail_entry_pay_dialog_title": {
+      "en": "Select phone number",
+      "tr": "Telefon numarası seçin"
+    },
+    "contact_detail_entry_pay_request": {
+      "en": "Request money",
+      "tr": "Para iste"
+    },
+    "contact_detail_menu_delete_miprofile": {
+      "en": "Delete card",
+      "tr": "Kartı sil"
+    },
+    "contact_detail_miprofile_subtitle": {
+      "en": "Already exchanged cards",
+      "tr": "Kartlar zaten değiştirildi"
+    },
+    "contact_detail_more_calllog": {
+      "en": "Show more",
+      "tr": "Daha fazla göster"
+    },
+    "contact_detail_star_button_starred_talkback": {
+      "en": "Added to favorites",
+      "tr": "Favorilere eklendi"
+    },
+    "contact_detail_star_button_unstarred_talkback": {
+      "en": "Not added to favorites",
+      "tr": "Favorilere eklenmedi"
+    },
+    "contact_directory_description": {
+      "en": "Directory %1$s",
+      "tr": "Dizin: %1$s"
+    },
+    "contact_edit_save_error_empty": {
+      "en": "Contact is empty",
+      "tr": "Kişi boş"
+    },
+    "contact_edit_title_edit": {
+      "en": "Edit contact",
+      "tr": "Kişiyi düzenle"
+    },
+    "contact_edit_title_insert": {
+      "en": "Save to %s",
+      "tr": "Şuraya kaydet: %s"
+    },
+    "contact_edit_title_readonly": {
+      "en": "Read-only contact",
+      "tr": "Salt-okunur kişi"
+    },
+    "contact_editor_prompt_multiple_accounts": {
+      "en": "Save contact to",
+      "tr": "Kişiyi şuraya kaydet"
+    },
+    "contact_editor_prompt_zero_accounts": {
+      "en": "Store in mobile or in a new online account",
+      "tr": "Telefonda veya yeni bir çevrimiçi hesapta depolayın"
+    },
+    "contact_import_methods_dialog_bluetooth": {
+      "en": "Bluetooth",
+      "tr": "Bluetooth"
+    },
+    "contact_import_methods_dialog_mi_mover": {
+      "en": "Import using Mi Mover",
+      "tr": "Mi Taşıyıcı ile içe aktar"
+    },
+    "contact_import_methods_dialog_title": {
+      "en": "Select import method",
+      "tr": "İçe aktarım yöntemini seçin"
+    },
+    "contact_is_deleted": {
+      "en": "This contact was deleted",
+      "tr": "Bu kişi silindi"
+    },
+    "contact_is_readOnly": {
+      "en": "Can't edit read-only contacts",
+      "tr": "Salt-okunur kişi kayıtları düzenlenemiyor"
+    },
+    "contact_loading_dialog_text": {
+      "en": "Adding…",
+      "tr": "Ekleniyor…"
+    },
+    "contact_pick_photo": {
+      "en": "Photo",
+      "tr": "Fotoğraf"
+    },
+    "contact_search_history": {
+      "en": "History",
+      "tr": "Geçmiş"
+    },
+    "contact_status_update_attribution": {
+      "en": "via %1$s",
+      "tr": "%1$s ile"
+    },
+    "contact_status_update_attribution_with_date": {
+      "en": "%1$s via %2$s",
+      "tr": "%1$s, %2$s ile"
+    },
+    "contact_unfavorite_toast": {
+      "en": "Removed from favorites",
+      "tr": "Favorilerden kaldırıldı"
+    },
+    "contactsAllLabel": {
+      "en": "Contacts",
+      "tr": "Kişiler"
+    },
+    "contactsGroupsLabel": {
+      "en": "Groups",
+      "tr": "Gruplar"
+    },
+    "contactsJoinedMessage": {
+      "en": "Contacts merged",
+      "tr": "Kişiler birleştirildi"
+    },
+    "contactsList": {
+      "en": "Contacts",
+      "tr": "Kişiler"
+    },
+    "contacts_default_notification_channel": {
+      "en": "Notifications",
+      "tr": "Bildirimler"
+    },
+    "contacts_hybrid_activity_label": {
+      "en": "Recover contacts",
+      "tr": "Kişileri kurtar"
+    },
+    "contacts_menu_filter": {
+      "en": "Filter",
+      "tr": "Filtre"
+    },
+    "contacts_menu_settings": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "contacts_trash_activity_hint": {
+      "en": "Select contacts to restore",
+      "tr": "Geri yüklenecek kişileri seçin"
+    },
+    "contacts_trash_activity_title": {
+      "en": "Recently deleted contacts",
+      "tr": "Son silinen kişiler"
+    },
+    "contacts_trash_delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "contacts_trash_delete_dialog_continue": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "contacts_trash_delete_dialog_hint": {
+      "en": "You won't be able to revert this.",
+      "tr": "Bunu geri alamayacaksınız."
+    },
+    "contacts_trash_delete_dialog_loading": {
+      "en": "Deleting…",
+      "tr": "Siliniyor…"
+    },
+    "contacts_trash_delete_dialog_title": {
+      "en": "Delete selected contacts?",
+      "tr": "Seçilen kişileri sil?"
+    },
+    "contacts_trash_restore": {
+      "en": "Restore",
+      "tr": "Geri yükle"
+    },
+    "contacts_trash_restore_loading": {
+      "en": "Restoring…",
+      "tr": "Geri yükleniyor…"
+    },
+    "contacts_unavailable_add_account": {
+      "en": "Sign in to an account",
+      "tr": "Hesabınız ile oturum açın"
+    },
+    "contacts_unavailable_create_contact": {
+      "en": "Create a new contact",
+      "tr": "Yeni kişi oluşturun"
+    },
+    "contacts_unavailable_import_contacts": {
+      "en": "Import from a file",
+      "tr": "Dosyadan içeri aktar"
+    },
+    "contacts_unavailable_import_from_old_device": {
+      "en": "Import from an older device",
+      "tr": "Eski bir cihazdan içeri aktar"
+    },
+    "contacts_unavailable_import_sim_contacts": {
+      "en": "Import SIM contacts",
+      "tr": "SIM kişilerini içe aktar"
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "copy_number": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "copy_text": {
+      "en": "Copy to clipboard",
+      "tr": "Panoya kopyala"
+    },
+    "create_group_dialog_title": {
+      "en": "Create new group",
+      "tr": "Yeni grup oluştur"
+    },
+    "create_qrcode_fail_message": {
+      "en": "Can't create QR code",
+      "tr": "QR kodu oluşturulamıyor"
+    },
+    "customLabelPickerTitle": {
+      "en": "Custom label name",
+      "tr": "Özel etiket adı"
+    },
+    "custom_list_filter": {
+      "en": "Define custom view",
+      "tr": "Özel görünüm tanımlayın"
+    },
+    "custom_nickname_hint": {
+      "en": "Enter nickname",
+      "tr": "Takma ad girin"
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": "Çin Geleneksel Takvimi"
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": "Tarih ve saati ayarla"
+    },
+    "date_year_toggle": {
+      "en": "Provide a year",
+      "tr": "Yıl girin"
+    },
+    "default_ringtone": {
+      "en": "Default ringtone",
+      "tr": "Varsayılan zil sesi"
+    },
+    "deleteCloudConfirmationDetail": {
+      "en": "Delete the contact info of %s both from the cloud and this device?",
+      "tr": "%s kişi bilgisi Cloud'dan ve bu cihazdan silinsin?"
+    },
+    "deleteConfirmationDetail": {
+      "en": "Delete \"%s\"?",
+      "tr": "\"%s\" adlı kişi silinsin mi?"
+    },
+    "deleteConfirmation_title": {
+      "en": "Delete this contact?",
+      "tr": "Bu kişi silinsin mi?"
+    },
+    "delete_call_log_message": {
+      "en": "Clear call history?",
+      "tr": "Arama geçmişi temizlensin mi?"
+    },
+    "delete_call_log_selected_title": {
+      "en": "Clear selected call history?",
+      "tr": "Seçili arama geçmişi silinsin mi?"
+    },
+    "delete_call_log_title": {
+      "en": "Clear call history",
+      "tr": "Arama geçmişini temizle"
+    },
+    "delete_conference_call_log_message": {
+      "en": "Delete all conference call records associated with this contact now?",
+      "tr": "Bu kişi ile ilişkili tüm konferans arama kayıtlarını sil?"
+    },
+    "delete_conference_call_log_title": {
+      "en": "Delete conference call records",
+      "tr": "Konferans arama kayıtlarını sil"
+    },
+    "delete_duplicate": {
+      "en": "Merge",
+      "tr": "Birleştir"
+    },
+    "delete_duplicate_message": {
+      "en": "Merging contacts… ",
+      "tr": "Kişiler birleştiriliyor… "
+    },
+    "delete_group_dialog_message": {
+      "en": "Delete \"%1$s\"? Contacts themselves won't be deleted.",
+      "tr": "\"%1$s\" silinsin mi? Kişiler silinmeyecektir."
+    },
+    "delete_group_dialog_title": {
+      "en": "Delete group",
+      "tr": "Grubu sil"
+    },
+    "delete_selected_sim_entry_miui": {
+      "en": "Delete selected contacts",
+      "tr": "Seçilen kişileri sil"
+    },
+    "delete_sim_entries_finish": {
+      "en": "Contacts on SIM card deleted",
+      "tr": "SIM kişileri silindi"
+    },
+    "delete_sim_entry_miui": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "deleting_sim_entry_miui": {
+      "en": "Deleting contacts on SIM card…",
+      "tr": "SIM karttaki kişiler siliniyor…"
+    },
+    "deleting_sim_entry_miui_prepare": {
+      "en": "Preparing contacts…",
+      "tr": "Kişiler hazırlanıyor…"
+    },
+    "description_call_log_incoming_call": {
+      "en": "Incoming call",
+      "tr": "Gelen arama"
+    },
+    "description_call_log_incoming_forwarding_call": {
+      "en": "Incoming forwarded call",
+      "tr": "Gelen yönlendirilmiş arama"
+    },
+    "description_call_log_missed_call": {
+      "en": "Missed call",
+      "tr": "Cevapsız arama"
+    },
+    "description_call_log_missed_forwarding_call": {
+      "en": "Missed forwarded call",
+      "tr": "Cevapsız yönlendirilmiş arama"
+    },
+    "description_call_log_outgoing_call": {
+      "en": "Outgoing call",
+      "tr": "Giden arama"
+    },
+    "description_call_log_voicemail": {
+      "en": "Voicemail",
+      "tr": "Sesli mesaj"
+    },
+    "description_contact_photo": {
+      "en": "Contact photo",
+      "tr": "Kişi fotoğrafı"
+    },
+    "description_dial_phone_number": {
+      "en": "Dial phone %1$s",
+      "tr": "Telefonu çevir: %1$s"
+    },
+    "description_image_button_comma": {
+      "en": "Comma",
+      "tr": "Virgül"
+    },
+    "description_image_button_dial": {
+      "en": "Dial",
+      "tr": "Çevir"
+    },
+    "description_image_button_eight": {
+      "en": "eight",
+      "tr": "sekiz"
+    },
+    "description_image_button_five": {
+      "en": "five",
+      "tr": "beş"
+    },
+    "description_image_button_four": {
+      "en": "four",
+      "tr": "dört"
+    },
+    "description_image_button_nine": {
+      "en": "nine",
+      "tr": "dokuz"
+    },
+    "description_image_button_one": {
+      "en": "one",
+      "tr": "bir"
+    },
+    "description_image_button_plus": {
+      "en": "Plus",
+      "tr": "Artı"
+    },
+    "description_image_button_pound": {
+      "en": "Pound",
+      "tr": "Çarpı"
+    },
+    "description_image_button_seven": {
+      "en": "seven",
+      "tr": "yedi"
+    },
+    "description_image_button_sim1_named_dial": {
+      "en": "Dial using SIM1 %s",
+      "tr": "%s SIM1 kullanarak ara"
+    },
+    "description_image_button_sim2_named_dial": {
+      "en": "Dial using SIM2 %s",
+      "tr": "%s SIM2 kullanarak ara"
+    },
+    "description_image_button_six": {
+      "en": "six",
+      "tr": "altı"
+    },
+    "description_image_button_star": {
+      "en": "star",
+      "tr": "yıldız"
+    },
+    "description_image_button_three": {
+      "en": "three",
+      "tr": "üç"
+    },
+    "description_image_button_two": {
+      "en": "two",
+      "tr": "iki"
+    },
+    "description_image_button_zero": {
+      "en": "zero",
+      "tr": "sıfır"
+    },
+    "description_minus_button": {
+      "en": "Minus",
+      "tr": "Eksi"
+    },
+    "description_quick_contact_for": {
+      "en": "Quick contact for %1$s",
+      "tr": "%1$s için hızlı iletişim"
+    },
+    "description_quick_dial_button": {
+      "en": "Quick dial",
+      "tr": "Hızlı arama"
+    },
+    "description_send_message": {
+      "en": "Send message to %1$s",
+      "tr": "%1$s adlı kişiye mesaj gönder"
+    },
+    "deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldı"
+    },
+    "device_import_account_dialog_title": {
+      "en": "Choose an account",
+      "tr": "Bir hesap seçin"
+    },
+    "device_import_local_account": {
+      "en": "Local account",
+      "tr": "Yerel hesap"
+    },
+    "device_import_message": {
+      "en": "Importing",
+      "tr": "İçe aktarılıyor"
+    },
+    "device_import_progress_begin_message": {
+      "en": "Importing…",
+      "tr": "İçe aktarılıyor…"
+    },
+    "device_import_progress_message": {
+      "en": "Importing…",
+      "tr": "İçe aktarılıyor…"
+    },
+    "device_import_title": {
+      "en": "Import",
+      "tr": "İçe aktar"
+    },
+    "device_list_title": {
+      "en": "Choose a device",
+      "tr": "Cihaz seçin"
+    },
+    "device_other_guide": {
+      "en": "Other device supports bluetooth?",
+      "tr": "Diğer cihaz Bluetooth destekliyor mu?"
+    },
+    "device_other_title": {
+      "en": "Import from other devices",
+      "tr": "Diğer cihazdan içeri aktar"
+    },
+    "device_paired_dialog_message": {
+      "en": "Fetching contacts…",
+      "tr": "Kişiler alınıyor…"
+    },
+    "device_pairing_dialog_message": {
+      "en": "Pairing…",
+      "tr": "Eşleştiriliyor…"
+    },
+    "device_transfer_by_bluetooth_message": {
+      "en": "%1$d. Turn on Bluetooth on the other device.\n\n      - Bluetooth can be found in the network settings on Android devices.\n      - On iOS devices, Bluetooth is in the Settings.\n\n      %2$d. Discoverable mode should also be turned on on Android devices.\n\n      %3$d. Tap \"Next\", and give Contacts the required permissions.",
+      "tr": "%1$d. Diğer cihazda Bluetooth uygulamasını açın.\n\n      - Bluetooth, Android cihazlarda ağ ayarları menüsünde bulunabilir.\n      - iOS cihazlarda, Bluetooth Ayarlar menüsündedir.\n\n      %2$d. Keşfedilebilirlik modu ayrıca Android cihazlarda açılabilir.\n\n      %3$d. ''İleri'' seçeneğine dokunun ve Kişiler menüsünden gerekli izinleri verin."
+    },
+    "device_transfer_by_sim_message": {
+      "en": "%1$d. Save the contacts from the other device on the SIM card;\n\n      %2$d. Open settings in the Contacts app,  and then go to \"Import/Export contacts\" -- \"Import from SIM card\", hold any SIM contact to select it, select all the required contacts, and tap \"Import\".",
+      "tr": "%1$d. Kişileri SIM karttaki diğer cihazdan kaydedin;\n\n      %2$d. Kişiler uygulamasında ayarları açın ve ''Kişileri İçe aktar/Dışa aktar'' -- ''SIM karttan içe aktar'' seçeneklerini seçmek için herhangi bir SIM kişisinde bekleyin, gerekli tüm kişileri seçin ve ''İçe aktar'' seçeneğine dokunun."
+    },
+    "device_version_header_bluetooth": {
+      "en": "Import via Bluetooth",
+      "tr": "Bluetooth ile içe aktar"
+    },
+    "device_version_header_no_bluetooth": {
+      "en": "Import via SIM card",
+      "tr": "SIM kart ile içe aktar"
+    },
+    "dialerIconLabel": {
+      "en": "Recents",
+      "tr": "Son kullanılanlar"
+    },
+    "dialer_copy_view_delete_description": {
+      "en": "Clear copied number",
+      "tr": "Kopyalanan numarayı temizle"
+    },
+    "dialer_devices_from_iphone": {
+      "en": "From %s",
+      "tr": "%s konumundan"
+    },
+    "dialer_digits_copy_number_label": {
+      "en": "Copied number",
+      "tr": "Kopyalanan numara"
+    },
+    "dialer_empty_text_no_call_log": {
+      "en": "No recent contacts",
+      "tr": "Son kullanılan kişiler yok"
+    },
+    "dialer_empty_text_no_search_result": {
+      "en": "No contacts found",
+      "tr": "Kişi kaydı yok"
+    },
+    "dialer_firewall_entry_name": {
+      "en": "Blocked call logs",
+      "tr": "Engellenen arama kayıtları"
+    },
+    "dialer_menu_description": {
+      "en": "Show menus",
+      "tr": "Menüyü göster"
+    },
+    "dialer_menu_filter": {
+      "en": "Filter",
+      "tr": "Filtre"
+    },
+    "dialer_menu_title": {
+      "en": "Menu options",
+      "tr": "Menü seçenekleri"
+    },
+    "dialer_title_divider": {
+      "en": " ｜ ",
+      "tr": " ｜ "
+    },
+    "dialog_delete_contact_button_delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "dialog_delete_contact_button_keep": {
+      "en": "Keep",
+      "tr": "Tut"
+    },
+    "dialog_delete_contact_content": {
+      "en": "Xiaomi Cloud wants to delete some of your contacts. Delete now?",
+      "tr": "Xiaomi Cloud, kişilerinizin bazılarını silmek istiyor. Şimdi silinsin mi?"
+    },
+    "dialog_delete_contact_title": {
+      "en": "Deleting contacts",
+      "tr": "Kişiler siliniyor"
+    },
+    "dialog_new_contact_account": {
+      "en": "Create contacts under account",
+      "tr": "Hesap altında kişi oluştur"
+    },
+    "dialog_new_group_account": {
+      "en": "Create group under account",
+      "tr": "Hesap altında grup oluştur"
+    },
+    "dialog_sync_add": {
+      "en": "Add sync group",
+      "tr": "Senkronizasyon grubu ekle"
+    },
+    "directory_search_label": {
+      "en": "Directory",
+      "tr": "Dizin"
+    },
+    "display_all_contacts": {
+      "en": "All contacts",
+      "tr": "Tüm kişiler"
+    },
+    "display_more_groups": {
+      "en": "More groups…",
+      "tr": "Daha fazla grup…"
+    },
+    "display_only_phones": {
+      "en": "Hide incomplete numbers",
+      "tr": "Numarası olmayan kayıtları gizle"
+    },
+    "display_options_sort_by_family_name": {
+      "en": "Family name",
+      "tr": "Soyadı"
+    },
+    "display_options_sort_by_given_name": {
+      "en": "Given name",
+      "tr": "Adı"
+    },
+    "display_options_sort_list_by": {
+      "en": "Sort list by",
+      "tr": "Liste sıralama biçimi"
+    },
+    "display_options_view_family_name_first": {
+      "en": "Family name first",
+      "tr": "Önce soyadı"
+    },
+    "display_options_view_given_name_first": {
+      "en": "Given name first",
+      "tr": "Önce adı"
+    },
+    "display_options_view_names_as": {
+      "en": "View contact names as",
+      "tr": "Kişi adlarını şu şekilde görüntüle"
+    },
+    "display_sim_contacts": {
+      "en": "Show SIM contacts",
+      "tr": "SIM kayıtlarını göster"
+    },
+    "display_ungrouped": {
+      "en": "All other contacts",
+      "tr": "Tüm diğer kişiler"
+    },
+    "display_warn_remove_ungrouped": {
+      "en": "Removing \"%s\" from sync will also remove any ungrouped contacts from sync.",
+      "tr": "\"%s\" grubunu senkronizasyondan kaldırmak aynı zamanda gruplanmamış kişilerin de senkronizasyondan silinmesine neden olacaktır."
+    },
+    "duplicate_group_name": {
+      "en": "A group with that name already exists",
+      "tr": "Bu isimde başka bir grup zaten mevcut"
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "editContactDescription": {
+      "en": "Edit contact",
+      "tr": "Kişiyi düzenle"
+    },
+    "editContactNameExpandCloseDescription": {
+      "en": "Collapse name",
+      "tr": "İsmi daralt"
+    },
+    "editContactNameExpandOpenDescription": {
+      "en": "Expand name",
+      "tr": "İsmi genişlet"
+    },
+    "edit_contact_card_title": {
+      "en": "Select items to share",
+      "tr": "Paylaşılacak ögeleri seçin"
+    },
+    "edit_contact_photo": {
+      "en": "Edit contact photo",
+      "tr": "Kişi fotoğrafını düzenle"
+    },
+    "edit_profile_photo": {
+      "en": "Edit profile photo",
+      "tr": "Profil fotoğrafını düzenle"
+    },
+    "eight_letter": {
+      "en": "TUV",
+      "tr": "TUV"
+    },
+    "email": {
+      "en": "Email",
+      "tr": "E-posta"
+    },
+    "emailLabelsGroup": {
+      "en": "Email",
+      "tr": "E-posta"
+    },
+    "email_custom": {
+      "en": "Email %s",
+      "tr": "E-posta: %s"
+    },
+    "email_home": {
+      "en": "Email home",
+      "tr": "Eve e-posta gönder"
+    },
+    "email_mobile": {
+      "en": "Email mobile",
+      "tr": "Cep telefonuna e-posta gönder"
+    },
+    "email_other": {
+      "en": "Email",
+      "tr": "E-posta"
+    },
+    "email_work": {
+      "en": "Email work",
+      "tr": "İşe e-posta gönder"
+    },
+    "emergency_number_label": {
+      "en": "Emergency number",
+      "tr": "Acil durum numarası"
+    },
+    "ensure": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "eventLabelsGroup": {
+      "en": "Birthday",
+      "tr": "Doğum günü"
+    },
+    "eventTypeCustom": {
+      "en": "Custom",
+      "tr": "Özel"
+    },
+    "event_edit_field_hint_text": {
+      "en": "Date",
+      "tr": "Tarih"
+    },
+    "expandCloseViewDescription": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "expandOpenViewDescription": {
+      "en": "Expand",
+      "tr": "Genişlet"
+    },
+    "expand_button_title": {
+      "en": "Advanced",
+      "tr": "Gelişmiş"
+    },
+    "export_sim_contact_finish": {
+      "en": "Contacts exported",
+      "tr": "Kişiler dışa aktarıldı"
+    },
+    "export_sim_contact_finish_msg": {
+      "en": "%1$d transferred | %2$d duplicated | %3$d remaining %4$s",
+      "tr": "%1$d aktarıldı | %2$d tekrarlanan | %3$d kalan %4$s"
+    },
+    "export_to_sdcard": {
+      "en": "Export to storage",
+      "tr": "Depolama birimine aktar"
+    },
+    "export_to_sim": {
+      "en": "Export to SIM card",
+      "tr": "SIM karta aktar"
+    },
+    "export_to_sim1": {
+      "en": "Export to SIM card 1",
+      "tr": "SIM kart 1'e aktar"
+    },
+    "export_to_sim2": {
+      "en": "Export to SIM card 2",
+      "tr": "SIM kart 2'ye aktar"
+    },
+    "export_to_sim_prepare_title": {
+      "en": "Preparing…",
+      "tr": "Hazırlanıyor…"
+    },
+    "export_to_sim_title": {
+      "en": "Exporting…",
+      "tr": "Dışa aktarılıyor…"
+    },
+    "exporting_contact_failed_message": {
+      "en": "The contact data wasn't exported.\n      Reason: \"%s\"",
+      "tr": "Kişi verileri dışa aktarılamadı.\n      Neden: \"%s\""
+    },
+    "exporting_contact_failed_title": {
+      "en": "Couldn't export",
+      "tr": "Dışa aktarılamadı"
+    },
+    "exporting_contact_list_message": {
+      "en": "Exporting to %s.",
+      "tr": "Şuraya aktarılıyor: %s."
+    },
+    "exporting_contact_list_title": {
+      "en": "Exporting contact data",
+      "tr": "Kişi verileri dışa aktarılıyor"
+    },
+    "exporting_vcard_canceled_title": {
+      "en": "Export of %s canceled",
+      "tr": "%s dosyasının dışa aktarım işlemi iptal edildi"
+    },
+    "exporting_vcard_finished_title": {
+      "en": "Finished exporting %s",
+      "tr": "%s vCard dosyasının dışa aktarımı tamamlandı"
+    },
+    "external_profile_title": {
+      "en": "My %1$s profile",
+      "tr": " %1$s profilim"
+    },
+    "fail_reason_could_not_initialize_exporter": {
+      "en": "Couldn't initialize export: %s",
+      "tr": "Dışa aktarım işlemi başlatılamadı: \"%s"
+    },
+    "fail_reason_could_not_open_file": {
+      "en": "Couldn't open \"%1$s\": %2$s",
+      "tr": "\"%1$s\" dosyası açılamadı: %2$s"
+    },
+    "fail_reason_error_occurred_during_export": {
+      "en": "An error occurred during export: %s",
+      "tr": "Dışa aktarım sırasında bir hata oluştu: %s"
+    },
+    "fail_reason_io_error": {
+      "en": "I/O error",
+      "tr": "I/O hatası"
+    },
+    "fail_reason_low_memory_during_import": {
+      "en": "Not enough memory. The file may be too big.",
+      "tr": "Yeteri kadar hafıza yok. Dosya boyutu çok büyük olabilir."
+    },
+    "fail_reason_no_exportable_contact": {
+      "en": "No exportable contact found",
+      "tr": "Dışa aktarılabilir kişi bulunamadı"
+    },
+    "fail_reason_not_supported": {
+      "en": "The format isn't supported.",
+      "tr": "Dosya biçimi desteklenmiyor."
+    },
+    "fail_reason_too_long_filename": {
+      "en": "Required filename is too long (\"%s\").",
+      "tr": "Gerekli dosya ismi çok uzun. (\"%s\")"
+    },
+    "fail_reason_too_many_vcard": {
+      "en": "Too many vCard files are in the storage.",
+      "tr": "Depolama alanında çok fazla vCard dosyası bulunuyor."
+    },
+    "fail_reason_unknown": {
+      "en": "Unknown error.",
+      "tr": "Bilinmeyen hata."
+    },
+    "favorites_list_empty": {
+      "en": "No favorites",
+      "tr": "Favori yok"
+    },
+    "firewall_setting": {
+      "en": "Blocklist",
+      "tr": "Engellenenler listesi"
+    },
+    "five_letter": {
+      "en": "JKL",
+      "tr": "JKL"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "four_letter": {
+      "en": "GHI",
+      "tr": "GHI"
+    },
+    "frequentList": {
+      "en": "Frequent",
+      "tr": "Sık kullanılanlar"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "from_account_format": {
+      "en": "%1$s",
+      "tr": "%1$s"
+    },
+    "full_name": {
+      "en": "Name",
+      "tr": "Adı"
+    },
+    "ghostData_company": {
+      "en": "Company",
+      "tr": "Şirket"
+    },
+    "ghostData_title": {
+      "en": "Title",
+      "tr": "Ünvan"
+    },
+    "group_add_fail_toast": {
+      "en": "Couldn't add recipients",
+      "tr": "Alıcılar eklenemedi"
+    },
+    "group_create_fail_toast": {
+      "en": "Couldn't create group",
+      "tr": "Grup oluşturulamadı"
+    },
+    "group_create_success_toast": {
+      "en": "Group created",
+      "tr": "Grup oluşturuldu"
+    },
+    "group_delete_success_toast": {
+      "en": "Group deleted",
+      "tr": "Grup silindi"
+    },
+    "group_edit_field_hint_text": {
+      "en": "Group name",
+      "tr": "Grup adı"
+    },
+    "group_member_remove_fail_toast": {
+      "en": "Not removed from group",
+      "tr": "Gruptan kaldırılmadı"
+    },
+    "group_member_remove_success_toast": {
+      "en": "Removed from group",
+      "tr": "Gruptan kaldırıldı"
+    },
+    "group_name": {
+      "en": "My groups",
+      "tr": "Gruplarım"
+    },
+    "group_rename_dialog_title": {
+      "en": "Rename group",
+      "tr": "Grubu yeniden adlandır"
+    },
+    "group_rename_fail_toast": {
+      "en": "Couldn't rename group",
+      "tr": "Grup yeniden adlandırılamadı"
+    },
+    "group_rename_success_toast": {
+      "en": "Group renamed",
+      "tr": "Grup yeniden adlandırıldı"
+    },
+    "group_sms_progress_msg": {
+      "en": "Grouping…",
+      "tr": "Gruplanıyor…"
+    },
+    "groupsLabel": {
+      "en": "Groups",
+      "tr": "Gruplar"
+    },
+    "groups_list_empty": {
+      "en": "No groups",
+      "tr": "Grup yok"
+    },
+    "hide_app_description_content": {
+      "en": "Contacts is a system app. You'll still be able to use it via the Phone app after you remove the Home screen shortcut.",
+      "tr": "Kişiler, bir sistem uygulamasıdır. Ana ekran kısayolunu kaldırdıktan sonra da Telefon uygulaması aracılığıyla kullanabilirsiniz."
+    },
+    "hide_app_description_title": {
+      "en": "Remove \"Contacts\" from Home screen?",
+      "tr": "Ana ekrandan ''Kişiler'' kısayolunu kaldır?"
+    },
+    "hint_distance": {
+      "en": "Keep the two devices close to each other during the import process to ensure they stay connected.",
+      "tr": "Bağlı kaldıklarından emin olmak için içe aktarma işlemi sırasında iki cihazı birbirine yakın tutun."
+    },
+    "hint_findContacts": {
+      "en": "Find contacts",
+      "tr": "Kişileri bul"
+    },
+    "hint_more_contact": {
+      "en": "If the import creates duplicate contacts, use the \"Merge duplicate contacts\" feature.",
+      "tr": "İçe aktarma, kopya kişiler oluşturursa ''kopya kişilri birleştir'' özelliğini kullanın."
+    },
+    "hybrid_check_network": {
+      "en": "Network settings",
+      "tr": "Ağ ayarları"
+    },
+    "hybrid_data_error": {
+      "en": "An error occurred",
+      "tr": "Bir hata oluştu"
+    },
+    "hybrid_locating_fail": {
+      "en": "Couldn't find your location",
+      "tr": "Konumunuz bulunamadı"
+    },
+    "hybrid_network_unavaliable": {
+      "en": "Can't connect to the network",
+      "tr": "Ağ bağlantısı kurulamıyor"
+    },
+    "hybrid_service_unavailiable": {
+      "en": "Service unavailable",
+      "tr": "Servis kullanılamıyor"
+    },
+    "hybrid_try_again": {
+      "en": "Try again",
+      "tr": "Tekrar deneyin"
+    },
+    "hybrid_webpage_not_available": {
+      "en": "Webpage not available",
+      "tr": "İnternet sayfası kullanılamıyor"
+    },
+    "ic_menu_back": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "ic_menu_done": {
+      "en": "Done",
+      "tr": "Tamam"
+    },
+    "identify_numbers_text": {
+      "en": "Turn on Caller ID to identify spam calls",
+      "tr": "Spam aramları belirlemek için Arayan Kimliği özelliğini açın"
+    },
+    "imLabelsGroup": {
+      "en": "IM",
+      "tr": "IM"
+    },
+    "imei": {
+      "en": "IMEI",
+      "tr": "IMEI"
+    },
+    "import_all_sim_entries_miui": {
+      "en": "Import all contacts",
+      "tr": "Tüm kişileri içe aktar"
+    },
+    "import_all_vcard_string": {
+      "en": "Import all vCard files",
+      "tr": "Tüm vCard dosyalarını içe aktar"
+    },
+    "import_contact_card_aggregate_suggestion_button": {
+      "en": "Merge cards",
+      "tr": "Kartları birleştir"
+    },
+    "import_contact_card_button": {
+      "en": "Import contact",
+      "tr": "İçe aktar"
+    },
+    "import_failure_no_vcard_file": {
+      "en": "No vCard files found in storage.",
+      "tr": "Depolama alanında vCard dosyası bulunamadı."
+    },
+    "import_from_other_device": {
+      "en": "Import from another device",
+      "tr": "Diğer cihazdan içeri aktar"
+    },
+    "import_from_sdcard": {
+      "en": "Import from storage",
+      "tr": "Depolama biriminden içe aktar"
+    },
+    "import_from_sim": {
+      "en": "Import from SIM card",
+      "tr": "SIM karttan içe aktar"
+    },
+    "import_from_sim1": {
+      "en": "Import from SIM card 1",
+      "tr": "SIM kart 1'den içe aktar"
+    },
+    "import_from_sim2": {
+      "en": "Import from SIM card 2",
+      "tr": "SIM kart 2'den içe aktar"
+    },
+    "import_multiple_vcard_string": {
+      "en": "Import multiple vCard files",
+      "tr": "Birden çok vCard dosyasını içe aktar"
+    },
+    "import_one_vcard_string": {
+      "en": "Import %d vCard file",
+      "tr": "%d vKart dosyasını içe aktar"
+    },
+    "import_selected_sim_entries_miui": {
+      "en": "Import selected contacts",
+      "tr": "Seçilen kişileri içe aktar"
+    },
+    "import_sim_contacts_hint_title": {
+      "en": "Import SIM contacts",
+      "tr": "SIM kişilerini içe aktar"
+    },
+    "import_sim_entries_finish": {
+      "en": "Contacts imported from SIM card",
+      "tr": "Kişiler SIM karttan içe aktarıldı"
+    },
+    "import_sim_entry_miui": {
+      "en": "Import",
+      "tr": "İçe aktar"
+    },
+    "import_to_xiaomi_account_confirm": {
+      "en": "Import",
+      "tr": "İçe aktar"
+    },
+    "import_to_xiaomi_account_progress_finish": {
+      "en": "Contacts imported",
+      "tr": "Kişiler içe aktarıldı"
+    },
+    "import_to_xiaomi_account_progress_message": {
+      "en": "Importing…",
+      "tr": "İçe aktarılıyor…"
+    },
+    "import_to_xiaomi_account_title": {
+      "en": "Import to Xiaomi Account",
+      "tr": "Xiaomi Hesabına aktar"
+    },
+    "import_vcard_dialog_message": {
+      "en": "Import vCard?",
+      "tr": "vCard içe aktarılsın mı?"
+    },
+    "importing_sim_contacts_miui": {
+      "en": "Importing contacts from SIM card",
+      "tr": "Kişiler SIM karttan içe aktarılıyor"
+    },
+    "importing_sim_contacts_miui_prepare": {
+      "en": "Preparing contacts…",
+      "tr": "Kişiler hazırlanıyor…"
+    },
+    "importing_vcard_canceled_title": {
+      "en": "Importing %s canceled",
+      "tr": "%s dosyasının dışa aktarım işlemi iptal edildi"
+    },
+    "importing_vcard_description": {
+      "en": "Importing %s",
+      "tr": "İçe aktarılıyor %s"
+    },
+    "importing_vcard_finished_title": {
+      "en": "Finished importing vCard %s",
+      "tr": "%s vCard dosyasının içe aktarımı tamamlandı"
+    },
+    "insertContactDescription": {
+      "en": "Create contact",
+      "tr": "Kişi oluştur"
+    },
+    "invalidContactMessage": {
+      "en": "Contact doesn't exist",
+      "tr": "Kişi mevcut değil"
+    },
+    "invisible_mode_dialog_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "invisible_mode_dialog_to_close": {
+      "en": "Turn off",
+      "tr": "Kapat"
+    },
+    "invisible_mode_title": {
+      "en": "You're incognito",
+      "tr": "Gizlisiniz"
+    },
+    "invisible_mode_unable_connect_camera": {
+      "en": "Turn off Incognito mode to be able to use the camera. Turn off now?",
+      "tr": "Kamerayı kullanabilmek için Gizli modu kapatın. Şimdi kapat?"
+    },
+    "invisible_mode_unable_get_location": {
+      "en": "Turn off Incognito mode to be able to use location services and import contacts from other devices via Bluetooth. Turn off now?",
+      "tr": "Konum hizmetlerini kullanabilmek ve kişileri Bluetooth aracılığıyla diğer cihazlardan içe aktarabilmek için Gizli modu kapatın. Şimdi kapat?"
+    },
+    "item_offical": {
+      "en": "Official",
+      "tr": "Resmî"
+    },
+    "keep_local": {
+      "en": "Don't sync",
+      "tr": "Senkronize etme"
+    },
+    "keep_local_btn": {
+      "en": "Use device's internal storage",
+      "tr": "Cihazın dahili depolama alanını kullan"
+    },
+    "label_custom_type": {
+      "en": "Custom",
+      "tr": "Özel"
+    },
+    "label_no_duplicate_contacts": {
+      "en": "No duplicates found",
+      "tr": "Çoklu kişi kaydı yok"
+    },
+    "label_notes": {
+      "en": "Notes",
+      "tr": "Notlar"
+    },
+    "label_sip_address": {
+      "en": "Internet call",
+      "tr": "İnternet araması"
+    },
+    "launcherDialer": {
+      "en": "Phone",
+      "tr": "Telefon"
+    },
+    "listCustomView": {
+      "en": "Contacts in custom view",
+      "tr": "Özel görünümdeki kişiler"
+    },
+    "listFoundAllContactsZero": {
+      "en": "No contacts",
+      "tr": "Kişi yok"
+    },
+    "listSingleContact": {
+      "en": "Single contact",
+      "tr": "Tek kişi"
+    },
+    "list_filter_all_accounts": {
+      "en": "All contacts",
+      "tr": "Tüm kişiler"
+    },
+    "list_filter_all_starred": {
+      "en": "Starred",
+      "tr": "Yıldızlı"
+    },
+    "list_filter_customize": {
+      "en": "Customize",
+      "tr": "Kişiselleştir"
+    },
+    "list_filter_phones": {
+      "en": "All contacts with phone numbers",
+      "tr": "Telefon numarası olan tüm kişiler"
+    },
+    "list_filter_single": {
+      "en": "Contact",
+      "tr": "Kişi"
+    },
+    "loading_group_members": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "loading_groups": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "loading_recent": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "local_invisible_directory": {
+      "en": "Other",
+      "tr": "Diğer"
+    },
+    "local_profile_title": {
+      "en": "My profile",
+      "tr": "Profilim"
+    },
+    "local_search_label": {
+      "en": "All contacts",
+      "tr": "Tüm kişiler"
+    },
+    "locale_change_in_progress": {
+      "en": "Contact list is being updated to reflect the change of language.",
+      "tr": "Kişi listesi dil değişikliğini yansıtmak üzere güncellenmektedir."
+    },
+    "low_memory_toast": {
+      "en": "Can't use this feature due to low memory.",
+      "tr": "Hizmet düşük bellek miktarı nedeniyle kullanılamıyor."
+    },
+    "lunarBirthdayLabelsGroup": {
+      "en": "Lunar birthday",
+      "tr": "Ay takvimi doğum günü"
+    },
+    "make_primary": {
+      "en": "Remember this choice",
+      "tr": "Bu seçimi hatırla"
+    },
+    "manage_external_storage_dialog_message": {
+      "en": "Allow this app to access all files in order to manage call recordings.",
+      "tr": "Arama kayıtlarını yönetmesi için bu uygulamanın tüm dosyalara erişmesine izin verin"
+    },
+    "manage_external_storage_dialog_positive": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "manage_external_storage_dialog_title": {
+      "en": "Permissions required",
+      "tr": "İzin gerekli"
+    },
+    "map_custom": {
+      "en": "View %s address",
+      "tr": "%s adresini görüntüle"
+    },
+    "map_home": {
+      "en": "View home address",
+      "tr": "Ev adresini görüntüle"
+    },
+    "map_other": {
+      "en": "View address",
+      "tr": "Adresi görüntüle"
+    },
+    "map_work": {
+      "en": "View work address",
+      "tr": "İş adresini görüntüle"
+    },
+    "meid": {
+      "en": "MEID",
+      "tr": "MEID"
+    },
+    "menuMoreDescription": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "menu_addStar": {
+      "en": "Favorite",
+      "tr": "Favorilere ekle"
+    },
+    "menu_bar_group_add": {
+      "en": "Add",
+      "tr": "Ekle"
+    },
+    "menu_bar_group_delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "menu_bar_group_rename": {
+      "en": "Rename",
+      "tr": "Yeniden adlandır"
+    },
+    "menu_bar_group_ringtone": {
+      "en": "Ringtone",
+      "tr": "Zil sesi"
+    },
+    "menu_bar_group_ringtone_largeui": {
+      "en": "Ringtone",
+      "tr": "Zil sesi"
+    },
+    "menu_bar_group_sms": {
+      "en": "SMS",
+      "tr": "SMS"
+    },
+    "menu_callNumber": {
+      "en": "Call %s",
+      "tr": "Ara: %s"
+    },
+    "menu_create_contact_shortcut": {
+      "en": "Place on Home screen",
+      "tr": "Ana ekrana yerleştir"
+    },
+    "menu_deleteContact": {
+      "en": "Delete contact",
+      "tr": "Kişiyi sil"
+    },
+    "menu_dial_ip_number": {
+      "en": "Dial IP call",
+      "tr": "IP araması yap"
+    },
+    "menu_doNotSave": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "menu_done": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "menu_getStar": {
+      "en": "Selected，Star，Button",
+      "tr": "Seçilen"
+    },
+    "menu_loseStar": {
+      "en": "Unselected，Star，Button",
+      "tr": "Seçilmedi"
+    },
+    "menu_newContact": {
+      "en": "Create a new contact",
+      "tr": "Yeni kişi oluştur"
+    },
+    "menu_newContactButton": {
+      "en": "Add",
+      "tr": "Ekle"
+    },
+    "menu_new_favorite_action_bar": {
+      "en": "Add to favorites",
+      "tr": "Favorilere ekle"
+    },
+    "menu_new_group_action_bar": {
+      "en": "New",
+      "tr": "Yeni"
+    },
+    "menu_not_redirect_calls_to_vm": {
+      "en": "Voicemail not in use",
+      "tr": "Sesli mesaj kullanımda değil"
+    },
+    "menu_redirect_calls_to_vm": {
+      "en": "All calls to voicemail",
+      "tr": "Tüm aramaları sesli mesaja yönlendir"
+    },
+    "menu_removeStar": {
+      "en": "Unfavorite",
+      "tr": "Favorilerden kaldır"
+    },
+    "menu_settings": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "menu_share": {
+      "en": "Share",
+      "tr": "Paylaş"
+    },
+    "menu_share_qrcode": {
+      "en": "QR code",
+      "tr": "QR kodu"
+    },
+    "menu_share_text": {
+      "en": "Text",
+      "tr": "Metin"
+    },
+    "menu_share_vcard_file": {
+      "en": "File",
+      "tr": "Dosya"
+    },
+    "menu_sync_remove": {
+      "en": "Remove sync group",
+      "tr": "Senkronize edilen grubu kaldır"
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "miprofile_account_type": {
+      "en": "Contact cards",
+      "tr": "Kişi kartları"
+    },
+    "miprofile_edit_title": {
+      "en": "Edit profile",
+      "tr": "Profili düzenle"
+    },
+    "miprofile_name": {
+      "en": "My profile",
+      "tr": "Profilim"
+    },
+    "miprofile_nick_name_divider": {
+      "en": "  |  ",
+      "tr": "  |  "
+    },
+    "miprofile_notice_close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "miprofile_switch_off_alertdialog_message": {
+      "en": "You won't be able to exchange contact cards with other people.",
+      "tr": "Diğer kişilerle kişi kartı değişimi yapamayacaksınız."
+    },
+    "missing_name": {
+      "en": "(No name)",
+      "tr": "(İsim yok)"
+    },
+    "missing_required_permission": {
+      "en": "You have disabled a required permission.",
+      "tr": "Bir gerekli izni devre dışı bıraktınız."
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "miuix_accessibility_title": {
+      "en": "Title",
+      "tr": "Başlık"
+    },
+    "miuix_appcompat_accessibility_collapse_state": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_appcompat_accessibility_expand_state": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "miuix_appcompat_accessibility_finish_edit_action_mode": {
+      "en": "Exit editing mode",
+      "tr": "Düzenleme modundan çık"
+    },
+    "miuix_appcompat_accessibility_new_message": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "miuix_appcompat_accessibility_start_edit_action_mode": {
+      "en": "Enter editing mode",
+      "tr": "Düzenleme moduna gir"
+    },
+    "miuix_appcompat_action_mode_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_action_mode_title_empty": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_action_sheet_default_message": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_cloud_state_disabled": {
+      "en": "Sync with the cloud is off",
+      "tr": "Cloud ile senkronizasyon kapalı"
+    },
+    "miuix_appcompat_cloud_state_finished": {
+      "en": "Synced with the cloud successfully",
+      "tr": "Cloud ile başarıyla senkronize edildi"
+    },
+    "miuix_appcompat_cloud_state_syncing": {
+      "en": "Syncing with the cloud…",
+      "tr": "Cloud ile senkronize ediliyor…"
+    },
+    "miuix_appcompat_confirm_description": {
+      "en": "Confirm",
+      "tr": "Onayla"
+    },
+    "miuix_appcompat_delete_description": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "miuix_appcompat_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_deselect_all_description": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "miuix_appcompat_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_search_input_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "miuix_appcompat_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_all_description": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_item": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_show_dialog_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_bottom_sheet_accessibility_scroll_down_to_close": {
+      "en": "Swipe down to close",
+      "tr": "Kapatmak için aşağı kaydır"
+    },
+    "miuix_bottom_sheet_accessibility_scroll_down_to_half_screen": {
+      "en": "Swipe down to switch to half screen",
+      "tr": "Yarım ekrana geçmek için aşağı kaydır"
+    },
+    "miuix_bottom_sheet_accessibility_scroll_down_to_minimized": {
+      "en": "Swipe down to minimize",
+      "tr": "Küçültmek için aşağı kaydır"
+    },
+    "miuix_bottom_sheet_accessibility_scroll_up_to_half_screen": {
+      "en": "Swipe up to switch to half screen",
+      "tr": "Yarım ekrana geçmek için yukarı kaydır"
+    },
+    "miuix_bottom_sheet_accessibility_scroll_up_to_maximized": {
+      "en": "Swipe up to maximize",
+      "tr": "Büyütmek için yukarı kaydır"
+    },
+    "miuix_bottom_sheet_accessibility_state_half_screen": {
+      "en": "Half screen",
+      "tr": "Yarım ekran"
+    },
+    "miuix_bottom_sheet_accessibility_state_maximized": {
+      "en": "Maximized",
+      "tr": "Büyütüldü"
+    },
+    "miuix_bottom_sheet_accessibility_state_minimized": {
+      "en": "Minimized",
+      "tr": "Küçültüldü"
+    },
+    "miuix_bottom_sheet_accessibility_switch_to_half_screen": {
+      "en": "Switch to half screen",
+      "tr": "Yarım ekrana geç"
+    },
+    "miuix_bottom_sheet_accessibility_switch_to_maximized": {
+      "en": "Maximize",
+      "tr": "Büyüt"
+    },
+    "miuix_bottom_sheet_accessibility_switch_to_minimized": {
+      "en": "Minimize",
+      "tr": "Küçült"
+    },
+    "miuix_item_view_role_description": {
+      "en": "Tab",
+      "tr": "Sekme"
+    },
+    "miuix_navigator_category_group_collapse": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "miuix_navigator_category_group_expand": {
+      "en": "Expand",
+      "tr": "Genişlet"
+    },
+    "miuix_navigator_content_switch_description": {
+      "en": "Show sidebar",
+      "tr": "Kenar çubuğunu göster"
+    },
+    "miuix_navigator_multiple_choice": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_navigator_navigator_switch_description": {
+      "en": "Hide sidebar",
+      "tr": "Kenar çubuğunu gizle"
+    },
+    "miuix_navigator_toolbar_screen_bottom": {
+      "en": "Toolbar at the bottom of the screen",
+      "tr": "Ekranın alt kısmındaki araç çubuğu"
+    },
+    "miuix_popup_show_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_popup_window_default_title": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_progressbar_loading": {
+      "en": "Just a sec…",
+      "tr": "Yükleniyor"
+    },
+    "miuix_sbl_tracking_progress_labe_pull_to_refresh": {
+      "en": "Pull down to refresh",
+      "tr": "Yenilemek için aşağı çekin"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshed": {
+      "en": "Refreshed successfully",
+      "tr": "Başarıyla yenilendi"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshing": {
+      "en": "Refreshing…",
+      "tr": "Yenileniyor…"
+    },
+    "miuix_sbl_tracking_progress_labe_release_to_refresh": {
+      "en": "Release to refresh",
+      "tr": "Yenilemek için bırakın"
+    },
+    "miuix_sbl_tracking_progress_labe_up_nodata": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_none": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh_fail": {
+      "en": "Couldn't load items",
+      "tr": "Ögeler yüklenemedi"
+    },
+    "miuix_show_password": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "miuix_stretchablewidget_collapsed": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_stretchablewidget_expanded": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "mobile_equipment_identification": {
+      "en": "Mobile Equipment Identification",
+      "tr": "Mobil Ekipman Kimliği"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "more_call_logs": {
+      "en": "Listen to all your call recordings at i.mi.com\" a;href=https://i.mi.com:38,45\n      (ca) (styled string) \"Escolta totes les teves gravacions de trucades a i.mi.com\" a;href=https://i.mi.com:49,56\n      (da) (styled string) \"Lyt til alle dine samtaleoptagelser på i.mi.com\" a;href=https://i.mi.com:39,46\n      (ja) (styled string) \"i.mi.comですべての通話録音を聞く\" a;href=https://i.mi.com:0,7\n      (nb) (styled string) \"Lytt til alle samtaleopptakene på i.mi.com\" a;href=https://i.mi.com:34,41\n      (be) (styled string) \"Праслухвайце запісы выклікаў на сайце i.mi.com\" a;href=https://i.mi.com:38,45\n      (de) (styled string) \"Hör dir alle Anrufaufnahmen an auf i.mi.com\" a;href=https://i.mi.com:35,42\n      (bg) (styled string) \"Прослушайте всички ваши записи на i.mi.com\" a;href=https://i.mi.com:34,41\n      (th) (styled string) \"เรียกดูบันทึกการโทรเพิ่มเติมได้ที่ i.mi.com\" a;href=https://i.mi.com:35,42\n      (fi) (styled string) \"Kuuntele kaikkia puhelunauhoituksiasi osoitteessa i.mi.com\" a;href=https://i.mi.com:50,57\n      (hi) (styled string) \"अपने सभी कॉल रिकॉर्डिंग i.mi.com पर सुनें\" a;href=https://i.mi.com:24,31\n      (vi) (styled string) \"Nghe lại toàn bộ bản ghi cuộc gọi của bạn tại i.mi.com\" a;href=https://i.mi.com:46,53\n      (sk) (styled string) \"Vypočujte si všetky vaše telefónne nahrávky na i.mi.com\" a;href=https://i.mi.com:47,54\n      (uk) (styled string) \"Прослуховуйте записи викликів на i.mi.com\" a;href=https://i.mi.com:33,40\n      (el) (styled string) \"Ακούστε όλες τις ηχογραφήσεις σας στο i.mi.com\" a;href=https://i.mi.com:38,45\n      (nl) (styled string) \"Luister naar al uw gespreksopnames op i.mi.com\" a;href=https://i.mi.com:38,45\n      (pl) (styled string) \"Odsłuchaj wszystkie swoje nagrane połączenia na i.mi.com\" a;href=https://i.mi.com:48,55\n      (sl) (styled string) \"Poslušajte vse vaše posnete pogovore na i.mi.com\" a;href=https://i.mi.com:40,47\n      (am) (styled string) \"በi.mi.com ያሉትን የስልክ ጥሪዎቻችሁን በሙሉ ያዳምጡ\" a;href=https://i.mi.com:1,8\n      (om) (styled string) \"Waraabbiiwwan bilbila keessan hunda i.mi.com irratti dhaggeeffadhaa\" a;href=https://i.mi.com:36,43\n      (in) (styled string) \"Dengar rekaman panggilan Anda di i.mi.com\" a;href=https://i.mi.com:33,40\n      (ko) (styled string) \"i.mi.com에서 전체 통화 녹음 듣기\" a;href=https://i.mi.com:0,7\n      (ro) (styled string) \"Ascultați toate înregistrările apelurilor la i.mi.com\" a;href=https://i.mi.com:45,52\n      (ar) (styled string) \"استمع إلى جميع تسجيلات المكالمة في i.mi.com\" a;href=https://i.mi.com:35,42\n      (fr) (styled string) \"Écoutez tous vos enregistrements d'appel sur i.mi.com\" a;href=https://i.mi.com:45,52\n      (hr) (styled string) \"Preslušajte sve svoje snimke poziva na i.mi.com\" a;href=https://i.mi.com:39,46\n      (sr) (styled string) \"Слушајте све снимке Ваших позива на i.mi.com\" a;href=https://i.mi.com:36,43\n      (tr) (styled string) \"Tüm arama kayıtlarınızı i.mi.com adresinde dinleyin\" a;href=https://i.mi.com:24,31\n      (bs) (styled string) \"Preslušajte sve svoje snimke poziva na i.mi.com\" a;href=https://i.mi.com:39,46\n      (cs) (styled string) \"Pro poslech všech vašich telefonních nahrávek přejděte na i.mi.com\" a;href=https://i.mi.com:58,65\n      (es) (styled string) \"Escucha todas tus grabaciones en i.mi.com\" a;href=https://i.mi.com:33,40\n      (it) (styled string) \"Ascolta tutte le tue registrazioni delle chiamate su i.mi.com\" a;href=https://i.mi.com:53,60\n      (lt) (styled string) \"Išgirskite visus savo įrašus i.mi.com tinklapyje\" a;href=https://i.mi.com:29,36\n      (hu) (styled string) \"Hallgassa meg az összes rögzített hívását a i.mi.com weboldalon\" a;href=https://i.mi.com:44,51\n      (ru) (styled string) \"Прослушивайте записи вызовов на сайте i.mi.com\" a;href=https://i.mi.com:38,45\n      (lv) (styled string) \"Visus zvanu ierakstus varat noklausīties i.mi.com\" a;href=https://i.mi.com:41,48\n      (sv) (styled string) \"Lyssna på alla dina inspelningar på i.mi.com\" a;href=https://i.mi.com:36,43\n      (sw) (styled string) \"Sikiliza rekodi zako zote za simu kwenye i.mi.com\" a;href=https://i.mi.com:41,48\n      (lo-rLA) (styled string) \"ຟັງບັນທຶກການໂທທັງໝົດຂອງທ່ານໄດ້ທີ່ i.mi.com\" a;href=https://i.mi.com:34,41\n      (en-rGB) (styled string) \"Listen to all your call recordings at i.mi.com\" a;href=https://i.mi.com:38,45\n      (bn-rBD) (styled string) \"আপনার সবকটি কল রেকর্ডিং i.mi.com এ শুনুন\" a;href=https://i.mi.com:24,31\n      (et-rEE) (styled string) \"Kuulake kõiki kõnesalvestusi i.mi.com\" a;href=https://i.mi.com:29,36\n      (ka-rGE) (styled string) \"მოუსმინეთ თქვენს ჩანაწერებს აქ i.mi.com\" a;href=https://i.mi.com:31,38\n      (ha-rNG) (styled string) \"Sauraron dukan naɗin ka a i.mi.com\" a;href=https://i.mi.com:26,33\n      (km-rKH) (styled string) \"ស្តាប់ការថតការហៅរបស់អ្នកទាំងអស់នៅឯ i.mi.com\" a;href=https://i.mi.com:35,42\n      (zh-rHK) (styled string) \"更多通話記錄請到 i.mi.com 查看\" a;href=https://i.mi.com:9,16\n      (si-rLK) (styled string) \"ඔබගේ සියලුම ඇමතුම් පටිගත කිරීම් සියල්ලටම i.mi.comහිදී සවන් දෙන්න\" a;href=https://i.mi.com:41,48\n      (mk-rMK) (styled string) \"Преслушајте ги сите Ваши аудио снимки на i.mi.com\" a;href=https://i.mi.com:41,48\n      (ur-rPK) (styled string) \"i.mi.com پر اپنی تمام کال ریکارڈنگ سنیں\" a;href=https://i.mi.com:0,7\n      (sq-rAL) (styled string) \"Ndëgjo të gjithë regjistrimet tuaja në i.mi.com\" a;href=https://i.mi.com:39,46\n      (iw-rIL) (styled string) \"האזן לכל השיחות המוקלטות שלך ב: i.mi.com\" a;href=https://i.mi.com:32,39\n      (hy-rAM) (styled string) \"Լսե՛ք ձեր բոլոր զանգերի ձայնագրությունները i.mi.com-ում\" a;href=https://i.mi.com:43,50\n      (my-rMM) (styled string) \"သင်၏ဖုန်းခေါ်ဆိုမှုအသံသွင်းချက် အားလုံးကို i.mi.com တွင် နားထောင်ပါ။\" a;href=https://i.mi.com:43,50\n      (ug-rCN) (styled string) \"i.mi.com غا كىرىپ باشقا سۆزلىشىش خاتىرىسىنى كۆرۈڭ\" a;href=https://i.mi.com:0,7\n      (zh-rCN) (styled string) \"更多通话记录请到 i.mi.com 查看\" a;href=https://i.mi.com:9,16\n      (bo-rCN) (styled string) \"ཁ་པར་གཏོང་བའི་ཟིན་ཐོ་དེ་ལས་མང་བ་ i.mi.com ལ་གཟིགས་རོགས།\" a;href=https://i.mi.com:33,40\n      (pa-rIN) (styled string) \"i.mi.com ਤੇ ਆਪਣੀਆਂ ਸਾਰੀਆਂ ਕਾਲ ਰਿਕਾਰਡਿੰਗਾਂ ਸੁਣੋ\" a;href=https://i.mi.com:0,7\n      (ta-rIN) (styled string) \"உங்கள் எல்லா அழைப்பு பதிவையும் கேளுங்கள் i.mi.com\" a;href=https://i.mi.com:41,48\n      (ne-rIN) (styled string) \"सबै आफ्नो कल रेकर्डिङi.mi.com सुन्न सक्छ\" a;href=https://i.mi.com:21,28\n      (te-rIN) (styled string) \"మీ అన్ని కాల్ రికార్డింగ్‌లను i.mi.comలో వినండి\" a;href=https://i.mi.com:30,37\n      (ml-rIN) (styled string) \"i.mi.com-ൽ നിങ്ങളുടെ എല്ലാ കോൾ റെക്കോർഡിംഗുകളും കേൾക്കുക\" a;href=https://i.mi.com:0,7\n      (bn-rIN) (styled string) \"আপনার সবকটি কল রেকর্ডিং i.mi.com এ শুনুন\" a;href=https://i.mi.com:24,31\n      (en-rIN) (styled string) \"Listen to all your call recordings at i.mi.com\" a;href=https://i.mi.com:38,45\n      (kn-rIN) (styled string) \"i.mi.com ನಲ್ಲಿ ನಿಮ್ಮ ಎಲ್ಲ ಕರೆ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳನ್ನು ಕೇಳಿ\" a;href=https://i.mi.com:0,7\n      (mr-rIN) (styled string) \"i.mi.comयेथे तुमची सर्व कॉल रेकोर्डिंग्ज ऐका\" a;href=https://i.mi.com:0,7\n      (or-rIN) (styled string) \"i.mi.comରେ ଆପଣଙ୍କ ସମସ୍ତ କଲ ରେକର୍ଡିଂକୁ ଶୁଣନ୍ତୁ\" a;href=https://i.mi.com:0,7\n      (ur-rIN) (styled string) \"i.mi.com پر اپنی تمام کال ریکارڈنگ سنیں\" a;href=https://i.mi.com:0,7\n      (as-rIN) (styled string) \"i.mi.com-ত আপোনাৰ সকলো কল ৰেকৰ্ডিং শুনক\" a;href=https://i.mi.com:0,7\n      (gu-rIN) (styled string) \"તમારા તમામ કૉલ રેકોર્ડિંગ્સ i.mi.com પરથી સાંભળો\" a;href=https://i.mi.com:28,35\n      (ne-rNP) (styled string) \"सबै आफ्नो कल रेकर्डिङi.mi.com सुन्न सक्छ\" a;href=https://i.mi.com:21,28\n      (pt-rBR) (styled string) \"Ouça todas as suas gravações de chamadas em i.mi.com\" a;href=https://i.mi.com:44,51\n      (fa-rIR) (styled string) \"به همه تماس‌های ضبط شده خود در i.mi.com گوش دهید\" a;href=https://i.mi.com:31,38\n      (gl-rES) (styled string) \"Escoita todas as túas gravacións de chamadas en i.mi.com\" a;href=https://i.mi.com:48,55\n      (eu-rES) (styled string) \"Entzun zure grabatutako dei guztiak hemen: i.mi.com\" a;href=https://i.mi.com:43,50\n      (es-rUS) (styled string) \"Escuche todas sus grabaciones en i.mi.com\" a;href=https://i.mi.com:33,40\n      (mt-rMT) (styled string) \"Isma' r-reġistrazzjonijiet tas-sejħiet tiegħek kollha fuqi.mi.com\" a;href=https://i.mi.com:57,64\n      (pt-rPT) (styled string) \"Ouça todas as suas gravações de chamadas em i.mi.com\" a;href=https://i.mi.com:44,51\n      (en-rAU) (styled string) \"Listen to all your call recordings at i.mi.com\" a;href=https://i.mi.com:38,45\n      (zh-rTW) (styled string) \"更多通話記錄請到 i.mi.com 查看\" a;href=https://i.mi.com:9,16\n      (ms-rMY) (styled string) \"Dengari semua rakaman anda di i.mi.com\" a;href=https://i.mi.com:30,37\n      (az-rAZ) (styled string) \"Bütün zəng səsyazmalarınızı i.mi.com ünvanında dinləyin\" a;href=https://i.mi.com:28,35\n      (kk-rKZ) (styled string) \"Барлық қоңыраулар жазбаларын i.mi.com сайтында тыңдаңыз\" a;href=https://i.mi.com:29,36\n      (uz-rUZ) (styled string) \"Barcha yozuvlarni i.mi.com saytida tinglang\" a;href=https://i.mi.com:18,25\n    resource 0x7f11039f string/morning\n      () \"Morning",
+      "tr": "Sabah"
+    },
+    "multi_number_menu_call": {
+      "en": "Call",
+      "tr": "Ara"
+    },
+    "multi_number_menu_delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "multi_number_menu_message": {
+      "en": "Message",
+      "tr": "Mesaj"
+    },
+    "multi_number_title": {
+      "en": "Conference call",
+      "tr": "Konferans araması"
+    },
+    "multi_select": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "my_phone_not_provider_bluetooth": {
+      "en": "No",
+      "tr": "Hayır"
+    },
+    "my_phone_provider_bluetooth": {
+      "en": "Yes",
+      "tr": "Evet"
+    },
+    "nameLabelsGroup": {
+      "en": "Name",
+      "tr": "İsim"
+    },
+    "name_family": {
+      "en": "Family name",
+      "tr": "Soyadı"
+    },
+    "name_given": {
+      "en": "Given name",
+      "tr": "Adı"
+    },
+    "name_middle": {
+      "en": "Middle name",
+      "tr": "İkinci ad"
+    },
+    "name_phonetic": {
+      "en": "Phonetic name",
+      "tr": "Fonetik ad"
+    },
+    "name_phonetic_family": {
+      "en": "Phonetic family name",
+      "tr": "Fonetik soyadı"
+    },
+    "name_phonetic_given": {
+      "en": "Phonetic given name",
+      "tr": "Fonetik adı"
+    },
+    "name_phonetic_middle": {
+      "en": "Phonetic middle name",
+      "tr": "Fonetik ikinci ad"
+    },
+    "name_prefix": {
+      "en": "Name prefix",
+      "tr": "Ad ön eki"
+    },
+    "name_suffix": {
+      "en": "Name suffix",
+      "tr": "Ad son eki"
+    },
+    "new_saf_permission_dialog_content": {
+      "en": "Contacts permissions were updated. Allow Contacts to access call recordings.\n\n      How to grant permission\n      Tap \"%1$s\", and then select \"%2$s\".",
+      "tr": "Kişiler izinleri güncellendi. Kişiler'e arama kayıtlarına erişim izni verin.\n\n      Nasıl izin verilir\n       ''%1$s'' ögesine dokunun ve ''%2$s'' ögesini seçin."
+    },
+    "new_saf_permission_dialog_grant_permission_immediately": {
+      "en": "Next",
+      "tr": "İleri"
+    },
+    "new_saf_permission_dialog_title": {
+      "en": "Permissions required\" b:0,19\n      (ca) (styled string) \"Permisos requerits\" b:0,17\n      (da) (styled string) \"Tilladelser påkrævet\" b:0,19\n      (ja) (styled string) \"アクセス許可が必要です\" b:0,10\n      (nb) (styled string) \"Tillatelser er nødvendig\" b:0,23\n      (be) (styled string) \"Патрабуюцца дазволы\" b:0,18\n      (de) (styled string) \"Berechtigungen erforderlich\" b:0,26\n      (bg) (styled string) \"Необходими са разрешения\" b:0,23\n      (th) (styled string) \"ต้องการคำร้องขออนุญาต\" b:0,20\n      (fi) (styled string) \"Käyttöoikeuksia vaaditaan\" b:0,24\n      (hi) (styled string) \"आवश्यकअनुमतियां\" b:0,14\n      (vi) (styled string) \"Yêu cầu quyền\" b:0,12\n      (sk) (styled string) \"Vyžadujú sa povolenia\" b:0,20\n      (uk) (styled string) \"Необхідний дозвіл\" b:0,16\n      (el) (styled string) \"Απαιτούνται άδειες\" b:0,17\n      (nl) (styled string) \"Toestemmingen vereist\" b:0,20\n      (pl) (styled string) \"Wymagane uprawnienia\" b:0,19\n      (sl) (styled string) \"Zahtevana dovoljenja\" b:0,19\n      (am) (styled string) \"ፈቃዶች ያስፈልጋሉ\" b:0,10\n      (om) (styled string) \"Heyyama barbaachisaa\" b:0,19\n      (in) (styled string) \"Butuh perizinan\" b:0,14\n      (ko) (styled string) \"권한 요구됨\" b:0,5\n      (ro) (styled string) \"Permisiuni necesare\" b:0,18\n      (ar) (styled string) \"الأذونات مطلوبة\" b:0,14\n      (fr) (styled string) \"Autorisations requises\" b:0,21\n      (hr) (styled string) \"Potrebne dozvole\" b:0,15\n      (sr) (styled string) \"Потребне су дозволе\" b:0,18\n      (tr) (styled string) \"İzin gerekli\" b:0,11\n      (bs) (styled string) \"Potrebne dozvole\" b:0,15\n      (cs) (styled string) \"Vyžadována oprávnění\" b:0,19\n      (es) (styled string) \"Permisos requeridos\" b:0,18\n      (it) (styled string) \"Permessi richiesti\" b:0,17\n      (lt) (styled string) \"Reikalingi leidimai\" b:0,18\n      (hu) (styled string) \"Engedélyek szükségesek\" b:0,21\n      (ru) (styled string) \"Требуются разрешения\" b:0,19\n      (lv) (styled string) \"Nepieciešamas atļaujas\" b:0,21\n      (sv) (styled string) \"Behörigheter krävs\" b:0,17\n      (sw) (styled string) \"Ruhusa zinahitajika\" b:0,18\n      (lo-rLA) (styled string) \"ຈຳເປັນຕ້ອງມີການອະນຸຍາດ\" b:0,21\n      (en-rGB) (styled string) \"Permissions required\" b:0,19\n      (bn-rBD) (styled string) \"অনুমতি প্রয়োজন\" b:0,13\n      (et-rEE) (styled string) \"Vajalikud on load\" b:0,16\n      (ka-rGE) (styled string) \"საჭიროა ნებართვები\" b:0,17\n      (ha-rNG) (styled string) \"Ana bukatar izini\" b:0,16\n      (km-rKH) (styled string) \"ទាមទារការអនុញ្ញាត\" b:0,16\n      (zh-rHK) (styled string) \"讀取通話錄音檔案權限授予\" b:0,11\n      (si-rLK) (styled string) \"අවසර අවශ්‍යයි\" b:0,12\n      (mk-rMK) (styled string) \"Потребни се дозволи\" b:0,18\n      (ur-rPK) (styled string) \"اجازتیں درکار\" b:0,12\n      (sq-rAL) (styled string) \"Lejet e kërkuara\" b:0,15\n      (iw-rIL) (styled string) \"נדרשות הרשאות\" b:0,12\n      (hy-rAM) (styled string) \"Պահանջվում են թույլտվություններ\" b:0,30\n      (my-rMM) (styled string) \"ခွင့်ပြုချက်များလိုအပ်သည်\" b:0,24\n      (ug-rCN) (styled string) \"سۆزلىشىشنى ئۈنگە ئېلىش ھۆججىتىنى ھوقۇقلاندۇرۇش\" b:0,45\n      (zh-rCN) (styled string) \"读取通话录音文件权限授予\" b:0,11\n      (bo-rCN) (styled string) \"ཁ་པར་གཏོང་ལེན་སྒྲ་ཕབ་ཡིག་ཆར་ལྟ་ཀློག་དབང་སྤྲོད།\" b:0,45\n      (pa-rIN) (styled string) \"ਮਨਜ਼ੂਰੀਆਂ ਲੋੜੀਂਦੀਆਂ\" b:0,18\n      (ta-rIN) (styled string) \"அனுமதிகள் தேவை\" b:0,13\n      (ne-rIN) (styled string) \"अनुमति आवश्यक छ\" b:0,14\n      (te-rIN) (styled string) \"అనుమతులు అవసరం\" b:0,13\n      (ml-rIN) (styled string) \"അനുമതികൾ ആവശ്യമാണ്\" b:0,17\n      (bn-rIN) (styled string) \"অনুমতি প্রয়োজন\" b:0,13\n      (en-rIN) (styled string) \"Permissions required\" b:0,19\n      (kn-rIN) (styled string) \"ಅಗತ್ಯವಿರುವ ಅನುಮತಿಗಳು\" b:0,19\n      (mr-rIN) (styled string) \"अनुमती आवश्यक आहेत\" b:0,17\n      (or-rIN) (styled string) \"ଅନୁମତି ଆବଶ୍ୟକ\" b:0,12\n      (ur-rIN) (styled string) \"اجازتیں درکار\" b:0,12\n      (as-rIN) (styled string) \"অনুমতিৰ প্ৰয়োজন\" b:0,14\n      (gu-rIN) (styled string) \"આવશ્યક પરવાનગીઓ\" b:0,14\n      (ne-rNP) (styled string) \"अनुमति आवश्यक छ\" b:0,14\n      (pt-rBR) (styled string) \"Permissões necessárias\" b:0,21\n      (fa-rIR) (styled string) \"نیازمند مجوز است\" b:0,15\n      (gl-rES) (styled string) \"Permisos requiridos\" b:0,18\n      (eu-rES) (styled string) \"Baimenak beharrezkoak dira\" b:0,25\n      (es-rUS) (styled string) \"Permisos necesarios\" b:0,18\n      (mt-rMT) (styled string) \"Permessi meħtieġa\" b:0,16\n      (pt-rPT) (styled string) \"Permissões necessárias\" b:0,21\n      (en-rAU) (styled string) \"Permissions required\" b:0,19\n      (zh-rTW) (styled string) \"讀取通話錄音檔案權限授予\" b:0,11\n      (ms-rMY) (styled string) \"Kebenaran diperlukan\" b:0,19\n      (az-rAZ) (styled string) \"İcazələr tələb edilir\" b:0,20\n      (kk-rKZ) (styled string) \"Рұқсаттар талап етіледі\" b:0,22\n      (uz-rUZ) (styled string) \"Ruxsat kerak\" b:0,11\n    resource 0x7f1103b4 string/next\n      () \"Next",
+      "tr": "Sonraki"
+    },
+    "next_birthday": {
+      "en": "Next birthday: %s",
+      "tr": "Sonraki doğum günü: %s"
+    },
+    "nfc_vcard_file_name": {
+      "en": "Contact received over NFC",
+      "tr": "Kişi NFC üzerinden alındı"
+    },
+    "nicknameLabelsGroup": {
+      "en": "Nickname",
+      "tr": "Takma ad"
+    },
+    "nickname_editor_title": {
+      "en": "Edit nickname",
+      "tr": "Takma adı düzenle"
+    },
+    "nickname_picker_name_column": {
+      "en": "Contact name",
+      "tr": "Kişi adı"
+    },
+    "nickname_picker_nickname_column": {
+      "en": "Title",
+      "tr": "Başlık"
+    },
+    "night": {
+      "en": "Evening",
+      "tr": "Akşam"
+    },
+    "nine_letter": {
+      "en": "WXYZ",
+      "tr": "WXYZ"
+    },
+    "noAccounts": {
+      "en": "To create groups you need an account.",
+      "tr": "Grup oluşturmak için bir hesaba ihtiyacınız vardır."
+    },
+    "no_call_log_selected": {
+      "en": "No call log selected",
+      "tr": "Detayları görüntülemek için bir arama geçmişi kaydı seçin"
+    },
+    "no_contact_selected": {
+      "en": "Select a contact to view details",
+      "tr": "Detayları görüntülemek için bir kişi seçin"
+    },
+    "no_contacts_dialog_message": {
+      "en": "Contacts may be stored on your SIM card. Try importing them from your SIM card to your device's internal storage and then try again.",
+      "tr": "Kişiler SIM kartınıza kayıt edilmiş olabilir. Kişilerinizi, SIM kartınızdan cihazınızın dahili depolama alanına aktarmayı deneyin ve ardından tekrar deneyin."
+    },
+    "no_contacts_dialog_title": {
+      "en": "Can't find contacts",
+      "tr": "Kişiler bulunamıyor"
+    },
+    "no_phone_no_shortcut": {
+      "en": "Can't create shortcuts for contacts without phone numbers",
+      "tr": "Telefon numaraları olmadan kişiler için kısayol oluşturulamıyor"
+    },
+    "no_sdcard_message": {
+      "en": "No SD card was found.",
+      "tr": "SD kart bulunamadı."
+    },
+    "no_setting_menu": {
+      "en": "No menu options available",
+      "tr": "Kullanılabilir menü seçeneği mevcut değil"
+    },
+    "non_phone_add_to_contacts": {
+      "en": "Add to an existing contact",
+      "tr": "Var olan kişiye ekle"
+    },
+    "non_phone_caption": {
+      "en": "Phone number",
+      "tr": "Telefon numarası"
+    },
+    "non_phone_close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "none_selected": {
+      "en": "Deselected all",
+      "tr": "Tüm seçimler kaldırıldı"
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "not_applied": {
+      "en": "Couldn't apply",
+      "tr": "Uygulanamadı"
+    },
+    "not_set": {
+      "en": "Not set",
+      "tr": "Ayarlanmadı"
+    },
+    "notification_click_detail": {
+      "en": "Tap to view details",
+      "tr": "Detayları görüntülemek için dokunun"
+    },
+    "notification_micloudsync_delete_contact": {
+      "en": "Xiaomi Cloud wants to delete some of your contacts",
+      "tr": "Xiaomi Cloud, kişilerinizin bazılarını silmek istiyor"
+    },
+    "notification_missedCallTitle": {
+      "en": "Missed call",
+      "tr": "Cevapsız arama"
+    },
+    "notification_missedCall_call_back": {
+      "en": "Call back",
+      "tr": "Geri ara"
+    },
+    "notification_missedCall_message": {
+      "en": "Send SMS",
+      "tr": "SMS gönder"
+    },
+    "notification_missedCallsTitle": {
+      "en": "Missed calls",
+      "tr": "Cevapsız aramalar"
+    },
+    "notification_title_export": {
+      "en": "Export contacts",
+      "tr": "Kişileri dışa aktar"
+    },
+    "notification_title_import": {
+      "en": "Import contacts",
+      "tr": "Kişileri içe aktar"
+    },
+    "open_contact": {
+      "en": "View contact",
+      "tr": "Kişiyi görüntüle"
+    },
+    "open_dial_pad_description": {
+      "en": "Open dial pad",
+      "tr": "Tuş takımını aç"
+    },
+    "option_delete_contact": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "option_delete_group": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "option_edit_contact": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "option_not_in_group": {
+      "en": "Remove",
+      "tr": "Kaldır"
+    },
+    "option_not_star": {
+      "en": "Remove from favorites",
+      "tr": "Favorilerden kaldır"
+    },
+    "option_rename_group": {
+      "en": "Rename",
+      "tr": "Yeniden adlandır"
+    },
+    "option_send_to_desktop": {
+      "en": "Place on Home screen",
+      "tr": "Ana ekrana ekle"
+    },
+    "option_view_contact": {
+      "en": "View",
+      "tr": "Görüntüle"
+    },
+    "option_view_group": {
+      "en": "View",
+      "tr": "Görüntüle"
+    },
+    "organizationLabelsGroup": {
+      "en": "Position",
+      "tr": "Pozisyon"
+    },
+    "organization_company_and_title": {
+      "en": "%1$s-%2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "payphone": {
+      "en": "Pay phone",
+      "tr": "Ankesörlü telefon"
+    },
+    "people": {
+      "en": "Contacts",
+      "tr": "Kişiler"
+    },
+    "permission_notice_desc_access_fine_location": {
+      "en": "For importing contacts from other devices via Bluetooth",
+      "tr": "Kişileri diğer cihazlardan Bluetooth aracılığıyla içe aktarmak için"
+    },
+    "permission_notice_desc_add_voicemail": {
+      "en": "For using voicemail and audio message functionality",
+      "tr": "Sesli mesaj ve ses mesajı özelliklerini kullanmak için"
+    },
+    "permission_notice_desc_call_phone": {
+      "en": "For making calls through Home screen shortcuts",
+      "tr": "Ana ekran kısayolu aracılığıyla arama yapmak için"
+    },
+    "permission_notice_desc_call_phone_for_pad": {
+      "en": "For making calls in third party apps",
+      "tr": "Üçüncü taraf uygulamalarda arama yapmak için"
+    },
+    "permission_notice_desc_camera": {
+      "en": "For taking profile photos",
+      "tr": "Profil fotoğrafı çekmek için"
+    },
+    "permission_notice_desc_read_call_logs": {
+      "en": "For viewing call history",
+      "tr": "Arama geçmişini görüntülemek için"
+    },
+    "permission_notice_desc_read_contacts": {
+      "en": "For viewing contacts",
+      "tr": "Kişileri görüntülemek için"
+    },
+    "permission_notice_desc_read_external_storage": {
+      "en": "For adding profile photos and importing vCards",
+      "tr": "Profil fotoğrafı eklemek ve vCards'ı içe aktarmak için"
+    },
+    "permission_notice_desc_read_phone_state": {
+      "en": "For accessing SIM info",
+      "tr": "SIM bilgilerine erişmek için"
+    },
+    "permission_notice_desc_title": {
+      "en": "Permissions required",
+      "tr": "İzin gerekli"
+    },
+    "permission_notice_desc_write_call_logs": {
+      "en": "For editing call history",
+      "tr": "Arama geçmişini düzenlemek için"
+    },
+    "permission_notice_desc_write_contacts": {
+      "en": "For managing contacts",
+      "tr": "Kişileri yönetmek için"
+    },
+    "permission_notice_desc_write_external_storage": {
+      "en": "For adding profile photos and importing vCards",
+      "tr": "Profil fotoğrafı eklemek ve vCards'ı içe aktarmak için"
+    },
+    "permission_retry_deny": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "permission_retry_dialog_msg": {
+      "en": "To be able to use your SIM card with this app, make calls through Home screen shortcuts, manage your contacts, and keep call history up to date, allow this app to access and edit your contacts and call history, make calls, and access device info.",
+      "tr": "SIM kartınızı bu uygulama ile kullanabilmek, Ana ekran kısayolu aracılığıyla arama yapmak, kişilerinizi yönetmek ve arama geçmişinizi güncel tutmak için bu uygulamanın kişilerinize ve arama geçmişinize erişimesine ve onları düzenlemesine, arama yapmasına ve cihaz bilgilerine erişmesine izin verin."
+    },
+    "permission_retry_dialog_msg_pad": {
+      "en": "To be able to use your SIM card with this app and manage your contacts, allow this app to access and edit your contacts, as well as to access device info.",
+      "tr": "SIM kartınızı bu uygulama ile kullanabilmesi ve kişilerinizi yönetmesi için bu uygulamanın kişilerinize erişmesine ve onları düzenlemesine, ayrıca cihaz bilgilerine erişmesine izin verin."
+    },
+    "permission_retry_setting": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "phoneLabelsGroup": {
+      "en": "Phone",
+      "tr": "Telefon"
+    },
+    "phone_info_divider": {
+      "en": " ｜ ",
+      "tr": " ｜ "
+    },
+    "phone_number_too_long_toast": {
+      "en": "Number is too long",
+      "tr": "Numara çok uzun"
+    },
+    "phone_primary": {
+      "en": "Primary",
+      "tr": "Birincil"
+    },
+    "photoPickerNotFoundText": {
+      "en": "No pictures are available on the device.",
+      "tr": "Cihazda kullanılabilir resim yok."
+    },
+    "pick_photo": {
+      "en": "Select from Gallery",
+      "tr": "Galeriden seç"
+    },
+    "pickerNewContactHeader": {
+      "en": "Create new contact",
+      "tr": "Yeni kişi oluştur"
+    },
+    "picker_all_list_empty": {
+      "en": "No contacts",
+      "tr": "Kişi yok"
+    },
+    "picker_contact_title": {
+      "en": "Choose a contact",
+      "tr": "Bir kişi seçin"
+    },
+    "picker_groups_list_empty": {
+      "en": "No groups",
+      "tr": "Grup yok"
+    },
+    "picker_recent_list_empty": {
+      "en": "No recent contacts",
+      "tr": "Son kullanılan kişiler yok"
+    },
+    "picker_reverse_selecting_contacts_text": {
+      "en": "Deselecting all…",
+      "tr": "Tüm seçimler kaldırılıyor…"
+    },
+    "picker_selecting_all_contacts_text": {
+      "en": "Selecting all…",
+      "tr": "Tümü seçiliyor…"
+    },
+    "pkgLabel": {
+      "en": "Contacts and dialer",
+      "tr": "Kişiler ve çevirici"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "postalLabelsGroup": {
+      "en": "Address",
+      "tr": "Adres"
+    },
+    "postal_address": {
+      "en": "Address",
+      "tr": "Adres"
+    },
+    "postal_city": {
+      "en": "City",
+      "tr": "Şehir"
+    },
+    "postal_country": {
+      "en": "Country",
+      "tr": "Ülke"
+    },
+    "postal_postcode": {
+      "en": "ZIP code",
+      "tr": "Posta kodu"
+    },
+    "postal_region": {
+      "en": "State",
+      "tr": "Eyalet"
+    },
+    "postal_street": {
+      "en": "Street",
+      "tr": "Sokak"
+    },
+    "pound": {
+      "en": "#",
+      "tr": "#"
+    },
+    "pref_key_photo_word_title": {
+      "en": "Assign contact photos",
+      "tr": "Kişi fotoğraflarını ata"
+    },
+    "pref_key_rebuild_t9_index_message": {
+      "en": "Rebuild index to resolve search issues",
+      "tr": "Kişi arama sorunlarını gidermek için içeriği yeniden düzenle"
+    },
+    "pref_key_rebuild_t9_index_title": {
+      "en": "Rebuild index data",
+      "tr": "İçeriği yeniden düzenle"
+    },
+    "pref_key_sdn_manage": {
+      "en": "View SDN",
+      "tr": "SDN görüntüle"
+    },
+    "pref_key_sdn_manage1": {
+      "en": "View SDN card 1",
+      "tr": "SDN kart 1 görüntüle"
+    },
+    "pref_key_sdn_manage2": {
+      "en": "View SDN card 2",
+      "tr": "SDN kart 2 görüntüle"
+    },
+    "pref_key_sim_manage": {
+      "en": "SIM cards",
+      "tr": "SIM kartlar"
+    },
+    "pref_key_sim_manage1": {
+      "en": "Set up SIM card 1",
+      "tr": "SIM kart1 ayarla"
+    },
+    "pref_key_sim_manage2": {
+      "en": "Set up SIM card 2",
+      "tr": "SIM kart2 ayarla"
+    },
+    "pref_summary_import_from_account": {
+      "en": "Transfer contacts from Google and Exchange accounts to my Xiaomi Account",
+      "tr": "Kişileri Google ve Exchange hesaplarından Xiaomi Hesabıma aktar"
+    },
+    "pref_title_account_import": {
+      "en": "Import contacts",
+      "tr": "Kişileri içe aktar"
+    },
+    "pref_title_import_from_account": {
+      "en": "Import to Xiaomi Account",
+      "tr": "Xiaomi Hesabına aktar"
+    },
+    "preference_contacts": {
+      "en": "Contacts",
+      "tr": "Kişiler"
+    },
+    "preference_contacts_filter": {
+      "en": "Configure contact lists",
+      "tr": "Kişi listelerini ayarla"
+    },
+    "preference_contacts_more": {
+      "en": "Organize contacts",
+      "tr": "Kişileri düzenle"
+    },
+    "preference_contacts_moresetting": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "preference_copied": {
+      "en": "\"%1$s\" copied to clipboard.",
+      "tr": "\"%1$s\" panoya kopyalandı."
+    },
+    "preference_dial_pad_touch_tone_default": {
+      "en": "Default",
+      "tr": "Varsayılan"
+    },
+    "preference_dial_pad_touch_tone_piano": {
+      "en": "Piano keys",
+      "tr": "Piyano tuşları"
+    },
+    "preference_dial_pad_touch_tone_switch": {
+      "en": "Dial pad tones",
+      "tr": "Tuş takımı tonları"
+    },
+    "preference_dial_pad_touch_tone_title": {
+      "en": "Dial pad tones",
+      "tr": "Tuş takımı tonları"
+    },
+    "preference_display_contact": {
+      "en": "Display options",
+      "tr": "Görüntüleme seçenekleri"
+    },
+    "preference_export": {
+      "en": "Export",
+      "tr": "Dışa aktar"
+    },
+    "preference_import": {
+      "en": "Import",
+      "tr": "İçe aktar"
+    },
+    "preference_import_export": {
+      "en": "Import/Export",
+      "tr": "İçe/Dışa aktar"
+    },
+    "preference_import_export_title": {
+      "en": "Import/Export contacts",
+      "tr": "Kişileri içe/dışa aktar"
+    },
+    "preference_key_trash_bin_title": {
+      "en": "Recover contacts",
+      "tr": "Kişileri kurtar"
+    },
+    "preference_other": {
+      "en": "Other",
+      "tr": "Diğer"
+    },
+    "preference_privacy_policy_title": {
+      "en": "Privacy Policy",
+      "tr": "Gizlilik politikası"
+    },
+    "preference_privacy_settings": {
+      "en": "Privacy",
+      "tr": "Gizlilik"
+    },
+    "preference_privacy_settings_title": {
+      "en": "Privacy",
+      "tr": "Gizlilik"
+    },
+    "preference_remove_duplicate": {
+      "en": "Merge duplicate contacts",
+      "tr": "Çoklu kişi kayıtlarını birleştir"
+    },
+    "preference_show_firewall_calllog": {
+      "en": "Show blocked calls in call history",
+      "tr": "Engellenen aramaları, arama geçmişinde göster"
+    },
+    "preference_show_yellowpage_tab_description": {
+      "en": "Yellow pages and its services won't be shown if you turn this feature off",
+      "tr": "Bu özelliği kapatırsanız Sarı sayfalar ve hizmetleri gösterilmeyecek"
+    },
+    "preference_show_yellowpage_tab_title": {
+      "en": "Show Yellow pages",
+      "tr": "Sarı sayfaları göster"
+    },
+    "preference_simple_mode_title": {
+      "en": "Display photos and info",
+      "tr": "Fotoğrafları ve bilgileri görüntüle"
+    },
+    "preference_smart_group_company_summary": {
+      "en": "Group by company",
+      "tr": "Şirkete göre gruplandır"
+    },
+    "preference_smart_group_company_title": {
+      "en": "Companies",
+      "tr": "Şirketler"
+    },
+    "preference_smart_group_frequency_summary": {
+      "en": "Group by most recent",
+      "tr": "Kullanım sıklığına göre gruplandır"
+    },
+    "preference_smart_group_frequency_title": {
+      "en": "Recents",
+      "tr": "Son kullanılanlar"
+    },
+    "preference_smart_group_location_summary": {
+      "en": "Group by area code",
+      "tr": "Alan koduna göre gruplandır"
+    },
+    "preference_smart_group_location_title": {
+      "en": "Locations",
+      "tr": "Konumlar"
+    },
+    "preference_smart_group_title": {
+      "en": "Smart groups",
+      "tr": "Akıllı gruplar"
+    },
+    "preference_tone_title": {
+      "en": "Tones",
+      "tr": "Tonlar"
+    },
+    "preference_yellowpage_function_setting": {
+      "en": "Yellow pages settings",
+      "tr": "Sarı sayfalar ayarları"
+    },
+    "presentation_payphone": {
+      "en": "Payphone",
+      "tr": "Ankesörlü telefon"
+    },
+    "presentation_private": {
+      "en": "Private number",
+      "tr": "Özel numara"
+    },
+    "presentation_unknown": {
+      "en": "Unknown number",
+      "tr": "Bilinmeyen numara"
+    },
+    "previous": {
+      "en": "Previous",
+      "tr": "Önceki"
+    },
+    "privacy_settings_blue_scan_connect": {
+      "en": "Connect to nearby devices",
+      "tr": "Yakındaki cihazlara bağlan"
+    },
+    "privacy_settings_call_phone": {
+      "en": "Make calls",
+      "tr": "Arama yap"
+    },
+    "privacy_settings_call_phone_description": {
+      "en": "For making calls through Home screen shortcuts",
+      "tr": "Ana ekran kısayolu aracılığıyla arama yapmak için"
+    },
+    "privacy_settings_contacts": {
+      "en": "Contacts and Phone",
+      "tr": "Kişiler ve Telefon"
+    },
+    "privacy_settings_mallowed": {
+      "en": "Granted",
+      "tr": "İzin verildi"
+    },
+    "privacy_settings_mnotallowed": {
+      "en": "Not granted",
+      "tr": "İzin verilmedi"
+    },
+    "privacy_settings_permission_description": {
+      "en": "Permissions details",
+      "tr": "İzin ayrıntıları"
+    },
+    "privacy_settings_permission_related": {
+      "en": "Permissions",
+      "tr": "İzinler"
+    },
+    "privacy_settings_phone_position": {
+      "en": "Location",
+      "tr": "Konum"
+    },
+    "privacy_settings_phone_position_description": {
+      "en": "For importing contacts from other devices via Bluetooth",
+      "tr": "Kişileri diğer cihazlardan Bluetooth aracılığıyla içe aktarmak için"
+    },
+    "privacy_settings_privacy_policy": {
+      "en": "Privacy Policy",
+      "tr": "Gizlilik Politikası"
+    },
+    "privacy_settings_read_call_log": {
+      "en": "Access call history",
+      "tr": "Arama geçmişine eriş"
+    },
+    "privacy_settings_read_call_log_description": {
+      "en": "For viewing call history",
+      "tr": "Arama geçmişini görüntülemek için"
+    },
+    "privacy_settings_read_contacts": {
+      "en": "Access contacts",
+      "tr": "Kişilere eriş"
+    },
+    "privacy_settings_read_contacts_description": {
+      "en": "For viewing contacts",
+      "tr": "Kişileri görüntülemek için"
+    },
+    "privacy_settings_read_phone_state": {
+      "en": "Access device info",
+      "tr": "Cihaz bilgisine eriş"
+    },
+    "privacy_settings_read_phone_state_description": {
+      "en": "For accessing SIM info",
+      "tr": "SIM bilgilerine erişmek için"
+    },
+    "privacy_settings_read_write_phone": {
+      "en": "Access storage",
+      "tr": "Depolama alanına eriş"
+    },
+    "privacy_settings_read_write_phone_description": {
+      "en": "For adding profile photos and importing vCards",
+      "tr": "Profil fotoğrafı eklemek ve vCards'ı içe aktarmak için"
+    },
+    "privacy_settings_take_photo_record_video": {
+      "en": "Take photos and record videos",
+      "tr": "Fotoğraf ve video çek"
+    },
+    "privacy_settings_take_photo_record_video_description": {
+      "en": "For taking profile photos",
+      "tr": "Profil fotoğrafı çekmek için"
+    },
+    "privacy_settings_view_policy": {
+      "en": "View Privacy Policy",
+      "tr": "Gizlilik Politikasını görüntüle"
+    },
+    "privacy_settings_write_call_log": {
+      "en": "Edit call history",
+      "tr": "Arama geçmişini düzenle"
+    },
+    "privacy_settings_write_call_log_description": {
+      "en": "For editing call history",
+      "tr": "Arama geçmişini düzenlemek için"
+    },
+    "privacy_settings_write_contacts": {
+      "en": "Edit contacts",
+      "tr": "Kişileri düzenle"
+    },
+    "privacy_settings_write_contacts_description": {
+      "en": "For managing contacts",
+      "tr": "Kişileri yönetmek için"
+    },
+    "privacy_settings_yellowpage": {
+      "en": "Yellow pages",
+      "tr": "Sarı sayfalar"
+    },
+    "private_access_preview_limted": {
+      "en": "Preview (%1$d/%2$d)",
+      "tr": "Önizleme (%1$d/%2$d)"
+    },
+    "private_access_select_max_toast": {
+      "en": "Can't select more contacts",
+      "tr": "Daha fazla kişi seçilemiyor"
+    },
+    "private_access_text": {
+      "en": "Other apps can only access the contacts you select in order to protect your privacy",
+      "tr": "Diğer uygulamalar gizliliğinizi korumak için yalnızca seçtiğiniz kişilere erişebilir"
+    },
+    "private_access_title": {
+      "en": "Private access",
+      "tr": "Özel erişim"
+    },
+    "private_num": {
+      "en": "Private number",
+      "tr": "Özel numara"
+    },
+    "profileSavedErrorToast": {
+      "en": "Couldn't save my profile changes",
+      "tr": "Profil değişiklikleri kaydedilemedi"
+    },
+    "profileSavedToast": {
+      "en": "Profile saved",
+      "tr": "Profil kaydedildi"
+    },
+    "profile_binded_numbers": {
+      "en": "%s",
+      "tr": "%s"
+    },
+    "profile_delete_toast": {
+      "en": "Deleted profile successfully",
+      "tr": "Profil başarıyla silindi"
+    },
+    "profile_name": {
+      "en": "My profile",
+      "tr": "Profilim"
+    },
+    "profile_name_photo": {
+      "en": "Photo",
+      "tr": "Fotoğraf"
+    },
+    "pull_to_refresh_pull_label": {
+      "en": "Pull to refresh",
+      "tr": "Yenilemek için aşağı doğru çekin"
+    },
+    "pull_to_refresh_refreshing_label": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "pull_to_refresh_release_label": {
+      "en": "Release to refresh",
+      "tr": "Yenilemek için bırakın"
+    },
+    "qr_card_card": {
+      "en": "QR code",
+      "tr": "QR kodu"
+    },
+    "qrcode_card_title": {
+      "en": "QR code",
+      "tr": "QR kodu"
+    },
+    "quick_dial_setting_delete_dialog_message": {
+      "en": "Delete assigned quick dial number?",
+      "tr": "Atanmış hızlı arama numarası silinsin mi?"
+    },
+    "quick_dial_setting_delete_dialog_option_delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "quick_dial_setting_hint": {
+      "en": "Tap a button to assign or remove a quick dial number. Press and hold the button with an assigned number to dial.",
+      "tr": "Bir hızlı arama numarası ayarlamak veya kaldırmak için bir tuşa basın. Arama yapmak için numara atanmış tuşa basın ve basılı tutun."
+    },
+    "quick_dial_setting_set_dialog_message": {
+      "en": "Assign a quick dial number to this button?",
+      "tr": "Bu tuşa bir hızlı arama numarası atansın mı?"
+    },
+    "quick_dial_setting_set_dialog_option_set": {
+      "en": "Yes",
+      "tr": "Evet"
+    },
+    "quick_dial_setting_title": {
+      "en": "Quick dial",
+      "tr": "Hızlı arama"
+    },
+    "quickcontact_missing_app": {
+      "en": "No app was found to handle this action",
+      "tr": "Bu işlemi yapabilecek uygulama bulunamadı"
+    },
+    "quit_dialog_confirm_message": {
+      "en": "You haven't merged any contacts",
+      "tr": "Herhangi bir kişi kaydı birleştirmediniz"
+    },
+    "quit_dialog_confirm_title": {
+      "en": "Cancel merge contacts",
+      "tr": "Kişileri birleştirmeyi iptal et"
+    },
+    "readingSimContacts": {
+      "en": "Reading SIM card…",
+      "tr": "SIM kart okunuyor…"
+    },
+    "reading_vcard_failed_title": {
+      "en": "Couldn't read vCard data",
+      "tr": "vCard bilgisi okunamadı"
+    },
+    "rebuild_t9_index_dialog_message": {
+      "en": "Rebuilding…",
+      "tr": "Yeniden yapılandırılıyor…"
+    },
+    "recentCallsIconLabel": {
+      "en": "Call log",
+      "tr": "Arama kaydı"
+    },
+    "recent_contacts_label": {
+      "en": "Recents",
+      "tr": "Son kullanılanlar"
+    },
+    "recent_number": {
+      "en": "Recent",
+      "tr": "En son"
+    },
+    "redirect_calls_to_vm_confirm_message": {
+      "en": "Before setting up your mailbox, check the terms and conditions of your contract with your mobile network provider.",
+      "tr": "Posta kutunuzu ayarlamadan önce, mobil ağ servis sağlayıcınız ile olan sözleşmenizin şart ve koşullarını kontrol edin."
+    },
+    "redirect_calls_to_vm_confirm_text": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "relationLabelsGroup": {
+      "en": "Relationship",
+      "tr": "İlişki"
+    },
+    "removePhoto": {
+      "en": "Delete photo",
+      "tr": "Fotoğrafı sil"
+    },
+    "remove_blacklist": {
+      "en": "Unblock",
+      "tr": "Engellemeyi kaldır"
+    },
+    "remove_blacklist_dialog_message": {
+      "en": "Show calls and messages from this number?",
+      "tr": "Bu numaradan gelen mesaj ve aramalar gösterilsin mi?"
+    },
+    "remove_blacklist_dialog_title": {
+      "en": "Unblock this phone number?",
+      "tr": "Bu numaranın engelini kaldırılsın mı?"
+    },
+    "remove_duplicate": {
+      "en": "This feature helps you find and merge duplicate contacts.\n\n      To begin, tap \"Merge\" at the bottom of your screen.",
+      "tr": "Bu özellik tekrarlanan kişi kayıtlarını bulup tek kayıt altında birleştirmenize yardımcı olacaktır.\n\n      Başlamak için ekranınızın altındaki ''Birleştir'' simgesine dokunun."
+    },
+    "required_permissions": {
+      "en": "android.permission.WRITE_CONTACTS;android.permission.READ_CONTACTS;android.permission.WRITE_CALL_LOG;android.permission.READ_CALL_LOG;android.permission.READ_PHONE_STATE;android.permission.CALL_PHONE;android.permission.POST_NOTIFICATIONS",
+      "tr": "android.permission.WRITE_CONTACTS;android.permission.READ_CONTACTS;android.permission.WRITE_CALL_LOG;android.permission.READ_CALL_LOG;android.permission.READ_PHONE_STATE;android.permission.CALL_PHONE;android.permission.POST_NOTIFICATIONS"
+    },
+    "restore_app_btn_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "restore_app_btn_restore": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "restore_app_description_content": {
+      "en": "Add a Home screen shortcut to be able to access your contacts faster.",
+      "tr": "Kişilerinize daha hızlı erişebilmek için bir Ana ekran kısayolu ekleyin."
+    },
+    "restore_app_description_title": {
+      "en": "Add \"Contacts\" to Home screen?",
+      "tr": "Ana ekrana ''Kişiler'' kısayolunu ekle?"
+    },
+    "restore_nickname": {
+      "en": "Restore",
+      "tr": "Geri yükle"
+    },
+    "return_call": {
+      "en": "Tap to go back to call",
+      "tr": "Aramaya geri gitmek için dokunun"
+    },
+    "return_call_calling": {
+      "en": "Call in progress",
+      "tr": "Arama sürüyor"
+    },
+    "return_call_dialing": {
+      "en": "Dialing",
+      "tr": "Aranıyor"
+    },
+    "return_call_incoming": {
+      "en": "Incoming call",
+      "tr": "Gelen arama"
+    },
+    "ringLabelsGroup": {
+      "en": "Ringtone",
+      "tr": "Zil sesi"
+    },
+    "rtt_call": {
+      "en": "RTT call",
+      "tr": "RTT arama"
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "savingDisplayGroups": {
+      "en": "Saving display options…",
+      "tr": "Görüntüleme seçenekleri kaydediliyor…"
+    },
+    "scan_business_card": {
+      "en": "Scan business card",
+      "tr": "Kartviziti tara"
+    },
+    "scan_bussiness_card_merge_tip": {
+      "en": "Conflicting data has been replaced",
+      "tr": "Çelişen veriler değiştirildi"
+    },
+    "scan_merge": {
+      "en": "Searching for duplicate contacts…",
+      "tr": "\"Çoklu kişi kayıtları aranıyor…\""
+    },
+    "scan_not_installed_china_ai": {
+      "en": "Install AI Scanner to be able to use this feature",
+      "tr": "Bu özelliği kullanabilmek için AI Tarayıcı'yı yükleyin"
+    },
+    "scan_not_installed_global": {
+      "en": "Install Scanner first",
+      "tr": "Önce Tarayıcı'yı yükleyin"
+    },
+    "scan_qrcode_card_hint": {
+      "en": "Scan the QR code to add a contact.",
+      "tr": "Bir kişi eklemek için QR kodunu tarayın."
+    },
+    "scanning_sdcard_failed_message": {
+      "en": "Reason: \"%s\".",
+      "tr": "Neden: \"%s\"."
+    },
+    "scanning_sdcard_failed_title": {
+      "en": "The storage couldn't be scanned",
+      "tr": "Depolama alanı taranamadı"
+    },
+    "sdnContacts_empty": {
+      "en": "No SDN",
+      "tr": "SDN yok"
+    },
+    "sdnContacts_emptyLoading": {
+      "en": "Loading SDN…",
+      "tr": "SDN yükleniyor…"
+    },
+    "searchHint": {
+      "en": "Search contacts",
+      "tr": "Kişileri ara"
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "search_results_searching": {
+      "en": "Searching…",
+      "tr": "Aranıyor…"
+    },
+    "search_settings_description": {
+      "en": "Names of your contacts",
+      "tr": "Kişilerinizin adları"
+    },
+    "searching_vcard_message": {
+      "en": "Searching for vCard data from device…",
+      "tr": "Cihazdaki vCard verileri aranıyor…"
+    },
+    "select_groups": {
+      "en": "Select groups",
+      "tr": "Grupları seçin"
+    },
+    "select_vcard_title": {
+      "en": "Choose vCard file",
+      "tr": "vCard dosyası seçin"
+    },
+    "send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "send_contact_shortcut_todesktop_duplicate": {
+      "en": "This shortcut already exists",
+      "tr": "Bu kısayol zaten mevcut"
+    },
+    "send_contact_shortcut_todesktop_failed": {
+      "en": "Couldn't place shortcut on Home screen",
+      "tr": "Ana ekranda kısayol yerleştirilemedi"
+    },
+    "send_contact_shortcut_todesktop_overflow": {
+      "en": "Can't place more shortcuts on Home screen",
+      "tr": "Ana ekranda daha fazla kısayol yerleştirilemiyor"
+    },
+    "send_contact_shortcut_todesktop_success": {
+      "en": "Added to Home screen",
+      "tr": "Ana ekrana eklendi"
+    },
+    "separatorJoinAggregateAll": {
+      "en": "All contacts",
+      "tr": "Tüm kişiler"
+    },
+    "separatorJoinAggregateSuggestions": {
+      "en": "Suggested contacts",
+      "tr": "Önerilen kişiler"
+    },
+    "service_provider": {
+      "en": "Directory",
+      "tr": "Sarı sayfalar"
+    },
+    "service_provider_detail": {
+      "en": "Directory details",
+      "tr": "Sarı sayfalar ayrıntıları"
+    },
+    "set_default": {
+      "en": "Set default",
+      "tr": "Varsayılan olarak ayarla"
+    },
+    "set_profile_photo": {
+      "en": "Set profile photo",
+      "tr": "Profil fotoğrafı ayarla"
+    },
+    "seven_letter": {
+      "en": "PQRS",
+      "tr": "PQRS"
+    },
+    "share_contact_as": {
+      "en": "Share contact as",
+      "tr": "Kişiyi şu şekilde paylaş"
+    },
+    "share_error": {
+      "en": "This contact can't be shared",
+      "tr": "Bu kişi paylaşılamıyor"
+    },
+    "share_over_limit": {
+      "en": "Can't share over %d contacts",
+      "tr": "%d kişinin üzerinde paylaşılamaz"
+    },
+    "share_qrcode": {
+      "en": "Share QR code",
+      "tr": "QR kodunu paylaş"
+    },
+    "share_via": {
+      "en": "Send using",
+      "tr": "Şunu kullanarak gönder"
+    },
+    "share_visible_contacts": {
+      "en": "Share contacts",
+      "tr": "Kişileri paylaş"
+    },
+    "shortcutActivityTitle": {
+      "en": "Choose a shortcut",
+      "tr": "Bir kısayol seçin"
+    },
+    "shortcutContact": {
+      "en": "Contact",
+      "tr": "Kişi"
+    },
+    "shortcutDialContact": {
+      "en": "Direct dial ",
+      "tr": "Doğrudan arama "
+    },
+    "shortcut_new_contact_label": {
+      "en": "New contact",
+      "tr": "Yeni kişi"
+    },
+    "shortcut_scan_label": {
+      "en": "Scan business card",
+      "tr": "Kartviziti tara"
+    },
+    "simContacts_airplaneMode": {
+      "en": "To import contacts from SIM card, turn off Airplane mode",
+      "tr": "Kişileri SIM karttan içe aktarmak için uçak modunu kapatın"
+    },
+    "simContacts_empty": {
+      "en": "No contacts on SIM card",
+      "tr": "SIM kartta kişi yok"
+    },
+    "simContacts_emptyLoading": {
+      "en": "Loading contacts from SIM card…",
+      "tr": "SIM kart kişileri yükleniyor…"
+    },
+    "simContacts_title": {
+      "en": "SIM card contacts",
+      "tr": "SIM kart kişileri"
+    },
+    "sim_account_name": {
+      "en": "SIM",
+      "tr": "SIM"
+    },
+    "sim_capacity": {
+      "en": "View SIM card space",
+      "tr": "SIM kart alanını göster"
+    },
+    "sim_capacity_content": {
+      "en": "%1$d total | %2$d used",
+      "tr": "%1$d toplam | %2$d kullanılan"
+    },
+    "sim_card_1": {
+      "en": "SIM %d calls",
+      "tr": "SIM %d aramaları"
+    },
+    "sim_card_2": {
+      "en": "SIM %d calls",
+      "tr": "SIM %d aramaları"
+    },
+    "sim_card_no_free_space_message": {
+      "en": "Not enough space",
+      "tr": "Yeterli boş alan yok"
+    },
+    "sim_card_no_free_space_title": {
+      "en": "SIM card full",
+      "tr": "SIM kart dolu"
+    },
+    "sim_contact_existing": {
+      "en": "Contact already exists",
+      "tr": "Kişi zaten mevcut"
+    },
+    "sim_contact_invalid": {
+      "en": "Invalid SIM contact",
+      "tr": "Geçersiz SIM kişisi"
+    },
+    "sim_contact_search_error": {
+      "en": "An error occurred",
+      "tr": "Bir hata oluştu"
+    },
+    "sim_contacts": {
+      "en": "SIM card contacts",
+      "tr": "SIM kart kişileri"
+    },
+    "sim_error_anr_full": {
+      "en": "Not enough space on SIM card",
+      "tr": "SIM kartınızda yeterli boş alan yok"
+    },
+    "sim_error_email_full": {
+      "en": "Not enough space on SIM card",
+      "tr": "SIM kartınızda yeterli boş alan yok"
+    },
+    "sim_error_email_too_long": {
+      "en": "Email is too long",
+      "tr": "E-posta çok uzun"
+    },
+    "sim_error_generic_failure": {
+      "en": "An error occurred",
+      "tr": "Bir hata oluştu"
+    },
+    "sim_error_not_ready": {
+      "en": "Loading SIM contacts…",
+      "tr": "SIM kişileri yükleniyor…"
+    },
+    "sim_error_number_too_long": {
+      "en": "Number is too long",
+      "tr": "Numara çok uzun"
+    },
+    "sim_error_password_error": {
+      "en": "The password you entered is incorrect",
+      "tr": "Girmiş olduğunuz şifre hatalı"
+    },
+    "sim_error_storage_full": {
+      "en": "SIM card storage is full",
+      "tr": "SIM kart hafızası dolu"
+    },
+    "sim_error_text_too_long": {
+      "en": "Name is too long",
+      "tr": "İsim çok uzun."
+    },
+    "sim_export_error": {
+      "en": "SIM not ready, try again later",
+      "tr": "SIM hazır değil, daha sonra tekrar deneyin"
+    },
+    "sim_export_loading": {
+      "en": "Reading SIM card…",
+      "tr": "SIM kart okunuyor…"
+    },
+    "sim_indexed_contact_not_exist": {
+      "en": "Position %1$d on SIM card is invalid. Position must be between %2$d and %3$d.",
+      "tr": "SIM karttaki %1$d pozisyonu geçersiz. Pozisyon %2$d ve %3$d aralığında olmalıdır."
+    },
+    "sim_no_contact": {
+      "en": "No contacts on SIM card",
+      "tr": "SIM kartta kişi yok"
+    },
+    "sim_unloaded": {
+      "en": "SIM card isn't installed",
+      "tr": "SIM kart takılı değil"
+    },
+    "sina_weibo": {
+      "en": "Sina Weibo",
+      "tr": "Sina Weibo"
+    },
+    "single_group_list_empty": {
+      "en": "No group members",
+      "tr": "Grup üyesi yok"
+    },
+    "six_letter": {
+      "en": "MNO",
+      "tr": "MNO"
+    },
+    "smart_group_action_bar_title": {
+      "en": "%1$s: %2$s (%3$s)",
+      "tr": "%1$s: %2$s (%3$s)"
+    },
+    "smart_group_company_label": {
+      "en": "Companies",
+      "tr": "Şirketler"
+    },
+    "smart_group_company_unavailable": {
+      "en": "No company info",
+      "tr": "Şirket bilgisi yok"
+    },
+    "smart_group_frequency_1": {
+      "en": "Within the past month",
+      "tr": "Geçen ay içerisinde"
+    },
+    "smart_group_frequency_2": {
+      "en": "%1$d to %2$d months",
+      "tr": "%1$d ila %2$d ay"
+    },
+    "smart_group_frequency_3": {
+      "en": "%1$d to %2$d months",
+      "tr": "%1$d ila %2$d ay"
+    },
+    "smart_group_frequency_4": {
+      "en": "Over %d months ago",
+      "tr": "%d ay öncenin üzerinde"
+    },
+    "smart_group_frequency_label": {
+      "en": "Recents",
+      "tr": "Son kullanılanlar"
+    },
+    "smart_group_label": {
+      "en": "Smart groups",
+      "tr": "Akıllı gruplar"
+    },
+    "smart_group_location_label": {
+      "en": "Locations",
+      "tr": "Konumlar"
+    },
+    "smart_group_location_unavailable": {
+      "en": "No location info",
+      "tr": "Konum bilgisi yok"
+    },
+    "sms": {
+      "en": "Text message",
+      "tr": "Metin mesajı"
+    },
+    "sms_assistant": {
+      "en": "Text %s",
+      "tr": "Mesaj gönder: %s"
+    },
+    "sms_callback": {
+      "en": "Text callback",
+      "tr": "Geri arama SMS'i gönder"
+    },
+    "sms_car": {
+      "en": "Text car",
+      "tr": "Araç telefonuna mesaj gönder"
+    },
+    "sms_company_main": {
+      "en": "Text company main",
+      "tr": "Şirket ana hattına mesaj gönder"
+    },
+    "sms_custom": {
+      "en": "Text %s",
+      "tr": "Mesaj gönder: %s"
+    },
+    "sms_disambig_title": {
+      "en": "Choose number",
+      "tr": "Numara seçin"
+    },
+    "sms_fax_home": {
+      "en": "Text home fax",
+      "tr": "Ev faksına mesaj gönder"
+    },
+    "sms_fax_work": {
+      "en": "Text work fax",
+      "tr": "İş faksına mesaj gönder"
+    },
+    "sms_home": {
+      "en": "Text home",
+      "tr": "Eve mesaj gönder"
+    },
+    "sms_isdn": {
+      "en": "Text ISDN",
+      "tr": "ISDN'ye mesaj gönder"
+    },
+    "sms_main": {
+      "en": "Text main",
+      "tr": "Ana numaraya mesaj gönder"
+    },
+    "sms_mms": {
+      "en": "Text MMS",
+      "tr": "MMS'e mesaj gönder"
+    },
+    "sms_mobile": {
+      "en": "Text mobile",
+      "tr": "Cep telefonuna mesaj gönder"
+    },
+    "sms_other": {
+      "en": "Text",
+      "tr": "Mesaj gönder"
+    },
+    "sms_other_fax": {
+      "en": "Text fax",
+      "tr": "Faksa mesaj gönder"
+    },
+    "sms_pager": {
+      "en": "Text pager",
+      "tr": "Çağrı cihazına mesaj gönder"
+    },
+    "sms_radio": {
+      "en": "Text radio",
+      "tr": "Telsize mesaj gönder"
+    },
+    "sms_telex": {
+      "en": "Text telex",
+      "tr": "Telekse mesaj gönder"
+    },
+    "sms_tty_tdd": {
+      "en": "Text TTY/TDD",
+      "tr": "TTY/TDD'ye mesaj gönder"
+    },
+    "sms_work": {
+      "en": "Text work",
+      "tr": "İşe mesaj gönder"
+    },
+    "sms_work_mobile": {
+      "en": "Text work mobile",
+      "tr": "İş cep telefonuna mesaj gönder"
+    },
+    "sms_work_pager": {
+      "en": "Text work pager",
+      "tr": "İş çağrı cihazına mesaj gönder"
+    },
+    "special_code_security_exception": {
+      "en": "Couldn't complete action. This isn't your default dial pad.",
+      "tr": "İşlem tamamlanamadı. Bu sizin varsayılan tuş takımınız değil."
+    },
+    "splitConfirmation_title": {
+      "en": "Separate contact?",
+      "tr": "Kişi ayrılsın mı?"
+    },
+    "split_screen_fab_toast": {
+      "en": "Please drag to full screen dial",
+      "tr": "Tuş takımını kullanmak için sürükleyin"
+    },
+    "star": {
+      "en": "*",
+      "tr": "*"
+    },
+    "star_letter": {
+      "en": ",",
+      "tr": ","
+    },
+    "starredList": {
+      "en": "Starred",
+      "tr": "Yıldızlı"
+    },
+    "starred_contacts": {
+      "en": "Favorites",
+      "tr": "Favoriler"
+    },
+    "status_available": {
+      "en": "Available",
+      "tr": "Uygun"
+    },
+    "status_away": {
+      "en": "Away",
+      "tr": "Dışarıda"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "status_busy": {
+      "en": "Busy",
+      "tr": "Meşgul"
+    },
+    "strequentList": {
+      "en": "Favorites",
+      "tr": "Favoriler"
+    },
+    "success_message_import_from_account": {
+      "en": "Contact imported",
+      "tr": "Kişi içe aktarıldı"
+    },
+    "summary_collapsed_preference_list": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sv": {
+      "en": "SV",
+      "tr": "SV"
+    },
+    "t9_search_empty_create_contact": {
+      "en": "New contact",
+      "tr": "Yeni kişi"
+    },
+    "t9_search_empty_edit_contact": {
+      "en": "Add to contacts",
+      "tr": "Kişilere ekle"
+    },
+    "t9_search_empty_send_sms": {
+      "en": "Send message",
+      "tr": "Mesaj gönder"
+    },
+    "t9_search_empty_video_call": {
+      "en": "Video call",
+      "tr": "Görüntülü arama"
+    },
+    "t9_search_guide_pinyin_title1": {
+      "en": "Enter numbers to find contacts",
+      "tr": "Kişileri bulmak için rakam girin"
+    },
+    "t9_search_guide_pinyin_title2": {
+      "en": "Enter %d and %d to search for Debbie Smith",
+      "tr": "Deniz Sarı'yı aramak için ''%d'' ve ''%d'' girin"
+    },
+    "t9_search_guide_zhuyin_title1": {
+      "en": "Enter numbers to find contacts",
+      "tr": "Kişileri bulmak için rakam girin"
+    },
+    "t9_search_guide_zhuyin_title2": {
+      "en": "Enter %d and %d to search for Jeff Max",
+      "tr": "Jülide Meral'i aramak için ''%d'' ve ''%d'' girin"
+    },
+    "take_new_photo": {
+      "en": "Take new photo",
+      "tr": "Yeni fotoğraf çek"
+    },
+    "take_photo": {
+      "en": "Take photo",
+      "tr": "Fotoğraf çek"
+    },
+    "the_anniversary_of_lifting_martial_law": {
+      "en": "Anniversary of Lifting Martial Law",
+      "tr": "Sıkıyönetim Kanunun Yıldönümü"
+    },
+    "the_anti_aggression_day": {
+      "en": "Anti-Aggression Day",
+      "tr": "Saldırganlık Karşıtı Günü"
+    },
+    "the_arbor_day": {
+      "en": "Arbor Day",
+      "tr": "Ağaç Dikme Günü"
+    },
+    "the_armed_forces_day": {
+      "en": "Armed Forces Day",
+      "tr": "Silahlı Kuvvetler Günü"
+    },
+    "the_armys_day": {
+      "en": "PLA Day",
+      "tr": "PLA Günü"
+    },
+    "the_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_chinese_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_christmas_day": {
+      "en": "Christmas",
+      "tr": "Noel"
+    },
+    "the_double_ninth_festival": {
+      "en": "Double Ninth Festival",
+      "tr": "Çift Dokuzuncu Festivali"
+    },
+    "the_dragon_boat_festival": {
+      "en": "Dragon Boat Festival",
+      "tr": "Ejderha Botu Festivali"
+    },
+    "the_easter_day": {
+      "en": "Easter",
+      "tr": "Paskalya"
+    },
+    "the_eve_of_the_spring_festival": {
+      "en": "Eve of Chinese New Year",
+      "tr": "Çin Yeni Yılı Arifesi"
+    },
+    "the_fifth_day": {
+      "en": "Fifth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Beşinci Günü"
+    },
+    "the_fools_day": {
+      "en": "April Fool's Day",
+      "tr": "1 Nisan Şaka Günü"
+    },
+    "the_forth_day": {
+      "en": "Fourth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Dördüncü Günü"
+    },
+    "the_hksar_establishment_day": {
+      "en": "Hong Kong SAR Establishment Day",
+      "tr": "Hong Kong SAR Kuruluş Günü"
+    },
+    "the_international_womens_day": {
+      "en": "Women's Day",
+      "tr": "Kadınlar Günü"
+    },
+    "the_laba_festival": {
+      "en": "Laba Festival",
+      "tr": "Laba Festivali"
+    },
+    "the_labour_day": {
+      "en": "Labor Day",
+      "tr": "İşçi Bayramı"
+    },
+    "the_lantern_festival": {
+      "en": "Lantern Festival",
+      "tr": "Fener Festivali"
+    },
+    "the_mid_autumn_festival": {
+      "en": "Mid-Autumn Festival",
+      "tr": "Ay Festivali"
+    },
+    "the_national_day": {
+      "en": "National Day",
+      "tr": "Ulusal Gün"
+    },
+    "the_national_father_day": {
+      "en": "Sun Yat-sen's Birthday",
+      "tr": "Sun Yat-sen'in Doğum Günü"
+    },
+    "the_new_years_day": {
+      "en": "New Year",
+      "tr": "Yeni Yıl"
+    },
+    "the_night_of_sevens": {
+      "en": "Qixi Festival",
+      "tr": "Qixi Festivali"
+    },
+    "the_partys_day": {
+      "en": "CPC Day",
+      "tr": "TBM Günü"
+    },
+    "the_peace_day": {
+      "en": "Remembrance Day",
+      "tr": "Anma Günü"
+    },
+    "the_retrocession_day": {
+      "en": "Retrocession Day",
+      "tr": "Gerileme Günü"
+    },
+    "the_second_day": {
+      "en": "Second day of Chinese New Year",
+      "tr": "Çin Yeni Yılının İkinci Günü"
+    },
+    "the_seventh_day": {
+      "en": "Seventh day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Yedinci Günü"
+    },
+    "the_sixth_day": {
+      "en": "Sixth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Altıncı Günü"
+    },
+    "the_spirit_festival": {
+      "en": "Ghost Festival",
+      "tr": "Hayalet Festivali"
+    },
+    "the_spring_festival": {
+      "en": "Chinese New Year",
+      "tr": "Çin Yeni Yılı"
+    },
+    "the_teachers_day": {
+      "en": "Teachers' Day",
+      "tr": "Öğretmenler Günü"
+    },
+    "the_third_day": {
+      "en": "Third day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Üçüncü Günü"
+    },
+    "the_tw_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_tw_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_united_nations_day": {
+      "en": "United Nations Day",
+      "tr": "Birleşmiş Milletler günü"
+    },
+    "the_valentines_day": {
+      "en": "Valentine's Day",
+      "tr": "Sevgililer Günü"
+    },
+    "the_water_lantern_festival": {
+      "en": "Water Lantern Festival",
+      "tr": "Su Feneri Festivali"
+    },
+    "this_folder": {
+      "en": "Use this folder",
+      "tr": "Bu klasörü kullan"
+    },
+    "three_letter": {
+      "en": "DEF",
+      "tr": "DEF"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": "Zamanı ayarla"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "titleJoinContactDataWith": {
+      "en": "Merge contacts",
+      "tr": "Kişileri birleştir"
+    },
+    "toast_call_no_SoundRecorder": {
+      "en": "Recorder isn't available",
+      "tr": "Kaydedici kullanılamıyor"
+    },
+    "toast_call_no_notes": {
+      "en": "Notes app isn't available",
+      "tr": "Notlar uygulaması kullanılabilir durumda değil"
+    },
+    "toast_copy_done": {
+      "en": "Done",
+      "tr": "Tamamlandı"
+    },
+    "toast_copying": {
+      "en": "Copying…",
+      "tr": "Kopyalanıyor…"
+    },
+    "toast_finish_delete_call_log": {
+      "en": "Cleared successfully",
+      "tr": "Başarıyla temizlendi"
+    },
+    "toast_finish_delete_selected_call_log": {
+      "en": "Cleared successfully",
+      "tr": "Başarıyla temizlendi"
+    },
+    "toast_for_failed_saving_nickname": {
+      "en": "Couldn't save nickname",
+      "tr": "Takma ad kaydedilemedi"
+    },
+    "toast_for_saving_nickname": {
+      "en": "Nickname saved",
+      "tr": "Takma ad kaydedildi"
+    },
+    "toast_join_with_empty_contact": {
+      "en": "Type contact name before merging with another",
+      "tr": "Başka bir kişiyle birleştirmeden önce kişinin adını yazın"
+    },
+    "toast_not_show_blue_scan_connect_perm_req": {
+      "en": "Allow this feature to connect to nearby devices via Bluetooth to be able to import contacts from other devices.",
+      "tr": "Diğer cihazlardan kişileri içe aktarabilmesi için bu özelliğin Bluetooth aracılığıyla yakındaki cihazlara bağlanmasına izin verin."
+    },
+    "toast_not_show_camera_perm_req": {
+      "en": "To be able to use camera for taking profile photos, allow this app to take photos and record videos first.",
+      "tr": "Profil fotoğrafı çekmesi için kamerayı kullanabilmek için önce bu uygulamanın fotoğraf çekmesine ve video kaydetmesine izin verin."
+    },
+    "toast_not_show_location_perm_req": {
+      "en": "To be able to import contacts from other devices via Bluetooth, allow this app to access your location first.",
+      "tr": "Kişileri diğer cihazlardan Bluetooth aracılığıyla içe aktarabilmesi için önce bu uygulamaya konumunuza erişim izni verin."
+    },
+    "toast_not_show_read_calllogs_perm_req": {
+      "en": "To be able to view call history, allow this app to access call history first.",
+      "tr": "Arama geçmişini görüntüleyebilmesi için önce bu uygulamaya arama geçmişine erişim izni verin."
+    },
+    "toast_not_show_read_contacts_perm_req": {
+      "en": "To be able to view contacts, allow this app to access contacts first.",
+      "tr": "Kişileri görüntüleyebilmesi için önce bu uygulamaya kişilere erişim izni verin."
+    },
+    "toast_not_show_read_phone_state_perm_req": {
+      "en": "To be able to use this app with your SIM card, allow this app to access device info first.",
+      "tr": "SIM kartınızı bu uygulama ile kullanabilmesi için önce bu uygulamaya cihaz bilgilerine erişim izni verin."
+    },
+    "toast_not_show_storage_perm_req": {
+      "en": "To be able to add profile photos and import vCards, allow this app to access storage first.",
+      "tr": "Profil fotoğrafı eklemek ve vCards'ı içe aktarmak için önce bu uygulamaya depolama alanına erişim izni verin."
+    },
+    "toast_not_show_storage_perm_req_for_pad": {
+      "en": "To be able to add profile photos and import vCards, allow this app to access storage first.",
+      "tr": "Profil fotoğrafı eklemek ve vCards'ı içe aktarmak için önce bu uygulamaya depolama alanına erişim izni verin."
+    },
+    "toast_not_show_write_calllogs_perm_req": {
+      "en": "To be able to keep call history up to date, allow this app to edit call history first.",
+      "tr": "Arama geçmişini güncel tutabilmesi için önce bu uygulamanın arama geçmişini düzenlemesine izni verin."
+    },
+    "toast_not_show_write_contacts_perm_req": {
+      "en": "To be able to view contacts, allow this app to edit contacts first.",
+      "tr": "Kişileri görüntüleyebilmesi için önce bu uygulamanın kişileri düzenlemesine izin verin."
+    },
+    "toast_start_intent_failed": {
+      "en": "Couldn't find apps to handle this action",
+      "tr": "Bu işlemi yapabilecek uygulama bulunamadı"
+    },
+    "toast_text_copied": {
+      "en": "Text copied",
+      "tr": "Metin kopyalandı"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "two_letter": {
+      "en": "ABC",
+      "tr": "ABC"
+    },
+    "type_mx_msg": {
+      "en": "Mi Message",
+      "tr": "Mi Mesaj"
+    },
+    "unable_get_device_id": {
+      "en": "Unable to get IMEI",
+      "tr": "IMEI alınamıyor"
+    },
+    "unknow_phone_number_call_failed": {
+      "en": "Can't call unknown numbers",
+      "tr": "Bilinmeyen numaralar aranamıyor"
+    },
+    "unknow_phone_number_mms_failed": {
+      "en": "Can't send messages to unknown numbers",
+      "tr": "Bilinmeyen numaralara mesaj gönderilemiyor"
+    },
+    "unknown": {
+      "en": "Unknown",
+      "tr": "Bilinmeyen"
+    },
+    "unknown_contact_name": {
+      "en": "Unknown contact",
+      "tr": "Bilinmeyen kişi"
+    },
+    "unknown_details_add_to_contact": {
+      "en": "Existing",
+      "tr": "Mevcut"
+    },
+    "unknown_details_new_contact": {
+      "en": "New",
+      "tr": "Yeni"
+    },
+    "unknown_details_new_contact_phone_to_mi": {
+      "en": "Save contacts to the device",
+      "tr": "Kişiyi bu cihaza kaydet"
+    },
+    "unshow_qr_code_in_narrow_screen_split": {
+      "en": "Can't show QR codes while using Split screen",
+      "tr": "Ekran bölme kullanılıyorken QR kodları gösterilemiyor"
+    },
+    "update_sim_contact_photo_toast": {
+      "en": "Can't set profile photos for SIM contacts",
+      "tr": "SIM kartta kayıtlı kişiler için profil fotoğrafı ayarlanamıyor"
+    },
+    "upgrade_in_progress": {
+      "en": "Contact list is being updated.",
+      "tr": "Kişi listesi güncellenmektedir."
+    },
+    "upgrade_out_of_memory": {
+      "en": "Contacts are in the process of being upgraded. \n\n      The upgrade process requires approximately %s MB of internal storage.\n\n      Choose one of the following options:",
+      "tr": "Kişi listesi güncelleme işlemi sürecindedir. \n\n      Güncelleme işlemi dahili depolama biriminde yaklaşık olarak %s MB boş alana ihtiyaç duyar.\n\n      Lütfen ilgili seçeneklerden birini seçin:"
+    },
+    "use_photo_as_primary2": {
+      "en": "Use %1$s's contact photo",
+      "tr": "%1$s adlı kişinin kişi fotoğrafını kullan"
+    },
+    "v7_preference_off": {
+      "en": "OFF",
+      "tr": "KAPALI"
+    },
+    "v7_preference_on": {
+      "en": "ON",
+      "tr": "AÇIK"
+    },
+    "vcard_export_request_rejected_message": {
+      "en": "vCard export request was rejected. Try again later.",
+      "tr": "vCard dışa aktarma isteği reddedildi. Lütfen daha sonra tekrar deneyin."
+    },
+    "vcard_export_will_start_message": {
+      "en": "%s will be exported shortly.",
+      "tr": "%s kısa bir süre içerisinde dışa aktarılacak."
+    },
+    "vcard_import_failed": {
+      "en": "Couldn't import vCard %s.",
+      "tr": "vCard %s içe aktarılamadı."
+    },
+    "vcard_import_request_rejected_message": {
+      "en": "vCard import request was rejected. Try again later.",
+      "tr": "vCard içe aktarma isteği reddedildi. Lütfen daha sonra tekrar deneyin."
+    },
+    "vcard_import_will_start_message_with_default_name": {
+      "en": "The file will be imported shortly.",
+      "tr": "Dosya kısa bir süre içerisinde içe aktarılacak."
+    },
+    "vcard_unknown_filename": {
+      "en": "contact",
+      "tr": "kişi"
+    },
+    "video_call": {
+      "en": "Video call",
+      "tr": "Görüntülü arama"
+    },
+    "video_chat": {
+      "en": "Video chat",
+      "tr": "Görüntülü sohbet"
+    },
+    "viewContactDesription": {
+      "en": "View contact",
+      "tr": "Kişiyi görüntüle"
+    },
+    "viewContactTitle": {
+      "en": "Contact details",
+      "tr": "Kişi ayrıntıları"
+    },
+    "view_more_call_logs": {
+      "en": "View more",
+      "tr": "Daha fazla görüntüle"
+    },
+    "view_updates_from_group": {
+      "en": "View updates",
+      "tr": "Güncellemeleri görüntüle"
+    },
+    "voicemail": {
+      "en": "Voicemail",
+      "tr": "Sesli mesaj"
+    },
+    "websiteLabelsGroup": {
+      "en": "Website",
+      "tr": "İnt. sitesi"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wifi_pad_disable_phone": {
+      "en": "Can't make calls on this device",
+      "tr": "Bu cihazda arama yapılamıyor"
+    },
+    "wipe_data": {
+      "en": "Clear data",
+      "tr": "Verileri temizle"
+    },
+    "yellowPageNavigationLabel": {
+      "en": "Yellow pages",
+      "tr": "Sarı sayfalar"
+    },
+    "yellowpage_address_tag": {
+      "en": "Address",
+      "tr": "Adres"
+    },
+    "yellowpage_provider_label": {
+      "en": "Technical support for Caller/Sender ID recognition provided by",
+      "tr": "Arayan/Gönderici Kimliği tanımlama için teknik destek sağlayıcısı:"
+    },
+    "yellowpage_search_the_yellowpage": {
+      "en": "Search Yellow pages",
+      "tr": "Sarı sayfalarda ara"
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": "Dün"
+    },
+    "zero_letter": {
+      "en": "+",
+      "tr": "+"
+    }
+  },
+  "plurals": {
+    "abbrev_in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "abbrev_less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "batch_delete_msg": {
+      "en": {
+        "one": "Delete %1$d contact?",
+        "other": "Delete %1$d contacts?"
+      },
+      "tr": {
+        "one": "%1$d kişi silinsin mi?",
+        "other": "%1$d kişi silinsin mi?"
+      }
+    },
+    "btn_delete_multi_contacts": {
+      "en": {
+        "one": "Delete %1$d contact",
+        "other": "Delete %1$d contacts"
+      },
+      "tr": {
+        "one": "%1$d kişiyi sil",
+        "other": "%1$d kişiyi sil"
+      }
+    },
+    "callNoAnswerTimeFormat": {
+      "en": {
+        "one": "Rang %1$d time",
+        "other": "Rang %1$d times"
+      },
+      "tr": {
+        "one": "%1$d kez çaldı",
+        "other": "%1$d kez çaldı"
+      }
+    },
+    "cloud_state_unsynced_count": {
+      "en": {
+        "one": "%1$d contact or photo hasn't been synced",
+        "other": "%1$d contacts or photos haven't been synced"
+      },
+      "tr": {
+        "one": "%1$d kişi veya fotoğraf henüz senkronize edilmedi",
+        "other": "%1$d kişi veya fotoğraf henüz senkronize edilmedi"
+      }
+    },
+    "confirm_delete_sim_entry_miui": {
+      "en": {
+        "one": "Delete %1$d contact from SIM card?",
+        "other": "Delete %1$d contacts from SIM card?"
+      },
+      "tr": {
+        "one": "%1$d kişi SIM karttan silinsin mi?",
+        "other": "%1$d kişi SIM karttan silinsin mi?"
+      }
+    },
+    "contacts_count": {
+      "en": {
+        "one": "%1$d contact",
+        "other": "%1$d contacts"
+      },
+      "tr": {
+        "one": "%1$d kişi",
+        "other": "%1$d kişi"
+      }
+    },
+    "contacts_trash_delete_dialog_respond": {
+      "en": {
+        "one": "Deleted %d contact permanently",
+        "other": "Deleted %d contacts permanently"
+      },
+      "tr": {
+        "one": "%d kişi kalıcı olarak silindi",
+        "other": "%d kişi kalıcı olarak silindi"
+      }
+    },
+    "contacts_trash_restore_respond": {
+      "en": {
+        "one": "Restored %d contact successfully",
+        "other": "Restored %d contacts successfully"
+      },
+      "tr": {
+        "one": "%d kişi başarıyla geri yüklendi",
+        "other": "%d kişi başarıyla geri yüklendi"
+      }
+    },
+    "device_import_done_toast": {
+      "en": {
+        "one": "%1$d contact imported",
+        "other": "%1$d contacts imported"
+      },
+      "tr": {
+        "one": "%1$d kişi içe aktarıldı",
+        "other": "%1$d kişi içe aktarıldı"
+      }
+    },
+    "device_import_progress_toast_plurals": {
+      "en": {
+        "one": "Imported %1$d contact",
+        "other": "Imported %1$d contacts"
+      },
+      "tr": {
+        "one": "%1$d kişi içe aktarıldı",
+        "other": "%1$d kişi içe aktarıldı"
+      }
+    },
+    "dlg_add_blacklist": {
+      "en": {
+        "one": "Block %1$d phone number?",
+        "other": "Block %1$d phone numbers?"
+      },
+      "tr": {
+        "one": "%1$d telefon numarası engellensin mi?",
+        "other": "%1$d telefon numarası engellensin mi?"
+      }
+    },
+    "dlg_remove_blacklist": {
+      "en": {
+        "one": "Unblock %1$d phone number?",
+        "other": "Unblock %1$d phone numbers?"
+      },
+      "tr": {
+        "one": "%1$d telefon numarasının engeli kaldırılsın mı?",
+        "other": "%1$d telefon numarasının engeli kaldırılsın mı?"
+      }
+    },
+    "export_sim_contacts_dialog_message": {
+      "en": {
+        "one": "SIM card can store %1$d contact.",
+        "other": "SIM card can store %1$d contacts."
+      },
+      "tr": {
+        "one": "SIM karta %1$d kişi kaydedilebilir.",
+        "other": "SIM karta %1$d kişi kaydedilebilir."
+      }
+    },
+    "foundTooManyContacts_plurals": {
+      "en": {
+        "one": "Found more than %d contact.",
+        "other": "Found more than %d contacts."
+      },
+      "tr": {
+        "one": "%d kişiden fazlası bulundu.",
+        "other": "%d kişiden fazlası bulundu."
+      }
+    },
+    "group_add_success_toast": {
+      "en": {
+        "one": "%1$d contact added",
+        "other": "%1$d contacts added"
+      },
+      "tr": {
+        "one": "%1$d kişi eklendi",
+        "other": "%1$d kişi eklendi"
+      }
+    },
+    "group_list_num_contacts_in_group": {
+      "en": {
+        "one": "%1$d person",
+        "other": "%1$d people"
+      },
+      "tr": {
+        "one": "%1$d kişi",
+        "other": "%1$d kişi"
+      }
+    },
+    "group_list_num_numbers_in_group": {
+      "en": {
+        "one": "%1$d number",
+        "other": "%1$d numbers"
+      },
+      "tr": {
+        "one": "%1$d numara",
+        "other": "%1$d numara"
+      }
+    },
+    "group_sms_error_message": {
+      "en": {
+        "one": "SMS can't have more than %d recipient.",
+        "other": "SMS can't have more than %d recipients."
+      },
+      "tr": {
+        "one": "SMS'in %d kişiden fazla alıcısı olamaz.",
+        "other": "SMS'in %d kişiden fazla alıcısı olamaz."
+      }
+    },
+    "hint_search_contacts": {
+      "en": {
+        "one": "%1$d contact",
+        "other": "%1$d contacts"
+      },
+      "tr": {
+        "one": "%1$d kişi",
+        "other": "%1$d kişi"
+      }
+    },
+    "hint_search_emails": {
+      "en": {
+        "one": "%1$d email",
+        "other": "%1$d emails"
+      },
+      "tr": {
+        "one": "%1$d e-posta adresi",
+        "other": "%1$d e-posta adresi"
+      }
+    },
+    "hint_search_phone_numbers": {
+      "en": {
+        "one": "%1$d number",
+        "other": "%1$d numbers"
+      },
+      "tr": {
+        "one": "%1$d numara",
+        "other": "%1$d numara"
+      }
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {
+        "one": "1 dakika içerisinde",
+        "other": "%d dakika içerisinde"
+      }
+    },
+    "label_duplicate_count_plurals": {
+      "en": {
+        "one": "(%1$d)",
+        "other": "(%1$d)"
+      },
+      "tr": {
+        "one": "(%1$d)",
+        "other": "(%1$d)"
+      }
+    },
+    "less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "listTotalAllContacts": {
+      "en": {
+        "one": "%d contact",
+        "other": "%d contacts"
+      },
+      "tr": {
+        "one": "%d kişi",
+        "other": "%d kişi"
+      }
+    },
+    "merge_contact_message_plurals": {
+      "en": {
+        "one": "%1$d contacts with partially identical info",
+        "other": "%1$d contacts with partially identical info"
+      },
+      "tr": {
+        "one": "%1$d kişi kısmen yinelenen veri içeriyor",
+        "other": "%1$d kişi kısmen yinelenen veri içeriyor"
+      }
+    },
+    "miuix_appcompat_items_selected": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "notification_missedCallsMsg": {
+      "en": {
+        "one": "%d missed call",
+        "other": "%d missed calls"
+      },
+      "tr": {
+        "one": "%d cevapsız arama",
+        "other": "%d cevapsız arama"
+      }
+    },
+    "numSelectedSimContacts": {
+      "en": {
+        "zero": "%1$d selected",
+        "one": "%1$d selected",
+        "other": "%1$d selected"
+      },
+      "tr": {
+        "one": "%1$d kişi seçildi",
+        "other": "%1$d kişi seçildi"
+      }
+    },
+    "num_contacts_in_group": {
+      "en": {
+        "one": "%1$d person from %2$s",
+        "other": "%1$d people from %2$s"
+      },
+      "tr": {
+        "one": "%2$s grubundan %1$d kişi",
+        "other": "%2$s grubundan %1$d kişi"
+      }
+    },
+    "num_minutes_ago": {
+      "en": {
+        "one": "1 minute ago",
+        "other": "%d minutes ago"
+      },
+      "tr": {
+        "one": "1 dakika önce",
+        "other": " %d dakika önce"
+      }
+    },
+    "number_of_items_selected": {
+      "en": {
+        "one": "%1$d selected",
+        "other": "%1$d selected"
+      },
+      "tr": {
+        "one": "%1$d öge seçildi",
+        "other": "%1$d öge seçildi"
+      }
+    },
+    "private_access_selected": {
+      "en": {
+        "one": "Selected (%1$d) item",
+        "other": "Selected (%1$d) items"
+      },
+      "tr": {
+        "one": "(%1$d) öge seçildi",
+        "other": "(%1$d) öge seçildi"
+      }
+    },
+    "searchFoundContacts": {
+      "en": {
+        "one": "%d found",
+        "other": "%d found"
+      },
+      "tr": {
+        "one": "%d bulundu",
+        "other": "%d bulundu"
+      }
+    },
+    "select_all_exceed_plurals": {
+      "en": {
+        "one": "Select no more than %1$d, can't select all",
+        "other": "Select no more than %1$d, can't select all"
+      },
+      "tr": {
+        "one": "En fazla %1$d adet seçebilirsiniz, tamamı seçilemiyor",
+        "other": "En fazla %1$d adet seçebilirsiniz, tamamı seçilemiyor"
+      }
+    },
+    "smart_group_member_count": {
+      "en": {
+        "one": "%1$d person",
+        "other": "%1$d people"
+      },
+      "tr": {
+        "one": "%1$d kişi",
+        "other": "%1$d kişi"
+      }
+    }
+  },
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "contacts",
+    "phase": "phase3_apps",
+    "label": "Kişiler & Çevirici (Contacts)",
+    "target_package": "com.android.contacts",
+    "apk_path": "work/hyperos4_apks/contacts.apk"
+  }
+}

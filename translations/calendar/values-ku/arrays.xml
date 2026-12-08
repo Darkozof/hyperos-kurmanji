@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="account_sync_frequency">
+        <item>Destî</item>
+        <item>Her %d xulekan</item>
+        <item>Her saet</item>
+        <item>Her %d saetan</item>
+        <item>Her %d saetan</item>
+    </string-array>
+    <string-array name="aquarius_info">
+        <item>dewik</item>
+        <item>Dewik</item>
+    </string-array>
+    <string-array name="aries_info">
+        <item>beran</item>
+        <item>Beran</item>
+    </string-array>
+    <string-array name="cancer_info">
+        <item>kêvjal</item>
+        <item>Kêvjal</item>
+    </string-array>
+    <string-array name="capricorn_info">
+        <item>karik</item>
+        <item>Karik</item>
+    </string-array>
+    <string-array name="change_response_labels">
+        <item>Tenê ev çalakî</item>
+        <item>Hemû çalakiyên rêzê</item>
+    </string-array>
+    <string-array name="close_alarm_repeating_labels">
+        <item>Tenê ji bo vê carê</item>
+        <item>Bibîranîna dubarekirî bigire</item>
+    </string-array>
+    <string-array name="date_calculate_spinner">
+        <item>Pêş</item>
+        <item>Paş</item>
+    </string-array>
+    <string-array name="delete_repeating_labels">
+        <item>Tenê ev çalakî</item>
+        <item>Ev û çalakiyên pêşerojê</item>
+        <item>Hemû çalakî</item>
+    </string-array>
+    <string-array name="gemini_info">
+        <item>cêwî</item>
+        <item>Cêwî</item>
+    </string-array>
+    <string-array name="leo_info">
+        <item>şêr</item>
+        <item>Şêr</item>
+    </string-array>
+    <string-array name="libra_info">
+        <item>terazî</item>
+        <item>Terazî</item>
+    </string-array>
+    <string-array name="locale_calendar_array">
+        <item>Tune</item>
+        <item>Salnameya Çînî ya kevneşopî</item>
+        <item>Salnameya Îslamî</item>
+        <item>Salnameya Îbranî</item>
+        <item>Salnameya Japonî</item>
+        <item>Salnameya Farisî</item>
+        <item>Salnameya Hindî</item>
+        <item>Salnameya Bûdîst</item>
+    </string-array>
+    <string-array name="months_English_array">
+        <item>Rêbendan</item>
+        <item>Sibat</item>
+        <item>Adar</item>
+        <item>Nîsan</item>
+        <item>Gulan</item>
+        <item>Hezîran</item>
+        <item>Tîrmeh</item>
+        <item>Tebax</item>
+        <item>Îlon</item>
+        <item>Cotmeh</item>
+        <item>Mijdar</item>
+        <item>Berfanbar</item>
+    </string-array>
+    <string-array name="open_alarm_repeating_labels">
+        <item>Tenê ji bo vê carê</item>
+        <item>Bibîranîna dubarekirî saz bike</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Mêr</item>
+        <item>Jin</item>
+    </string-array>
+    <string-array name="pisces_info">
+        <item>masî</item>
+        <item>Masî</item>
+    </string-array>
+    <string-array name="prefEntries_alerts_popup_new">
+        <item>Girtî</item>
+        <item>Ji bo hemû çalakiyan</item>
+        <item>Ji bo çalakiyên demhestiyar</item>
+    </string-array>
+    <string-array name="prefEntries_alerts_vibrateWhen">
+        <item>Her tim</item>
+        <item>Tenê dema dengê zengilê bêdeng be</item>
+        <item>Qet</item>
+    </string-array>
+    <string-array name="preferences_week_start_day_labels">
+        <item>Berdestiya herêmê</item>
+        <item>Şemî</item>
+        <item>Yekşem</item>
+        <item>Duşem</item>
+    </string-array>
+    <string-array name="repeat_choose_day">
+        <item>1.</item>
+        <item>2.</item>
+        <item>3.</item>
+        <item>4.</item>
+        <item>5.</item>
+        <item>6.</item>
+        <item>7.</item>
+        <item>8.</item>
+        <item>9.</item>
+        <item>10.</item>
+        <item>11.</item>
+        <item>12.</item>
+        <item>13.</item>
+        <item>14.</item>
+        <item>15.</item>
+        <item>16.</item>
+        <item>17.</item>
+        <item>18.</item>
+        <item>19.</item>
+        <item>20.</item>
+        <item>21.</item>
+        <item>22.</item>
+        <item>23.</item>
+        <item>24.</item>
+        <item>25.</item>
+        <item>26.</item>
+        <item>27.</item>
+        <item>28.</item>
+        <item>29.</item>
+        <item>30.</item>
+        <item>31.</item>
+    </string-array>
+    <string-array name="repeat_choose_end">
+        <item>Qet</item>
+        <item>Dem</item>
+        <item>Hejmar</item>
+    </string-array>
+    <string-array name="repeat_choose_month">
+        <item>Rêb</item>
+        <item>Sib</item>
+        <item>Ada</item>
+        <item>Nîs</item>
+        <item>Gul</item>
+        <item>Hez</item>
+        <item>Tîr</item>
+        <item>Teb</item>
+        <item>Îlo</item>
+        <item>Cot</item>
+        <item>Mij</item>
+        <item>Ber</item>
+    </string-array>
+    <string-array name="repeat_choose_week_left">
+        <item>yekem</item>
+        <item>duyem</item>
+        <item>sêyem</item>
+        <item>çarem</item>
+        <item>dawîn</item>
+    </string-array>
+    <string-array name="repeat_choose_week_right">
+        <item>Duş - Înî</item>
+        <item>Dawiya hefteyê</item>
+        <item>Hemû hefte</item>
+    </string-array>
+    <string-array name="repeat_choose_weekday">
+        <item>Duş</item>
+        <item>Sêş</item>
+        <item>Çar</item>
+        <item>Pên</item>
+        <item>Înî</item>
+        <item>Şem</item>
+        <item>Yek</item>
+    </string-array>
+    <string-array name="repeat_countdown">
+        <item>Qet</item>
+        <item>Mehane</item>
+        <item>Salane</item>
+    </string-array>
+    <string-array name="repeat_frequency_spinner">
+        <item>roj</item>
+        <item>hefte</item>
+        <item>meh</item>
+        <item>sal</item>
+    </string-array>
+    <string-array name="repeat_monthly_on_day_count_values">
+        <item>Duşema yekem</item>
+        <item>Sêşema yekem</item>
+        <item>Çarşema yekem</item>
+        <item>Pêncşema yekem</item>
+        <item>Îniya yekem</item>
+        <item>Şemiya yekem</item>
+        <item>Yekşema yekem</item>
+        <item>Duşema duyem</item>
+        <item>Sêşema duyem</item>
+        <item>Çarşema duyem</item>
+        <item>Pêncşema duyem</item>
+        <item>Îniya duyem</item>
+        <item>Şemiya duyem</item>
+        <item>Yekşema duyem</item>
+        <item>Duşema sêyem</item>
+        <item>Sêşema sêyem</item>
+        <item>Çarşema sêyem</item>
+        <item>Pêncşema sêyem</item>
+        <item>Îniya sêyem</item>
+        <item>Şemiya sêyem</item>
+        <item>Yekşema sêyem</item>
+        <item>Duşema çarem</item>
+        <item>Sêşema çarem</item>
+        <item>Çarşema çarem</item>
+        <item>Pêncşema çarem</item>
+        <item>Îniya çarem</item>
+        <item>Şemiya çarem</item>
+        <item>Yekşema çarem</item>
+        <item>Duşema dawîn</item>
+        <item>Sêşema dawîn</item>
+        <item>Çarşema dawîn</item>
+        <item>Pêncşema dawîn</item>
+        <item>Îniya dawîn</item>
+        <item>Şemiya dawîn</item>
+        <item>Yekşema dawîn</item>
+    </string-array>
+    <string-array name="response_labels1">
+        <item>Bersiv tune</item>
+        <item>Erê</item>
+        <item>Dibe ku</item>
+        <item>Na</item>
+    </string-array>
+    <string-array name="response_labels2">
+        <item>Bersiv nede</item>
+        <item>Bipejirîne</item>
+        <item>Paşê biryarê bide</item>
+        <item>Red bike</item>
+    </string-array>
+    <string-array name="sagittarius_info">
+        <item>kevan</item>
+        <item>Kevan</item>
+    </string-array>
+    <string-array name="scorpio_info">
+        <item>dûpişk</item>
+        <item>Dûpişk</item>
+    </string-array>
+    <string-array name="taurus_info">
+        <item>ga</item>
+        <item>Ga</item>
+    </string-array>
+    <string-array name="timezone_labels_v3">
+        <item>Giravên Marşalê</item>
+        <item>Girava Midwayê</item>
+        <item>Hawayî</item>
+        <item>Alaska</item>
+        <item>Dema Pasîfîkê</item>
+        <item>Tijuana</item>
+        <item>Arizona</item>
+        <item>Chihuahua</item>
+        <item>Dema Çiyayan</item>
+        <item>Amerîkaya Navîn</item>
+        <item>Dema Navîn</item>
+        <item>Bajarê Meksîkoyê</item>
+        <item>Saskatchewan</item>
+        <item>Bogota</item>
+        <item>Dema Rojhilat</item>
+        <item>Venezûela</item>
+        <item>Dema Atlantîkê (Barbados)</item>
+        <item>Dema Atlantîkê (Kanada)</item>
+        <item>Manaus</item>
+        <item>Santiago</item>
+        <item>Newfoundland</item>
+        <item>Brazîlya</item>
+        <item>Buenos Aires</item>
+        <item>Grînlenda</item>
+        <item>Montevideo</item>
+        <item>Atlantîka Navîn</item>
+        <item>Azor</item>
+        <item>Kabo Verde</item>
+        <item>Kazablanka</item>
+        <item>London</item>
+        <item>Dublîn</item>
+        <item>Amsterdam</item>
+        <item>Berlîn</item>
+        <item>Belgrad</item>
+        <item>Bruksel</item>
+        <item>Sarayevo</item>
+        <item>Windhoek</item>
+        <item>Dema Afrîkaya R.</item>
+        <item>Eman</item>
+        <item>Atîna</item>
+        <item>Stenbol</item>
+        <item>Bêrût</item>
+        <item>Qahîre</item>
+        <item>Helsînkî</item>
+        <item>Quds</item>
+        <item>Mînsk</item>
+        <item>Harare</item>
+        <item>Bexda</item>
+        <item>Moskow</item>
+        <item>Kuweyt</item>
+        <item>Naîrobî</item>
+        <item>Tehran</item>
+        <item>Bakû</item>
+        <item>Tiflîs</item>
+        <item>Êrîvan</item>
+        <item>Dubaî</item>
+        <item>Kabûl</item>
+        <item>Karaçî</item>
+        <item>Uralsk</item>
+        <item>Yekaterînburg</item>
+        <item>Kolkata</item>
+        <item>Srî Lanka</item>
+        <item>Katmandû</item>
+        <item>Astana</item>
+        <item>Yangon</item>
+        <item>Krasnoyarsk</item>
+        <item>Bangkok</item>
+        <item>Pekîn</item>
+        <item>Chongqing</item>
+        <item>Hong Kong</item>
+        <item>Makao</item>
+        <item>Sîngapûr</item>
+        <item>Îrkûtsk</item>
+        <item>Kuala Lumpur</item>
+        <item>Perth</item>
+        <item>Taîpey</item>
+        <item>Seûl</item>
+        <item>Tokyo</item>
+        <item>Yakûtsk</item>
+        <item>Adelaide</item>
+        <item>Darwin</item>
+        <item>Brisbane</item>
+        <item>Hobart</item>
+        <item>Sîdney</item>
+        <item>Kanbera</item>
+        <item>Vladîvostok</item>
+        <item>Guam</item>
+        <item>Magadan</item>
+        <item>Auckland</item>
+        <item>Fîjî</item>
+        <item>Tonga</item>
+    </string-array>
+    <string-array name="virgo_info">
+        <item>simbile</item>
+        <item>Simbile</item>
+    </string-array>
+    <string-array name="week_header_name">
+        <item>YEK</item>
+        <item>DUŞ</item>
+        <item>SÊŞ</item>
+        <item>ÇAR</item>
+        <item>PÊN</item>
+        <item>ÎNÎ</item>
+        <item>ŞEM</item>
+    </string-array>
+    <string-array name="week_header_name_phone_landscape">
+        <item>Yek</item>
+        <item>Duş</item>
+        <item>Sêş</item>
+        <item>Çar</item>
+        <item>Pên</item>
+        <item>Înî</item>
+        <item>Şem</item>
+    </string-array>
+    <string-array name="widget_style_list">
+        <item>Zelal</item>
+        <item>Paşperdeya spî</item>
+    </string-array>
+    <string-array name="year_view_week_header_name">
+        <item>Y</item>
+        <item>D</item>
+        <item>S</item>
+        <item>Ç</item>
+        <item>P</item>
+        <item>Î</item>
+        <item>Ş</item>
+    </string-array>
+</resources>

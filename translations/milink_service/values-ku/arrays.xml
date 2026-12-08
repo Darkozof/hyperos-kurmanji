@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="passport_account_user_gender_name">
+        <item>Mêr</item>
+        <item>Jin</item>
+    </string-array>
+    <string-array name="settings_search_connection_home">
+        <item>Hevgirêdan</item>
+        <item>Hevgirêdan/Hevgirêdan</item>
+        <item>Hevgirêdana cîhazan, Xizmetên hevgirêdana cîhazan, Xiaomi, Xiaomi AIoT, AIoT, Screen Combo, girêdana jîr, Xiaomi Smart Hub, Hevgirêdan, Duo, telefona Xiaomi, laptopa Xiaomi, Pirdîmender, Duet, veguhastina dîmenderê, sepanan bike yek, veguhestin, Veguhestina sepanê, Neynik, Ekosîstema Xiaomi, girêdana cîhazan</item>
+    </string-array>
+    <string-array name="settings_search_connection_privacy">
+        <item>Nepenî</item>
+        <item>Hevgirêdan/Nepenî</item>
+        <item>Nepenî û hevgirêdan, Nepenî</item>
+    </string-array>
+    <string-array name="settings_search_connection_service">
+        <item>Hevgirêdan</item>
+        <item>Hevgirêdan/Hevgirêdan</item>
+        <item>Xizmetên hevgirêdanê, Hevgirêdan</item>
+    </string-array>
+    <string-array name="settings_search_mi_share">
+        <item>Xiaomi Share</item>
+        <item>Hevgirêdan/Xiaomi Share</item>
+        <item>Xiaomi Share</item>
+    </string-array>
+    <string-array name="settings_search_mi_share_tap_share">
+        <item>Ji bo parvekirinê dest lê bide</item>
+        <item>Hevgirêdan/Ji bo parvekirinê dest lê bide</item>
+        <item>Ji bo parvekirinê dest lê bide</item>
+    </string-array>
+    <string-array name="settings_search_relay_call">
+        <item>Hevdemkirina bangkirinê</item>
+        <item>Hevgirêdan/Hevdemkirina bangkirinê</item>
+        <item>Hevdemkirina bangkirinê</item>
+    </string-array>
+    <string-array name="settings_search_relay_network">
+        <item>Alîkariya torê</item>
+        <item>Hevgirêdan/Alîkariya torê</item>
+        <item>Alîkariya torê</item>
+    </string-array>
+    <string-array name="settings_search_relay_network_2">
+        <item>Girêdana parvekirî</item>
+        <item>Hevgirêdan/Girêdana parvekirî</item>
+        <item>Girêdana parvekirî</item>
+    </string-array>
+    <string-array name="settings_search_relay_network_global">
+        <item>Hevdemkirina torê</item>
+        <item>Hevgirêdan/Hevdemkirina torê</item>
+        <item>Hevdemkirina torê</item>
+    </string-array>
+    <string-array name="settings_search_screen_cast">
+        <item>Veguhêze dîmenderê</item>
+        <item>Hevgirêdan/Veguhêze dîmenderê</item>
+        <item>Veguhêze dîmenderê, Paceyê biçûk bike, Dema dîmender girtî be veguhêze dîmenderê</item>
+    </string-array>
+    <string-array name="settings_search_screen_cast_help">
+        <item>Alîkarî</item>
+        <item>Hevgirêdan/Veguhêze dîmenderê/Alîkarî</item>
+        <item>Alîkarî</item>
+    </string-array>
+    <string-array name="settings_search_share_Launcher">
+        <item>Dîmendera sereke+</item>
+        <item>Hevgirêdan/Dîmendera sereke+</item>
+        <item>Dîmendera sereke+</item>
+    </string-array>
+    <string-array name="settings_search_share_camera">
+        <item>Kameraya navbera cîhazan</item>
+        <item>Hevgirêdan/Kameraya navbera cîhazan</item>
+        <item>Kameraya navbera cîhazan</item>
+    </string-array>
+    <string-array name="settings_search_share_clipboard">
+        <item>Pano</item>
+        <item>Hevgirêdan/Pano</item>
+        <item>Pano</item>
+    </string-array>
+    <string-array name="settings_search_share_file">
+        <item>Pelên navbera cîhazan</item>
+        <item>Hevgirêdan/Pelên navbera cîhazan</item>
+        <item>Pelên navbera cîhazan</item>
+    </string-array>
+    <string-array name="settings_search_share_notify">
+        <item>Agahdariyên navbera cîhazan</item>
+        <item>Hevgirêdan/Agahdarî</item>
+        <item>Agahdariyên navbera cîhazan</item>
+    </string-array>
+    <string-array name="settings_search_upay">
+        <item>Dravdanên navbera cîhazan</item>
+        <item>Hevgirêdan/Dravdanên navbera cîhazan</item>
+        <item>Dravdanên navbera cîhazan;di navbera cîhazan de dravdanê bike</item>
+    </string-array>
+</resources>

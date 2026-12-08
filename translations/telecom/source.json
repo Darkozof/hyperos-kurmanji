@@ -1,0 +1,1879 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_menu_overflow_description": {
+      "en": "More options",
+      "tr": "Diğer seçenekler"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_activity_chooser_view_see_all": {
+      "en": "See all",
+      "tr": "Tümünü göster"
+    },
+    "abc_activitychooserview_choose_application": {
+      "en": "Choose an app",
+      "tr": "Bir uygulama seçin"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_query": {
+      "en": "Search query",
+      "tr": "Arama sorgusu"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_shareactionprovider_share_with": {
+      "en": "Share with",
+      "tr": "Şununla paylaş:"
+    },
+    "abc_shareactionprovider_share_with_application": {
+      "en": "Share with %s",
+      "tr": "%s ile paylaş"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "accessibility_call_muted": {
+      "en": "Call muted.",
+      "tr": "Çağrı sesi kapatıldı."
+    },
+    "accessibility_sliding_button_state_description_off": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "accessibility_sliding_button_state_description_on": {
+      "en": "Turned on",
+      "tr": "Açıldı"
+    },
+    "accessibility_speakerphone_enabled": {
+      "en": "Speakerphone enabled.",
+      "tr": "Hoparlör etkin."
+    },
+    "accessibility_tab_state_description_unselect": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "add_blocked_dialog_body": {
+      "en": "Block calls and texts from",
+      "tr": "Şu numaradan gelen aramaları ve kısa mesajları engelle:"
+    },
+    "add_blocked_number_hint": {
+      "en": "Phone number",
+      "tr": "Telefon numarası"
+    },
+    "add_vm_number_str": {
+      "en": "Add number",
+      "tr": "Numara ekle"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "alert_outgoing_call": {
+      "en": "Placing this call will end your %1$s call.",
+      "tr": "Bu çağrıyı yaptığınızda %1$s çağrınız sona erecek."
+    },
+    "alert_outgoing_call_null_app_name": {
+      "en": "Placing this call will end your incoming call.",
+      "tr": "Bu aramayı yaptığınızda, gelen aramanız sona erecek."
+    },
+    "alert_place_outgoing_call_with_redirection": {
+      "en": "Redirect call using %1$s",
+      "tr": "%1$s uygulamasını kullanarak aramayı yönlendir"
+    },
+    "alert_place_unredirect_outgoing_call": {
+      "en": "Call using my phone number",
+      "tr": "Telefon numaramı kullanarak ara"
+    },
+    "alert_redirect_outgoing_call_or_not": {
+      "en": "Choose how to place this call",
+      "tr": "Bu aramanın nasıl yapılacağını seçin"
+    },
+    "alert_redirect_outgoing_call_timeout": {
+      "en": "Call can't be placed by %1$s. Try using a different call redirecting app or contacting the developer for help.",
+      "tr": "Arama %1$s ile yapılamaz. Farklı bir arama yönlendirme uygulaması kullanmayı veya yardım almak için geliştirici ile iletişime geçmeyi deneyin."
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "android_system_label": {
+      "en": "Android System",
+      "tr": "Android Sistemi"
+    },
+    "answer_incoming_call": {
+      "en": "Answer",
+      "tr": "Cevapla"
+    },
+    "answering_ends_other_call": {
+      "en": "Answering will end your %1$s call",
+      "tr": "Çağrıyı cevapladığınızda %1$s çağrınız sona erecek"
+    },
+    "answering_ends_other_calls": {
+      "en": "Answering will end your %1$s calls",
+      "tr": "Çağrıyı cevapladığınızda %1$s çağrılarınız sona erecek"
+    },
+    "answering_ends_other_managed_call": {
+      "en": "Answering will end your ongoing call",
+      "tr": "Çağrıyı cevapladığınızda, devam eden çağrı sona erecek"
+    },
+    "answering_ends_other_managed_calls": {
+      "en": "Answering will end your ongoing calls",
+      "tr": "Çağrıyı cevapladığınızda, devam eden çağrılar sona erecek"
+    },
+    "answering_ends_other_managed_video_call": {
+      "en": "Answering will end your ongoing video call",
+      "tr": "Cevapladığınızda, devam eden görüntülü görüşme sona erecek"
+    },
+    "answering_ends_other_video_call": {
+      "en": "Answering will end your %1$s video call",
+      "tr": "Cevapladığınızda %1$s görüntülü görüşmeniz sona erecek"
+    },
+    "anti_fraud_notification_msg": {
+      "en": "Return this call to avoid telecom fraud",
+      "tr": "Telekom dolandırıcılığından kaçınmak için bu çağrıya geri dönün"
+    },
+    "anti_fraud_notification_title": {
+      "en": "Anti-fraud warning",
+      "tr": "Dolandırıcılığa karşı uyarı"
+    },
+    "apple_answer_relay_call_text": {
+      "en": "Call switched back to iPhone",
+      "tr": "Arama tekrar iPhone'a geçirildi."
+    },
+    "apple_miss_relay_call_text": {
+      "en": "From",
+      "tr": "Başlangıç"
+    },
+    "back": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "block_button": {
+      "en": "Block",
+      "tr": "Engelle"
+    },
+    "block_number": {
+      "en": "Add a number",
+      "tr": "Numara ekle"
+    },
+    "blocked_numbers": {
+      "en": "Blocked numbers",
+      "tr": "Engellenen numaralar"
+    },
+    "blocked_numbers_block_emergency_number_message": {
+      "en": "Unable to block emergency number.",
+      "tr": "Acil durum numarası engellenemedi."
+    },
+    "blocked_numbers_butter_bar_body": {
+      "en": "After you dial or text an emergency number, blocking is turned off to ensure that emergency services can contact you.",
+      "tr": "Bir acil durum numarasını çevirmenizin veya acil durum numarasına kısa mesaj göndermenizin ardından acil durum hizmetlerinin size ulaşabilmesi için engelleme kapatılır."
+    },
+    "blocked_numbers_butter_bar_button": {
+      "en": "Re-enable now",
+      "tr": "Şimdi yeniden etkinleştir"
+    },
+    "blocked_numbers_butter_bar_title": {
+      "en": "Blocking temporarily off",
+      "tr": "Engelleme geçici olarak kapalı"
+    },
+    "blocked_numbers_msg": {
+      "en": "You won't receive calls or texts from blocked numbers. When you make an emergency call, rejection settings are automatically turned off.",
+      "tr": "Engellenen numaralardan gelen çağrıları veya kısa mesajları almazsınız. Acil durum araması yaptığınızda reddetme ayarları otomatik olarak devre dışı bırakılır."
+    },
+    "blocked_numbers_number_already_blocked_message": {
+      "en": "%1$s is already blocked.",
+      "tr": "%1$s zaten engellenmiş durumda."
+    },
+    "blocked_numbers_number_blocked_message": {
+      "en": "%1$s blocked",
+      "tr": "%1$s engellendi"
+    },
+    "blocked_numbers_number_unblocked_message": {
+      "en": "%1$s unblocked",
+      "tr": "%1$s numaralı telefonun engellemesi kaldırıldı"
+    },
+    "calendar_date_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "calendar_date_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "callFailed_already_ringing": {
+      "en": "Cannot place a call as there is an unanswered incoming call. Answer or reject the incoming call prior to placing a new call.",
+      "tr": "Gelen arama olduğu için arama yapılamıyor. Yeni bir arama yapmadan önce gelen aramayı cevaplayın veya reddedin."
+    },
+    "callFailed_outgoing_already_present": {
+      "en": "Cannot place a call as there is already another call connecting. Wait for the call to be answered or disconnect it before placing another call.",
+      "tr": "Bağlanmaya çalışılan başka bir arama olduğu için arama yapılamıyor. Yeni bir arama yapmadan önce aramanın cevaplanmasını bekleyin veya aramayı sonlandırın."
+    },
+    "callFailed_reject_mmi": {
+      "en": "This MMI code is not available for calls across multiple accounts.",
+      "tr": "Bu MMI kodu, birden fazla hesaptan arama yapılırken kullanılamaz."
+    },
+    "callFailed_simError": {
+      "en": "SIM card error",
+      "tr": "SIM kart hatası"
+    },
+    "callFailed_too_many_calls_exclude_merge": {
+      "en": "Cannot place a call as there are already two calls in progress. Disconnect one of the calls prior to placing a new call.",
+      "tr": "Devam eden iki arama olduğu için arama yapılamıyor. Yeni bir arama yapmadan önce aramalardan birini sonlandırın."
+    },
+    "callFailed_too_many_calls_include_merge": {
+      "en": "Cannot place a call as there are already two calls in progress. Disconnect one of the calls or merge them into a conference prior to placing a new call.",
+      "tr": "Devam eden iki arama olduğu için arama yapılamıyor. Yeni bir arama yapmadan önce aramalardan birini sonlandırın veya iki aramayı bir konferans aramasında birleştirin."
+    },
+    "callFailed_unholdable_call": {
+      "en": "Cannot place a call as there is an unholdable call. Disconnect the call prior to placing a new call.",
+      "tr": "Bekletilemeyen bir arama devam ettiğinden arama yapılamıyor. Yeni bir arama yapmadan önce mevcut aramayı sonlandırın."
+    },
+    "callSwapFailed_unholdable_call": {
+      "en": "Cannot swap the active call because it does not support holding. Disconnect the call to make the held call active.",
+      "tr": "Bekletme özelliği desteklenmediğinden etkin arama değiştirilemiyor. Beklemedeki aramayı etkinleştirmek için mevcut aramayı sonlandırın."
+    },
+    "call_hangup_fail_during_merge": {
+      "en": "Call cannot be disconnected during a merge.",
+      "tr": "Birleştirilmiş aramadayken görüşme sonlandırılamaz."
+    },
+    "call_notification_answer_action": {
+      "en": "Answer",
+      "tr": "Yanıtla"
+    },
+    "call_notification_answer_video_action": {
+      "en": "Video",
+      "tr": "Video"
+    },
+    "call_notification_decline_action": {
+      "en": "Decline",
+      "tr": "Reddet"
+    },
+    "call_notification_hang_up_action": {
+      "en": "Hang Up",
+      "tr": "Kapat"
+    },
+    "call_notification_incoming_text": {
+      "en": "Incoming call",
+      "tr": "Gelen arama"
+    },
+    "call_notification_ongoing_text": {
+      "en": "Ongoing call",
+      "tr": "Devam eden arama"
+    },
+    "call_notification_screening_text": {
+      "en": "Screening an incoming call",
+      "tr": "Gelen arama süzülüyor"
+    },
+    "call_streaming_notification_action_hang_up": {
+      "en": "Hang up",
+      "tr": "Görüşmeyi bitir"
+    },
+    "call_streaming_notification_action_switch_here": {
+      "en": "Switch here",
+      "tr": "Buraya dön"
+    },
+    "call_streaming_notification_body": {
+      "en": "Streaming audio to other device",
+      "tr": "Ses başka bir cihaza aktarılıyor"
+    },
+    "callendpoint_name_bluetooth": {
+      "en": "Bluetooth",
+      "tr": "Bluetooth"
+    },
+    "callendpoint_name_earpiece": {
+      "en": "Earpiece",
+      "tr": "Kulaklık"
+    },
+    "callendpoint_name_speaker": {
+      "en": "Speaker",
+      "tr": "Hoparlör"
+    },
+    "callendpoint_name_streaming": {
+      "en": "External",
+      "tr": "Harici"
+    },
+    "callendpoint_name_unknown": {
+      "en": "Unknown",
+      "tr": "Bilinmiyor"
+    },
+    "callendpoint_name_wiredheadset": {
+      "en": "Wired headset",
+      "tr": "Kablolu mikrofonlu kulaklık"
+    },
+    "can_not_dial_vt_while_voice_prompt": {
+      "en": "Can't make a video call while a voice call is in progress",
+      "tr": "Sesli arama yapılıyorken görüntülü arama yapılamıyor"
+    },
+    "can_not_dial_while_vt_prompt": {
+      "en": "Can't dial while a video call in process",
+      "tr": "Görüntü arama yapılıyorken aranamıyor"
+    },
+    "cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "cant_call_due_to_dsdstransition_invalid_sub": {
+      "en": "Current account isn't valid. Can't place calls.",
+      "tr": "Mevcut hesap geçerli değil. Arama yapılamıyor."
+    },
+    "cant_call_due_to_no_supported_service": {
+      "en": "Can't make call. Check your device's connection.",
+      "tr": "Arama yapılamıyor. Cihazınızın bağlantısını kontrol edin."
+    },
+    "cant_call_due_to_ongoing_call": {
+      "en": "Call cannot be placed due to your %1$s call.",
+      "tr": "Devam eden %1$s çağrınız nedeniyle telefon araması yapılamıyor."
+    },
+    "cant_call_due_to_ongoing_calls": {
+      "en": "Call cannot be placed due to your %1$s calls.",
+      "tr": "Devam eden %1$s çağrılarınız nedeniyle telefon araması yapılamıyor."
+    },
+    "cant_call_due_to_ongoing_unknown_call": {
+      "en": "Call cannot be placed due to a call in another app.",
+      "tr": "Başka bir uygulamada devam eden çağrınız nedeniyle telefon araması yapılamıyor."
+    },
+    "change_default_call_screening_dialog_affirmative": {
+      "en": "Set Default",
+      "tr": "Varsayılan Olarak Ayarla"
+    },
+    "change_default_call_screening_dialog_negative": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "change_default_call_screening_dialog_title": {
+      "en": "Make %s your default call screening app?",
+      "tr": "%s varsayılan arama filtreleme uygulamanız yapılsın mı?"
+    },
+    "change_default_call_screening_warning_message": {
+      "en": "%s will be able to see information about callers not in your contacts and will be able to block these calls. Only apps you trust should be set as the default call screening app.",
+      "tr": "%s, kişileriniz arasında bulunmayan arayanlarla ilgili bilgileri görebilecek ve bu aramaları engelleyebilecek. Yalnızca güvendiğiniz uygulamalar varsayılan arama filtreleme uygulaması olarak ayarlanmalıdır."
+    },
+    "change_default_call_screening_warning_message_for_disable_old_app": {
+      "en": "%s will no longer be able to screen calls.",
+      "tr": "%s artık aramaları filtreleyemeyecek."
+    },
+    "change_default_dialer_dialog_affirmative": {
+      "en": "Set Default",
+      "tr": "Varsayılan Uygulamayı Ayarla"
+    },
+    "change_default_dialer_dialog_negative": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "change_default_dialer_dialog_title": {
+      "en": "Make %s your default Phone app?",
+      "tr": "%s varsayılan Telefon uygulamanız yapılsın mı?"
+    },
+    "change_default_dialer_warning_message": {
+      "en": "%s will be able to place and control all aspects of calls. Only apps you trust should be set as the default Phone app.",
+      "tr": "%s uygulaması üzerinden çağrı yapabilecek ve çağrıları her yönüyle kontrol edebileceksiniz. Yalnızca güvendiğiniz uygulamalar varsayılan Telefon uygulaması olarak ayarlanmalıdır."
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": "Temizle"
+    },
+    "close": {
+      "en": "Turn off",
+      "tr": "Kapat"
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": "Çin Geleneksel Takvimi"
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": "Tarih ve saati ayarla"
+    },
+    "decline_incoming_call": {
+      "en": "Decline",
+      "tr": "Reddet"
+    },
+    "default_dialer_reset_prompt": {
+      "en": "Looks like multiple errors have occurred while using %s. Make MIUI's dialer your default phone app now?",
+      "tr": "%s kullanırken birden fazla hata oluşmuş gibi görünüyor. MIUI'nin çeviricisi şimdi varsayılan telefon uygulaması yapılsın mı?"
+    },
+    "delete_icon_description": {
+      "en": "Unblock",
+      "tr": "Engellemeyi kaldır"
+    },
+    "dial_conference_fail_prompt": {
+      "en": "Can't dial conference directly because current network doesn't support VoLTE.",
+      "tr": "Mevcut ağ VoLTE özelliğini desteklemediğinden doğrudan konferans araması yapılamıyor."
+    },
+    "dial_vt_fail_prompt": {
+      "en": "Current network doesn't support VoLTE. Switch to regular voice call?",
+      "tr": "Mevcut sürüm VoLTE özelliğini desteklemiyor. Normal sesli aramaya geçilsin mi?"
+    },
+    "do_not_show_again": {
+      "en": "Don't show again",
+      "tr": "Tekrar gösterme"
+    },
+    "duplicate_video_call_not_allowed": {
+      "en": "Call cannot be added at this time.",
+      "tr": "Çağrı şu anda eklenemiyor."
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "emergencyCall_reject_mmi": {
+      "en": "MMI codes cannot be dialed during an emergency call.",
+      "tr": "Acil durum aramalarında MMI kodları kullanılamaz."
+    },
+    "enable_account_preference_title": {
+      "en": "Calling accounts",
+      "tr": "Çağrı hesapları"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "fraud_toast_message": {
+      "en": "You can manage call forwarding in Settings",
+      "tr": "Ayarlar'da arama yönlendirmeyi yönetebilirsiniz"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "incall_error_call_failed": {
+      "en": "Couldn't make call.",
+      "tr": "Arama yapılamadı."
+    },
+    "incall_error_power_off": {
+      "en": "Turn off Airplane mode to make a call.",
+      "tr": "Arama yapmak için Uçak modunu kapatın."
+    },
+    "incall_error_supp_service_unknown": {
+      "en": "This service isn't supported.",
+      "tr": "Bu servis desteklenmiyor."
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "missedcall_notification_public_version_title": {
+      "en": "Phone",
+      "tr": "Telefon"
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "miuix_accessibility_title": {
+      "en": "Title",
+      "tr": "Başlık"
+    },
+    "miuix_appcompat_accessibility_collapse_state": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_appcompat_accessibility_expand_state": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "miuix_appcompat_accessibility_finish_edit_action_mode": {
+      "en": "Exit editing mode",
+      "tr": "Düzenleme modundan çık"
+    },
+    "miuix_appcompat_accessibility_new_message": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "miuix_appcompat_accessibility_start_edit_action_mode": {
+      "en": "Enter editing mode",
+      "tr": "Düzenleme moduna gir"
+    },
+    "miuix_appcompat_action_mode_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_action_mode_title_empty": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_action_sheet_default_message": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_confirm_description": {
+      "en": "Confirm",
+      "tr": "Onayla"
+    },
+    "miuix_appcompat_delete_description": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "miuix_appcompat_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_deselect_all_description": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "miuix_appcompat_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_search_input_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "miuix_appcompat_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_all_description": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_item": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_show_dialog_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_popup_show_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_progressbar_loading": {
+      "en": "Just a sec…",
+      "tr": "Yükleniyor"
+    },
+    "miuix_sbl_tracking_progress_labe_pull_to_refresh": {
+      "en": "Pull down to refresh",
+      "tr": "Yenilemek için aşağı çekin"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshed": {
+      "en": "Refreshed successfully",
+      "tr": "Başarıyla yenilendi"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshing": {
+      "en": "Refreshing…",
+      "tr": "Yenileniyor…"
+    },
+    "miuix_sbl_tracking_progress_labe_release_to_refresh": {
+      "en": "Release to refresh",
+      "tr": "Yenilemek için bırakın"
+    },
+    "miuix_sbl_tracking_progress_labe_up_nodata": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_none": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh_fail": {
+      "en": "Couldn't load items",
+      "tr": "Ögeler yüklenemedi"
+    },
+    "miuix_show_password": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "miuix_stretchablewidget_collapsed": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_stretchablewidget_expanded": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "night": {
+      "en": "Evening",
+      "tr": "Akşam"
+    },
+    "noApplications": {
+      "en": "No apps can perform this action.",
+      "tr": "Bu eylemi hiçbir uygulama gerçekleştiremez."
+    },
+    "no_vm_number": {
+      "en": "Missing voicemail number",
+      "tr": "Eksik sesli mesaj numarası"
+    },
+    "no_vm_number_msg": {
+      "en": "No voicemail number is stored on the SIM card.",
+      "tr": "SIM kartta depolanan sesli mesaj numarası yok."
+    },
+    "non_primary_user": {
+      "en": "Only the device owner can view and manage blocked numbers.",
+      "tr": "Yalnızca cihaz sahibi engellenen numaraları görüntüleyebilir ve yönetebilir."
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "notification_AI_MissedCallContent": {
+      "en": "Mi AI auto-answer",
+      "tr": ""
+    },
+    "notification_AllMissedCallTitle": {
+      "en": "All missed calls",
+      "tr": "Tüm cevapsız aramalar"
+    },
+    "notification_audioProcessing_body": {
+      "en": "%s is processing a call in the background. This app may be accessing and playing audio over the call.",
+      "tr": "%s, bir aramayı arka planda işliyor. Bu uygulama, arama üzerinden sese erişiyor ve bu sesi çalıyor olabilir."
+    },
+    "notification_audioProcessing_title": {
+      "en": "Background call",
+      "tr": "Arka plandaki arama"
+    },
+    "notification_channel_background_calls": {
+      "en": "Background calls",
+      "tr": "Arka plandaki aramalar"
+    },
+    "notification_channel_call_blocking": {
+      "en": "Call Blocking",
+      "tr": "Çağrı Engelleme"
+    },
+    "notification_channel_call_streaming": {
+      "en": "Call streaming",
+      "tr": "Görüşme aktarımı"
+    },
+    "notification_channel_disconnected_calls": {
+      "en": "Disconnected calls",
+      "tr": "Bağlantısı kesilen aramalar"
+    },
+    "notification_channel_in_call_service_crash": {
+      "en": "Crashed phone apps",
+      "tr": "Kilitlenen telefon uygulamaları"
+    },
+    "notification_channel_incoming_call": {
+      "en": "Incoming calls",
+      "tr": "Gelen çağrılar"
+    },
+    "notification_channel_missed_call": {
+      "en": "Missed calls",
+      "tr": "Cevapsız çağrılar"
+    },
+    "notification_channel_missed_call_DND": {
+      "en": "DND",
+      "tr": "Rahatsız etme"
+    },
+    "notification_disconnectedCall_body": {
+      "en": "The call to %s has been disconnected due to an emergency call being placed.",
+      "tr": "Bir acil durum araması yapıldığı için %s ile olan görüşmenin bağlantısı kesildi."
+    },
+    "notification_disconnectedCall_generic_body": {
+      "en": "Your call has been disconnected due to an emergency call being placed.",
+      "tr": "Bir acil durum araması yapıldığı için görüşmenizin bağlantısı kesildi."
+    },
+    "notification_disconnectedCall_title": {
+      "en": "Disconnected call",
+      "tr": "Aramanın bağlantısı kesildi"
+    },
+    "notification_disconnectedDialing_message": {
+      "en": "Can't place a call as another outgoing call is already dialing.",
+      "tr": "Başka bir giden arama olduğu için arama yapılamıyor."
+    },
+    "notification_incallservice_not_responding_body": {
+      "en": "Your call used the phone app that came with your device",
+      "tr": "Görüşmeniz için, cihazınızla gelen telefon uygulaması kullanıldı"
+    },
+    "notification_incallservice_not_responding_title": {
+      "en": "%s stopped responding",
+      "tr": "%s yanıt vermeyi durdurdu"
+    },
+    "notification_incoming_call": {
+      "en": "%1$s call from %2$s",
+      "tr": "%2$s adlı kullanıcıdan %1$s çağrısı"
+    },
+    "notification_incoming_video_call": {
+      "en": "%1$s video call from %2$s",
+      "tr": "%2$s adlı kullanıcıdan %1$s görüntülü görüşmesi"
+    },
+    "notification_local_voicemail_details": {
+      "en": "Voicemail is being recorded by %1$s for call from %2$s.",
+      "tr": "%2$s adlı kullanıcının araması için %1$s tarafından sesli mesaj kaydediliyor."
+    },
+    "notification_local_voicemail_public_details": {
+      "en": "Voicemail is being recorded by %1$s for a call.",
+      "tr": "%1$s tarafından bir arama için sesli mesaj kaydediliyor."
+    },
+    "notification_local_voicemail_title": {
+      "en": "Voicemail",
+      "tr": "Sesli mesaj"
+    },
+    "notification_local_voicemail_unknown_details": {
+      "en": "Voicemail is being recorded by %1$s for call from an unknown caller.",
+      "tr": "Bilinmeyen bir kullanıcının araması için %1$s tarafından sesli mesaj kaydediliyor."
+    },
+    "notification_missedCallTicker": {
+      "en": "Missed call from %s",
+      "tr": "Cevapsız çağrı: %s"
+    },
+    "notification_missedCallTitle": {
+      "en": "Missed call",
+      "tr": "Cevapsız çağrı"
+    },
+    "notification_missedCall_call_back": {
+      "en": "Call back",
+      "tr": "Geri ara"
+    },
+    "notification_missedCall_call_back_miui": {
+      "en": "Call",
+      "tr": "Ara"
+    },
+    "notification_missedCall_message": {
+      "en": "Message",
+      "tr": "Mesaj gönder"
+    },
+    "notification_missedCallsMsg": {
+      "en": "%s missed calls",
+      "tr": "%s cevapsız çağrı"
+    },
+    "notification_missedCallsTitle": {
+      "en": "Missed calls",
+      "tr": "Cevapsız çağrılar"
+    },
+    "notification_missedWorkCallTitle": {
+      "en": "Missed work call",
+      "tr": "İşle ilgili cevapsız çağrı"
+    },
+    "notification_send_to_voicemail_details": {
+      "en": "Send call from %2$s to %1$s to take a message.",
+      "tr": "Mesaj almak için %2$s adlı kişiden %1$s uygulamasına arama gönderin."
+    },
+    "notification_send_to_voicemail_public_details": {
+      "en": "Send call to %1$s to take a message.",
+      "tr": "Mesaj almak için %1$s uygulamasına arama gönderin."
+    },
+    "notification_send_to_voicemail_unknown_details": {
+      "en": "Send unknown caller to %1$s to take a message.",
+      "tr": "Mesaj almak için %1$s uygulamasına yönlendirin."
+    },
+    "outgoing_call_error_no_phone_number_supplied": {
+      "en": "To place a call, enter a valid number.",
+      "tr": "Telefon etmek için geçerli bir numara girin."
+    },
+    "outgoing_call_not_allowed_no_permission": {
+      "en": "This application cannot make outgoing calls without the Phone permission.",
+      "tr": "Bu uygulama, Telefonun izni olmadan giden çağrılar yapamaz."
+    },
+    "outgoing_call_not_allowed_user_restriction": {
+      "en": "Only emergency calls are allowed.",
+      "tr": "Yalnızca acil durum çağrılarına izin veriliyor."
+    },
+    "payphone": {
+      "en": "Payphone",
+      "tr": "Ankesörlü telefon"
+    },
+    "phone_settings_call_blocking_txt": {
+      "en": "Call Blocking",
+      "tr": "Çağrı Engelleme"
+    },
+    "phone_settings_number_not_in_contact_summary_txt": {
+      "en": "Block numbers that are not listed in your Contacts",
+      "tr": "Kişileriniz arasında bulunmayan numaralar engellenir"
+    },
+    "phone_settings_number_not_in_contact_txt": {
+      "en": "Numbers not in Contacts",
+      "tr": "Kişiler arasında bulunmayan numaralar"
+    },
+    "phone_settings_payphone_summary_txt": {
+      "en": "Block calls from pay phones",
+      "tr": "Ankesörlü telefonlardan gelen çağrılar engellenir"
+    },
+    "phone_settings_payphone_txt": {
+      "en": "Pay phone",
+      "tr": "Ankesörlü telefon"
+    },
+    "phone_settings_private_num_summary_txt": {
+      "en": "Block callers that do not disclose their number",
+      "tr": "Gizli numaradan arayanlar engellenir"
+    },
+    "phone_settings_private_num_txt": {
+      "en": "Private",
+      "tr": "Gizli"
+    },
+    "phone_settings_unavailable_summary_txt": {
+      "en": "Block calls where the number is unavailable",
+      "tr": "Bilinmeyen numara söz konusu olduğunda aramaları engelle"
+    },
+    "phone_settings_unavailable_txt": {
+      "en": "Unavailable",
+      "tr": "Bilinmiyor"
+    },
+    "phone_settings_unknown_summary_txt": {
+      "en": "Block calls from unidentified callers",
+      "tr": "Tanımlanamayan arayanlardan gelen aramaları engelle"
+    },
+    "phone_settings_unknown_txt": {
+      "en": "Unknown",
+      "tr": "Bilinmeyen numaralar"
+    },
+    "phone_strings_call_blocking_turned_off_notification_text_txt": {
+      "en": "Call Blocking disabled",
+      "tr": "Çağrı Engelleme devre dışı bırakıldı"
+    },
+    "phone_strings_call_blocking_turned_off_notification_title_txt": {
+      "en": "Call Blocking",
+      "tr": "Çağrı Engelleme"
+    },
+    "phone_strings_emergency_call_made_dialog_call_blocking_text_txt": {
+      "en": "Call Blocking has been disabled to allow emergency responders to contact you.",
+      "tr": "Acil durum müdahale ekibinin sizinle iletişime geçmesine olanak tanımak için Çağrı Engelleme devre dışı bırakıldı."
+    },
+    "phone_strings_emergency_call_made_dialog_title_txt": {
+      "en": "Emergency call made",
+      "tr": "Acil durum çağrısı yapıldı"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "private_num": {
+      "en": "Private number",
+      "tr": "Özel numara"
+    },
+    "redirect_system_dialer_toast": {
+      "en": "An error occurred with %s. Switching to system dialer app.",
+      "tr": "%s ile bir hata oluştu. Sistem çevirici uygulamasına geçiliyor."
+    },
+    "relay_limit_dialer_button": {
+      "en": "Can't use this feature with calls transferred to other devices",
+      "tr": "Bu özellik diğer cihazlara aktarılan aramalarda kullanılamaz"
+    },
+    "respond_via_sms_canned_response_1": {
+      "en": "Can't talk now. What's up?",
+      "tr": "Şimdi konuşamam. Konu nedir?"
+    },
+    "respond_via_sms_canned_response_2": {
+      "en": "I'll call you right back.",
+      "tr": "Seni hemen geri arayacağım."
+    },
+    "respond_via_sms_canned_response_3": {
+      "en": "I'll call you later.",
+      "tr": "Seni daha sonra ararım."
+    },
+    "respond_via_sms_canned_response_4": {
+      "en": "Can't talk now. Call me later?",
+      "tr": "Şimdi konuşamam. Daha sonra arar mısın?"
+    },
+    "respond_via_sms_confirmation_format": {
+      "en": "Sending message to %s.",
+      "tr": "%s numaralı telefona mesaj gönderiliyor."
+    },
+    "respond_via_sms_edittext_dialog_title": {
+      "en": "Quick response",
+      "tr": "Hızlı yanıt"
+    },
+    "respond_via_sms_failure_format": {
+      "en": "Message failed to send to %s.",
+      "tr": "%s numaralı telefona mesaj gönderilemedi."
+    },
+    "respond_via_sms_setting_title": {
+      "en": "Quick responses",
+      "tr": "Hızlı yanıtlar"
+    },
+    "respond_via_sms_setting_title_2": {
+      "en": "Edit quick responses",
+      "tr": "Hızlı yanıtları düzenle"
+    },
+    "satellite_only_support_one_call": {
+      "en": "Can't add more calls while using satellite communications",
+      "tr": "Uydu iletişimini kullanırken daha fazla arama eklenemiyor"
+    },
+    "satellite_thermal_hangup_now": {
+      "en": "Device is overheated. Wait for it to cool down before making calls.",
+      "tr": "Cihaz aşırı ısınmış. Arama yapmadan önce soğumasını bekleyin."
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "scam_cancle": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "scam_message": {
+      "en": "You're setting up call forwarding. After this, all your incoming calls will be answered by the %1$s phone number. If you don't own this forwarding number, you might be at risk of exposing your personal information or compromising the security of your property. Use this feature with caution.",
+      "tr": "Çağrı yönlendirmeyi ayarlıyorsunuz. Bundan sonra, gelen tüm aramalarınız %1$s telefon numarası tarafından cevaplanacaktır. Bu yönlendirme numarasına sahip değilseniz, kişisel bilgilerinizi ifşa etme veya mülkünüzün güvenliğini tehlikeye atma riskiyle karşı karşıya olabilirsiniz. Bu özelliği dikkatli kullanın."
+    },
+    "scam_message_2": {
+      "en": "**21*Forwarding number# is the call forwarding code. Contact your carrier if you have any questions.",
+      "tr": "**21*Yönlendirme numarası# çağrı yönlendirme kodudur. Herhangi bir sorunuz varsa operatörünüz ile iletişime geçin."
+    },
+    "scam_ok": {
+      "en": "Dial",
+      "tr": "Çevir"
+    },
+    "scam_title": {
+      "en": "Fraud risk reminder",
+      "tr": "Dolandırıcılık riski hatırlatıcısı"
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "send_to_voicemail": {
+      "en": "Send to Voicemail",
+      "tr": "Sesli mesaja gönder"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "telecommAppLabel": {
+      "en": "Phone Calls",
+      "tr": "Telefon Aramaları"
+    },
+    "the_anniversary_of_lifting_martial_law": {
+      "en": "Anniversary of Lifting Martial Law",
+      "tr": "Sıkıyönetim Kanunun Yıldönümü"
+    },
+    "the_anti_aggression_day": {
+      "en": "Anti-Aggression Day",
+      "tr": "Saldırganlık Karşıtı Günü"
+    },
+    "the_arbor_day": {
+      "en": "Arbor Day",
+      "tr": "Ağaç Dikme Günü"
+    },
+    "the_armed_forces_day": {
+      "en": "Armed Forces Day",
+      "tr": "Silahlı Kuvvetler Günü"
+    },
+    "the_armys_day": {
+      "en": "PLA Day",
+      "tr": "PLA Günü"
+    },
+    "the_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_chinese_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_christmas_day": {
+      "en": "Christmas",
+      "tr": "Noel"
+    },
+    "the_double_ninth_festival": {
+      "en": "Double Ninth Festival",
+      "tr": "Çift Dokuzuncu Festivali"
+    },
+    "the_dragon_boat_festival": {
+      "en": "Dragon Boat Festival",
+      "tr": "Ejderha Botu Festivali"
+    },
+    "the_easter_day": {
+      "en": "Easter",
+      "tr": "Paskalya"
+    },
+    "the_eve_of_the_spring_festival": {
+      "en": "Eve of Chinese New Year",
+      "tr": "Çin Yeni Yılı Arifesi"
+    },
+    "the_fifth_day": {
+      "en": "Fifth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Beşinci Günü"
+    },
+    "the_fools_day": {
+      "en": "April Fool's Day",
+      "tr": "1 Nisan Şaka Günü"
+    },
+    "the_forth_day": {
+      "en": "Fourth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Dördüncü Günü"
+    },
+    "the_hksar_establishment_day": {
+      "en": "Hong Kong SAR Establishment Day",
+      "tr": "Hong Kong SAR Kuruluş Günü"
+    },
+    "the_international_womens_day": {
+      "en": "Women's Day",
+      "tr": "Kadınlar Günü"
+    },
+    "the_laba_festival": {
+      "en": "Laba Festival",
+      "tr": "Laba Festivali"
+    },
+    "the_labour_day": {
+      "en": "Labor Day",
+      "tr": "İşçi Bayramı"
+    },
+    "the_lantern_festival": {
+      "en": "Lantern Festival",
+      "tr": "Fener Festivali"
+    },
+    "the_mid_autumn_festival": {
+      "en": "Mid-Autumn Festival",
+      "tr": "Ay Festivali"
+    },
+    "the_national_day": {
+      "en": "National Day",
+      "tr": "Ulusal Gün"
+    },
+    "the_national_father_day": {
+      "en": "Sun Yat-sen's Birthday",
+      "tr": "Sun Yat-sen'in Doğum Günü"
+    },
+    "the_new_years_day": {
+      "en": "New Year",
+      "tr": "Yeni Yıl"
+    },
+    "the_night_of_sevens": {
+      "en": "Qixi Festival",
+      "tr": "Qixi Festivali"
+    },
+    "the_partys_day": {
+      "en": "CPC Day",
+      "tr": "TBM Günü"
+    },
+    "the_peace_day": {
+      "en": "Remembrance Day",
+      "tr": "Anma Günü"
+    },
+    "the_retrocession_day": {
+      "en": "Retrocession Day",
+      "tr": "Gerileme Günü"
+    },
+    "the_second_day": {
+      "en": "Second day of Chinese New Year",
+      "tr": "Çin Yeni Yılının İkinci Günü"
+    },
+    "the_seventh_day": {
+      "en": "Seventh day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Yedinci Günü"
+    },
+    "the_sixth_day": {
+      "en": "Sixth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Altıncı Günü"
+    },
+    "the_spirit_festival": {
+      "en": "Ghost Festival",
+      "tr": "Hayalet Festivali"
+    },
+    "the_spring_festival": {
+      "en": "Chinese New Year",
+      "tr": "Çin Yeni Yılı"
+    },
+    "the_teachers_day": {
+      "en": "Teachers' Day",
+      "tr": "Öğretmenler Günü"
+    },
+    "the_third_day": {
+      "en": "Third day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Üçüncü Günü"
+    },
+    "the_tw_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_tw_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_united_nations_day": {
+      "en": "United Nations Day",
+      "tr": "Birleşmiş Milletler günü"
+    },
+    "the_valentines_day": {
+      "en": "Valentine's Day",
+      "tr": "Sevgililer Günü"
+    },
+    "the_water_lantern_festival": {
+      "en": "Water Lantern Festival",
+      "tr": "Su Feneri Festivali"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": "Zamanı ayarla"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "toast_emergency_can_not_pull_call": {
+      "en": "Calls can not be taken while in an emergency call.",
+      "tr": "Acil durum araması sırasında arama alınamaz."
+    },
+    "toast_personal_call_msg": {
+      "en": "Using the personal dialer to make the call",
+      "tr": "Telefon etmek için kişisel numara çeviriciyi kullanma"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "unblock_button": {
+      "en": "Unblock",
+      "tr": "Engellemeyi kaldır"
+    },
+    "unblock_dialog_body": {
+      "en": "Unblock %1$s?",
+      "tr": "%1$s numaralı telefonun engellemesi kaldırılsın mı?"
+    },
+    "unknown": {
+      "en": "Unknown",
+      "tr": "Bilinmiyor"
+    },
+    "userCallActivityLabel": {
+      "en": "Phone",
+      "tr": "Telefon"
+    },
+    "voice_dial_out": {
+      "en": "Voice call",
+      "tr": "Sesli arama"
+    },
+    "voice_report_incoming_call": {
+      "en": "Incoming call",
+      "tr": "Gelen arama"
+    },
+    "voice_report_unknown_num": {
+      "en": "Unknown number",
+      "tr": "Bilinmeyen numara"
+    },
+    "volume_boost_text": {
+      "en": "Boosted volume successfully",
+      "tr": "Ses başarıyla artırıldı"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": "Dün"
+    }
+  },
+  "plurals": {
+    "a_hour_ago": {
+      "en": {
+        "other": "1 hour ago"
+      },
+      "tr": {
+        "one": "1 saat önce",
+        "other": "1 saat önce"
+      }
+    },
+    "abbrev_a_hour_ago": {
+      "en": {
+        "other": "%d hour ago"
+      },
+      "tr": {
+        "one": "%d saat önce",
+        "other": "%d saat önce"
+      }
+    },
+    "abbrev_half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "abbrev_in_a_hour": {
+      "en": {
+        "other": "In %d hour"
+      },
+      "tr": {
+        "one": "%d saat içinde",
+        "other": "%d saat içinde"
+      }
+    },
+    "abbrev_in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "abbrev_in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "abbrev_in_num_minutes": {
+      "en": {
+        "one": "In %d min",
+        "other": "In %d mins"
+      },
+      "tr": {
+        "one": "%d dk. içerisinde",
+        "other": "%d dk. içerisinde"
+      }
+    },
+    "abbrev_less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "abbrev_num_minutes_ago": {
+      "en": {
+        "one": "%d min ago",
+        "other": "%d mins ago"
+      },
+      "tr": {
+        "one": "%d dk. önce",
+        "other": "%d dk. önce"
+      }
+    },
+    "half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {
+        "one": "1 dakika içerisinde",
+        "other": "%d dakika içerisinde"
+      }
+    },
+    "less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "miuix_appcompat_items_selected": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "notification_missedCallTitle_miui": {
+      "en": {
+        "one": "Missed call",
+        "other": "Missed calls"
+      },
+      "tr": {
+        "one": "Cevapsız arama",
+        "other": "Cevapsız arama"
+      }
+    },
+    "num_minutes_ago": {
+      "en": {
+        "one": "1 minute ago",
+        "other": "%d minutes ago"
+      },
+      "tr": {
+        "one": "1 dakika önce",
+        "other": "%d dakika önce"
+      }
+    }
+  },
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "telecom",
+    "phase": "phase2_settings_modules",
+    "label": "Arama Yönetimi (Telecom)",
+    "target_package": "com.android.server.telecom",
+    "apk_path": "work/hyperos4_apks/telecom.apk"
+  }
+}

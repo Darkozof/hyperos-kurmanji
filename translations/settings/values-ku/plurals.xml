@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="one">1 saet berê</item>
+        <item quantity="other">1 saet berê</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d saet berê</item>
+        <item quantity="other">%d saet berê</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Nîv saet berê</item>
+        <item quantity="other">Nîv saet berê</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Di nava %d saetê de</item>
+        <item quantity="other">Di nava %d saetan de</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Di nava nîv saetê de</item>
+        <item quantity="other">Di nava nîv saetê de</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Yekser</item>
+        <item quantity="other">Yekser</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Di nava %d dq. de</item>
+        <item quantity="other">Di nava %d dq. de</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Hema niha</item>
+        <item quantity="other">Hema niha</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d dq. berê</item>
+        <item quantity="other">%d dq. berê</item>
+    </plurals>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d roj berê</item>
+        <item quantity="other">%d roj berê</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d dq. berê</item>
+        <item quantity="other">%d dq. berê</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d sal berê</item>
+        <item quantity="other">%d sal berê</item>
+    </plurals>
+    <plurals name="auto_disable_screenbuttons_disabled_header_title">
+        <item quantity="one">Ji bo %d sepanê qet neçalak neke</item>
+        <item quantity="other">Ji bo %d sepanan qet neçalak neke</item>
+    </plurals>
+    <plurals name="auto_disable_screenbuttons_enabled_header_title">
+        <item quantity="one">Ji bo %d sepanê her tim neçalak bike</item>
+        <item quantity="other">Ji bo %d sepanan her tim neçalak bike</item>
+    </plurals>
+    <plurals name="auto_startup_count">
+        <item quantity="one">Ji bo %d sepanê destûra destpêkirina xweser heye</item>
+        <item quantity="other">Ji bo %d sepanan destûra destpêkirina xweser heye</item>
+    </plurals>
+    <plurals name="bg_network_allow_count">
+        <item quantity="one">%d sepan dikare bi torê ve girê bide</item>
+        <item quantity="other">%d sepan dikarin bi torê ve girê bidin</item>
+    </plurals>
+    <plurals name="bg_network_restrict_count">
+        <item quantity="one">%d sepan nikare bi torê ve girê bide</item>
+        <item quantity="other">%d sepan nikarin bi torê ve girê bidin</item>
+    </plurals>
+    <plurals name="bt_usable_device_title">
+        <item quantity="one">%d cîhaza berdest</item>
+        <item quantity="other">%d cîhazên berdest</item>
+    </plurals>
+    <plurals name="color_game_led_freq_entries">
+        <item quantity="one">Di her %d saniyeyê de</item>
+        <item quantity="other">Di her %d saniyeyan de</item>
+    </plurals>
+    <plurals name="connected_devices_number">
+        <item quantity="one">%d cîhaz</item>
+        <item quantity="other">%d cîhaz</item>
+    </plurals>
+    <plurals name="enter_digit_password_max_length">
+        <item quantity="one">Tu dikarî herî zêde %1$d reqemê binivîsî</item>
+        <item quantity="other">Tu dikarî herî zêde %1$d reqeman binivîsî</item>
+    </plurals>
+    <plurals name="enter_digit_password_min_length">
+        <item quantity="one">Herî kêm %1$d reqemê binivîse</item>
+        <item quantity="other">Herî kêm %1$d reqeman binivîse</item>
+    </plurals>
+    <plurals name="enter_mix_password_max_length">
+        <item quantity="one">Tu dikarî herî zêde %d karakterî binivîsî</item>
+        <item quantity="other">Tu dikarî herî zêde %d karakteran binivîsî</item>
+    </plurals>
+    <plurals name="enter_mix_password_min_chars">
+        <item quantity="one">Herî kêm %1$d karakterî binivîse</item>
+        <item quantity="other">Herî kêm %1$d karakteran binivîse</item>
+    </plurals>
+    <plurals name="firewall_item_summary">
+        <item quantity="one">Ji bo %s sepanê girêdan hat sînordarkirin</item>
+        <item quantity="other">Ji bo %s sepanan girêdan hat sînordarkirin</item>
+    </plurals>
+    <plurals name="fivega_info">
+        <item quantity="one">%d sn. li bendê bimîne û dîsa biceribîne</item>
+        <item quantity="other">%d sn. li bendê bimîne û dîsa biceribîne</item>
+    </plurals>
+    <plurals name="free_wifi_connected_count">
+        <item quantity="one">%1$d kes girêdayî ye</item>
+        <item quantity="other">%1$d kes girêdayî ne</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">Nîv saet berê</item>
+        <item quantity="other">Nîv saet berê</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Di nava 1 saetê de</item>
+        <item quantity="other">Di nava 1 saetê de</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Di nava nîv saetê de</item>
+        <item quantity="other">Di nava nîv saetê de</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Yekser</item>
+        <item quantity="other">Yekser</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">di nava %d deqîqeyan de</item>
+    </plurals>
+    <plurals name="keyguard_lock_too_many_attempts">
+        <item quantity="one">Gelek hewldan. Di nava %d sn. de dîsa biceribîne.</item>
+        <item quantity="other">Gelek hewldan. Di nava %d sn. de dîsa biceribîne.</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Hema niha</item>
+        <item quantity="other">Hema niha</item>
+    </plurals>
+    <plurals name="lockpassword_password_too_long">
+        <item quantity="one">Tu dikarî herî zêde %d karakterî binivîsî</item>
+        <item quantity="other">Tu dikarî herî zêde %d karakteran binivîsî</item>
+    </plurals>
+    <plurals name="lockpassword_password_too_short">
+        <item quantity="one">Herî kêm %d karakterî binivîse</item>
+        <item quantity="other">Herî kêm %d karakteran binivîse</item>
+    </plurals>
+    <plurals name="lockpassword_pin_fixed_length">
+        <item quantity="one">Divê PIN %d reqem be</item>
+        <item quantity="other">Divê PIN %d reqem be</item>
+    </plurals>
+    <plurals name="lockpassword_pin_too_long">
+        <item quantity="one">Tu dikarî herî zêde %d reqemê binivîsî</item>
+        <item quantity="other">Tu dikarî herî zêde %d reqeman binivîsî</item>
+    </plurals>
+    <plurals name="lockpassword_pin_too_short">
+        <item quantity="one">Herî kêm %d reqemê binivîse</item>
+        <item quantity="other">Herî kêm %d reqeman binivîse</item>
+    </plurals>
+    <plurals name="lockpattern_recording_incorrect_too_short">
+        <item quantity="one">Herî kêm %d xalê bi hev ve girê bide. Dîsa biceribîne.</item>
+        <item quantity="other">Herî kêm %d xalan bi hev ve girê bide. Dîsa biceribîne.</item>
+    </plurals>
+    <plurals name="lockpattern_too_many_failed_confirmation_attempts">
+        <item quantity="one">Gelek hewldanên çewt. Di nav %d çirkeyê de dîsa biceribîne.</item>
+        <item quantity="other">Gelek hewldanên çewt. Di nav %d çirkeyan de dîsa biceribîne.</item>
+    </plurals>
+    <plurals name="lockpattern_too_many_failed_confirmation_attempts_footer">
+        <item quantity="one">%d çirkeyê bisekine û dîsa biceribîne.</item>
+        <item quantity="other">%d çirkeyan bisekine û dîsa biceribîne.</item>
+    </plurals>
+    <plurals name="lockscreen_quick_affordances_summary">
+        <item quantity="other">%1$s, %2$s</item>
+    </plurals>
+    <plurals name="max_number_of_processes">
+        <item quantity="one">Herî zêde %d pêvajo</item>
+        <item quantity="other">Herî zêde %d pêvajo</item>
+    </plurals>
+    <plurals name="miui_sos_emergency_contacts_quantity">
+        <item quantity="one">%d lê hat zêdekirin</item>
+        <item quantity="other">%d lê hatin zêdekirin</item>
+    </plurals>
+    <plurals name="miui_wifi_wakeup_summary">
+        <item quantity="one">Dema ku cîhaza te li nêzîk torên tomarkirî bibîne, Wi-Fi dê bixweber were vekirin û heke girêdan çênebe dê piştî %d xulekê were girtin</item>
+        <item quantity="other">Dema ku cîhaza te li nêzîk torên tomarkirî bibîne, Wi-Fi dê bixweber were vekirin û heke girêdan çênebe dê piştî %d xulekan were girtin</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d hêman hat hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d agahdariya nû</item>
+        <item quantity="other">%d agahdariyên nû</item>
+    </plurals>
+    <plurals name="musical_rhythm_app_summary">
+        <item quantity="one">%1$s jî di nav de %2$d sepan</item>
+        <item quantity="other">%1$s jî di nav de %2$d sepan</item>
+    </plurals>
+    <plurals name="notification_frequency_summary">
+        <item quantity="one">Rojane nêzîkî %d hêman</item>
+        <item quantity="other">Rojane nêzîkî %d hêman</item>
+    </plurals>
+    <plurals name="nrca_info">
+        <item quantity="one">Guhertin dê di nav %d çrk. de werin sepandin</item>
+        <item quantity="other">Guhertin dê di nav %d çrk. de werin sepandin</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">%d xulek berê</item>
+    </plurals>
+    <plurals name="pluto_switch_headset_anti_lost_with_fall_summary">
+        <item quantity="one">Heke guhdarokên we bikevin xwarê, an jî we ew nexistiye guhê xwe û ji %d deqeyê zêdetir li derveyî qutiyê bin, bîranînekê bistînin</item>
+        <item quantity="other">Heke guhdarokên we bikevin xwarê, an jî we ew nexistiye guhê xwe û ji %d deqeyan zêdetir li derveyî qutiyê bin, bîranînekê bistînin</item>
+    </plurals>
+    <plurals name="remaining_attempts_message">
+        <item quantity="one">%1$d hewldan ma</item>
+        <item quantity="other">%1$d hewldan man</item>
+    </plurals>
+    <plurals name="rp_time_hours">
+        <item quantity="one">%d sa.</item>
+        <item quantity="other">%d sa.</item>
+    </plurals>
+    <plurals name="rp_time_minutes">
+        <item quantity="one">%d dq.</item>
+        <item quantity="other">%d dq.</item>
+    </plurals>
+    <plurals name="saved_network_checked_num">
+        <item quantity="one">%d hêman hat hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="screen_timeout_summary_minute">
+        <item quantity="one">Piştî bêçalaktiya %d xulekê</item>
+        <item quantity="other">Piştî bêçalaktiya %d xulekan</item>
+    </plurals>
+    <plurals name="screen_timeout_summary_second">
+        <item quantity="one">Piştî bêçalaktiya %d çirkeyê</item>
+        <item quantity="other">Piştî bêçalaktiya %d çirkeyan</item>
+    </plurals>
+    <plurals name="search_app_hint">
+        <item quantity="one">Li %d sepanê bigere</item>
+        <item quantity="other">Li %d sepanan bigere</item>
+    </plurals>
+    <plurals name="show_cit_countdown">
+        <item quantity="one">Ji bo ketina CIT\'ê %1$d gav ma.</item>
+        <item quantity="other">Ji bo ketina CIT\'ê %1$d gav man.</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">Ji bo ku tu bibî pêşdebir niha %1$d gav ma.</item>
+        <item quantity="other">Ji bo ku tu bibî pêşdebir niha %1$d gav man.</item>
+    </plurals>
+    <plurals name="show_pho_countdown">
+        <item quantity="one">Ji bo vekirina agahiyên cîhazê %1$d gav ma.</item>
+        <item quantity="other">Ji bo vekirina agahiyên cîhazê %1$d gav man.</item>
+    </plurals>
+    <plurals name="show_rep_countdown">
+        <item quantity="one">Ji bo ragihandina çewtiyê %1$d gav ma.</item>
+        <item quantity="other">Ji bo ragihandina çewtiyê %1$d gav man.</item>
+    </plurals>
+    <plurals name="status_bar_settings_disabled_header_title">
+        <item quantity="one">%d sepan nikare agahdariyan nîşan bide</item>
+        <item quantity="other">%d sepan nikarin agahdariyan nîşan bidin</item>
+    </plurals>
+    <plurals name="status_bar_settings_enabled_header_title">
+        <item quantity="one">%d sepan dikare agahdariyan nîşan bide</item>
+        <item quantity="other">%d sepan dikarin agahdariyan nîşan bidin</item>
+    </plurals>
+    <plurals name="string_after_int_minute">
+        <item quantity="one">Piştî %d xulekê</item>
+        <item quantity="other">Piştî %d xulekan</item>
+    </plurals>
+    <plurals name="string_bits_per_sample">
+        <item quantity="one">%d bît/mînak</item>
+        <item quantity="other">%d bît/mînak</item>
+    </plurals>
+    <plurals name="string_int_hour">
+        <item quantity="one">%d saet</item>
+        <item quantity="other">%d saet</item>
+    </plurals>
+    <plurals name="string_int_minute">
+        <item quantity="one">%d xulek</item>
+        <item quantity="other">%d xulek</item>
+    </plurals>
+    <plurals name="string_int_second">
+        <item quantity="one">%d çirke</item>
+        <item quantity="other">%d çirke</item>
+    </plurals>
+    <plurals name="switch_headset_anti_lost_summary">
+        <item quantity="one">Her gava ku yek ji guhguhokên te ji %d xulekê zêdetir ji guhê te yan qutiya şarjkirinê dûr be, hişyariyekê werbigire</item>
+        <item quantity="other">Her gava ku yek ji guhguhokên te ji %d xulekan zêdetir ji guhê te yan qutiya şarjkirinê dûr be, hişyariyekê werbigire</item>
+    </plurals>
+    <plurals name="tiny_accessibility_battery_level">
+        <item quantity="one">Asta pîlê niha ji sedî %s e</item>
+        <item quantity="other">Asta pîlê niha ji sedî %s e</item>
+    </plurals>
+    <plurals name="tiny_accessibility_battery_level_charging">
+        <item quantity="one">Tê şarjkirin. Asta pîlê niha ji sedî %d e.</item>
+        <item quantity="other">Tê şarjkirin. Asta pîlê niha ji sedî %d e.</item>
+    </plurals>
+    <plurals name="usage_state_device_explain_today">
+        <item quantity="one">%d car kilît hat vekirin</item>
+        <item quantity="other">%d caran kilît hat vekirin</item>
+    </plurals>
+    <plurals name="usage_state_device_explain_week">
+        <item quantity="one">%d car kilît hat vekirin</item>
+        <item quantity="other">%d caran kilît hat vekirin</item>
+    </plurals>
+    <plurals name="usage_state_device_noti_explain_today">
+        <item quantity="one">%d agahdarî hat wergirtin</item>
+        <item quantity="other">%d agahdarî hatin wergirtin</item>
+    </plurals>
+    <plurals name="usage_state_device_noti_explain_week">
+        <item quantity="one">%d agahdarî hat wergirtin</item>
+        <item quantity="other">%d agahdarî hatin wergirtin</item>
+    </plurals>
+    <plurals name="usage_state_hour">
+        <item quantity="one">%d sa.</item>
+        <item quantity="other">%d sa.</item>
+    </plurals>
+    <plurals name="usage_state_hour24">
+        <item quantity="one">%d saet</item>
+        <item quantity="other">%d saet</item>
+    </plurals>
+    <plurals name="usage_state_hour_text">
+        <item quantity="one">sa.</item>
+        <item quantity="other">sa.</item>
+    </plurals>
+    <plurals name="usage_state_minute">
+        <item quantity="one">%d xl.</item>
+        <item quantity="other">%d xl.</item>
+    </plurals>
+    <plurals name="usage_state_miunte_text">
+        <item quantity="one">xl.</item>
+        <item quantity="other">xl.</item>
+    </plurals>
+    <plurals name="usage_state_noti_count">
+        <item quantity="one">%d agahdarî</item>
+        <item quantity="other">%d agahdarî</item>
+    </plurals>
+    <plurals name="usage_state_unlock_count">
+        <item quantity="one">%d car</item>
+        <item quantity="other">%d car</item>
+    </plurals>
+    <plurals name="usage_state_week_day_hour">
+        <item quantity="one">Dawiya hefteyê: %d saet</item>
+        <item quantity="other">Dawiya hefteyê: %d saet</item>
+    </plurals>
+    <plurals name="usage_state_week_day_minute">
+        <item quantity="one">Dawiya hefteyê: %d deqîqe</item>
+        <item quantity="other">Dawiya hefteyê: %d deqîqe</item>
+    </plurals>
+    <plurals name="usage_state_work_day_hour">
+        <item quantity="one">Nava hefteyê: %d saet</item>
+        <item quantity="other">Nava hefteyê: %d saet</item>
+    </plurals>
+    <plurals name="usage_state_work_day_minute">
+        <item quantity="one">Nava hefteyê: %d deqîqe</item>
+        <item quantity="other">Nava hefteyê: %d deqîqe</item>
+    </plurals>
+    <plurals name="usagestats_device_notification_des_hour">
+        <item quantity="one">sa.</item>
+        <item quantity="other">sa.</item>
+    </plurals>
+    <plurals name="usagestats_device_notification_des_min">
+        <item quantity="one">deq.</item>
+        <item quantity="other">deq.</item>
+    </plurals>
+    <plurals name="virus_scan_app_find_risk">
+        <item quantity="one">%d rîsk hat dîtin</item>
+        <item quantity="other">%d rîsk hatin dîtin</item>
+    </plurals>
+    <plurals name="wifi_share_count">
+        <item quantity="one">%d tora parvekirî</item>
+        <item quantity="other">%d torên parvekirî</item>
+    </plurals>
+</resources>

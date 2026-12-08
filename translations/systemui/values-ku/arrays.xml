@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>Her tim rêjeyê nîşan bide</item>
+        <item>Dema tê şarjkirin rêjeyê nîşan bide (berdest)</item>
+        <item>Vê îkonê nîşan nede</item>
+    </string-array>
+    <string-array name="bluetooth_audio_active_device_summaries">
+        <item></item>
+        <item>| Çalak</item>
+        <item>| Çalak (medya)</item>
+        <item>| Çalak (dengê bangê)</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>Saet, xulek û çirkeyan nîşan bide</item>
+        <item>Saet û xulekan nîşan bide (berdest)</item>
+        <item>Vê îkonê nîşan nede</item>
+    </string-array>
+    <string-array name="hearing_device_input_routing_options">
+        <item>Mîkrofona cîhazê bihîstinê</item>
+        <item>Mîkrofona vê telefonê</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>Pano</item>
+        <item>Koda bişkojkê</item>
+        <item>Erêkirina zivirandinê, guherînera klavyeyê</item>
+        <item>Tune</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>Asayî</item>
+        <item>Kompakt</item>
+        <item>Ber bi çepê</item>
+        <item>Ber bi rastê</item>
+    </string-array>
+    <string-array name="tile_states_airplane">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_alarm">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_battery">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_bt">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_cameratoggle">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_cast">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_cell">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_color_correction">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_controls">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_dark">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_desktopeffects">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_dnd">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_flashlight">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_font_scaling">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_hearing_devices">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_hotspot">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_internet">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_inversion">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_location">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_mictoggle">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_modes_dnd">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_night">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_notes">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_onehanded">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_qr_code_scanner">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_record_issue">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_reduce_brightness">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_reverse">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_rotation">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_saver">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_screenrecord">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_wallet">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_wifi">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="tile_states_work">
+        <item>Ne berdest</item>
+        <item>Girtî</item>
+        <item>Vekirî</item>
+    </string-array>
+    <string-array name="wifitrackerlib_wifi_status">
+        <item></item>
+        <item>Tê skankirin…</item>
+        <item>Tê girêdan…</item>
+        <item>Nasname tê piştrastkirin…</item>
+        <item>Navnîşana IP tê wergirtin…</item>
+        <item>Girêdayî</item>
+        <item>Rawestandî</item>
+        <item>Girêdan tê qutkirin…</item>
+        <item>Qutbûyî</item>
+        <item>Serneketî</item>
+        <item>Astengkirî</item>
+        <item>Bi awayekî demkî ji girêdana lawaz dûr dikeve</item>
+    </string-array>
+</resources>

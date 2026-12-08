@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="settings_search_earth">
+        <item>Mal</item>
+        <item>Wêneyê rûerdê/Wêneyên rûerdê yên super/Mal</item>
+        <item>Erd;Wêneyên rûerdê yên super;Çapa Erdê;Wêneyê rûerdê</item>
+    </string-array>
+    <string-array name="settings_search_geometry">
+        <item>Geometrî</item>
+        <item>Wêneyê rûerdê/Wêneyên rûerdê yên super/Geometrî</item>
+        <item>Geometrî;Razber;Wêneyê rûerdê yê super;Wêneyê rûerdê</item>
+    </string-array>
+    <string-array name="settings_search_mars">
+        <item>Gerstêrka sor</item>
+        <item>Wêneyê rûerdê/Wêneyên rûerdê yên super/Gerstêrka sor</item>
+        <item>Mars;Çapa Marsê;Wêneyên rûerdê yên super;Wêneyê rûerdê</item>
+    </string-array>
+    <string-array name="settings_search_moon">
+        <item>Heyv</item>
+        <item>Wêneyê rûerdê/Wêneyên rûerdê yên super/Heyv</item>
+        <item>feza;Heyv;Wêneyên rûerdê yên super;wêneyê rûerdê</item>
+    </string-array>
+    <string-array name="settings_search_saturn">
+        <item>Xelekên Saturnê</item>
+        <item>Wêneyê rûerdê/Wêneyên rûerdê yên super/Xelekên Saturnê</item>
+        <item>Saturn;Xelekên Saturnê;Wêneyê rûerdê yê super;Wêneyê rûerdê</item>
+    </string-array>
+    <string-array name="settings_search_snowmountain">
+        <item>Lûtkeyên berfîn</item>
+        <item>Wêneyê rûerdê/Wêneyên rûerdê yên super/Lûtkeyên berfîn</item>
+        <item>Lûtkeyên berfîn;Çiya;Wêneyên rûerdê yên super;Wêneyê rûerdê</item>
+    </string-array>
+    <string-array name="settings_search_superwp">
+        <item>Wêneyên rûerdê yên super</item>
+        <item>Wêneyê rûerdê/Wêneyên rûerdê yên super</item>
+        <item>Wêneyên rûerdê yên super;Wêneyê rûerdê;Wêneyê rûerdê yê dînamîk;Wêneyê rûerdê yê 3D</item>
+    </string-array>
+</resources>

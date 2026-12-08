@@ -1,0 +1,1183 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "accessibility_sliding_button_state_description_off": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "accessibility_sliding_button_state_description_on": {
+      "en": "Turned on",
+      "tr": "Açıldı"
+    },
+    "accessibility_tab_state_description_unselect": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "app_name": {
+      "en": "Screen Recorder",
+      "tr": "Ekran kaydedici"
+    },
+    "app_notification_channel_record_complete": {
+      "en": "Notifications about finished recordings",
+      "tr": "Tamamlanmış kayıtlar hakkındaki bildirimler"
+    },
+    "app_notification_info": {
+      "en": "Currently recording screen…",
+      "tr": "Şu anda ekran kaydediliyor…"
+    },
+    "app_notification_record_saved": {
+      "en": "Saved screen recording",
+      "tr": "Ekran kaydı kaydedildi"
+    },
+    "app_notification_title": {
+      "en": "Screen Recorder",
+      "tr": "Ekran kaydedici"
+    },
+    "auto_stop_record_when_screen_off_long_desc": {
+      "en": "When this feature is off, recording ends automatically when the screen is off for more than %1$d mins.",
+      "tr": "Bu özellik kapalıyken ekran %1$d dakikadan daha uzun bir süre kapalı olduğunda kayıt otomatik olarak sona erer."
+    },
+    "auto_stop_title": {
+      "en": "Video saved successfully",
+      "tr": "Video başarıyla kaydedildi"
+    },
+    "battery_not_allowed_warning": {
+      "en": "Can't record when the battery is lower than %1$s. Make sure the battery is at least %2$s charged.",
+      "tr": "Pil seviyesi %1$s seviyesinden düşük olduğunda kayıt yapılamıyor. Pilin en az %2$s şarj edildiğinden emin olun."
+    },
+    "bit_rate": {
+      "en": "Video quality",
+      "tr": "Video kalitesi"
+    },
+    "bit_rate_summary": {
+      "en": "Higher quality means bigger file size",
+      "tr": "Video kalitesinin büyümesi dosya boyutunun da büyümesi anlamına gelir"
+    },
+    "bubble_text": {
+      "en": "Tap to start recording",
+      "tr": "Kayda başlamak için dokunun"
+    },
+    "button_back": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "button_clear_storage": {
+      "en": "Free up space",
+      "tr": "Alan boşalt"
+    },
+    "button_confirm": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "button_goon_recorder": {
+      "en": "Resume",
+      "tr": "Devam et"
+    },
+    "calendar_date_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "calendar_date_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "camera_high_spec_recording": {
+      "en": "Can't record screen while recording video in %1$s",
+      "tr": "%1$s videoları kaydederken ekran kaydedilemiyor"
+    },
+    "cancel": {
+      "en": "Deny",
+      "tr": "Reddet"
+    },
+    "candraw_overlays_permission_text": {
+      "en": "Allow Screen Recorder to show items over other apps. You can grant this permission in Settings.",
+      "tr": "Ekran Kaydedici'nin ögeleri diğer uygulamaların üzerinde göstermesine izin verin. Bu izni Ayarlar'da verebilirsiniz."
+    },
+    "cannot_change_parames": {
+      "en": "Couldn't change parameters while recording",
+      "tr": "Kayıt sırasında parametreler değiştirilemiyor"
+    },
+    "cannot_record": {
+      "en": "Couldn't record, try again later.",
+      "tr": "Kaydedilemedi, daha sonra tekrar deneyin."
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": "Temizle"
+    },
+    "close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "close_screen_record": {
+      "en": "Stopped recording",
+      "tr": "Kayıt durduruldu"
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "date_month": {
+      "en": "/",
+      "tr": "/"
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": "Çin Geleneksel Takvimi"
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": "Tarih ve saati ayarla"
+    },
+    "date_year": {
+      "en": "/",
+      "tr": "/"
+    },
+    "description_content": {
+      "en": "Screen Recorder provides system-level recording capabilities. You won't be able to use Screen Recorder if you continue. Confirm to continue.",
+      "tr": "Ekran kaydedici sistem seviyeli kayıt özellikleri sunar. Devam etmeniz durumunda ekran kaydediciyi kullanamayacaksınız. Devam etmek için onaylayın."
+    },
+    "description_title": {
+      "en": "About Screen Recorder",
+      "tr": "Ekran kaydedici hakkında"
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "error_open_file_failed_no_app_found": {
+      "en": "Couldn't find an app to open this file",
+      "tr": "Bu dosyayı açabilecek uygulama bulunamadı"
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "expand_button_title": {
+      "en": "Advanced",
+      "tr": "Gelişmiş"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "frames": {
+      "en": "Frame rate",
+      "tr": "Kare hızı"
+    },
+    "frames_summary": {
+      "en": "Higher frame rates reduce motion blur",
+      "tr": "Yüksek kare hızı bulanıklığı azaltır"
+    },
+    "frequently_click_toast": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "hint_back": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "hint_home": {
+      "en": "Home",
+      "tr": "Ana ekran"
+    },
+    "hint_menu": {
+      "en": "Menu",
+      "tr": "Menü"
+    },
+    "hint_power": {
+      "en": "Power",
+      "tr": "Güç"
+    },
+    "hint_volume_down": {
+      "en": "Volume down",
+      "tr": "Sesi azalt"
+    },
+    "hint_volume_up": {
+      "en": "Volume up",
+      "tr": "Sesi yükselt"
+    },
+    "invisible_mode_error_tip": {
+      "en": "You're incognito. Can't record audio.",
+      "tr": "Gizlisiniz. Ses kaydedilemiyor."
+    },
+    "is_go_home": {
+      "en": "Go back to Screen recorder",
+      "tr": "Ekran kaydediciye geri dön"
+    },
+    "is_go_home_summary": {
+      "en": "Open Screen recorder's start page after you stop recording",
+      "tr": "Kaydı durdurduktan sonra Ekran kaydedicinin başlangıç ​​sayfasını aç"
+    },
+    "loopback_sound": {
+      "en": "Speaker",
+      "tr": "Hoparlör"
+    },
+    "low_battery": {
+      "en": "Charge your phone before you start recording",
+      "tr": "Kayda başlamadan önce telefonunuzu şarj edin"
+    },
+    "low_battery_for_pad": {
+      "en": "Charge your device before you start recording",
+      "tr": "Kayda başlamadan önce cihazınızı şarj edin"
+    },
+    "low_battery_title": {
+      "en": "Low battery",
+      "tr": "Düşük pil"
+    },
+    "low_battery_warning": {
+      "en": "Battery is too low. Stopped recording and saved video.",
+      "tr": "Pil seviyesi çok düşük. Kayıt durduruldu ve video kaydedildi."
+    },
+    "low_memory_for_pad": {
+      "en": "You have less than %1$d GB of available storage. You can record up to %2$d minutes now.",
+      "tr": "%1$d GB'den daha az kullanılabilir depolama alanına sahipsiniz. %2$d dakikaya kadar kayıt yapabilirsiniz."
+    },
+    "low_memory_for_phone": {
+      "en": "You have less than %1$d GB of available storage. You can record up to %2$d minutes now.",
+      "tr": "%1$d GB'den daha az kullanılabilir depolama alanına sahipsiniz. %2$d dakikaya kadar kayıt yapabilirsiniz."
+    },
+    "low_memory_title": {
+      "en": "Not enough storage space",
+      "tr": "Yeterli depolama alanı yok"
+    },
+    "low_momery_warning": {
+      "en": "Not enough storage space. Stopped recording and saved video.",
+      "tr": "Yeterli depolama alanı yok. Kayıt durduruldu ve video kaydedildi."
+    },
+    "memory_not_allowed": {
+      "en": "No available storage. Free up some storage to record.",
+      "tr": "Kullanılabilir depolama alanı yok. Kayıt yapmak için biraz alan boşaltın."
+    },
+    "mic_sound": {
+      "en": "Mic",
+      "tr": "Mikrofon"
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "miuix_appcompat_accessibility_collapse_state": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_appcompat_accessibility_expand_state": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "miuix_appcompat_accessibility_finish_edit_action_mode": {
+      "en": "Exit editing mode",
+      "tr": "Düzenleme modundan çık"
+    },
+    "miuix_appcompat_accessibility_new_message": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "miuix_appcompat_accessibility_start_edit_action_mode": {
+      "en": "Enter editing mode",
+      "tr": "Düzenleme moduna gir"
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_action_sheet_default_message": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_show_dialog_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_popup_show_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_progressbar_loading": {
+      "en": "Just a sec…",
+      "tr": "Yükleniyor"
+    },
+    "miuix_show_password": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "night": {
+      "en": "Evening",
+      "tr": "Akşam"
+    },
+    "no_sound": {
+      "en": "Mute",
+      "tr": "Sessiz"
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "not_set": {
+      "en": "Not set",
+      "tr": "Ayarlanmadı"
+    },
+    "operation_delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "operation_send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "permission_desc": {
+      "en": "Permissions details",
+      "tr": "İzin ayrıntıları"
+    },
+    "permission_intro_microphone": {
+      "en": "For recording sound when sound source is set to microphone",
+      "tr": "Ses kaynağı mikrofona ayarlandığında sesleri kaydetmek için"
+    },
+    "permission_intro_storage": {
+      "en": "For saving screen recordings",
+      "tr": "Ekran kayıtlarını kaydetmek için"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "preference_copied": {
+      "en": "\"%1$s\" copied to clipboard.",
+      "tr": "\"%1$s\" panoya kopyalandı."
+    },
+    "privacy_settings": {
+      "en": "Privacy",
+      "tr": "Gizlilik"
+    },
+    "protect_oneself_when_recording": {
+      "en": "Recording call. Protect your and other people's privacy while using this feature.",
+      "tr": "Arama kaydediliyor. Bu özelliği kullanırken kendinizin ve diğer kişilerin gizliliğini koruyun."
+    },
+    "quit_recording": {
+      "en": "Quit Screen Recorder",
+      "tr": "Ekran kaydediciden çık"
+    },
+    "record_time_too_short": {
+      "en": "Recorded video is too short",
+      "tr": "Kaydedilen video çok kısa"
+    },
+    "recording_failure": {
+      "en": "Couldn't record, start over",
+      "tr": "Kaydedilemedi, baştan başlayın"
+    },
+    "recording_max_size": {
+      "en": "Recording was stopped and saved because the video file reached its size limit. Start recording from where you left off if you haven't finished yet.",
+      "tr": "Video dosya boyutu sınıra ulaştığından kayıt durduruldu ve kaydedildi. Kaydı henüz bitirmediyseniz, kayıta kalmış olduğunuz yerden başlayın."
+    },
+    "recording_saving_wait_toast": {
+      "en": "Saving video…",
+      "tr": "Video kaydediliyor…"
+    },
+    "recording_without_mic": {
+      "en": "Microphone is busy and can't record sound now.",
+      "tr": "Mikrofon meşgul ve şu anda ses kaydedemiyor."
+    },
+    "resolution": {
+      "en": "Resolution",
+      "tr": "Çözünürlük"
+    },
+    "resolution_summary": {
+      "en": "Videos with higher resolution look sharper",
+      "tr": "Yüksek çözünürlüklü videolar daha net gözükür"
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "screen_orientation": {
+      "en": "Orientation",
+      "tr": "Yön"
+    },
+    "screen_orientation_summary": {
+      "en": "Orientation of recorded videos",
+      "tr": "Kayıt edilen videoların kayıt yönleri"
+    },
+    "screen_record_option": {
+      "en": "Recording options",
+      "tr": "Kayıt seçenekleri"
+    },
+    "screen_record_params": {
+      "en": "Recording parameters",
+      "tr": "Kayıt parametreleri"
+    },
+    "settings": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "settings_other": {
+      "en": "Other",
+      "tr": "Diğer"
+    },
+    "settings_privacy": {
+      "en": "Privacy Policy",
+      "tr": "Gizlilik Politikası"
+    },
+    "show_hard_key": {
+      "en": "Visualize navigation buttons",
+      "tr": "Navigasyon tuşlarını görselleştir"
+    },
+    "show_hard_key_new": {
+      "en": "Show button taps",
+      "tr": "Tuş dokunuşlarını göster"
+    },
+    "show_hard_key_summary": {
+      "en": "Show prompts when pressing Home, Menu, and Back buttons",
+      "tr": "Ana ekran, Menü ve Geri tuşlarına basıldığında uyarı görüntüle"
+    },
+    "show_hard_key_summary_new": {
+      "en": "Visualize navigation button taps",
+      "tr": "Navigasyon tuşu dokunuşlarını görselleştir"
+    },
+    "show_screen_touch": {
+      "en": "Show touch gestures",
+      "tr": "Dokunma hareketlerini göster"
+    },
+    "show_screen_touch_summary": {
+      "en": "Visualize gestures using a white dot",
+      "tr": "Hareketleri beyaz nokta kullanarak görselleştir"
+    },
+    "size_byte": {
+      "en": "B",
+      "tr": "B"
+    },
+    "size_gigabyte": {
+      "en": "GB",
+      "tr": "GB"
+    },
+    "size_kilobyte": {
+      "en": "KB",
+      "tr": "KB"
+    },
+    "size_megabyte": {
+      "en": "MB",
+      "tr": "MB"
+    },
+    "sound_source": {
+      "en": "Sound source",
+      "tr": "Ses kaynağı"
+    },
+    "sound_source_summary": {
+      "en": "System sounds or microphone",
+      "tr": "Sistem sesleri veya mikrofon"
+    },
+    "sound_source_summary_without_system_sounds": {
+      "en": "Use microphone or mute sound",
+      "tr": "Mikrofon kullan veya sesi sustur"
+    },
+    "start": {
+      "en": "Start",
+      "tr": "Başlat"
+    },
+    "start_recording": {
+      "en": "Start recording",
+      "tr": "Kaydı başlat"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "stop_by_second_space": {
+      "en": "Switching spaces will stop the recording",
+      "tr": "Alan değiştirmek kaydı durduracaktır"
+    },
+    "stop_record_while_locking": {
+      "en": "Lock screen to end",
+      "tr": "Ekranı en sona kilitle"
+    },
+    "stop_recording": {
+      "en": "Stop recording",
+      "tr": "Kaydı durdur"
+    },
+    "storage_location": {
+      "en": "Storage",
+      "tr": "Depolama"
+    },
+    "storage_location_summary": {
+      "en": "Select your preferred storage option",
+      "tr": "Tercih ettiğiniz depolamayı seçin"
+    },
+    "summary_collapsed_preference_list": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "tap_to_view": {
+      "en": "Tap to view",
+      "tr": "Görüntülemek için dokunun"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": "Zamanı ayarla"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "timer_format": {
+      "en": "%s",
+      "tr": "%s"
+    },
+    "to_open": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "uninstall_warning_content": {
+      "en": "Screen Recorder is a system app. You won't be able to record screen videos after you uninstall it.",
+      "tr": "Ekran Kaydedici, bir sistem uygulamasıdır. Kaldırdıktan sonra ekran videolarını kaydedemeyeceksiniz."
+    },
+    "uninstall_warning_title": {
+      "en": "Uninstall Screen Recorder?",
+      "tr": "Ekran kaydedici'yi kaldır?"
+    },
+    "v7_preference_off": {
+      "en": "OFF",
+      "tr": "KAPALI"
+    },
+    "v7_preference_on": {
+      "en": "ON",
+      "tr": "AÇIK"
+    },
+    "view_privacy": {
+      "en": "View Privacy Policy",
+      "tr": "Gizlilik Politikasını görüntüle"
+    },
+    "view_recorded_file": {
+      "en": "Tap to view recorded file",
+      "tr": "Kaydedilen dosyayı görüntülemek için dokunun"
+    },
+    "view_recorded_videos": {
+      "en": "View recordings",
+      "tr": "Kayıtları görüntüle"
+    },
+    "warning_recording_when_a2dp_connect": {
+      "en": "Your device doesn't support recording system sounds while Bluetooth headset is being used.",
+      "tr": "Cihazınız, Bluetooth kulaklık kullanılırken sistem seslerinin kaydedilmesini desteklemiyor."
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    }
+  },
+  "plurals": {},
+  "arrays": {
+    "screenrecorder_settings_orientation": {
+      "en": [
+        "Auto",
+        "Portrait",
+        "Landscape"
+      ],
+      "tr": [
+        "Otomatik",
+        "Portre",
+        "Manzara"
+      ]
+    },
+    "screenrecorder_settings_sound": {
+      "en": [
+        "Mute",
+        "Mic",
+        "System sounds"
+      ],
+      "tr": [
+        "Sessiz",
+        "Mikrofon",
+        "Sistem sesleri"
+      ]
+    },
+    "screenrecorder_settings_sound_native": {
+      "en": [
+        "None",
+        "Microphone",
+        "System",
+        "Both"
+      ],
+      "tr": [
+        "Hiçbiri",
+        "Mikrofon",
+        "Sistem",
+        "Her ikisi"
+      ]
+    },
+    "screenrecorder_settings_storage_location": {
+      "en": [
+        "Internal storage",
+        "External storage"
+      ],
+      "tr": [
+        "Dahili depolama",
+        "Harici depolama"
+      ]
+    }
+  },
+  "special_locales": {},
+  "meta": {
+    "key": "screen_recorder",
+    "phase": "phase3_apps",
+    "label": "Ekran Kaydedici (MiuiScreenRecorder)",
+    "target_package": "com.miui.screenrecorder",
+    "apk_path": "work/hyperos4_apks/screen_recorder.apk"
+  }
+}

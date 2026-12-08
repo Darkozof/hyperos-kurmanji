@@ -1,0 +1,3695 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_menu_overflow_description": {
+      "en": "More options",
+      "tr": "Diğer seçenekler"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_activity_chooser_view_see_all": {
+      "en": "See all",
+      "tr": "Tümünü göster"
+    },
+    "abc_activitychooserview_choose_application": {
+      "en": "Choose an app",
+      "tr": "Bir uygulama seçin"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_query": {
+      "en": "Search query",
+      "tr": "Arama sorgusu"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_shareactionprovider_share_with": {
+      "en": "Share with",
+      "tr": "Şununla paylaş:"
+    },
+    "abc_shareactionprovider_share_with_application": {
+      "en": "Share with %s",
+      "tr": "%s ile paylaş"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "about_to_recover": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "accessibility_sliding_button_state_description_off": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "accessibility_sliding_button_state_description_on": {
+      "en": "Turned on",
+      "tr": "Açıldı"
+    },
+    "accessibility_tab_state_description_unselect": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "advanced_data_protection_complete": {
+      "en": "Verified successfully",
+      "tr": "Verified successfully"
+    },
+    "advanced_data_protection_complete_message": {
+      "en": "Verified on a trusted device successfully. Items that haven't been backed up will be backed up automatically next time. You can also tap \"Back up\" to start immediately.",
+      "tr": "Verified on a trusted device successfully. Items that haven't been backed up will be backed up automatically next time. You can also tap \"Back up\" to start immediately."
+    },
+    "advanced_data_protection_dialog_positive_text": {
+      "en": "Verify",
+      "tr": "Verify"
+    },
+    "advanced_data_protection_message": {
+      "en": "Advanced data protection is on. Verify on a trusted device first.",
+      "tr": "Advanced data protection is on. Verify on a trusted device first."
+    },
+    "advanced_data_protection_message_restore": {
+      "en": "Advanced data protection is on. Verify on a trusted device first.",
+      "tr": "Advanced data protection is on. Verify on a trusted device first."
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "all_devices_backup": {
+      "en": "All backed up devices",
+      "tr": "All backed up devices"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "app_is_running": {
+      "en": "App is running…",
+      "tr": "Uygulama çalışıyor…"
+    },
+    "app_name": {
+      "en": "Cloud backup",
+      "tr": "Cloud yedekleme"
+    },
+    "arrange_restore_order": {
+      "en": "Rearranging apps…",
+      "tr": "Uygulamalar yeniden ayarlanıyor…"
+    },
+    "as_new_device": {
+      "en": "Replace previous Home screen and settings",
+      "tr": "Eski Ana ekran ve ayarlarını geri yükle"
+    },
+    "as_new_device_summary": {
+      "en": "Erase previous Xiaomi Cloud backups",
+      "tr": "Eski Xiaomi Cloud yedeklemelerini sil"
+    },
+    "authentication_failed": {
+      "en": "Couldn't verify account.",
+      "tr": "Hesap doğrulanamadı."
+    },
+    "auto_backup_failed": {
+      "en": "Couldn't back up automatically",
+      "tr": "Otomatik yedeklenemedi"
+    },
+    "back_up_task_in_process": {
+      "en": "Backing up…",
+      "tr": "Yedekleniyor…"
+    },
+    "back_up_task_unfinished": {
+      "en": "Couldn't back up",
+      "tr": "Yedeklenemedi"
+    },
+    "backing_up_to_micloud": {
+      "en": "Backing up…",
+      "tr": "Yedekleniyor…"
+    },
+    "backup_action_access_permission": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "backup_action_buy_cloud_space": {
+      "en": "Get more storage space",
+      "tr": "Daha fazla depolama alanı al"
+    },
+    "backup_action_check_network": {
+      "en": "Check network settings",
+      "tr": "Ağ ayarlarını kontrol edin"
+    },
+    "backup_action_clean_disk_space": {
+      "en": "Free up space",
+      "tr": "Alan boşalt"
+    },
+    "backup_action_international_no_space_with_wechat_off_content": {
+      "en": "Insufficient storage. Can't back up this device.",
+      "tr": "Yetersiz depolama alanı. Bu cihaz yedeklenemiyor."
+    },
+    "backup_action_long_time_not_backup_action": {
+      "en": "Back up",
+      "tr": "Yedekle"
+    },
+    "backup_action_long_time_not_backup_title": {
+      "en": "No recent backups",
+      "tr": "Son zamanlarda yedekleme yok"
+    },
+    "backup_action_no_space_with_wechat_off_content": {
+      "en": "Not enough cloud storage space to back up items from this device. Tap to view cloud storage options available to you.",
+      "tr": "Bu cihazdaki ögeleri yedeklemek için yeterli cloud depolama alanı yok. Sizin için mevcut olan cloud depolama alanı seçeneklerini görüntülemek için dokunun."
+    },
+    "backup_action_no_space_with_wechat_off_title": {
+      "en": "Couldn't back up items",
+      "tr": "Ögeler yedeklenemedi"
+    },
+    "backup_action_no_space_with_wechat_on_content": {
+      "en": "Not enough cloud storage space to back up WeChat data. Upgrade your storage plan to back up items.",
+      "tr": "WeChat verilerini yedeklemek için yeterli cloud depolama alanı yok. Ögeleri yedeklemek için depolama planınızı yükseltin."
+    },
+    "backup_action_no_space_with_wechat_on_title": {
+      "en": "Couldn't back up WeChat data",
+      "tr": "WeChat verileri yedeklenemedi"
+    },
+    "backup_action_retry_now": {
+      "en": "Try again",
+      "tr": "Tekrar deneyin"
+    },
+    "backup_action_verify_advanced_data_protection": {
+      "en": "Verify",
+      "tr": "Verify"
+    },
+    "backup_advanced_data_protection_auth_completed_retry": {
+      "en": "Verified on a trusted device successfully. Try again.",
+      "tr": "Verified on a trusted device successfully. Try again."
+    },
+    "backup_app_prominent_disclosure_dialog_message": {
+      "en": "Cloud backup will collect the list of apps installed on your device and store this information on our servers. We store this data so that you can download and restore it whenever necessary. If you agree to our collection of this information, tap \"Allow\" below.",
+      "tr": "Cloud yedekleme cihazınızda yüklü olan uygulamaların listesini toplayacak ve bu bilgiyi sunucularımızda saklayacaktır. Bu verileri gerektiğinde indirebilmeniz ve geri yüklemeniz için saklarız. Bu bilgileri toplamamızı kabul ediyorsanız aşağıdaki ''Kabul et'' seçeneğine dokunun."
+    },
+    "backup_category_system": {
+      "en": "System apps",
+      "tr": "System apps"
+    },
+    "backup_category_third_party": {
+      "en": "Third party apps",
+      "tr": "Third party apps"
+    },
+    "backup_complete_detail": {
+      "en": "Backed up successfully. View details.",
+      "tr": "Backed up successfully. View details."
+    },
+    "backup_condition_desc": {
+      "en": "Automatically back up items when your device is connected to WLAN, has enough battery, and the screen is off, so you can restore data if your device is lost or replaced",
+      "tr": "Automatically back up items when your device is connected to WLAN, has enough battery, and the screen is off, so you can restore data if your device is lost or replaced"
+    },
+    "backup_error_paused_home_title": {
+      "en": "An error occurred. Backup paused.",
+      "tr": "An error occurred. Backup paused."
+    },
+    "backup_failed_reason_advanced_data_protection_auth_required": {
+      "en": "Advanced data protection is on. Verify on a trusted device first.",
+      "tr": "Advanced data protection is on. Verify on a trusted device first."
+    },
+    "backup_failed_reason_app_data_error": {
+      "en": "Couldn't back up WeChat data",
+      "tr": "WeChat verileri yedeklenemedi"
+    },
+    "backup_failed_reason_app_usage_denied": {
+      "en": "Grant the required permissions to back up items",
+      "tr": "Ögeleri yedekleyebilmek için gerekli izinleri verin"
+    },
+    "backup_failed_reason_bms_service_busy": {
+      "en": "Wait until the ongoing task is complete first",
+      "tr": "Wait until the ongoing task is complete first"
+    },
+    "backup_failed_reason_cloud_space_not_enough": {
+      "en": "Not enough cloud storage left to save this backup. Upgrade your plan or free up cloud storage space.",
+      "tr": "Bu yedeklemeyi kaydetmek için kalan cloud depolama alanı yeterli değil. Planınızı yükseltin veya cloud depolama alanınızı boşaltın."
+    },
+    "backup_failed_reason_disk_space_not_enough": {
+      "en": "Not enough storage space. Free up storage first.",
+      "tr": "Yeterli depolama alanı yok. Önce yer açın."
+    },
+    "backup_failed_reason_get_installed_apps_denied": {
+      "en": "Grant the required permissions in Settings to back up items",
+      "tr": "Ögeleri yedeklemek için Ayarlar menüsünde gerekli izinleri verin"
+    },
+    "backup_failed_reason_network_error": {
+      "en": "Check your network settings and try again",
+      "tr": "Ağ ayarlarınızı kontrol edin ve yeniden deneyin"
+    },
+    "backup_finished_notification_content": {
+      "en": "Backed up Home screen apps, system settings, etc.",
+      "tr": "Yedeklenen ana ekran uygulamaları, sistem ayarları, vb."
+    },
+    "backup_frequency": {
+      "en": "Backup frequency",
+      "tr": "Backup frequency"
+    },
+    "backup_item_calendar": {
+      "en": "Calendar",
+      "tr": "Calendar"
+    },
+    "backup_item_call_log": {
+      "en": "Call history",
+      "tr": "Call history"
+    },
+    "backup_item_clock": {
+      "en": "Clock",
+      "tr": "Clock"
+    },
+    "backup_item_contacts": {
+      "en": "Contacts",
+      "tr": "Contacts"
+    },
+    "backup_item_document": {
+      "en": "Documents",
+      "tr": "Documents"
+    },
+    "backup_item_gallery": {
+      "en": "Gallery",
+      "tr": "Gallery"
+    },
+    "backup_item_qq_app": {
+      "en": "QQ",
+      "tr": "QQ"
+    },
+    "backup_item_qq_data": {
+      "en": "QQ data",
+      "tr": "QQ data"
+    },
+    "backup_item_recorder": {
+      "en": "Recorder",
+      "tr": "Recorder"
+    },
+    "backup_item_sms": {
+      "en": "Messaging",
+      "tr": "Messaging"
+    },
+    "backup_item_sms_contacts_calllog": {
+      "en": "SMS, contacts, and call history",
+      "tr": "SMS, contacts, and call history"
+    },
+    "backup_item_system_apps": {
+      "en": "System app data",
+      "tr": "System app data"
+    },
+    "backup_item_system_settings": {
+      "en": "System settings",
+      "tr": "System settings"
+    },
+    "backup_item_system_settings_subtitle": {
+      "en": "System settings and Home screen layout",
+      "tr": "System settings and Home screen layout"
+    },
+    "backup_item_weather": {
+      "en": "Weather",
+      "tr": "Weather"
+    },
+    "backup_item_wechat_app": {
+      "en": "WeChat",
+      "tr": "WeChat"
+    },
+    "backup_item_wechat_data": {
+      "en": "WeChat data",
+      "tr": "WeChat data"
+    },
+    "backup_item_wechat_qq": {
+      "en": "WeChat and QQ data (including chat history)",
+      "tr": "WeChat and QQ data (including chat history)"
+    },
+    "backup_notification_success_double": {
+      "en": "Backed up %1$s and %2$s data",
+      "tr": "Backed up %1$s and %2$s data"
+    },
+    "backup_notification_success_multiple": {
+      "en": "Backed up data from multiple apps including %1$s and %2$s",
+      "tr": "Backed up data from multiple apps including %1$s and %2$s"
+    },
+    "backup_notification_success_single": {
+      "en": "Backed up %s data",
+      "tr": "Backed up %s data"
+    },
+    "backup_now": {
+      "en": "Back up now",
+      "tr": "Şimdi yedekle"
+    },
+    "backup_options": {
+      "en": "Backed up items",
+      "tr": "Backed up items"
+    },
+    "backup_passive_pause_message": {
+      "en": "Couldn't back up multiple items including %s. Try again.",
+      "tr": "Couldn't back up multiple items including %s. Try again."
+    },
+    "backup_progress_app_read_permission_denied_detail": {
+      "en": "Access to %s is off. Select \"Always allow\" while granting permissions to automatically back up.",
+      "tr": "Access to %s is off. Select \"Always allow\" while granting permissions to automatically back up."
+    },
+    "backup_progress_app_usage_denied_detail": {
+      "en": "Access to app usage data is off. Allow access for Xiaomi Cloud in App usage stats.",
+      "tr": "Access to app usage data is off. Allow access for Xiaomi Cloud in App usage stats."
+    },
+    "backup_progress_backing_up": {
+      "en": "Backing up %s…",
+      "tr": "Backing up %s…"
+    },
+    "backup_progress_backing_up_title": {
+      "en": "Backing up…",
+      "tr": "Backing up…"
+    },
+    "backup_progress_cloud_no_space_detail": {
+      "en": "Couldn't back up due to insufficient storage. This backup requires %s of space.",
+      "tr": "Couldn't back up due to insufficient storage. This backup requires %s of space."
+    },
+    "backup_progress_complete_size": {
+      "en": "Backup size: %s",
+      "tr": "Backup size: %s"
+    },
+    "backup_progress_complete_title": {
+      "en": "Backed up successfully",
+      "tr": "Backed up successfully"
+    },
+    "backup_progress_continue": {
+      "en": "Resume",
+      "tr": "Resume"
+    },
+    "backup_progress_disk_no_space_detail": {
+      "en": "Insufficient storage. This backup requires %s of space.",
+      "tr": "Insufficient storage. This backup requires %s of space."
+    },
+    "backup_progress_error_card_desc_double": {
+      "en": "Couldn't back up data for %1$s and %2$s. Try again.",
+      "tr": "Couldn't back up data for %1$s and %2$s. Try again."
+    },
+    "backup_progress_error_card_desc_multiple": {
+      "en": "Couldn't back up data for multiple items including %1$s and %2$s. Try again.",
+      "tr": "Couldn't back up data for multiple items including %1$s and %2$s. Try again."
+    },
+    "backup_progress_error_card_desc_single": {
+      "en": "Couldn't back up data for %s. Try again.",
+      "tr": "Couldn't back up data for %s. Try again."
+    },
+    "backup_progress_error_paused_title": {
+      "en": "Paused at %s",
+      "tr": "Paused at %s"
+    },
+    "backup_progress_finish": {
+      "en": "Done",
+      "tr": "Done"
+    },
+    "backup_progress_hint": {
+      "en": "Make sure your network is working properly and don't use apps while they're being backed up",
+      "tr": "Make sure your network is working properly and don't use apps while they're being backed up"
+    },
+    "backup_progress_installed_apps_denied_detail": {
+      "en": "Access to the list of apps is off. Select \"Always allow\" while granting permissions to automatically back up.",
+      "tr": "Access to the list of apps is off. Select \"Always allow\" while granting permissions to automatically back up."
+    },
+    "backup_progress_invalid_token_detail": {
+      "en": "Sign-in credentials expired. Sign in again.",
+      "tr": "Sign-in credentials expired. Sign in again."
+    },
+    "backup_progress_network_error_detail": {
+      "en": "A network error occurred. Connect to the network and try again.",
+      "tr": "A network error occurred. Connect to the network and try again."
+    },
+    "backup_progress_override_detail": {
+      "en": "Local backup is different from another existing backup. If you continue, the new backup will overwrite the previous one.",
+      "tr": "Local backup is different from another existing backup. If you continue, the new backup will overwrite the previous one."
+    },
+    "backup_progress_pause": {
+      "en": "Pause backup",
+      "tr": "Pause backup"
+    },
+    "backup_progress_paused_title": {
+      "en": "Backup paused",
+      "tr": "Backup paused"
+    },
+    "backup_progress_pausing": {
+      "en": "Pausing…",
+      "tr": "Pausing…"
+    },
+    "backup_progress_percent_unit": {
+      "en": "%",
+      "tr": "%"
+    },
+    "backup_progress_preparing": {
+      "en": "Preparing data…",
+      "tr": "Preparing data…"
+    },
+    "backup_progress_title": {
+      "en": "Backups",
+      "tr": "Backups"
+    },
+    "backup_progress_title_backup": {
+      "en": "Couldn't back up",
+      "tr": "Couldn't back up"
+    },
+    "backup_remind_buy_cloud_space": {
+      "en": "Upgrade your cloud storage plan",
+      "tr": "Cloud depolama planınızı yükseltin"
+    },
+    "backup_remind_clean_disk_space": {
+      "en": "Free up storage space",
+      "tr": "Depolama alanı açın"
+    },
+    "backup_remind_cloud_space_cost": {
+      "en": "Backup size: %s",
+      "tr": "Yedekleme boyutu: %s"
+    },
+    "backup_size": {
+      "en": "Size: %s",
+      "tr": "Boyut: %s"
+    },
+    "backup_state_auto": {
+      "en": "Automatic backups are on",
+      "tr": "Otomatik yedeklemeler açık"
+    },
+    "backup_state_not_auto": {
+      "en": "Automatic backups are off",
+      "tr": "Otomatik yedeklemeler kapalı"
+    },
+    "backup_state_not_enabled": {
+      "en": "Sync is off",
+      "tr": "Sync is off"
+    },
+    "backup_status_backing_up": {
+      "en": "Backing up…",
+      "tr": "Backing up…"
+    },
+    "backup_status_failed": {
+      "en": "Couldn't back up",
+      "tr": "Couldn't back up"
+    },
+    "backup_status_waiting": {
+      "en": "Waiting…",
+      "tr": "Waiting…"
+    },
+    "backup_status_waiting_backup": {
+      "en": "Waiting…",
+      "tr": "Waiting…"
+    },
+    "backup_stopped_msg": {
+      "en": "Current backup will overwrite the previous one. Tap to view.",
+      "tr": "Mevcut yedekleme, bir önceki yedeğin üzerine yazılacaktır. Görüntülemek için dokunun."
+    },
+    "backup_stopped_title": {
+      "en": "Backup was paused",
+      "tr": "Yedekleme duraklatıldı"
+    },
+    "backup_string_prefix_colon": {
+      "en": ": %s",
+      "tr": ": %s"
+    },
+    "backup_success": {
+      "en": "Backed up successfully",
+      "tr": "Başarıyla yedeklendi"
+    },
+    "backup_successfully": {
+      "en": "Backed up successfully",
+      "tr": "Başarıyla yedeklendi"
+    },
+    "backup_this_device": {
+      "en": "Back up this device",
+      "tr": "Back up this device"
+    },
+    "backup_to_cloud": {
+      "en": "Back up app",
+      "tr": "Uygulamayı yedekle"
+    },
+    "backup_unselected_items_dialog_continue": {
+      "en": "Continue",
+      "tr": "Continue"
+    },
+    "backup_unselected_items_dialog_go_enable": {
+      "en": "Turn on",
+      "tr": "Turn on"
+    },
+    "backup_warning_reason_app_usage_denied": {
+      "en": "Couldn't sync data.\n      Permissions required.",
+      "tr": "Veriler senkronize edilemedi.\n      İzin gerekli."
+    },
+    "backup_warning_reason_cloud_space_not_enough": {
+      "en": "Can't back up",
+      "tr": "Yedeklenemiyor"
+    },
+    "backup_warning_reason_disk_space_not_enough": {
+      "en": "Can't back up.\n      Not enough storage space.",
+      "tr": "Yedeklenemiyor.\n      Yeterli depolama alanı yok."
+    },
+    "backup_warning_reason_network_error": {
+      "en": "Network error\n      Can't back up",
+      "tr": "Ağ hatası\n      Yedeklenemiyor"
+    },
+    "backup_warning_reason_no_server_response": {
+      "en": "Connection was interrupted\n      Try again",
+      "tr": "Bağlantı kesintiye uğradı\n      Tekrar deneyin"
+    },
+    "btn_back": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "btn_continue": {
+      "en": "Continue",
+      "tr": "Devam et"
+    },
+    "btn_restore_abort": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "btn_restore_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "btn_restore_cancel_app_app": {
+      "en": "Don't restore WeChat data",
+      "tr": "WeChat verilerini geri yükleme"
+    },
+    "btn_restore_continue": {
+      "en": "Restore anyway",
+      "tr": "Yine de yükle"
+    },
+    "btn_restore_resume": {
+      "en": "Resume",
+      "tr": "Devam et"
+    },
+    "btn_restore_retry": {
+      "en": "Try again",
+      "tr": "Tekrar dene"
+    },
+    "btn_restore_wait": {
+      "en": "Wait for Wi-Fi",
+      "tr": "Wi-Fi bağlantısı bekle"
+    },
+    "btn_restore_wait_china": {
+      "en": "Wait for WLAN",
+      "tr": "WLAN bağlantısını bekle"
+    },
+    "btn_retry": {
+      "en": "Check again",
+      "tr": "Yeniden test et"
+    },
+    "btn_skip": {
+      "en": "Skip this step",
+      "tr": "Bu adımı atla"
+    },
+    "button_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "button_confirm": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "button_delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "button_next": {
+      "en": "Next",
+      "tr": "Sonraki"
+    },
+    "calendar_date_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "calendar_date_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "can_not_backup_in_lite_mode": {
+      "en": "Can't back up in Lite mode",
+      "tr": "Basit modda yedeklenemiyor"
+    },
+    "can_not_restore_in_lite_mode": {
+      "en": "Can't restore in Lite mode",
+      "tr": "Basit modda geri yüklenemiyor"
+    },
+    "cancel_backup": {
+      "en": "Canceling backup…",
+      "tr": "Yedekleme iptal ediliyor…"
+    },
+    "cancel_restore": {
+      "en": "Canceling…",
+      "tr": "İptal ediliyor…"
+    },
+    "cancel_restore_home": {
+      "en": "Canceling…",
+      "tr": "İptal ediliyor…"
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": "Temizle"
+    },
+    "click_try_to_restore_again": {
+      "en": "Tap to try again",
+      "tr": "Tekrar denemek için dokunun"
+    },
+    "close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "close_backup_confirm_button": {
+      "en": "Turn off",
+      "tr": "Turn off"
+    },
+    "close_backup_confirm_message": {
+      "en": "If you turn this feature off, data from this device won't be backed up. You won't be able to access it if the device is lost. Turn off anyway?",
+      "tr": "If you turn this feature off, data from this device won't be backed up. You won't be able to access it if the device is lost. Turn off anyway?"
+    },
+    "close_backup_confirm_title": {
+      "en": "Turn off backup for this device?",
+      "tr": "Turn off backup for this device?"
+    },
+    "cloud_app_backup_success": {
+      "en": "Backed up apps successfully",
+      "tr": "Uygulamalar başarıyla yedeklendi"
+    },
+    "cloud_app_check_data": {
+      "en": "Talking to Xiaomi Cloud…",
+      "tr": "Xiaomi Cloud ile iletişim kuruluyor…"
+    },
+    "cloud_app_current_device": {
+      "en": "Current device",
+      "tr": "Mevcut cihaz"
+    },
+    "cloud_app_dont_restore": {
+      "en": "Use as a new device",
+      "tr": "Yeni cihaz olarak kullan"
+    },
+    "cloud_app_no_data": {
+      "en": "No backups",
+      "tr": "Yedek yok"
+    },
+    "cloud_app_no_network": {
+      "en": "Can't connect to the network",
+      "tr": "Ağa bağlanılamıyor"
+    },
+    "cloud_app_other_devices": {
+      "en": "Other devices",
+      "tr": "Diğer cihazlar"
+    },
+    "cloud_app_restore_data": {
+      "en": "Personal data and previously installed apps will appear on your device automatically",
+      "tr": "Kişisel verileriniz ve önceden yüklenilen uygulamalar otomatik olarak telefonunuza geri yüklenir"
+    },
+    "cloud_app_restore_error": {
+      "en": "Couldn't restore",
+      "tr": "Geri yükleme yapılamadı"
+    },
+    "cloud_app_restore_success": {
+      "en": "Apps restored",
+      "tr": "Uygulamalar geri yüklendi"
+    },
+    "cloud_app_restore_wifi_prompt": {
+      "en": "Restore from the cloud backup.",
+      "tr": "Cloud yedeğinden geri yükle."
+    },
+    "cloud_back_up_date_format": {
+      "en": "HH:mm MM/dd/yyyy",
+      "tr": "dd/MM/yyyy HH:mm"
+    },
+    "cloud_back_up_detail_discription": {
+      "en": "These items will be backed up to Xiaomi Cloud when your device is connected to Wi-Fi: \n      *  Apps, Home screen layout, and wallpapers \n      *  Alarm, clock, and time settings \n      *  Notification settings \n      *  MIUI and system settings \n      Note: Data for apps you've installed won't be backed up to Xiaomi Cloud.",
+      "tr": "Cihazınız Wi-Fi ağına bağlandığında şu ögeler Xiaomi Cloud alanınıza yedeklenecektir: \n      *  Uygulamalar, Ana ekran düzeni, ve duvar kağıtları \n      *  Alarm, saat ve zaman ayarları \n      *  Bildirim ayarları \n      *  MIUI ve sistem ayarları \n      Not: Yüklediğiniz uygulamaların verileri Xiaomi Cloud'a yüklenmez."
+    },
+    "cloud_back_up_detail_discription_china": {
+      "en": "These items will be backed up to Xiaomi Cloud when your device is connected to WLAN: \n      *  Apps, Home screen layout, and wallpapers \n      *  Alarm, clock, and time settings \n      *  Notification settings \n      *  MIUI and system settings \n      Note: Data for apps you've installed won't be backed up to Xiaomi Cloud.",
+      "tr": "Cihazınız WLAN'a bağlandığında şu ögeler Xiaomi Cloud alanınıza yedeklenecektir: \n      *  Uygulamalar, Ana ekran düzeni ve duvar kağıtları \n      *  Alarm, saat ve zaman ayarları \n      *  Bildirim ayarları \n      *  MIUI ve sistem ayarları \n      Not: Yüklediğiniz uygulamaların verileri Xiaomi Cloud'a yüklenmez."
+    },
+    "cloud_back_up_frequence_choice_title": {
+      "en": "Backup schedule",
+      "tr": "Zamanlı yedekleme"
+    },
+    "cloud_back_up_frequence_long": {
+      "en": "Every %d days",
+      "tr": "Her %d günde"
+    },
+    "cloud_back_up_frequence_short": {
+      "en": "Every day",
+      "tr": "Her gün"
+    },
+    "cloud_back_up_ok_btn": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "cloud_back_up_opening": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "cloud_back_up_subscribe_vip_confirm": {
+      "en": "Upgrade",
+      "tr": "Yükselt"
+    },
+    "cloud_back_up_subscribe_vip_discription": {
+      "en": "Get more storage space, daily backups, and more.",
+      "tr": "Daha fazla depolama alanı, günlük yedekleme ve daha fazlasına sahip olun."
+    },
+    "cloud_back_up_subscribe_vip_title": {
+      "en": "Upgrade Xiaomi Account",
+      "tr": "Xiaomi Hesabı'nı yükselt"
+    },
+    "cloud_back_up_task": {
+      "en": "Backing up…",
+      "tr": "Yedekleniyor…"
+    },
+    "cloud_backup": {
+      "en": "Cloud backups",
+      "tr": "Cloud yedekleri"
+    },
+    "cloud_backup_derail_size_summary": {
+      "en": "Size: %s",
+      "tr": "Boyut: %s"
+    },
+    "cloud_backup_detail_app_data": {
+      "en": "All WeChat data",
+      "tr": "Tüm WeChat verileri"
+    },
+    "cloud_backup_detail_app_data_summary": {
+      "en": "Includes chat histories and files",
+      "tr": "Sohbet geçmişlerini ve dosyaları içerir"
+    },
+    "cloud_backup_detail_frequence": {
+      "en": "Backup schedule",
+      "tr": "Zamanlı yedekleme"
+    },
+    "cloud_backup_detail_frequence_every_7_day": {
+      "en": "Every %d days",
+      "tr": "Her %d günde"
+    },
+    "cloud_backup_detail_frequence_every_day": {
+      "en": "Every day",
+      "tr": "Her gün"
+    },
+    "cloud_backup_detail_header_condition_battery": {
+      "en": "≥ %s",
+      "tr": "≥ %s"
+    },
+    "cloud_backup_detail_header_condition_battery_content_description": {
+      "en": "Battery at or above %s",
+      "tr": "Pil %s veya üzerinde"
+    },
+    "cloud_backup_detail_header_condition_screen": {
+      "en": "Lock screen",
+      "tr": "Ekranı kilitle"
+    },
+    "cloud_backup_detail_header_condition_wlan": {
+      "en": "Wi-Fi",
+      "tr": "Wi-Fi"
+    },
+    "cloud_backup_detail_header_condition_wlan_china": {
+      "en": "WLAN",
+      "tr": "WLAN"
+    },
+    "cloud_backup_detail_header_msg": {
+      "en": "You can now back up your device's Home screen layout, apps, system settings, and WeChat data. <font color=#0D84FF><a href=>Tap to learn more.</a></font> ",
+      "tr": "Şimdi cihazınızın Ana ekran düzenini, uygulamaları, sistem ayarlarını ve WeChat verilerini yedekleyebilirsiniz. <font color=#0D84FF><a href=>Daha fazla bilgi edinmek için dokunun.</a></font> "
+    },
+    "cloud_backup_detail_header_msg_no_wechat_backup": {
+      "en": "Back up your device's Home screen layout, app list, and system settings. <font color=#0D84FF><a href=>Tap to learn more</a></font>.",
+      "tr": "Cihazınızın Ana ekran düzenini, uygulama listesini ve sistem ayarlarını ve WeChat yedekleyin. <font color=#0D84FF><a href=>Daha fazla bilgi edinmek için dokunun.</a></font>."
+    },
+    "cloud_backup_detail_local_backup_size": {
+      "en": "Estimated backup size: %s",
+      "tr": "Tahmini yedekleme boyutu: %s"
+    },
+    "cloud_backup_detail_manage": {
+      "en": "Manage backups",
+      "tr": "Yedekleri yönet"
+    },
+    "cloud_backup_detail_no_time": {
+      "en": "No backups yet",
+      "tr": "Henüz yedekleme yok"
+    },
+    "cloud_backup_detail_state": {
+      "en": "Automatic backups",
+      "tr": "Otomatik yedeklemeler"
+    },
+    "cloud_backup_detail_state_summary": {
+      "en": "Must be connected to Wi-Fi with the screen off and battery ≥%s",
+      "tr": "Ekran kapalı ve pil ≥%s olarak Wi-Fi'a bağlı olmalıdır"
+    },
+    "cloud_backup_detail_state_summary_china": {
+      "en": "Must be connected to WLAN with the screen off and battery ≥%s",
+      "tr": "Ekran kapalı ve pil ≥%s olarak WLAN'a bağlı olmalıdır"
+    },
+    "cloud_backup_detail_state_summary_china_content_description": {
+      "en": "Data will be backed up when your device is connected to WLAN, has over %s battery, and the screen is off",
+      "tr": "Cihazınız WLAN'a bağlı, pil %s seviyesinin üzerinde ve ekran kapalı olduğunda veriler yedeklenecek"
+    },
+    "cloud_backup_detail_state_summary_content_description": {
+      "en": "Data will be backed up when your device is connected to Wi-Fi, has over %s battery, and the screen is off",
+      "tr": "Cihazınız Wi-Fi'a bağlı, pil %s seviyesinin üzerinde ve ekran kapalı olduğunda veriler yedeklenecek"
+    },
+    "cloud_backup_detail_time": {
+      "en": "Last backup: %1$s",
+      "tr": "Son yedekleme: %1$s"
+    },
+    "cloud_backup_detail_title": {
+      "en": "Back up items",
+      "tr": "Ögeleri yedekle"
+    },
+    "cloud_backup_get_installed_apps_summary": {
+      "en": "For backing up and restoring Home screen apps",
+      "tr": "Ana ekran uygulamalarını yedeklemek ve geri yüklemek için"
+    },
+    "cloud_backup_get_installed_apps_title": {
+      "en": "Access the list of apps installed on this device",
+      "tr": "Bu cihazda yüklü olan uygulamaların listesine eriş"
+    },
+    "cloud_backup_have_data": {
+      "en": "Found a backup in Xiaomi Cloud",
+      "tr": "Xiaomi Cloud alanında yedek bulundu"
+    },
+    "cloud_backup_in_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "cloud_backup_in_process": {
+      "en": "Backing up",
+      "tr": "Yedekleniyor"
+    },
+    "cloud_backup_permission_allow": {
+      "en": "Granted",
+      "tr": "İzin verildi"
+    },
+    "cloud_backup_permission_not_allow": {
+      "en": "Not granted",
+      "tr": "İzin verilmedi"
+    },
+    "cloud_backup_phone_state_summary": {
+      "en": "Access phone number and device status",
+      "tr": "Telefon numarasına ve cihaz durumuna eriş"
+    },
+    "cloud_backup_phone_state_title": {
+      "en": "Access device info",
+      "tr": "Cihaz bilgisine eriş"
+    },
+    "cloud_backup_read_call_log_summary": {
+      "en": "For backing up call history",
+      "tr": "For backing up call history"
+    },
+    "cloud_backup_read_call_log_title": {
+      "en": "Read call history",
+      "tr": "Read call history"
+    },
+    "cloud_backup_read_contacts_summary": {
+      "en": "For backing up contacts",
+      "tr": "For backing up contacts"
+    },
+    "cloud_backup_read_contacts_title": {
+      "en": "Read contacts",
+      "tr": "Read contacts"
+    },
+    "cloud_backup_read_sms_summary": {
+      "en": "For backing up SMS and MMS",
+      "tr": "For backing up SMS and MMS"
+    },
+    "cloud_backup_read_sms_title": {
+      "en": "Read SMS",
+      "tr": "Read SMS"
+    },
+    "cloud_backup_rw_storage_summary": {
+      "en": "For cloud backup of Home screen layout, app data, and app settings",
+      "tr": "Ana ekran düzeninin, uygulama verilerinin ve uygulama ayarlarının cloud yedekleri için"
+    },
+    "cloud_backup_rw_storage_title": {
+      "en": "Access storage",
+      "tr": "Depolama alanına eriş"
+    },
+    "cloud_backup_select_recover": {
+      "en": "Choose backup from Xiaomi Cloud",
+      "tr": "Xiaomi Cloud alanından yedek seç"
+    },
+    "cloud_restore_from_other_device": {
+      "en": "Stop restoring from %s and delete this backup? You can't reverse this action.",
+      "tr": "%s cihazından geri yüklemeyi durdur ve bu yedeği sil? Bu işlemi geri alamazsınız."
+    },
+    "cloud_restore_task": {
+      "en": "Restoring…",
+      "tr": "Geri yükleniyor…"
+    },
+    "cloud_storage_size": {
+      "en": "Size",
+      "tr": "Size"
+    },
+    "cloud_task_in_process": {
+      "en": "Stop %s and delete this backup? You can't reverse this action.",
+      "tr": "%s işlemini durdur ve bu yedeği sil? Bu işlemi geri alamazsınız."
+    },
+    "confirm_restore": {
+      "en": "Restore",
+      "tr": "Geri yükle"
+    },
+    "confirm_restore_app_data": {
+      "en": "WeChat is already installed on this device. Can't restore WeChat data.",
+      "tr": "WeChat bu cihazda zaten yüklü. WeChat verileri geri yüklenemiyor."
+    },
+    "confirm_restore_summary": {
+      "en": "Your Home screen will be relaunched. Backed up apps will be downloaded automatically.",
+      "tr": "Ana ekranınız yeniden başlatılacak. Yedeklenen uygulamalar otomatik olarak indirilecektir."
+    },
+    "confirm_restore_title": {
+      "en": "Restore",
+      "tr": "Geri yükle"
+    },
+    "continue_backup": {
+      "en": "Resume backup",
+      "tr": "Resume backup"
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "cta_dialog_all_purpose": {
+      "en": "Welcome to Cloud backup! You can use this app to back up your Home screen layout, apps, system settings, and WeChat data to the cloud. Make sure you're using the latest version to be able to take advantage of all our features.",
+      "tr": "Cloud yedekleri'ne hoş geldiniz! Bu uygulamayı Ana ekran düzenini, uygulamaları, sistem ayarlarını ve WeChat verilerini cloud'a yedeklemek için kullanabilirsiniz. Tüm özelliklerimizden yararlanabilmek için son sürümü kullandığınızdan emin olun."
+    },
+    "cta_dialog_permission_description_get_installed_apps": {
+      "en": "For backing up and restoring apps",
+      "tr": "Uygulamaları yedeklemek ve geri yüklemek için"
+    },
+    "cta_dialog_permission_description_storage": {
+      "en": "For backing up and restoring items",
+      "tr": "Ögeleri yedeklemek ve geri yüklemek için"
+    },
+    "current_device_tag": {
+      "en": "%s (This device)",
+      "tr": "%s (This device)"
+    },
+    "date_format": {
+      "en": "HH:mm:ss MM-dd-yyyy",
+      "tr": "dd-MM-yyyy HH:mm:ss"
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": "Çin Geleneksel Takvimi"
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": "Tarih ve saati ayarla"
+    },
+    "deskclock_backup": {
+      "en": "Alarm clock",
+      "tr": "Alarm"
+    },
+    "desktop_downloading": {
+      "en": "Downloading",
+      "tr": "İndiriliyor"
+    },
+    "desktop_failed": {
+      "en": "Error",
+      "tr": "Hata"
+    },
+    "desktop_installing": {
+      "en": "Installing",
+      "tr": "Yükleniyor"
+    },
+    "desktop_wait_network": {
+      "en": "Waiting…",
+      "tr": "Bekleniyor…"
+    },
+    "desktop_waiting": {
+      "en": "Waiting",
+      "tr": "Bekleniyor"
+    },
+    "device_delete_prompt": {
+      "en": "Delete backup of %s?",
+      "tr": "%s yedeğini sil?"
+    },
+    "dialog_app_usage_consent_message": {
+      "en": "This feature needs to access app usage data to be able to estimate the size of WeChat backups.",
+      "tr": "Bu özelliğin WeChat yedeklemelerinin boyutunu tahmin edebilmesi için uygulama kullanım verilerine erişmesi gerekir."
+    },
+    "dialog_app_usage_consent_title": {
+      "en": "Allow accessing app usage data",
+      "tr": "Uygulama kullanım verilerine erişim izni ver"
+    },
+    "dialog_app_usage_denied": {
+      "en": "Give Backup \"Usage access\" permission in the Settings to be able to back up items.",
+      "tr": "Ögeleri yedekleyebilmesi için Yedekleme'ye Ayarlar menüsünde ''Kullanım erişimi'' izni verin."
+    },
+    "dialog_backup_failed": {
+      "en": "Couldn't back up",
+      "tr": "Yedeklenemedi"
+    },
+    "dialog_btn_cancel_backup": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "dialog_btn_confirm2": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "dialog_btn_enter": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "dialog_btn_next": {
+      "en": "Next",
+      "tr": "Sonraki"
+    },
+    "dialog_btn_overwrite_backup": {
+      "en": "Overwrite",
+      "tr": "Üzerine yaz"
+    },
+    "dialog_btn_restore_skip": {
+      "en": "Restore later",
+      "tr": "Daha sonra geri yükle"
+    },
+    "dialog_button_agree": {
+      "en": "Allow",
+      "tr": "İzin ver"
+    },
+    "dialog_button_disagree": {
+      "en": "Don't allow",
+      "tr": "İzin verme"
+    },
+    "dialog_button_get_installed_apps_agree": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "dialog_button_get_installed_apps_disagree": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "dialog_buy_cloud_space": {
+      "en": "Upgrade",
+      "tr": "Yükselt"
+    },
+    "dialog_cancel_backup_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "dialog_cancel_backup_confirm": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "dialog_cancel_backup_msg": {
+      "en": "Toggling the switch will terminate ongoing backups.",
+      "tr": "Anahtarı değiştirmeniz devam eden yedekleme işlemlerini sona erdirecektir."
+    },
+    "dialog_cancel_backup_title": {
+      "en": "Cancel the ongoing backup?",
+      "tr": "Devam eden yedekleme işlemi iptal edilsin mi?"
+    },
+    "dialog_close_delete_backup_title": {
+      "en": "Turn off and delete backup？",
+      "tr": "Turn off and delete backup？"
+    },
+    "dialog_close_delete_button": {
+      "en": "Turn off",
+      "tr": "Turn off"
+    },
+    "dialog_close_delete_device_message": {
+      "en": "This will delete all backups and turn off backup for this device.",
+      "tr": "This will delete all backups and turn off backup for this device."
+    },
+    "dialog_close_delete_item_message": {
+      "en": "This will delete %s backups and turn off backup for this app.",
+      "tr": "This will delete %s backups and turn off backup for this app."
+    },
+    "dialog_cloud_space_not_enough": {
+      "en": "This backup requires %1$s of free cloud storage space. Upgrade your storage plan to back up items.",
+      "tr": "Bu yedekleme %1$s boş cloud depolama alanı gerektirir. Ögeleri yedeklemek için depolama alanı planınızı yükseltin."
+    },
+    "dialog_confirm_delete": {
+      "en": "Delete",
+      "tr": "Delete"
+    },
+    "dialog_content_cancel_backup": {
+      "en": "The data already uploaded will be lost if you cancel the backup. Cancel anyway?",
+      "tr": "Yedeklemeyi iptal ederseniz, yüklenmiş olan veriler kaybolacaktır. Yine de iptal edilsin mi?"
+    },
+    "dialog_content_cancel_restore": {
+      "en": "The data already restored will be retained if you stop restoring. Stop restoring now?",
+      "tr": "Geri yüklemeyi durdurursanız zaten yüklenmiş olan veriler korunur. Geri yükleme durdurulsun mu?"
+    },
+    "dialog_delete_device_message": {
+      "en": "This will delete all backups on this device. Delete anyway?",
+      "tr": "This will delete all backups on this device. Delete anyway?"
+    },
+    "dialog_delete_item_backup_message": {
+      "en": "This will delete %s backups.",
+      "tr": "This will delete %s backups."
+    },
+    "dialog_delete_item_backup_title": {
+      "en": "Delete backup？",
+      "tr": "Delete backup？"
+    },
+    "dialog_delete_item_choise": {
+      "en": "Delete %s backups from the cloud",
+      "tr": "Delete %s backups from the cloud"
+    },
+    "dialog_delete_item_message": {
+      "en": "This will turn off %s backups.",
+      "tr": "This will turn off %s backups."
+    },
+    "dialog_delete_item_package": {
+      "en": "Turn off backup for %s?",
+      "tr": "Turn off backup for %s?"
+    },
+    "dialog_get_installed_apps_consent_message": {
+      "en": "To be able to back up automatically, grant this app permission in Settings to access the list of apps installed on your device, and select Always allow.",
+      "tr": "Otomatik olarak yedekleyebilmek için Ayarlar'da bu uygulamaya cihazınızda yüklü uygulamalar listesine erişme izni verin ve Her zaman izin ver seçeneğini seçin."
+    },
+    "dialog_get_installed_apps_consent_title": {
+      "en": "Permissions required",
+      "tr": "İzin gerekli"
+    },
+    "dialog_msg_overwrite_backup": {
+      "en": "Local backup is different from the one in Xiaomi Cloud. If you continue, current backup will overwrite the previous one.",
+      "tr": "Yerel yedekleme, Xiaomi Cloud'daki yedeklemeden farklı. Devam ederseniz, mevcut yedekleme işlemi bir öncekini üzerine yazılacaktır."
+    },
+    "dialog_msg_restore_require_wlan": {
+      "en": "Restoring backups requires connecting to Wi-Fi.",
+      "tr": "Yedek dosyalarını geri yüklemek Wi-Fi bağlantısı gerektirir."
+    },
+    "dialog_msg_restore_require_wlan_china": {
+      "en": "Restoring backups requires connecting to WLAN.",
+      "tr": "Yedek dosyalarını geri yüklemek WLAN bağlantısı gerektirir."
+    },
+    "dialog_need_permission": {
+      "en": "Permissions required",
+      "tr": "İzin gerekli"
+    },
+    "dialog_negative_btn_cancel_backup": {
+      "en": "Cancel backup",
+      "tr": "Yedeklemeyi iptal et"
+    },
+    "dialog_negative_btn_cancel_restore": {
+      "en": "Stop restoring",
+      "tr": "Geri yüklemeyi durdur"
+    },
+    "dialog_positive_btn_cancel_backup": {
+      "en": "Don't cancel",
+      "tr": "İptal etme"
+    },
+    "dialog_positive_btn_cancel_restore": {
+      "en": "Don't stop",
+      "tr": "Durdurma"
+    },
+    "dialog_recommend_wechat_backup_content": {
+      "en": "You can now back up WeChat conversations and other data to Xiaomi Cloud. To be able to back up your items, make sure you have enough cloud storage space, and that this device is locked, has over %s battery, and is connected to Wi-Fi at night. You can also back up manually at any time.",
+      "tr": "WeChat sohbetlerini ve diğer verileri Xiaomi Cloud'a yedekleyebilirsiniz. Ögelerinizi yedekleyebilmek için yeterli cloud depolama alanı olduğundan ve bu cihazın kilitli olduğundan, pil seviyesinin %s üzeri olduğundan ve gece Wi-Fi'ye bağlı olduğundan emin olun. Ayrıca istediğiniz zaman manuel olarak yedekleyebilirsiniz."
+    },
+    "dialog_recommend_wechat_backup_content_china": {
+      "en": "You can now back up WeChat conversations and other data to Xiaomi Cloud. To be able to back up your items, make sure you have enough cloud storage space, and that this device is locked, has over %s battery, and is connected to WLAN at night. You can also back up manually at any time.",
+      "tr": "WeChat sohbetlerini ve diğer verileri Xiaomi Cloud'a yedekleyebilirsiniz. Ögelerinizi yedekleyebilmek için yeterli cloud depolama alanı olduğundan ve bu cihazın kilitli olduğundan, pil seviyesinin %s üzeri olduğundan ve gece WLAN'a bağlı olduğundan emin olun. Ayrıca istediğiniz zaman manuel olarak yedekleyebilirsiniz."
+    },
+    "dialog_recommend_wechat_backup_negative": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "dialog_recommend_wechat_backup_positive": {
+      "en": "Learn more",
+      "tr": "Daha fazla bilgi edin"
+    },
+    "dialog_recommend_wechat_backup_title": {
+      "en": "Back up WeChat data",
+      "tr": "WeChat verilerini yedekle"
+    },
+    "dialog_title_cancel_backup": {
+      "en": "Cancel backup",
+      "tr": "Yedeklemeyi iptal et"
+    },
+    "dialog_title_cancel_restore": {
+      "en": "Stop restoring",
+      "tr": "Geri yüklemeyi durdur"
+    },
+    "dialog_title_require_wlan": {
+      "en": "Connect to Wi-Fi",
+      "tr": "Wi-Fi'ye bağlanın"
+    },
+    "dialog_title_require_wlan_china": {
+      "en": "Connect to WLAN",
+      "tr": "WLAN'a bağlan"
+    },
+    "dialog_wechat_data_close_agree": {
+      "en": "Keep on",
+      "tr": "Tut"
+    },
+    "dialog_wechat_data_close_disagree": {
+      "en": "Turn off",
+      "tr": "Kapat"
+    },
+    "dialog_wechat_data_close_message": {
+      "en": "WeChat data won't be backed up the next time you use cloud backup if you turn this feature off. This might result in data loss. Turn off WeChat backups now?",
+      "tr": "Bu özelliği kapatırsanız, cloud yedeklemeleri bir sonraki kullanışınızda WeChat verileri yedeklenmeyecektir. Bu, veri kaybı ile sonuçlanabilir. WeChat yedeklemeleri kapatılsın mı?"
+    },
+    "dialog_wechat_data_close_title": {
+      "en": "WeChat backups",
+      "tr": "WeChat yedeklemeleri"
+    },
+    "dir_date_format": {
+      "en": "HHmmss_MMddyyyy",
+      "tr": "ddMMyyyy_HHmmss"
+    },
+    "doing_calc_backup_data_size": {
+      "en": "Calculating size…",
+      "tr": "Boyut hesaplanıyor…"
+    },
+    "doing_restore_home": {
+      "en": "Restoring Home screen and settings…",
+      "tr": "Ana ekran ve ayarlar geri yükleniyor…"
+    },
+    "done_remove": {
+      "en": "Removed successfully",
+      "tr": "Başarıyla kaldırıldı"
+    },
+    "download_meta_again": {
+      "en": "Couldn't load backup, try again.",
+      "tr": "Yedek yüklenemedi, yeniden deneyin."
+    },
+    "download_meta_failed": {
+      "en": "Couldn't load data.",
+      "tr": "Veri yüklenemedi."
+    },
+    "download_settings": {
+      "en": "Downloading Home screen settings %s%%",
+      "tr": "Ana ekran ayarları indiriliyor: %%%s"
+    },
+    "download_settings_fail": {
+      "en": "Couldn't download Home screen settings",
+      "tr": "Ana ekran ayarları indirilemedi"
+    },
+    "dump_app_data_record_complete_msg": {
+      "en": "File locations: %s",
+      "tr": "Dosya konumları: %s"
+    },
+    "dump_app_data_record_complete_title": {
+      "en": "Backed up WeChat data successfully",
+      "tr": "WeChat verileri başarıyla yedeklendi"
+    },
+    "dump_app_data_record_not_found_msg": {
+      "en": "Looks like you haven't backed up WeChat data before",
+      "tr": "WeChat verileriniz daha önce yedeklenmemiş gibi görünüyor"
+    },
+    "dump_app_data_record_not_found_title": {
+      "en": "Couldn't find WeChat backups",
+      "tr": "WeChat yedeklemeleri bulunamadı"
+    },
+    "dump_app_data_record_running_title": {
+      "en": "Backing up WeChat data…",
+      "tr": "WeChat verileri yedekleniyor…"
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "empty_backup_data": {
+      "en": "Nothing here yet",
+      "tr": "Nothing here yet"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "error_num_placeholder": {
+      "en": "--",
+      "tr": "--"
+    },
+    "error_retry_later": {
+      "en": "Couldn't complete action. Wait a minute or two and try again…",
+      "tr": "İşlem tamamlanamadı. Bir veya iki dakika bekleyin ve tekrar deneyin…"
+    },
+    "error_unknown": {
+      "en": "Something went wrong",
+      "tr": "Bir şeyler ters gitti"
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "expand_button_title": {
+      "en": "Advanced",
+      "tr": "Gelişmiş"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "get_device_id_error": {
+      "en": "Couldn't get device ID",
+      "tr": "Cihaz kimliği alınamadı"
+    },
+    "help_and_feedback": {
+      "en": "Help and feedback",
+      "tr": "Yardım ve geri bildirim"
+    },
+    "hint_restore_wechat_data": {
+      "en": "Note: WeChat data might not be restored due to compatibility issues in some cases.",
+      "tr": "Not: Bazı durumlarda uyumluluk sorunlarından dolayı WeChat verileri geri yüklenemeyebilir."
+    },
+    "home_hint_global_launcher": {
+      "en": "POCO Launcher",
+      "tr": "POCO Başlatıcı"
+    },
+    "home_hint_other_launcher": {
+      "en": "Other launcher",
+      "tr": "Diğer başlatıcı"
+    },
+    "home_restore_error": {
+      "en": "Couldn't restore Home screen",
+      "tr": "Ana ekran geri yüklenemedi"
+    },
+    "icp_record_text": {
+      "en": "ICP registration number: 京ICP备10046444号-38A",
+      "tr": "ICP kayıt numarası: 京ICP备10046444号-38A"
+    },
+    "lack_of_storage": {
+      "en": "Not enough storage space",
+      "tr": "Yeterli depolama alanı yok"
+    },
+    "last_backup_time_format": {
+      "en": "Last backup: %s",
+      "tr": "Last backup: %s"
+    },
+    "latest_backup_time_loading": {
+      "en": "Loading…",
+      "tr": "Yükleniyor…"
+    },
+    "load_backup_failed": {
+      "en": "Couldn't load backups",
+      "tr": "Yedekler yüklenemedi"
+    },
+    "loading_progress_num": {
+      "en": "Loaded %s%%",
+      "tr": "%%%s yüklendi"
+    },
+    "loading_user_backup": {
+      "en": "Loading user backups…",
+      "tr": "Kullanıcı yedeği yükleniyor…"
+    },
+    "manage_and_restore_backups": {
+      "en": "Manage and restore backed up data",
+      "tr": "Yedeklenen verileri yönet ve geri yükle"
+    },
+    "manage_backed_up_size": {
+      "en": "Backup size",
+      "tr": "Backup size"
+    },
+    "manage_backups": {
+      "en": "Manage backups",
+      "tr": "Yedekleri yönet"
+    },
+    "manage_close_and_delete_backup": {
+      "en": "Turn off and delete backup",
+      "tr": "Turn off and delete backup"
+    },
+    "manage_close_backup": {
+      "en": "Turn off backup",
+      "tr": "Turn off backup"
+    },
+    "manage_cloud_backups": {
+      "en": "Manage cloud backups",
+      "tr": "Cloud yedeklemeleri yönet"
+    },
+    "manage_delete_backup": {
+      "en": "Delete backup",
+      "tr": "Delete backup"
+    },
+    "manage_pending_size": {
+      "en": "Estimated backup size",
+      "tr": "Estimated backup size"
+    },
+    "manage_restore_data": {
+      "en": "Restore data",
+      "tr": "Restore data"
+    },
+    "manage_restore_unavailable_warning": {
+      "en": "Can't restore data from this device",
+      "tr": "Can't restore data from this device"
+    },
+    "managespace_delete_backup": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "manual_request_notification_permission_dialog_negative_button": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "manual_request_notification_permission_dialog_positive_button": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "manual_request_permissions_dialog_description": {
+      "en": "If you don't grant permissions for \"%s\", you won't receive timely notifications about unsuccessful backups and other important actions. You can grant this permission in Settings.",
+      "tr": "''%s'' için izin vermezseniz başarısız yedeklemeler ve diğer önemli eylemler hakkkında bildirimleri zamanında alamayacaksınız. Bu izni Ayarlar menüsünden verebilirsiniz."
+    },
+    "manual_request_permissions_dialog_title": {
+      "en": "Permissions required",
+      "tr": "İzin gerekli"
+    },
+    "menu_item_managespace": {
+      "en": "Manage space",
+      "tr": "Alan yönetimi"
+    },
+    "menu_item_more_backup_options": {
+      "en": "Additional backup services",
+      "tr": "Ek yedekleme hizmetleri"
+    },
+    "menu_item_sort": {
+      "en": "Sort by",
+      "tr": "Sırala"
+    },
+    "menu_item_sort_name": {
+      "en": "Name",
+      "tr": "İsim"
+    },
+    "menu_item_sort_size": {
+      "en": "Size",
+      "tr": "Boyut"
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "miuix_accessibility_title": {
+      "en": "Title",
+      "tr": "Başlık"
+    },
+    "miuix_appcompat_accessibility_collapse_state": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_appcompat_accessibility_expand_state": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "miuix_appcompat_accessibility_finish_edit_action_mode": {
+      "en": "Exit editing mode",
+      "tr": "Düzenleme modundan çık"
+    },
+    "miuix_appcompat_accessibility_new_message": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "miuix_appcompat_accessibility_start_edit_action_mode": {
+      "en": "Enter editing mode",
+      "tr": "Düzenleme moduna gir"
+    },
+    "miuix_appcompat_action_mode_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_action_mode_title_empty": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_action_sheet_default_message": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_confirm_description": {
+      "en": "Confirm",
+      "tr": "Onayla"
+    },
+    "miuix_appcompat_delete_description": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "miuix_appcompat_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_deselect_all_description": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "miuix_appcompat_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_search_input_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "miuix_appcompat_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_all_description": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_item": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_show_dialog_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_popup_show_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_progressbar_loading": {
+      "en": "Just a sec…",
+      "tr": "Yükleniyor"
+    },
+    "miuix_sbl_tracking_progress_labe_pull_to_refresh": {
+      "en": "Pull down to refresh",
+      "tr": "Yenilemek için aşağı çekin"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshed": {
+      "en": "Refreshed successfully",
+      "tr": "Başarıyla yenilendi"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshing": {
+      "en": "Refreshing…",
+      "tr": "Yenileniyor…"
+    },
+    "miuix_sbl_tracking_progress_labe_release_to_refresh": {
+      "en": "Release to refresh",
+      "tr": "Yenilemek için bırakın"
+    },
+    "miuix_sbl_tracking_progress_labe_up_nodata": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_none": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh_fail": {
+      "en": "Couldn't load items",
+      "tr": "Ögeler yüklenemedi"
+    },
+    "miuix_show_password": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "miuix_stretchablewidget_collapsed": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_stretchablewidget_expanded": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "msg_alert_cancel_restore": {
+      "en": "Items are being restored from Xiaomi Cloud. Cancel now?",
+      "tr": "Ögeler Xiaomi Cloud'tan geri yükleniyor. Şimdi iptal edildin mi?"
+    },
+    "msg_alert_restore_error": {
+      "en": "Couldn't restore items from Xiaomi Cloud. Try again.",
+      "tr": "Ögeler, Xiaomi Cloud'dan geri yüklenemedi. Tekrar deneyin."
+    },
+    "msg_restore_start_with_metered_network": {
+      "en": "If you restore this backup, your Home screen will reset, and your apps will be downloaded and installed automatically.<br /><b><font color='red'>Backup size: %s</font></b>",
+      "tr": "Bu yedeklemeyi geri yüklerseniz, Ana ekranınız sıfırlanacak ve uygulamalarınız otomatik olarak indirilecek ve yüklenecektir.<br /><b><font color='red'>Yedekleme boyutu: %s</font></b>"
+    },
+    "msg_restore_with_metered_network_hint": {
+      "en": "If you proceed to restore these items, mobile data will be used for downloading.",
+      "tr": "Eğer bu ögeleri geri yüklemeye devam ederseniz, indirme işlemi için mobil veri kullanılacaktır."
+    },
+    "msg_restore_with_metered_network_pattern": {
+      "en": "<font color='red'><b>%s</b></font> of files will be downloaded.",
+      "tr": "<font color='red'>%s</b></font></font> dosya indirilecek."
+    },
+    "network_error": {
+      "en": "Connect to network",
+      "tr": "Ağa bağlan"
+    },
+    "network_error_exception": {
+      "en": "A network error occurred. Check your network settings.",
+      "tr": "A network error occurred. Check your network settings."
+    },
+    "night": {
+      "en": "Evening",
+      "tr": "Akşam"
+    },
+    "no_account": {
+      "en": "Not signed in to Xiaomi Account.",
+      "tr": "Xiaomi Hesabı oturumu açılmadı."
+    },
+    "no_backup": {
+      "en": "No backups in Xiaomi Cloud.",
+      "tr": "Xiaomi Cloud alanında yedek yok."
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "not_backup_reason": {
+      "en": "Reason for backup failure: %s",
+      "tr": "Yedeklemenin başarısız olma nedeni: %s"
+    },
+    "not_backup_reason_battery_exception": {
+      "en": "Battery below %s",
+      "tr": "Pil seviyesi %s altı"
+    },
+    "not_backup_reason_cancel": {
+      "en": "Canceled manually",
+      "tr": "Manuel olarak iptal edildi"
+    },
+    "not_backup_reason_dialog_cancle_button": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "not_backup_reason_dialog_confirm_button": {
+      "en": "Confirm",
+      "tr": "Onayla"
+    },
+    "not_backup_reason_screen_exception": {
+      "en": "Screen isn't locked",
+      "tr": "Ekran kilitli değil"
+    },
+    "not_backup_reason_user_pause": {
+      "en": "Manually paused",
+      "tr": "Manually paused"
+    },
+    "not_backup_reason_wlan_exception": {
+      "en": "Wi-Fi error",
+      "tr": "Wi-Fi hatası"
+    },
+    "not_backup_reason_wlan_exception_china": {
+      "en": "WLAN error",
+      "tr": "WLAN hatası"
+    },
+    "not_set": {
+      "en": "Not set",
+      "tr": "Ayarlanmadı"
+    },
+    "notification_backup_abnormal_app_usage": {
+      "en": "Allow access to app usage data first",
+      "tr": "Allow access to app usage data first"
+    },
+    "notification_backup_abnormal_cloud_space": {
+      "en": "Insufficient cloud storage. Upgrade your storage space and try again.",
+      "tr": "Insufficient cloud storage. Upgrade your storage space and try again."
+    },
+    "notification_backup_abnormal_disk": {
+      "en": "Not enough storage. Free up space and try again.",
+      "tr": "Not enough storage. Free up space and try again."
+    },
+    "notification_backup_abnormal_fallback": {
+      "en": "Server connection was interrupted. Wait a minute or two and try again.",
+      "tr": "Server connection was interrupted. Wait a minute or two and try again."
+    },
+    "notification_backup_abnormal_installed_apps": {
+      "en": "Allow access to the list of apps installed on this device first",
+      "tr": "Allow access to the list of apps installed on this device first"
+    },
+    "notification_backup_abnormal_network": {
+      "en": "A network error occurred. Check your network settings.",
+      "tr": "A network error occurred. Check your network settings."
+    },
+    "notification_backup_abnormal_override": {
+      "en": "Current backup will overwrite the previous one. Tap to view.",
+      "tr": "Current backup will overwrite the previous one. Tap to view."
+    },
+    "notification_backup_abnormal_title": {
+      "en": "Couldn't back up",
+      "tr": "Couldn't back up"
+    },
+    "notification_backup_abnormal_token": {
+      "en": "Sign-in credentials expired. Sign in again.",
+      "tr": "Sign-in credentials expired. Sign in again."
+    },
+    "notification_backup_paused_item_failed": {
+      "en": "Couldn't back up data for %s. Try again.",
+      "tr": "Couldn't back up data for %s. Try again."
+    },
+    "notification_backup_paused_title": {
+      "en": "Backup paused",
+      "tr": "Backup paused"
+    },
+    "notification_backup_success_title": {
+      "en": "Backed up successfully",
+      "tr": "Backed up successfully"
+    },
+    "notification_channel_remind": {
+      "en": "Reminder",
+      "tr": "Hatırlatıcı"
+    },
+    "notification_channel_service": {
+      "en": "Service",
+      "tr": "Servis"
+    },
+    "oobe_no_available_backups": {
+      "en": "No available backups",
+      "tr": "Mevcut yedekleme yok"
+    },
+    "oobe_use_as_new_device": {
+      "en": "You can use this device as a new device.",
+      "tr": "Bu cihazı yeni bir cihaz olarak kullanabilirsiniz."
+    },
+    "open_backup_failed": {
+      "en": "Cloud backup isn't supported in your region",
+      "tr": "Couldn't turn on cloud backup"
+    },
+    "open_backup_switch": {
+      "en": "Toggle the backup switch",
+      "tr": "Yedekleme anahtarını değiştir"
+    },
+    "open_wechat_dialog_message": {
+      "en": "Backing up all WeChat data will use large amounts of storage very quickly. If storage is insufficient, your data won't be backed up to the cloud and may be lost. Turn on anyway?",
+      "tr": "Tüm WeChat verilerini yedeklemek çok hızlı bir şekilde büyük miktarda depolama alanını kullanacaktır. Depolama alanı yetersizse verileriniz cloud'a yedeklenemeyecek ve kaybolabilir. Yine de açılsın mı?"
+    },
+    "open_wechat_dialog_negative_btn": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "open_wechat_dialog_positive_btn": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "open_wechat_dialog_positive_btn_timer": {
+      "en": "Turn on (%ss)",
+      "tr": "Aç (%s sn.)"
+    },
+    "open_wechat_dialog_title": {
+      "en": "About WeChat backups",
+      "tr": "WeChat yedeklemeleri hakkında"
+    },
+    "other_device_main_space": {
+      "en": "First space",
+      "tr": "İlk alan"
+    },
+    "other_device_second_space": {
+      "en": "Second space",
+      "tr": "İkinci alan"
+    },
+    "page_title_more_backup_options": {
+      "en": "Additional backup services",
+      "tr": "Ek yedekleme hizmetleri"
+    },
+    "pattern_backup_name_with_home": {
+      "en": "%1$s (%2$s: %3$s)",
+      "tr": "%1$s (%2$s: %3$s)"
+    },
+    "pattern_backup_name_without_home": {
+      "en": "%1$s (%2$s)",
+      "tr": "%1$s (%2$s)"
+    },
+    "pause_backup": {
+      "en": "Pause backup",
+      "tr": "Pause backup"
+    },
+    "pc_mode_not_support_restore_warning": {
+      "en": "Can't restore items in PC mode. Turn off PC mode and try again.",
+      "tr": "Ögeler PC modunda geri yüklenemez. PC modunu kapatın ve tekrar deneyin."
+    },
+    "permission_to_use": {
+      "en": "Permissions details",
+      "tr": "İzin ayrıntıları"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "preference_copied": {
+      "en": "\"%1$s\" copied to clipboard.",
+      "tr": "\"%1$s\" panoya kopyalandı."
+    },
+    "privacy_revoked_dialog_message": {
+      "en": "You've withdrawn your consent to the Xiaomi Cloud Privacy Policy. All your data stored in the cloud has been cleared.",
+      "tr": "Xiaomi Cloud Gizlilik Politikası'na verdiğiniz izni geri çektiniz. Cloud'ta depolanan tüm verileriniz silindi."
+    },
+    "privacy_revoked_dialog_positive_btn": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "privacy_revoked_dialog_title": {
+      "en": "Withdrawal of consent",
+      "tr": "İznin geri çekilmesi"
+    },
+    "privacy_revoked_reactivation_dialog_message": {
+      "en": "You've withdrawn your consent to the Xiaomi Cloud Privacy Policy and your data stored in the cloud has been cleared. If you wish to use this service again, you can agree to the Privacy Policy and reactivate your account on i.mi.com. For your security, you can only do so once per day.",
+      "tr": "Xiaomi Cloud Gizlilik Politikası'na verdiğiniz izni geri çektiniz ve cloud'ta depolanan verileriniz silindi. Bu hizmeti tekrar kullanmak isterseniz i.mi.com adresinde Gizlilik Politikası'nı onaylayabilir ve hesabınızı yeniden etkinleştirebilirsiniz. Güvenliğiniz için bun günde yalnızca bir kez yapabilirsiniz."
+    },
+    "privacy_revoked_reactivation_dialog_negative_btn": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "privacy_revoked_reactivation_dialog_positive_btn": {
+      "en": "Reactivate",
+      "tr": "Yeniden etkinleştir"
+    },
+    "privacy_revoked_reactivation_dialog_title": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "process_whole_recovery": {
+      "en": "Restoring \"%s\"",
+      "tr": "\"%s\" geri yükleniyor"
+    },
+    "provision_back": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "provision_background_restore_more_data": {
+      "en": "Restore more items in the background",
+      "tr": "Daha fazla ögeyi arka planda geri yükle"
+    },
+    "provision_error_connect_msg": {
+      "en": "Test network and try again. Backups aren't available when your device is offline.",
+      "tr": "Ağı test edin ve tekrar deneyin. Yedekler cihazınız çevrimdışı olduğunda kullanılamaz."
+    },
+    "provision_error_connect_title": {
+      "en": "Can't connect",
+      "tr": "Bağlanılamıyor"
+    },
+    "provision_next": {
+      "en": "Next",
+      "tr": "İleri"
+    },
+    "provision_restore_data": {
+      "en": "Restoring items",
+      "tr": "Ögeler geri yükleniyor"
+    },
+    "provision_restore_item_backup_name_with_size": {
+      "en": "%1$s | ≈%2$s",
+      "tr": "%1$s | ≈%2$s"
+    },
+    "provision_skip_underline": {
+      "en": "Skip",
+      "tr": "Atla"
+    },
+    "query_restore_description": {
+      "en": "If you restore your Home screen layout and settings, apps that are already installed will be restored to their original positions on the Home screen. Apps that aren't part of this backup will be moved to the last page of the Home screen.",
+      "tr": "Ana ekran düzeninizi ve ayarları geri yüklerseniz, zaten yüklü olan uygulamalar Ana ekrandaki orijinal konumlarına geri yüklenecektir. Bu yedeklemenin bir parçası olmayan uygulamalar, Ana ekranın son sayfasına taşınacaktır."
+    },
+    "query_restore_summary": {
+      "en": "Found a Xiaomi Cloud backup for this device. Restore Home screen apps and settings or use it as a new device and erase previous Xiaomi Cloud backups?",
+      "tr": "Bu cihaz için bir Xiaomi Cloud yedeği bulundu. Ana ekran uygulamalarını ve ayarlarını geri yükle veya eski Xiaomi Cloud yedeklerini silerek cihazı yeni bir cihaz olarak kullan?"
+    },
+    "recover_home_settings": {
+      "en": "Restore Home screen settings",
+      "tr": "Ana ekran ayarlarını geri yükle"
+    },
+    "recover_settings_description": {
+      "en": "Keep your device powered on",
+      "tr": "Cihazınızı açık durumda tutun"
+    },
+    "recovering": {
+      "en": "Restoring %s",
+      "tr": "Geri yükleniyor: %s"
+    },
+    "remove_again": {
+      "en": "Try again",
+      "tr": "Yeniden dene"
+    },
+    "remove_task_in_process": {
+      "en": "Removing…",
+      "tr": "Kaldırılıyor…"
+    },
+    "remove_task_unfinished": {
+      "en": "Not finished removing",
+      "tr": "Silme işlemi tamamlanmadı"
+    },
+    "remove_unfinished": {
+      "en": "Removing, try again later",
+      "tr": "Kaldırılıyor, daha sonra tekrar deneyin"
+    },
+    "repeat_recommend_wechat_backup_notification_content": {
+      "en": "You can now back up WeChat data. Tap for details.",
+      "tr": "WeChat verilerini şimdi yedekleyebilirsiniz. Ayrıntılar için dokunun."
+    },
+    "repeat_recommend_wechat_backup_notification_title": {
+      "en": "Back up WeChat data",
+      "tr": "WeChat verilerini yedekle"
+    },
+    "request_notification_permission_dialog_confirm": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "request_permission_post_notification": {
+      "en": "For sending notifications about cloud backups",
+      "tr": "Cloud yedeklemeleri hakkında bildirim göndermek için"
+    },
+    "request_permission_post_notification_title": {
+      "en": "Notifications",
+      "tr": "Bildirimler"
+    },
+    "request_permissions_dialog_description": {
+      "en": "Grant permissions to send notifications and reminders to be able to enjoy all the services that Cloud backup has to offer.",
+      "tr": "Cloud yedeklemenin sunduğu tüm hizmetlerden yararlanabilmek için bildirim ve hatırlatıcı gönderme izinlerini verin."
+    },
+    "request_permissions_dialog_title": {
+      "en": "Permissions required",
+      "tr": "İzin gerekli"
+    },
+    "restore_32bit_apps_no_tango_page_primary_button": {
+      "en": "Continue",
+      "tr": "Devam et"
+    },
+    "restore_32bit_apps_no_tango_page_secondary_button": {
+      "en": "Cancel restoration",
+      "tr": "Geri yüklemeyi iptal et"
+    },
+    "restore_32bit_apps_no_tango_page_sub_title": {
+      "en": "These apps aren't compatible with %d-bit architecture and can't be restored on this device. You can continue the restoration process, but these apps will be skipped",
+      "tr": "Bu uygulamalar %d-bit mimarisi ile uyumlu değil ve bu cihazda geri yüklenemiyor. Geri yükleme işlemine devam edebilirsiniz ama bu uygulamalar atlanacak"
+    },
+    "restore_32bit_apps_no_tango_page_title": {
+      "en": "Incompatible apps",
+      "tr": "Uyumsuz uygulamalar"
+    },
+    "restore_32bit_apps_page_primary_button": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "restore_32bit_apps_page_secondary_button": {
+      "en": "Not now",
+      "tr": "Şimdi değil"
+    },
+    "restore_32bit_apps_page_sub_title": {
+      "en": "These apps aren't compatible with %d-bit architecture. Tap below to turn on App compatibility mode to restore these apps",
+      "tr": "Bu uygulamalar %d-bit mimarisi ile uyumlu değil. Bu uygulamaları geri yüklemek için Uygulama uyumluluk modunu açmak için aşağıya dokunun."
+    },
+    "restore_32bit_apps_page_title": {
+      "en": "App compatibility mode",
+      "tr": "Uygulama uyumluluk modu"
+    },
+    "restore_app_order_finish": {
+      "en": "Done",
+      "tr": "Tamamlandı"
+    },
+    "restore_app_order_loading": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "restore_app_order_retry": {
+      "en": "Try again",
+      "tr": "Tekrar deneyin"
+    },
+    "restore_app_order_retry_desc": {
+      "en": "Couldn't connect to the network.\n      Check your network settings and try again.",
+      "tr": "Ağa bağlanılamadı.\n      Ağ ayarlarınızı kontrol edin ve tekrar deneyin."
+    },
+    "restore_cloud_backup_to_phone": {
+      "en": "Manage cloud backups",
+      "tr": "Cloud yedeklemeleri yönet"
+    },
+    "restore_data_title": {
+      "en": "Restore data",
+      "tr": "Veri geri yükleme"
+    },
+    "restore_detail_category_app_data": {
+      "en": "WeChat data",
+      "tr": "WeChat verileri"
+    },
+    "restore_detail_category_app_data_summary": {
+      "en": "Chat history, files, and other items (%s)",
+      "tr": "Sohbet geçmişi, dosyalar ve diğer ögeler (%s)"
+    },
+    "restore_detail_category_app_data_summary_disable": {
+      "en": "Uninstall WeChat to be able to restore WeChat data",
+      "tr": "WeChat verilerini geri yükleyebilmek için WeChat'i kaldırın"
+    },
+    "restore_detail_category_apps": {
+      "en": "Home screen layout & apps",
+      "tr": "Ana ekran düzeni & uygulamalar"
+    },
+    "restore_detail_category_apps_size": {
+      "en": "Size: %s",
+      "tr": "Boyut: %s"
+    },
+    "restore_detail_category_qq_disable": {
+      "en": "Uninstall QQ to be able to restore data",
+      "tr": "Uninstall QQ to be able to restore data"
+    },
+    "restore_detail_category_settings": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "restore_detail_category_settings_size": {
+      "en": "Size: ＜%.1f GB",
+      "tr": "Boyut: ＜%.1f GB"
+    },
+    "restore_detail_category_wechat_disable": {
+      "en": "Uninstall WeChat to be able to restore data",
+      "tr": "Uninstall WeChat to be able to restore data"
+    },
+    "restore_detail_more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "restore_detail_title": {
+      "en": "Select items to restore",
+      "tr": "Geri yüklenecek ögeleri seçin"
+    },
+    "restore_failed_reason_app_data_error": {
+      "en": "Couldn't restore WeChat data",
+      "tr": "WeChat verileri geri yüklenemedi"
+    },
+    "restore_failed_reason_disk_space_not_enough": {
+      "en": "Not enough storage space. Free up storage first.",
+      "tr": "Yeterli depolama alanı yok. Önce yer açın."
+    },
+    "restore_failed_reason_network_error": {
+      "en": "Network error. Wait a minute or two and try again.",
+      "tr": "Ağ hatası. Bir ya da iki dakika bekleyin ve tekrar deneyin."
+    },
+    "restore_file_empty": {
+      "en": "Nothing here yet",
+      "tr": "Burada henüz hiçbir şey yok"
+    },
+    "restore_finished_notification_content": {
+      "en": "Restored Home screen apps, system settings, etc.",
+      "tr": "Ana ekran uygulamaları, sistem ayarları vb. geri yüklendi"
+    },
+    "restore_from_cloud": {
+      "en": "Restore from the cloud backup",
+      "tr": "Cloud yedeğinden geri yükle"
+    },
+    "restore_from_mimover": {
+      "en": "Transfer from your old device using Mi Mover",
+      "tr": "Mi Taşıyıcı kullanarak eski cihazınızdan aktarın"
+    },
+    "restore_from_this_device": {
+      "en": "Restore data",
+      "tr": "Verileri geri yükle"
+    },
+    "restore_from_this_device_unabled_talkback": {
+      "en": "Restore data, unavailable",
+      "tr": "Verileri geri yükle, kullanılamıyor"
+    },
+    "restore_header_backup_size": {
+      "en": "Size",
+      "tr": "Boyut"
+    },
+    "restore_header_msg": {
+      "en": "Before you restore WeChat data, make sure that WeChat isn't installed on this device. While the data restores, don't open or use WeChat.",
+      "tr": "WeChat verilerini geri yüklemeden önce, WeChat'in bu cihazda yüklü olmadığından emin olun. Veriler geri yükleniyorken WeChat'i açmayın veya kullanmayın."
+    },
+    "restore_header_title": {
+      "en": "Backup size",
+      "tr": "Yedekleme boyutu"
+    },
+    "restore_header_title2": {
+      "en": "Devices",
+      "tr": "Cihazlar"
+    },
+    "restore_header_title_backup_time": {
+      "en": "Time",
+      "tr": "Saat"
+    },
+    "restore_home_screen_apps": {
+      "en": "Restore items",
+      "tr": "Ögeleri geri yükle"
+    },
+    "restore_home_screen_apps_options": {
+      "en": "Restore data",
+      "tr": "Verileri geri yükle"
+    },
+    "restore_network_pause": {
+      "en": "Paused to save mobile data. Tap to resume.",
+      "tr": "Mobil veriyi kaydetmek için durduruldu. Devam etmek için dokunun."
+    },
+    "restore_network_unconnect": {
+      "en": "%s (Waiting for connection)",
+      "tr": "%s (bağlantı bekleniyor)"
+    },
+    "restore_notification_partial_result_3": {
+      "en": "%1$s. %2$s.",
+      "tr": "%1$s. %2$s."
+    },
+    "restore_notification_success_double": {
+      "en": "Restored data for %1$s and %2$s",
+      "tr": "Restored data for %1$s and %2$s"
+    },
+    "restore_notification_success_multiple": {
+      "en": "Restored data for multiple apps including %1$s and %2$s",
+      "tr": "Restored data for multiple apps including %1$s and %2$s"
+    },
+    "restore_notification_success_single": {
+      "en": "Restored data for %s",
+      "tr": "Restored data for %s"
+    },
+    "restore_notification_title_partial": {
+      "en": "Restored successfully",
+      "tr": "Restored successfully"
+    },
+    "restore_notification_title_success": {
+      "en": "Restored successfully",
+      "tr": "Restored successfully"
+    },
+    "restore_ongoing_hint": {
+      "en": "Make sure your network is working properly and don't use apps while they're being restored",
+      "tr": "Make sure your network is working properly and don't use apps while they're being restored"
+    },
+    "restore_options_header_subtitle": {
+      "en": "Selected items",
+      "tr": "Selected items"
+    },
+    "restore_options_title": {
+      "en": "Restore data",
+      "tr": "Restore data"
+    },
+    "restore_prepare_item_type_enable": {
+      "en": "Available backups",
+      "tr": "Mevcut yedeklemeler"
+    },
+    "restore_prepare_item_type_other": {
+      "en": "Other backups",
+      "tr": "Diğer yedeklemeler"
+    },
+    "restore_progress_cancel": {
+      "en": "Cancel",
+      "tr": "Cancel"
+    },
+    "restore_progress_canceled_title": {
+      "en": "Canceled restoration",
+      "tr": "Canceled restoration"
+    },
+    "restore_progress_complete_title": {
+      "en": "Restored successfully",
+      "tr": "Restored successfully"
+    },
+    "restore_progress_failed_disk": {
+      "en": "Not enough storage. Free up space and try again.",
+      "tr": "Not enough storage. Free up space and try again."
+    },
+    "restore_progress_failed_network": {
+      "en": "A network error occurred. Check your network settings and try again.",
+      "tr": "A network error occurred. Check your network settings and try again."
+    },
+    "restore_progress_finish": {
+      "en": "Done",
+      "tr": "Done"
+    },
+    "restore_progress_hint": {
+      "en": "Don't power off your device",
+      "tr": "Don't power off your device"
+    },
+    "restore_progress_partial_hint_3": {
+      "en": "%1$s. %2$s.",
+      "tr": "%1$s. %2$s."
+    },
+    "restore_progress_preparing": {
+      "en": "Preparing data…",
+      "tr": "Preparing data…"
+    },
+    "restore_progress_restoring": {
+      "en": "Restoring data…",
+      "tr": "Restoring data…"
+    },
+    "restore_progress_title": {
+      "en": "Restore data",
+      "tr": "Restore data"
+    },
+    "restore_right_now": {
+      "en": "Restore",
+      "tr": "Restore"
+    },
+    "restore_session_failed": {
+      "en": "Couldn't restore",
+      "tr": "Couldn't restore"
+    },
+    "restore_status_canceled": {
+      "en": "Canceled",
+      "tr": "Canceled"
+    },
+    "restore_status_waiting_restore": {
+      "en": "Waiting…",
+      "tr": "Waiting…"
+    },
+    "restore_task_cancelling": {
+      "en": "Canceling…",
+      "tr": "İptal ediliyor…"
+    },
+    "restore_task_exception": {
+      "en": "Couldn't restore",
+      "tr": "Couldn't restore"
+    },
+    "restore_task_in_process": {
+      "en": "Restoring…",
+      "tr": "Geri yükleniyor…"
+    },
+    "restore_task_unfinished": {
+      "en": "Couldn't restore",
+      "tr": "Geri yüklenemedi"
+    },
+    "restore_unfinished": {
+      "en": "Restoring, try again later",
+      "tr": "Geri yükleniyor, daha sonra tekrar deneyin"
+    },
+    "restoring_app_data_title_no_progress": {
+      "en": "Restoring WeChat data…",
+      "tr": "WeChat verilerini geri yükleme…"
+    },
+    "restoring_data": {
+      "en": "Restoring data…",
+      "tr": "Veri geri yükleniyor…"
+    },
+    "restoring_file_title_no_progress": {
+      "en": "Restoring apps…",
+      "tr": "Uygulamaları geri yükleme…"
+    },
+    "restoring_home_screen_apps": {
+      "en": "Restoring from Xiaomi Cloud…",
+      "tr": "Xiaomi Cloud'dan geri yükleniyor…"
+    },
+    "restoring_settings": {
+      "en": "Restoring Settings…",
+      "tr": "Ayarlar geri yükleniyor…"
+    },
+    "retry": {
+      "en": "Retry",
+      "tr": "Tekrar dene"
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "save_not_backup_reason_advanced_data_protection_auth_required": {
+      "en": "Unverified device",
+      "tr": "Unverified device"
+    },
+    "save_not_backup_reason_app_data_error": {
+      "en": "Couldn't back up WeChat data. Try backing up manually.",
+      "tr": "WeChat verileri yedeklenemedi. Manuel olarak yedeklemeyi deneyin."
+    },
+    "save_not_backup_reason_app_usage_denied_message": {
+      "en": "Grant the required permissions to be able to use this feature. You can do so in Settings > Apps > Permissions > Cloud backup. Open Settings now?",
+      "tr": "Bu özelliği kullanabilmek için gerekli izinleri verin. Bunu Ayarlar > Uygulamalar > İzinler > Cloud yedekleme menüsünden yapabilirsiniz. Ayarlar şimdi açılsın mı?"
+    },
+    "save_not_backup_reason_cloud_space_not_enough": {
+      "en": "Insufficient cloud storage",
+      "tr": "Yetersiz cloud depolama alanı"
+    },
+    "save_not_backup_reason_cloud_space_not_enough_dialog_message": {
+      "en": "Get a Xiaomi Cloud services membership to enjoy more cloud storage space and other perks. Purchase now?",
+      "tr": "Daha fazla cloud depolama alannın ve diğer avantajların keyfini çıkarmak için Xiaomi Cloud hizmetleri üyeliği alın. Şimdi satın alınsın mı?"
+    },
+    "save_not_backup_reason_cloud_space_not_enough_dialog_title": {
+      "en": "Insufficient storage",
+      "tr": "Yetersiz depolama alanı"
+    },
+    "save_not_backup_reason_disk_space_not_enough": {
+      "en": "Insufficient device storage",
+      "tr": "Yetersiz cihaz depolama alanı"
+    },
+    "save_not_backup_reason_disk_space_not_enough_dialog_message": {
+      "en": "This backup requires at least %s of available storage. Clear some space on your device and try again.",
+      "tr": "Bu yedekleme en az %s kullanılabilir depolama alanı gerektirir. Cihazınızda yer açın ve tekrar deneyin."
+    },
+    "save_not_backup_reason_disk_space_not_enough_dialog_title": {
+      "en": "Insufficient device storage",
+      "tr": "Yetersiz cihaz depolama alanı"
+    },
+    "save_not_backup_reason_get_installed_apps_denied_message": {
+      "en": "Grant the required permissions to be able to use this feature. When prompted, select \"Always allow\". Open Settings now?",
+      "tr": "Bu özelliği kullanabilmek için gerekli izinleri verin. İstendiğinde ''Her zaman izin ver'' seçeneğini seçin. Ayarlar şimdi açılsın mı?"
+    },
+    "save_not_backup_reason_network_error": {
+      "en": "Network error",
+      "tr": "Ağ hatası"
+    },
+    "save_not_backup_reason_no_server_response": {
+      "en": "Server is busy. Try backing up manually.",
+      "tr": "Sunucu meşgul. Manuel olarak yedeklemeyi deneyin."
+    },
+    "save_not_backup_reason_override": {
+      "en": "Manual backup required for these devices",
+      "tr": "Bu cihazlar için manuel yedekleme gerekli"
+    },
+    "save_not_backup_reason_permission_denied": {
+      "en": "Permissions required",
+      "tr": "İzin gerekli"
+    },
+    "save_not_backup_reason_permission_denied_dialog_title": {
+      "en": "Permissions required",
+      "tr": "İzin gerekli"
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "selected": {
+      "en": "Selected",
+      "tr": "Seçildi"
+    },
+    "self_device_disable": {
+      "en": "%s (Not supported on this device)",
+      "tr": "%s (Bu cihazda desteklenmiyor)"
+    },
+    "self_device_main_space": {
+      "en": "First space",
+      "tr": "İlk alan"
+    },
+    "self_device_second_space": {
+      "en": "Second space",
+      "tr": "İkinci alan"
+    },
+    "send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "session_action_btn_text_return_home": {
+      "en": "Home screen",
+      "tr": "Ana ekran"
+    },
+    "session_backup_apk_data_text": {
+      "en": "Backing up WeChat data…",
+      "tr": "WeChat verileri yedekleniyor…"
+    },
+    "session_backup_apk_text": {
+      "en": "Backing up Home screen layout and system settings…",
+      "tr": "Ana ekran düzeni ve sistem ayarları yedekleniyor…"
+    },
+    "session_ending_backup_text": {
+      "en": "Almost done…",
+      "tr": "Neredeyse bitti…"
+    },
+    "session_ending_restore_text": {
+      "en": "Almost done…",
+      "tr": "Neredeyse bitti…"
+    },
+    "session_failed_app_usage_denied_detail": {
+      "en": "This app needs permission to access app usage stats. You can grant this permission in Settings.",
+      "tr": "Bu uygulamanın, uygulama kullanım istatistiklerine erişmek için izinlere ihtiyacı vardır. Ayarlar menüsünde bu izinleri verebilirsiniz."
+    },
+    "session_failed_app_usage_denied_title": {
+      "en": "Permissions required",
+      "tr": "İzin gerekli"
+    },
+    "session_failed_cloud_no_space_detail": {
+      "en": "This backup needs at least %s of cloud storage.",
+      "tr": "Bu yedeklemenin en az %s cloud depolama alanına ihtiyacı vardır."
+    },
+    "session_failed_cloud_no_space_title": {
+      "en": "Insufficient cloud storage. Upgrade your storage space and try again.",
+      "tr": "Yetersiz cloud depolama alanı. Depolama alanınızı yükseltin ve tekrar deneyin."
+    },
+    "session_failed_disk_no_space_backup_detail": {
+      "en": "This backup needs at least %s of internal storage.",
+      "tr": "Bu yedeklemenin en az %s dahili depolama alanına ihtiyacı vardır."
+    },
+    "session_failed_disk_no_space_restore_detail": {
+      "en": "At least %s is required to restore items.",
+      "tr": "Ögeleri geri yüklemek için en az %s gereklidir."
+    },
+    "session_failed_disk_no_space_title": {
+      "en": "Insufficient internal storage. Clear storage and try again.",
+      "tr": "Yetersiz dahili depolama alanı. Depolama alanını temizleyin ve tekrar deneyin."
+    },
+    "session_failed_dist_no_space_btn_text": {
+      "en": "Clear storage",
+      "tr": "Depolama alanını temizle"
+    },
+    "session_failed_get_installed_apps_denied_detail": {
+      "en": "To be able to back up automatically, grant this app permission in Settings to access the list of apps installed on your device, and select Always allow.",
+      "tr": "Otomatik olarak yedekleyebilmek için Ayarlar'da bu uygulamaya cihazınızda yüklü uygulamalar listesine erişme izni verin ve Her zaman izin ver seçeneğine dokun."
+    },
+    "session_failed_get_installed_apps_denied_title": {
+      "en": "Permissions required",
+      "tr": "İzin gerekli"
+    },
+    "session_failed_international_cloud_no_space_title": {
+      "en": "Insufficient cloud storage",
+      "tr": "Yetersiz cloud depolama alanı"
+    },
+    "session_failed_invalid_token_action": {
+      "en": "Sign in",
+      "tr": "Oturum aç"
+    },
+    "session_failed_invalid_token_detail": {
+      "en": "Sign in again",
+      "tr": "Tekrar oturum aç"
+    },
+    "session_failed_invalid_token_title": {
+      "en": "Invalid credentials",
+      "tr": "Geçersiz kimlik bilgisi"
+    },
+    "session_failed_no_server_response_title": {
+      "en": "Couldn't connect to the server.",
+      "tr": "Sunucuya bağlanılamadı."
+    },
+    "session_failed_override_detail": {
+      "en": "Local backup is different from the one in Xiaomi Cloud. If you continue, current backup will overwrite the previous one. Overwrite now?",
+      "tr": "Yerel yedekleme, Xiaomi Cloud'daki yedeklemeden farklı. Devam ederseniz, mevcut yedekleme işlemi bir öncekini üzerine yazılacaktır. Şimdi yazılsın mı?"
+    },
+    "session_failed_override_title": {
+      "en": "Overwriting backup",
+      "tr": "Yedeklemenin üzerine yazılıyor"
+    },
+    "session_failed_privacy_revoked_btn_text": {
+      "en": "View details",
+      "tr": "Ayrıntıları görüntüle"
+    },
+    "session_failed_privacy_revoked_title": {
+      "en": "You've withdrawn your consent to the Xiaomi Cloud Privacy Policy",
+      "tr": "Xiaomi Cloud Gizlilik Politikası'na verdiğiniz izni geri çektiniz"
+    },
+    "session_failed_reason_invalid_token": {
+      "en": "Invalid sign-in credentials. Sign in again.",
+      "tr": "Geçersiz oturum açma kimlik bilgisi. Tekrar oturum açın."
+    },
+    "session_failed_restore_app_data_btn_text": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "session_failed_restore_app_data_detail": {
+      "en": "Make sure WeChat isn't installed on this device before restoring items. Don't open or use WeChat while the data is being restored.",
+      "tr": "Ögeleri geri yüklemeden önce WeChat'in bu cihazda yüklü olmadığından emin olun. Veriler geri yükleniyorken WeChat'i açmayın veya kullanmayın."
+    },
+    "session_failed_restore_app_data_title": {
+      "en": "Uninstall WeChat",
+      "tr": "WeChat'i kaldır"
+    },
+    "session_failed_restore_data_changed": {
+      "en": "Some items changed during the restoration. The result may be incomplete. Try again.",
+      "tr": "Some items changed during the restoration. The result may be incomplete. Try again."
+    },
+    "session_failed_title_backup": {
+      "en": "Couldn't back up",
+      "tr": "Yedeklenemedi"
+    },
+    "session_failed_title_restore": {
+      "en": "Couldn't restore",
+      "tr": "Geri yüklenemedi"
+    },
+    "session_interrupted_title_backup": {
+      "en": "Backup paused",
+      "tr": "Yedekleme duraklatıldı"
+    },
+    "session_ongoing_title_backup": {
+      "en": "Backing up",
+      "tr": "Yedekleniyor"
+    },
+    "session_ongoing_title_restore": {
+      "en": "Restoring",
+      "tr": "Geri yükleniyor"
+    },
+    "session_progress": {
+      "en": "%1$d percent",
+      "tr": "Yüzde %1$d"
+    },
+    "session_restore_apk_data_text": {
+      "en": "Restoring WeChat data…",
+      "tr": "WeChat verileri geri yükleniyor…"
+    },
+    "session_restore_apk_text": {
+      "en": "Restoring Home screen layout and system settings…",
+      "tr": "Ana ekran düzeni ve sistem ayarları geri yükleniyor…"
+    },
+    "session_restore_success_date_format": {
+      "en": "MM/dd/yyyy",
+      "tr": "dd/MM/yyyy"
+    },
+    "session_starting_backup_text": {
+      "en": "Preparing to back up. This will take %1$d-%2$d minutes.",
+      "tr": "Yedeklemek için hazırlanıyor. %1$d-%2$d dakika sürecek."
+    },
+    "session_starting_restore_text": {
+      "en": "Preparing to restore. This will take %1$d-%2$d minutes.",
+      "tr": "Geri yüklemek için hazırlanıyor. %1$d-%2$d dakika sürecek."
+    },
+    "session_success_backup_data_size": {
+      "en": "Backup size: %s",
+      "tr": "Yedekleme boyutu: %s"
+    },
+    "session_success_backup_finish_time": {
+      "en": "Backup completed on %s",
+      "tr": "Yedekleme %s saatinde tamamlandı"
+    },
+    "session_success_restore_data_size": {
+      "en": "Total file size: %s",
+      "tr": "Toplam dosya boyutu: %s"
+    },
+    "session_success_restore_finish_time": {
+      "en": "Restored items on %s",
+      "tr": "Ögeler %s saatinde geri yüklendi"
+    },
+    "session_success_title_backup": {
+      "en": "Backed up successfully",
+      "tr": "Başarıyla yedeklendi"
+    },
+    "session_success_title_restore": {
+      "en": "Restored successfully",
+      "tr": "Başarıyla geri yüklendi"
+    },
+    "session_waiting_network": {
+      "en": "Waiting for network connection…",
+      "tr": "Ağ bağlantısı bekleniyor…"
+    },
+    "settings_backup": {
+      "en": "System settings",
+      "tr": "Sistem ayarları"
+    },
+    "size_unknown": {
+      "en": "Unknown size",
+      "tr": "Bilinmeyen boyut"
+    },
+    "size_without_backup": {
+      "en": "%s of data ready for backup",
+      "tr": "Yedekleme için %s veri hazır"
+    },
+    "start_backup_to_micloud": {
+      "en": "Back up apps to Xiaomi Cloud",
+      "tr": "Uygulamaları Xiaomi Cloud'a yedekle"
+    },
+    "start_recover": {
+      "en": "Restore %s",
+      "tr": "Geri yükle: %s"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "storage_unit_gb": {
+      "en": "%s GB",
+      "tr": "%s GB"
+    },
+    "storage_unit_mb": {
+      "en": "%s MB",
+      "tr": "%s MB"
+    },
+    "success_open_cloudbackup": {
+      "en": "Turned on backups for Home screen apps",
+      "tr": "Ana ekran uygulamaları yedekleme açıldı"
+    },
+    "successful_auto_backup_recommend_wechat_backup_notification_content": {
+      "en": "Backed up WeChat data. Tap for details.",
+      "tr": "WeChat verileri yedeklendi. Ayrıntılar için dokunun."
+    },
+    "successful_auto_backup_recommend_wechat_backup_notification_title": {
+      "en": "Completed automatic backup",
+      "tr": "Otomatik yedekleme tamamlandı"
+    },
+    "summary_collapsed_preference_list": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "the_anniversary_of_lifting_martial_law": {
+      "en": "Anniversary of Lifting Martial Law",
+      "tr": "Sıkıyönetim Kanunun Yıldönümü"
+    },
+    "the_anti_aggression_day": {
+      "en": "Anti-Aggression Day",
+      "tr": "Saldırganlık Karşıtı Günü"
+    },
+    "the_arbor_day": {
+      "en": "Arbor Day",
+      "tr": "Ağaç Dikme Günü"
+    },
+    "the_armed_forces_day": {
+      "en": "Armed Forces Day",
+      "tr": "Silahlı Kuvvetler Günü"
+    },
+    "the_armys_day": {
+      "en": "PLA Day",
+      "tr": "PLA Günü"
+    },
+    "the_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_chinese_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_christmas_day": {
+      "en": "Christmas",
+      "tr": "Noel"
+    },
+    "the_double_ninth_festival": {
+      "en": "Double Ninth Festival",
+      "tr": "Çift Dokuzuncu Festivali"
+    },
+    "the_dragon_boat_festival": {
+      "en": "Dragon Boat Festival",
+      "tr": "Ejderha Botu Festivali"
+    },
+    "the_easter_day": {
+      "en": "Easter",
+      "tr": "Paskalya"
+    },
+    "the_eve_of_the_spring_festival": {
+      "en": "Eve of Chinese New Year",
+      "tr": "Çin Yeni Yılı Arifesi"
+    },
+    "the_fifth_day": {
+      "en": "Fifth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Beşinci Günü"
+    },
+    "the_fools_day": {
+      "en": "April Fool's Day",
+      "tr": "1 Nisan Şaka Günü"
+    },
+    "the_forth_day": {
+      "en": "Fourth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Dördüncü Günü"
+    },
+    "the_hksar_establishment_day": {
+      "en": "Hong Kong SAR Establishment Day",
+      "tr": "Hong Kong SAR Kuruluş Günü"
+    },
+    "the_international_womens_day": {
+      "en": "Women's Day",
+      "tr": "Kadınlar Günü"
+    },
+    "the_laba_festival": {
+      "en": "Laba Festival",
+      "tr": "Laba Festivali"
+    },
+    "the_labour_day": {
+      "en": "Labor Day",
+      "tr": "İşçi Bayramı"
+    },
+    "the_lantern_festival": {
+      "en": "Lantern Festival",
+      "tr": "Fener Festivali"
+    },
+    "the_mid_autumn_festival": {
+      "en": "Mid-Autumn Festival",
+      "tr": "Ay Festivali"
+    },
+    "the_national_day": {
+      "en": "National Day",
+      "tr": "Ulusal Gün"
+    },
+    "the_national_father_day": {
+      "en": "Sun Yat-sen's Birthday",
+      "tr": "Sun Yat-sen'in Doğum Günü"
+    },
+    "the_new_years_day": {
+      "en": "New Year",
+      "tr": "Yeni Yıl"
+    },
+    "the_night_of_sevens": {
+      "en": "Qixi Festival",
+      "tr": "Qixi Festivali"
+    },
+    "the_partys_day": {
+      "en": "CPC Day",
+      "tr": "TBM Günü"
+    },
+    "the_peace_day": {
+      "en": "Remembrance Day",
+      "tr": "Anma Günü"
+    },
+    "the_retrocession_day": {
+      "en": "Retrocession Day",
+      "tr": "Gerileme Günü"
+    },
+    "the_second_day": {
+      "en": "Second day of Chinese New Year",
+      "tr": "Çin Yeni Yılının İkinci Günü"
+    },
+    "the_seventh_day": {
+      "en": "Seventh day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Yedinci Günü"
+    },
+    "the_sixth_day": {
+      "en": "Sixth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Altıncı Günü"
+    },
+    "the_spirit_festival": {
+      "en": "Ghost Festival",
+      "tr": "Hayalet Festivali"
+    },
+    "the_spring_festival": {
+      "en": "Chinese New Year",
+      "tr": "Çin Yeni Yılı"
+    },
+    "the_teachers_day": {
+      "en": "Teachers' Day",
+      "tr": "Öğretmenler Günü"
+    },
+    "the_third_day": {
+      "en": "Third day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Üçüncü Günü"
+    },
+    "the_tw_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_tw_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_united_nations_day": {
+      "en": "United Nations Day",
+      "tr": "Birleşmiş Milletler günü"
+    },
+    "the_valentines_day": {
+      "en": "Valentine's Day",
+      "tr": "Sevgililer Günü"
+    },
+    "the_water_lantern_festival": {
+      "en": "Water Lantern Festival",
+      "tr": "Su Feneri Festivali"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": "Zamanı ayarla"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "title_alert_cancel_restore": {
+      "en": "Stop restoring",
+      "tr": "Geri yüklemeyi durdur"
+    },
+    "title_alert_restore_error": {
+      "en": "Couldn't restore",
+      "tr": "Geri yüklenemedi"
+    },
+    "title_back_up_task_in_process": {
+      "en": "Backing up…",
+      "tr": "Yedekleniyor…"
+    },
+    "title_restore_task_in_process": {
+      "en": "Restoring…",
+      "tr": "Geri yükleniyor…"
+    },
+    "title_restore_with_current_network": {
+      "en": "Using current connection for downloading files",
+      "tr": "Dosyaları indirmek için mevcut bağlantı kullanılıyor"
+    },
+    "toast_backup_options_unavailable_during_backup": {
+      "en": "Selecting backed up items isn't available during backups",
+      "tr": "Selecting backed up items isn't available during backups"
+    },
+    "toast_cannot_cancel_backup": {
+      "en": "Backup is almost finished and can't be canceled",
+      "tr": "Yedekleme neredeyse bitti ve iptal edilemez"
+    },
+    "toast_restore_unavailable_during_backup": {
+      "en": "Can't restore data during backups. Try again when the backup is complete.",
+      "tr": "Can't restore data during backups. Try again when the backup is complete."
+    },
+    "toast_system_settings_locked": {
+      "en": "This option is on by default and can't be turned off manually",
+      "tr": "This option is on by default and can't be turned off manually"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "total_space": {
+      "en": "Total space: %s",
+      "tr": "Toplam alan: %s"
+    },
+    "try_again": {
+      "en": "Tap to try again",
+      "tr": "Yeniden denemek için dokunun"
+    },
+    "try_continue": {
+      "en": "Tap to continue",
+      "tr": "Devam etmek için dokunun"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "unselected": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "unsupported_home": {
+      "en": "Update to the latest system version.",
+      "tr": "Son sistem sürümüne güncelleyin."
+    },
+    "v7_preference_off": {
+      "en": "OFF",
+      "tr": "KAPALI"
+    },
+    "v7_preference_on": {
+      "en": "ON",
+      "tr": "AÇIK"
+    },
+    "view_detail": {
+      "en": "View details",
+      "tr": "View details"
+    },
+    "wait_icon_download": {
+      "en": "Downloading app icons",
+      "tr": "Uygulama simgeleri indiriliyor"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": "Dün"
+    }
+  },
+  "plurals": {
+    "a_hour_ago": {
+      "en": {
+        "other": "1 hour ago"
+      },
+      "tr": {
+        "one": "1 saat önce",
+        "other": "1 saat önce"
+      }
+    },
+    "abbrev_a_hour_ago": {
+      "en": {
+        "other": "%d hour ago"
+      },
+      "tr": {
+        "one": "%d saat önce",
+        "other": "%d saat önce"
+      }
+    },
+    "abbrev_half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "abbrev_in_a_hour": {
+      "en": {
+        "other": "In %d hour"
+      },
+      "tr": {
+        "one": "%d saat içinde",
+        "other": "%d saat içinde"
+      }
+    },
+    "abbrev_in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "abbrev_in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "abbrev_in_num_minutes": {
+      "en": {
+        "one": "In %d min",
+        "other": "In %d mins"
+      },
+      "tr": {
+        "one": "%d dk. içerisinde",
+        "other": "%d dk. içerisinde"
+      }
+    },
+    "abbrev_less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "abbrev_num_minutes_ago": {
+      "en": {
+        "one": "%d min ago",
+        "other": "%d mins ago"
+      },
+      "tr": {
+        "one": "%d dk. önce",
+        "other": "%d dk. önce"
+      }
+    },
+    "backup_action_long_time_not_backup_content": {
+      "en": {
+        "one": "Looks like you haven't backed up items for %s week. Create backups to avoid losing anything important.",
+        "other": "Looks like you haven't backed up items for %s weeks. Create backups to avoid losing anything important."
+      },
+      "tr": {
+        "one": "%s haftadır ögeleri yedeklememiş görünüyorsunuz. Önemli bir şein kaybolmasını önlemek için yedeklemeler oluşturun.",
+        "other": "%s haftadır ögeleri yedeklememiş görünüyorsunuz. Önemli bir şein kaybolmasını önlemek için yedeklemeler oluşturun."
+      }
+    },
+    "backup_frequence_days": {
+      "en": {
+        "one": "Every %d day",
+        "other": "Every %d days"
+      },
+      "tr": {
+        "one": "Every %d day",
+        "other": "Every %d days"
+      }
+    },
+    "backup_options_summary_format": {
+      "en": {
+        "one": "%1$d/%2$d item",
+        "other": "%1$d/%2$d items"
+      },
+      "tr": {
+        "one": "%1$d/%2$d item",
+        "other": "%1$d/%2$d items"
+      }
+    },
+    "backup_unselected_items_dialog_message": {
+      "en": {
+        "one": "Backup is off for %2$d item including %1$s. To back up, select in \"Backed up items\".",
+        "other": "Backup is off for %2$d items including %1$s. To back up, select in \"Backed up items\"."
+      },
+      "tr": {
+        "one": "Backup is off for %2$d item including %1$s. To back up, select in \"Backed up items\".",
+        "other": "Backup is off for %2$d items including %1$s. To back up, select in \"Backed up items\"."
+      }
+    },
+    "backup_unselected_items_dialog_title": {
+      "en": {
+        "one": "%d app isn't backed up",
+        "other": "%d apps aren't backed up"
+      },
+      "tr": {
+        "one": "%d app isn't backed up",
+        "other": "%d apps aren't backed up"
+      }
+    },
+    "cloud_backup_detail_manage_summary": {
+      "en": {
+        "one": "%1$s backup (%2$s)",
+        "other": "%1$s backups (%2$s)"
+      },
+      "tr": {
+        "one": "%1$s yedek (%2$s)",
+        "other": "%1$s yedek (%2$s)"
+      }
+    },
+    "days_and_size_without_backup": {
+      "en": {
+        "one": "%1$d day since last backup | New data: %2$s",
+        "other": "%1$d days since last backup | New data: %2$s"
+      },
+      "tr": {
+        "one": "Son yedeklemeden beri %1$d gün | Yeni veri: %2$s",
+        "other": "Son yedeklemeden beri %1$d gün | Yeni veri: %2$s"
+      }
+    },
+    "days_without_backup": {
+      "en": {
+        "one": "%d day since last backup",
+        "other": "%d days since last backup"
+      },
+      "tr": {
+        "one": "Son yedeklemeden beri %d gün",
+        "other": "Son yedeklemeden beri %d gün"
+      }
+    },
+    "half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {
+        "one": "1 dakika içerisinde",
+        "other": "%d dakika içerisinde"
+      }
+    },
+    "less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "miuix_appcompat_items_selected": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "num_minutes_ago": {
+      "en": {
+        "one": "1 minute ago",
+        "other": "%d minutes ago"
+      },
+      "tr": {
+        "one": "1 dakika önce",
+        "other": " %d dakika önce"
+      }
+    },
+    "restore_notification_partial_result_1": {
+      "en": {
+        "one": "Restored %d item",
+        "other": "Restored %d items"
+      },
+      "tr": {
+        "one": "Restored %d item",
+        "other": "Restored %d items"
+      }
+    },
+    "restore_notification_partial_result_2": {
+      "en": {
+        "one": "Couldn't restore %d item",
+        "other": "Couldn't restore %d items"
+      },
+      "tr": {
+        "one": "Couldn't restore %d item",
+        "other": "Couldn't restore %d items"
+      }
+    },
+    "restore_progress_partial_hint_1": {
+      "en": {
+        "one": "Restored %d item",
+        "other": "Restored %d items"
+      },
+      "tr": {
+        "one": "Restored %d item",
+        "other": "Restored %d items"
+      }
+    },
+    "restore_progress_partial_hint_2": {
+      "en": {
+        "one": "Couldn't restore %d item",
+        "other": "Couldn't restore %d items"
+      },
+      "tr": {
+        "one": "Couldn't restore %d item",
+        "other": "Couldn't restore %d items"
+      }
+    },
+    "session_starting_app_count_backup_text": {
+      "en": {
+        "one": "Backed up %d app",
+        "other": "Backed up %d apps"
+      },
+      "tr": {
+        "one": "%d uygulama yedeklendi",
+        "other": "%d uygulama yedeklendi"
+      }
+    },
+    "session_starting_app_count_restore_text": {
+      "en": {
+        "one": "Restored %d app",
+        "other": "Restored %d apps"
+      },
+      "tr": {
+        "one": "%d uygulama geri yüklendi",
+        "other": "%d uygulama geri yüklendi"
+      }
+    },
+    "session_time_remain": {
+      "en": {
+        "one": "About %s min remaining",
+        "other": "About %s mins remaining"
+      },
+      "tr": {
+        "one": "Yaklaşık %s dk. kaldı",
+        "other": "Yaklaşık %s dk. kaldı"
+      }
+    }
+  },
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "cloud_backup",
+    "phase": "phase2_settings_modules",
+    "label": "Bulut Yedekleme (CloudBackup)",
+    "target_package": "com.miui.cloudbackup",
+    "apk_path": "work/hyperos4_apks/cloud_backup.apk"
+  }
+}

@@ -1,0 +1,1217 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_menu_overflow_description": {
+      "en": "More options",
+      "tr": "Diğer seçenekler"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_activity_chooser_view_see_all": {
+      "en": "See all",
+      "tr": "Tümünü göster"
+    },
+    "abc_activitychooserview_choose_application": {
+      "en": "Choose an app",
+      "tr": "Bir uygulama seçin"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_query": {
+      "en": "Search query",
+      "tr": "Arama sorgusu"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_shareactionprovider_share_with": {
+      "en": "Share with",
+      "tr": "Şununla paylaş:"
+    },
+    "abc_shareactionprovider_share_with_application": {
+      "en": "Share with %s",
+      "tr": "%s ile paylaş"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "accept": {
+      "en": "Accept",
+      "tr": "Kabul et"
+    },
+    "accessibility_sliding_button_state_description_off": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "accessibility_sliding_button_state_description_on": {
+      "en": "Turned on",
+      "tr": "Açıldı"
+    },
+    "accessibility_tab_state_description_unselect": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "calendar_date_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "calendar_date_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "call_notification_answer_action": {
+      "en": "Answer",
+      "tr": "Yanıtla"
+    },
+    "call_notification_answer_video_action": {
+      "en": "Video",
+      "tr": "Video"
+    },
+    "call_notification_decline_action": {
+      "en": "Decline",
+      "tr": "Reddet"
+    },
+    "call_notification_hang_up_action": {
+      "en": "Hang Up",
+      "tr": "Kapat"
+    },
+    "call_notification_incoming_text": {
+      "en": "Incoming call",
+      "tr": "Gelen arama"
+    },
+    "call_notification_ongoing_text": {
+      "en": "Ongoing call",
+      "tr": "Devam eden arama"
+    },
+    "call_notification_screening_text": {
+      "en": "Screening an incoming call",
+      "tr": "Gelen arama süzülüyor"
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": "Temizle"
+    },
+    "close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": "Çin Geleneksel Takvimi"
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": "Tarih ve saati ayarla"
+    },
+    "decline": {
+      "en": "Decline",
+      "tr": "Reddet"
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "miuix_accessibility_title": {
+      "en": "Title",
+      "tr": "Başlık"
+    },
+    "miuix_appcompat_accessibility_collapse_state": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_appcompat_accessibility_expand_state": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "miuix_appcompat_accessibility_finish_edit_action_mode": {
+      "en": "Exit editing mode",
+      "tr": "Düzenleme modundan çık"
+    },
+    "miuix_appcompat_accessibility_new_message": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "miuix_appcompat_accessibility_start_edit_action_mode": {
+      "en": "Enter editing mode",
+      "tr": "Düzenleme moduna gir"
+    },
+    "miuix_appcompat_action_mode_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_action_mode_title_empty": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_action_sheet_default_message": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_confirm_description": {
+      "en": "Confirm",
+      "tr": "Onayla"
+    },
+    "miuix_appcompat_delete_description": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "miuix_appcompat_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_deselect_all_description": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "miuix_appcompat_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_search_input_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "miuix_appcompat_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_all_description": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_item": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_show_dialog_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_popup_show_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_progressbar_loading": {
+      "en": "Just a sec…",
+      "tr": "Yükleniyor"
+    },
+    "miuix_sbl_tracking_progress_labe_pull_to_refresh": {
+      "en": "Pull down to refresh",
+      "tr": "Yenilemek için aşağı çekin"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshed": {
+      "en": "Refreshed successfully",
+      "tr": "Başarıyla yenilendi"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshing": {
+      "en": "Refreshing…",
+      "tr": "Yenileniyor…"
+    },
+    "miuix_sbl_tracking_progress_labe_release_to_refresh": {
+      "en": "Release to refresh",
+      "tr": "Yenilemek için bırakın"
+    },
+    "miuix_sbl_tracking_progress_labe_up_nodata": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_none": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh_fail": {
+      "en": "Couldn't load items",
+      "tr": "Ögeler yüklenemedi"
+    },
+    "miuix_show_password": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "miuix_stretchablewidget_collapsed": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_stretchablewidget_expanded": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "night": {
+      "en": "Evening",
+      "tr": "Akşam"
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "ok": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "the_anniversary_of_lifting_martial_law": {
+      "en": "Anniversary of Lifting Martial Law",
+      "tr": "Sıkıyönetim Kanunun Yıldönümü"
+    },
+    "the_anti_aggression_day": {
+      "en": "Anti-Aggression Day",
+      "tr": "Saldırganlık Karşıtı Günü"
+    },
+    "the_arbor_day": {
+      "en": "Arbor Day",
+      "tr": "Ağaç Dikme Günü"
+    },
+    "the_armed_forces_day": {
+      "en": "Armed Forces Day",
+      "tr": "Silahlı Kuvvetler Günü"
+    },
+    "the_armys_day": {
+      "en": "PLA Day",
+      "tr": "PLA Günü"
+    },
+    "the_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_chinese_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_christmas_day": {
+      "en": "Christmas",
+      "tr": "Noel"
+    },
+    "the_double_ninth_festival": {
+      "en": "Double Ninth Festival",
+      "tr": "Çift Dokuzuncu Festivali"
+    },
+    "the_dragon_boat_festival": {
+      "en": "Dragon Boat Festival",
+      "tr": "Ejderha Botu Festivali"
+    },
+    "the_easter_day": {
+      "en": "Easter",
+      "tr": "Paskalya"
+    },
+    "the_eve_of_the_spring_festival": {
+      "en": "Eve of Chinese New Year",
+      "tr": "Çin Yeni Yılı Arifesi"
+    },
+    "the_fifth_day": {
+      "en": "Fifth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Beşinci Günü"
+    },
+    "the_fools_day": {
+      "en": "April Fool's Day",
+      "tr": "1 Nisan Şaka Günü"
+    },
+    "the_forth_day": {
+      "en": "Fourth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Dördüncü Günü"
+    },
+    "the_hksar_establishment_day": {
+      "en": "Hong Kong SAR Establishment Day",
+      "tr": "Hong Kong SAR Kuruluş Günü"
+    },
+    "the_international_womens_day": {
+      "en": "Women's Day",
+      "tr": "Kadınlar Günü"
+    },
+    "the_laba_festival": {
+      "en": "Laba Festival",
+      "tr": "Laba Festivali"
+    },
+    "the_labour_day": {
+      "en": "Labor Day",
+      "tr": "İşçi Bayramı"
+    },
+    "the_lantern_festival": {
+      "en": "Lantern Festival",
+      "tr": "Fener Festivali"
+    },
+    "the_mid_autumn_festival": {
+      "en": "Mid-Autumn Festival",
+      "tr": "Ay Festivali"
+    },
+    "the_national_day": {
+      "en": "National Day",
+      "tr": "Ulusal Gün"
+    },
+    "the_national_father_day": {
+      "en": "Sun Yat-sen's Birthday",
+      "tr": "Sun Yat-sen'in Doğum Günü"
+    },
+    "the_new_years_day": {
+      "en": "New Year",
+      "tr": "Yeni Yıl"
+    },
+    "the_night_of_sevens": {
+      "en": "Qixi Festival",
+      "tr": "Qixi Festivali"
+    },
+    "the_partys_day": {
+      "en": "CPC Day",
+      "tr": "TBM Günü"
+    },
+    "the_peace_day": {
+      "en": "Remembrance Day",
+      "tr": "Anma Günü"
+    },
+    "the_retrocession_day": {
+      "en": "Retrocession Day",
+      "tr": "Gerileme Günü"
+    },
+    "the_second_day": {
+      "en": "Second day of Chinese New Year",
+      "tr": "Çin Yeni Yılının İkinci Günü"
+    },
+    "the_seventh_day": {
+      "en": "Seventh day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Yedinci Günü"
+    },
+    "the_sixth_day": {
+      "en": "Sixth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Altıncı Günü"
+    },
+    "the_spirit_festival": {
+      "en": "Ghost Festival",
+      "tr": "Hayalet Festivali"
+    },
+    "the_spring_festival": {
+      "en": "Chinese New Year",
+      "tr": "Çin Yeni Yılı"
+    },
+    "the_teachers_day": {
+      "en": "Teachers' Day",
+      "tr": "Öğretmenler Günü"
+    },
+    "the_third_day": {
+      "en": "Third day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Üçüncü Günü"
+    },
+    "the_tw_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_tw_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_united_nations_day": {
+      "en": "United Nations Day",
+      "tr": "Birleşmiş Milletler günü"
+    },
+    "the_valentines_day": {
+      "en": "Valentine's Day",
+      "tr": "Sevgililer Günü"
+    },
+    "the_water_lantern_festival": {
+      "en": "Water Lantern Festival",
+      "tr": "Su Feneri Festivali"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": "Zamanı ayarla"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wifi_p2p_enter_pin_message": {
+      "en": "Type the required PIN:",
+      "tr": "Gerekli PIN'i yazın:"
+    },
+    "wifi_p2p_from_message": {
+      "en": "From:",
+      "tr": "Gönderen:"
+    },
+    "wifi_p2p_invitation_seconds_remaining": {
+      "en": "{0, plural, =1 {Accept in # second.} other {Accept in # seconds.} }",
+      "tr": "{0,plural, =1{# saniye içinde kabul edin.}other{# saniye içinde kabul edin.}}"
+    },
+    "wifi_p2p_invitation_sent_title": {
+      "en": "Invitation sent",
+      "tr": "Davetiye gönderildi"
+    },
+    "wifi_p2p_invitation_to_connect_title": {
+      "en": "Invitation to connect",
+      "tr": "Bağlantı davetiyesi"
+    },
+    "wifi_p2p_show_pin_message": {
+      "en": "PIN:",
+      "tr": "PIN:"
+    },
+    "wifi_p2p_to_message": {
+      "en": "To:",
+      "tr": "Alıcı:"
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": "Dün"
+    }
+  },
+  "plurals": {
+    "a_hour_ago": {
+      "en": {
+        "other": "1 hour ago"
+      },
+      "tr": {
+        "one": "1 saat önce",
+        "other": "1 saat önce"
+      }
+    },
+    "abbrev_a_hour_ago": {
+      "en": {
+        "other": "%d hour ago"
+      },
+      "tr": {
+        "one": "%d saat önce",
+        "other": "%d saat önce"
+      }
+    },
+    "abbrev_half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "abbrev_in_a_hour": {
+      "en": {
+        "other": "In %d hour"
+      },
+      "tr": {
+        "one": "%d saat içinde",
+        "other": "%d saat içinde"
+      }
+    },
+    "abbrev_in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "abbrev_in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "abbrev_in_num_minutes": {
+      "en": {
+        "one": "In %d min",
+        "other": "In %d mins"
+      },
+      "tr": {
+        "one": "%d dk. içerisinde",
+        "other": "%d dk. içerisinde"
+      }
+    },
+    "abbrev_less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "abbrev_num_minutes_ago": {
+      "en": {
+        "one": "%d min ago",
+        "other": "%d mins ago"
+      },
+      "tr": {
+        "one": "%d dk. önce",
+        "other": "%d dk. önce"
+      }
+    },
+    "half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {
+        "one": "1 dakika içerisinde",
+        "other": "%d dakika içerisinde"
+      }
+    },
+    "less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "miuix_appcompat_items_selected": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "num_minutes_ago": {
+      "en": {
+        "one": "1 minute ago",
+        "other": "%d minutes ago"
+      },
+      "tr": {
+        "one": "1 dakika önce",
+        "other": "%d dakika önce"
+      }
+    }
+  },
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "miui_wifi_dialog",
+    "phase": "phase2_settings_modules",
+    "label": "Wi-Fi İletişim Kutusu (MiuiWifiDialog)",
+    "target_package": "com.android.wifi.dialog",
+    "apk_path": "work/hyperos4_apks/miui_wifi_dialog.apk"
+  }
+}

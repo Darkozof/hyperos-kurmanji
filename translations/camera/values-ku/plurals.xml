@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fmo">
+        <item quantity="one">Fokuskirî. %d rû hat dîtin</item>
+        <item quantity="other">Fokuskirî. %d rû hatin dîtin</item>
+    </plurals>
+    <plurals name="fmp">
+        <item quantity="one">Di kişandina rêzeyî de %d wêne</item>
+        <item quantity="other">Di kişandina rêzeyî de %d wêne</item>
+    </plurals>
+    <plurals name="fmq">
+        <item quantity="one">Navber: %d çirke</item>
+        <item quantity="other">Navber: %d çirke</item>
+    </plurals>
+    <plurals name="fmr">
+        <item quantity="one">Mawe: %d xulek</item>
+        <item quantity="other">Mawe: %d xulek</item>
+    </plurals>
+    <plurals name="fms">
+        <item quantity="one">Lez: %dX</item>
+        <item quantity="other">Lez: %dX</item>
+    </plurals>
+    <plurals name="fmt">
+        <item quantity="one">Mawe: %d çirke</item>
+        <item quantity="other">Mawe: %d çirke</item>
+    </plurals>
+    <plurals name="fmu">
+        <item quantity="one">%d karakter hat nivîsandin.</item>
+        <item quantity="other">%d karakter hatin nivîsandin.</item>
+    </plurals>
+    <plurals name="fmv">
+        <item quantity="one">Herî zêde %d karakter binivîse.</item>
+        <item quantity="other">Herî zêde %d karakteran binivîse.</item>
+    </plurals>
+    <plurals name="fmw">
+        <item quantity="one">%dç</item>
+        <item quantity="other">%dç</item>
+    </plurals>
+    <plurals name="fmx">
+        <item quantity="one">Tu dikarî herî zêde %d kamerayê bi heman torê ve girê bidî</item>
+        <item quantity="other">Tu dikarî herî zêde %d kamerayan bi heman torê ve girê bidî</item>
+    </plurals>
+    <plurals name="fmy">
+        <item quantity="one">Tu dikarî herî zêde %d monîtorê bi heman torê ve girê bidî</item>
+        <item quantity="other">Tu dikarî herî zêde %d monîtoran bi heman torê ve girê bidî</item>
+    </plurals>
+    <plurals name="fmz">
+        <item quantity="one">Tu dikarî di carekê de herî zêde %d klonê biafirînî.</item>
+        <item quantity="other">Tu dikarî di carekê de herî zêde %d klonan biafirînî.</item>
+    </plurals>
+    <plurals name="fn3">
+        <item quantity="one">%1$d xulek</item>
+        <item quantity="other">%1$d xulek</item>
+    </plurals>
+    <plurals name="fn4">
+        <item quantity="one">%1$d çirke</item>
+        <item quantity="other">%1$d çirke</item>
+    </plurals>
+    <plurals name="fn5">
+        <item quantity="one">Demker hat vekirin (%1$d çirke). Wêne dê bo vê cîhazê werin veguhastin.</item>
+        <item quantity="other">Demker hat vekirin (%1$d çirke). Wêne dê bo vê cîhazê werin veguhastin.</item>
+    </plurals>
+    <plurals name="fn6">
+        <item quantity="one">%1$d reşnivîsê jê bibe?</item>
+        <item quantity="other">%1$d reşnivîsan jê bibe?</item>
+    </plurals>
+    <plurals name="fn7">
+        <item quantity="one">Herî zêde %d pêşmîhengê lê zêde bike</item>
+        <item quantity="other">Herî zêde %d pêşmîhengan lê zêde bike</item>
+    </plurals>
+    <plurals name="fn8">
+        <item quantity="one">%d pêşmîheng niha were jêbirin?</item>
+        <item quantity="other">%d pêşmîheng niha werin jêbirin?</item>
+    </plurals>
+    <plurals name="fn9">
+        <item quantity="one">%d pêşmîheng hat jêbirin</item>
+        <item quantity="other">%d pêşmîheng hatin jêbirin</item>
+    </plurals>
+    <plurals name="fn_">
+        <item quantity="one">%d pêşmîheng hat hawirdekirin</item>
+        <item quantity="other">%d pêşmîheng hatin hawirdekirin</item>
+    </plurals>
+    <plurals name="fna">
+        <item quantity="one">%d agahdariya nû</item>
+        <item quantity="other">%d agahdariyên nû</item>
+    </plurals>
+    <plurals name="fnb">
+        <item quantity="one">%dç</item>
+        <item quantity="other">%dç</item>
+    </plurals>
+    <plurals name="fnc">
+        <item quantity="one">%1$s xulek</item>
+        <item quantity="other">%1$s xulek</item>
+    </plurals>
+    <plurals name="fnd">
+        <item quantity="one">Kêliya zindî tê girtin, heta %d çirkeyê</item>
+        <item quantity="other">Kêliya zindî tê girtin, heta %d çirkeyan</item>
+    </plurals>
+    <plurals name="fne">
+        <item quantity="one">%d çirkeyê tomar bike</item>
+        <item quantity="other">%d çirkeyan tomar bike</item>
+    </plurals>
+    <plurals name="fnf">
+        <item quantity="one">Paşve bikişîne (%d)</item>
+        <item quantity="other">Paşve bikişîne (%d)</item>
+    </plurals>
+    <plurals name="fng">
+        <item quantity="one">Tu dikarî vîdyoyên cemidandina demê tenê bi %d heyberê bikişînî.</item>
+        <item quantity="other">Tu dikarî vîdyoyên cemidandina demê herî zêde bi %d heyberan bikişînî.</item>
+    </plurals>
+    <plurals name="fnh">
+        <item quantity="one">%1$s wêne</item>
+        <item quantity="other">%1$s wêne</item>
+    </plurals>
+    <plurals name="fni">
+        <item quantity="one">%d pêşmîheng hat hawirdekirin</item>
+        <item quantity="other">%d pêşmîheng hatin hawirdekirin</item>
+    </plurals>
+</resources>

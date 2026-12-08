@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="search_app_count_txt_na">
+        <item quantity="one">Li %d sepanê bigere</item>
+        <item quantity="other">Li %d sepanan bigere</item>
+    </plurals>
+</resources>

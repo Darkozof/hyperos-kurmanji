@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="attachment_chooser">
+        <item>Kamera</item>
+        <item>Galerî</item>
+    </string-array>
+    <string-array name="contact_entries">
+        <item>Nav</item>
+        <item>Bernavk</item>
+        <item>Telefon</item>
+        <item>E-peyam</item>
+        <item>Şîrket</item>
+        <item>IM</item>
+        <item>Telefona SIP</item>
+        <item>Rojbûn</item>
+        <item>Malper</item>
+        <item>Navnîşan</item>
+        <item>Têbînî</item>
+    </string-array>
+    <string-array name="font_size_names">
+        <item>Biçûk</item>
+        <item>Navîn</item>
+        <item>Mezin</item>
+        <item>Pir mezin</item>
+    </string-array>
+    <string-array name="note_sort_way">
+        <item>Li gorî dîroka afirandinê</item>
+        <item>Li gorî dîroka guhertinê</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Mêr</item>
+        <item>Jin</item>
+    </string-array>
+    <string-array name="translate_language_array">
+        <item>Çîniya hêsankirî</item>
+        <item>Îngilîzî</item>
+        <item>Azerî</item>
+        <item>Malayî</item>
+        <item>Çekî</item>
+        <item>Almanî</item>
+        <item>Spanî</item>
+        <item>Fransî</item>
+        <item>Endonezî</item>
+        <item>Îtalî</item>
+        <item>Macarî</item>
+        <item>Holendî</item>
+        <item>Ozbekî</item>
+        <item>Polonî</item>
+        <item>Portekîzî</item>
+        <item>Romanî</item>
+        <item>Slovakî</item>
+        <item>Viyetnamî</item>
+        <item>Tirkî</item>
+        <item>Yewnanî</item>
+        <item>Qazaxî</item>
+        <item>Rûsî</item>
+        <item>Erebî</item>
+        <item>Hindî</item>
+        <item>Tayî</item>
+        <item>Burmayî</item>
+        <item>Koreyî</item>
+        <item>Japonî</item>
+        <item>Çîniya kevneşopî (Taywan)</item>
+        <item>Çîniya kevneşopî (Hong Kong)</item>
+        <item>Fîlîpînî</item>
+    </string-array>
+</resources>

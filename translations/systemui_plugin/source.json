@@ -1,0 +1,2615 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_menu_overflow_description": {
+      "en": "More options",
+      "tr": "Diğer seçenekler"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_activity_chooser_view_see_all": {
+      "en": "See all",
+      "tr": "Tümünü göster"
+    },
+    "abc_activitychooserview_choose_application": {
+      "en": "Choose an app",
+      "tr": "Bir uygulama seçin"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_query": {
+      "en": "Search query",
+      "tr": "Arama sorgusu"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_shareactionprovider_share_with": {
+      "en": "Share with",
+      "tr": "Şununla paylaş:"
+    },
+    "abc_shareactionprovider_share_with_application": {
+      "en": "Share with %s",
+      "tr": "%s ile paylaş"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "accessibility_airplane_mode": {
+      "en": "Airplane mode.",
+      "tr": "Uçak modu."
+    },
+    "accessibility_back": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "accessibility_brightness": {
+      "en": "Display brightness",
+      "tr": "Ekran parlaklığı"
+    },
+    "accessibility_desc_add": {
+      "en": "Add",
+      "tr": "Ekle"
+    },
+    "accessibility_desc_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "accessibility_desc_remove": {
+      "en": "Remove",
+      "tr": "Kaldır"
+    },
+    "accessibility_description_hours": {
+      "en": "Hours",
+      "tr": "Saat"
+    },
+    "accessibility_description_minutes": {
+      "en": "Minutes",
+      "tr": "Dakika"
+    },
+    "accessibility_description_seconds": {
+      "en": "Seconds",
+      "tr": "Saniye"
+    },
+    "accessibility_detail_switch": {
+      "en": "Switch between toggles",
+      "tr": "Geçişler arasında değiştirin"
+    },
+    "accessibility_detail_switch_disable": {
+      "en": "Not available",
+      "tr": "Kullanılamıyor"
+    },
+    "accessibility_detail_switch_off": {
+      "en": "Turn off",
+      "tr": "Kapat"
+    },
+    "accessibility_detail_switch_on": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "accessibility_expand_button": {
+      "en": "Show more",
+      "tr": "Daha fazla göster"
+    },
+    "accessibility_qs_edit_position_label": {
+      "en": "Position %1$d. Double tap to select.",
+      "tr": "Konum %1$d. Seçmek için çift dokunun."
+    },
+    "accessibility_qs_edit_tile_added": {
+      "en": "%1$s is added to position %2$d",
+      "tr": "%1$s, %2$d konumuna eklendi"
+    },
+    "accessibility_qs_edit_tile_moved": {
+      "en": "%1$s moved to position %2$d",
+      "tr": "%1$s, %2$d konumuna taşındı"
+    },
+    "accessibility_qs_edit_tile_removed": {
+      "en": "%1$s is removed",
+      "tr": "%1$s kaldırıldı"
+    },
+    "accessibility_quick_settings_page": {
+      "en": "Page %1$d of %2$d",
+      "tr": "Toplam %2$d sayfanın %1$d. sayfası"
+    },
+    "accessibility_settings": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "accessibility_sliding_button_state_description_off": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "accessibility_sliding_button_state_description_on": {
+      "en": "Turned on",
+      "tr": "Açıldı"
+    },
+    "accessibility_tab_state_description_unselect": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "accessibility_volume_collapse": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "accessibility_volume_expand": {
+      "en": "Expand",
+      "tr": "Genişlet"
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "airplane_mode": {
+      "en": "Airplane mode",
+      "tr": "Uçak modu"
+    },
+    "already_in_small_freeform": {
+      "en": "Some apps are opened in floating windows",
+      "tr": "Bazı uygulamalar kayan pencerelerde açılır"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "app_name": {
+      "en": "System UI Plug-in",
+      "tr": "Sistem Kullanıcı Arayüzü Eklentisi"
+    },
+    "bottomsheet_action_collapse": {
+      "en": "Collapse the bottom sheet",
+      "tr": "Alt sayfayı daralt"
+    },
+    "bottomsheet_action_expand": {
+      "en": "Expand the bottom sheet",
+      "tr": "Alt sayfayı genişlet"
+    },
+    "bottomsheet_action_expand_halfway": {
+      "en": "Expand halfway",
+      "tr": "Yarım genişlet"
+    },
+    "bottomsheet_drag_handle_clicked": {
+      "en": "Drag handle double-tapped",
+      "tr": "Sürükleme tutamacına iki kez dokunuldu"
+    },
+    "bottomsheet_drag_handle_content_description": {
+      "en": "Drag handle",
+      "tr": "Sürükleme tutamacı"
+    },
+    "brightness_setting_panel_title": {
+      "en": "Brightness settings panel",
+      "tr": "Parlaklık ayarları paneli"
+    },
+    "bt_is_off": {
+      "en": "Bluetooth is off",
+      "tr": "Bluetooth kapalı"
+    },
+    "calendar_date_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "calendar_date_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "call_notification_answer_action": {
+      "en": "Answer",
+      "tr": "Yanıtla"
+    },
+    "call_notification_answer_video_action": {
+      "en": "Video",
+      "tr": "Video"
+    },
+    "call_notification_decline_action": {
+      "en": "Decline",
+      "tr": "Reddet"
+    },
+    "call_notification_hang_up_action": {
+      "en": "Hang Up",
+      "tr": "Kapat"
+    },
+    "call_notification_incoming_text": {
+      "en": "Incoming call",
+      "tr": "Gelen arama"
+    },
+    "call_notification_ongoing_text": {
+      "en": "Ongoing call",
+      "tr": "Devam eden arama"
+    },
+    "call_notification_screening_text": {
+      "en": "Screening an incoming call",
+      "tr": "Gelen arama süzülüyor"
+    },
+    "character_counter_content_description": {
+      "en": "Characters entered %1$d of %2$d",
+      "tr": "Girilen karakter: %1$d / %2$d"
+    },
+    "character_counter_overflowed_content_description": {
+      "en": "Character limit exceeded %1$d of %2$d",
+      "tr": "Karakter sınırı aşıldı %1$d / %2$d"
+    },
+    "clear_text_end_icon_content_description": {
+      "en": "Clear text",
+      "tr": "Metni temizle"
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": "Temizle"
+    },
+    "close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "close_invisible_mode_dialog_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "close_invisible_mode_dialog_message": {
+      "en": "Can't use Mi Smart Play now. Turn off Incognito mode in the Settings to be able to use this feature.",
+      "tr": "Mi Smart Play şu an kullanılamıyor. Bu özelliği kullanabilmek için Ayarlar'da Gizli modu kapatın."
+    },
+    "close_invisible_mode_dialog_ok": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "close_invisible_mode_dialog_title": {
+      "en": "You're incognito",
+      "tr": "Gizlisiniz"
+    },
+    "control_center_notification_switch_guide": {
+      "en": "Swipe to switch between Control center and Notification shade",
+      "tr": "Kontrol merkezi ve Bildirim çubuğu arasında geçiş yapmak için kaydırın"
+    },
+    "controls_add_device_guide": {
+      "en": "You haven't added any smart home devices yet",
+      "tr": "Henüz akıllı ev cihazları eklemediniz"
+    },
+    "controls_click_to_add_device": {
+      "en": "Add",
+      "tr": "Ekle"
+    },
+    "controls_default_structure": {
+      "en": "Smart home",
+      "tr": "Akıllı ev"
+    },
+    "controls_dismiss_dialog_cancel": {
+      "en": "No thanks",
+      "tr": "Hayır, teşekkürler"
+    },
+    "controls_dismiss_dialog_cancel_international": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "controls_dismiss_dialog_confirm": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "controls_dismiss_dialog_confirm_international": {
+      "en": "Remove",
+      "tr": "Kaldır"
+    },
+    "controls_dismiss_dialog_message": {
+      "en": "Manage smart home devices from multiple apps in Control center",
+      "tr": "Kontrol merkezinde birden fazla uygulamadan akıllı ev cihazlarını yönetin"
+    },
+    "controls_dismiss_dialog_message_international": {
+      "en": "Remove \"Smart home\" card now? You'll be able to restore it in Settings > Control center.",
+      "tr": "''Akıllı ev'' kartı şimdi kaldırılsın mı? Ayarlar > Kontrol merkezi menüsünden geri yükleyebilirsiniz."
+    },
+    "controls_dismiss_dialog_title": {
+      "en": "Smart home devices",
+      "tr": "Akıllı ev cihazları"
+    },
+    "controls_dismiss_dialog_title_international": {
+      "en": "Remove card",
+      "tr": "Kartı kaldır"
+    },
+    "controls_edit_add_device_guide": {
+      "en": "No devices here yet",
+      "tr": "Burada henüz cihaz yok"
+    },
+    "controls_edit_added_subtitle": {
+      "en": "Drag items to rearrange them",
+      "tr": "Yeniden düzenlemek için ögeleri sürükleyin"
+    },
+    "controls_edit_added_title": {
+      "en": "Added",
+      "tr": "Eklendi"
+    },
+    "controls_edit_done_button": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "controls_edit_go_to_app_guide": {
+      "en": "Open %s",
+      "tr": "Aç %s"
+    },
+    "controls_edit_not_added_title": {
+      "en": "Available",
+      "tr": "Kullanılabilir"
+    },
+    "controls_edit_panel_not_added_title": {
+      "en": "Available devices",
+      "tr": "Kullanılabilir cihazlar"
+    },
+    "controls_edit_panel_save_button": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "controls_edit_panel_subtitle": {
+      "en": "Drag items to rearrange",
+      "tr": "Yeniden düzenlemek için ögeleri sürükleyin"
+    },
+    "controls_edit_panel_title": {
+      "en": "Added devices",
+      "tr": "Eklenen cihazlar"
+    },
+    "controls_error_failed": {
+      "en": "An error occurred. Try again.",
+      "tr": "Bir hata oluştu. Tekrar deneyin."
+    },
+    "controls_error_generic": {
+      "en": "Error",
+      "tr": "Hata"
+    },
+    "controls_loading_device": {
+      "en": "Switching locations…",
+      "tr": "Konumlar değiştiriliyor…"
+    },
+    "controls_media_title": {
+      "en": "Media",
+      "tr": "Medya"
+    },
+    "controls_mijia_setup_subtitle": {
+      "en": "Select apps to add devices and manage them here",
+      "tr": "Cihaz eklemek ve burada yönetmek için uygulamaları seçin"
+    },
+    "controls_mijia_setup_subtitle_login": {
+      "en": "Tap to add devices",
+      "tr": "Cihaz eklemek için dokunun"
+    },
+    "controls_mijia_setup_title": {
+      "en": "Smart home devices",
+      "tr": "Akıllı ev cihazları"
+    },
+    "controls_no_device_subtitle": {
+      "en": "Add devices in %s first.",
+      "tr": "Önce %s uygulamasında cihaz ekleyin."
+    },
+    "controls_no_device_title": {
+      "en": "Couldn't find devices",
+      "tr": "Cihazlar bulunamadı"
+    },
+    "controls_no_favorites_title": {
+      "en": "Select apps to manage smart home devices here",
+      "tr": "Akıllı ev cihazlarını burada yönetmek için uygulamaları seçin"
+    },
+    "controls_not_found_device_toast": {
+      "en": "This item has already been deleted in the app",
+      "tr": "Bu öge uygulamada zaten silinmiş"
+    },
+    "controls_not_found_device_toast_mihome": {
+      "en": "This item has already been deleted in the app",
+      "tr": "Bu öge uygulamada zaten silinmiş"
+    },
+    "controls_offline_device_toast": {
+      "en": "This device is offline. Press and hold to open the app.",
+      "tr": "Bu cihaz çevrim dışı. Uygulamayı açmak için basılı tutun."
+    },
+    "controls_unsupport_toggle_toast": {
+      "en": "This device doesn't support quick actions. Press and hold to open the app.",
+      "tr": "Bu cihaz hızlı işlemleri desteklemiyor. Uygulamayı açmak için basılı tutun."
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": "Çin Geleneksel Takvimi"
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": "Tarih ve saati ayarla"
+    },
+    "deice_local": {
+      "en": "This device",
+      "tr": "Bu cihaz"
+    },
+    "deice_wired_device": {
+      "en": "Wired casting device",
+      "tr": "Kablolu yansıtma cihazı"
+    },
+    "deice_wired_headset": {
+      "en": "Wired earphones",
+      "tr": "Kablolu kulaklık"
+    },
+    "disabled": {
+      "en": "Not available",
+      "tr": "Kullanılamıyor"
+    },
+    "dnd_popup_close_message": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "dnd_popup_message": {
+      "en": "You can turn on DND mode to silence calls and notifications without turning off media sounds.",
+      "tr": "Medya seslerini kapatmadan aramaları ve bildirimleri sessize almak için DND modunu açabilirsiniz."
+    },
+    "dolby_atoms_sound_effect_label": {
+      "en": "Dolby Atmos",
+      "tr": "Dolby Atmos"
+    },
+    "drag_to_add_tiles": {
+      "en": "Press and hold to add or rearrange items",
+      "tr": "Öge eklemek veya düzenlemek için basın ve basılı tutun"
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "emergency_call": {
+      "en": "Emergency call",
+      "tr": "Acil durum araması"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "error_icon_content_description": {
+      "en": "Error",
+      "tr": "Hata"
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "expand_button_title": {
+      "en": "Advanced",
+      "tr": "Gelişmiş"
+    },
+    "exposed_dropdown_menu_content_description": {
+      "en": "Show dropdown menu",
+      "tr": "Açılır menüyü göster"
+    },
+    "flashlight_brightness_adjustment": {
+      "en": "Adjust flashlight brightness",
+      "tr": "El feneri parlaklığını ayarla"
+    },
+    "flashlight_button_close": {
+      "en": "Flashlight is on",
+      "tr": "El feneri açık"
+    },
+    "flashlight_button_open": {
+      "en": "Flashlight is off",
+      "tr": "El feneri kapalı"
+    },
+    "flashlight_enter_super_mode_toast": {
+      "en": "High brightness may heat up your device if used for a long time",
+      "tr": "Yüksek parlaklık uzun bir süre kullanılırsa cihazınız ısınabilir"
+    },
+    "flashlight_not_available": {
+      "en": "Can't use flashlight when using the camera",
+      "tr": "Kamera kullanılıyorken el feneri kullanılamaz."
+    },
+    "flashlight_notification_btn_close": {
+      "en": "Turn off",
+      "tr": "Kapat"
+    },
+    "flashlight_notification_button": {
+      "en": "Flashlight toggle",
+      "tr": "El feneri geçişi"
+    },
+    "flashlight_notification_channel_name": {
+      "en": "Flashlight status",
+      "tr": "El feneri durumu"
+    },
+    "flashlight_notification_content_text": {
+      "en": "Flashlight is on",
+      "tr": "El feneri açık"
+    },
+    "flashlight_notification_content_title": {
+      "en": "Flashlight",
+      "tr": "El feneri"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "hearing_assist_bluetooth_enable_tips_cancle": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "hearing_assist_bluetooth_enable_tips_start": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "hearing_assist_bluetooth_enable_tips_summary": {
+      "en": "Live in-ear monitor works when Bluetooth is on. Turn on Bluetooth now?",
+      "tr": "Canlı kulak içi monitör, Bluetooth açık olduğunda çalışır. Bluetooth şimdi açılsın mı?"
+    },
+    "hearing_assist_bluetooth_enable_tips_title": {
+      "en": "Turn on Bluetooth",
+      "tr": "Bluetooth'u aç"
+    },
+    "hearing_assist_transmission_label": {
+      "en": "Live in-ear monitor",
+      "tr": "Canlı kulak içi monitör"
+    },
+    "hearing_assist_transmission_tips_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "hearing_assist_transmission_tips_continue": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "hearing_assist_transmission_tips_summary": {
+      "en": "Live in-ear monitor transmits your phone's mic feed to connected Bluetooth earphones. Turn on now?",
+      "tr": "Canlı kulak içi monitör, telefonunuzun mikrofon akışını bağlı Bluetooth kulaklığa aktarır. Şimdi açılsın mı?"
+    },
+    "hearing_assist_transmission_tips_title": {
+      "en": "Live in-ear monitor",
+      "tr": "Canlı kulak içi monitör"
+    },
+    "icon_content_description": {
+      "en": "Dialog Icon",
+      "tr": "İletişim kutusu simgesi"
+    },
+    "item_view_role_description": {
+      "en": "Tab",
+      "tr": "Sekme"
+    },
+    "loading": {
+      "en": "Status unknown",
+      "tr": "Bilinmeyen durum"
+    },
+    "material_clock_toggle_content_description": {
+      "en": "Select AM or PM",
+      "tr": "ÖÖ veya ÖS'yi seçin"
+    },
+    "material_hour_24h_suffix": {
+      "en": "%1$s hours",
+      "tr": "%1$s saat"
+    },
+    "material_hour_selection": {
+      "en": "Select hour",
+      "tr": "Saat seçin"
+    },
+    "material_hour_suffix": {
+      "en": "%1$s o'clock",
+      "tr": "Saat %1$s"
+    },
+    "material_minute_selection": {
+      "en": "Select minutes",
+      "tr": "Dakikayı seçin"
+    },
+    "material_minute_suffix": {
+      "en": "%1$s minutes",
+      "tr": "%1$s dakika"
+    },
+    "material_timepicker_am": {
+      "en": "AM",
+      "tr": "AM"
+    },
+    "material_timepicker_clock_mode_description": {
+      "en": "Switch to clock mode for the time input.",
+      "tr": "Zaman girişi için saat moduna geçin."
+    },
+    "material_timepicker_hour": {
+      "en": "Hour",
+      "tr": "Saat"
+    },
+    "material_timepicker_minute": {
+      "en": "Minute",
+      "tr": "Dakika"
+    },
+    "material_timepicker_pm": {
+      "en": "PM",
+      "tr": "PM"
+    },
+    "material_timepicker_select_time": {
+      "en": "Select time",
+      "tr": "Zamanı seçin"
+    },
+    "material_timepicker_text_input_mode_description": {
+      "en": "Switch to text input mode for the time input.",
+      "tr": "Zaman girişi için metin girişi moduna geçin."
+    },
+    "media_panel_description": {
+      "en": "Xiaomi Smart Play",
+      "tr": "Xiaomi Smart Play"
+    },
+    "mi_smart_hub_entry_more_button_title": {
+      "en": "More",
+      "tr": "Daha"
+    },
+    "mi_smart_hub_entry_title": {
+      "en": "Xiaomi Smart Hub",
+      "tr": "Xiaomi Smart Hub"
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "miplay_accessibility_cast": {
+      "en": "Select device",
+      "tr": "Cihaz seçin"
+    },
+    "miplay_accessibility_cover": {
+      "en": "Cover",
+      "tr": "Kapak"
+    },
+    "miplay_accessibility_next": {
+      "en": "Next song",
+      "tr": "Sonraki şarkı"
+    },
+    "miplay_accessibility_pause": {
+      "en": "Pause",
+      "tr": "Duraklat"
+    },
+    "miplay_accessibility_play": {
+      "en": "Play",
+      "tr": "Oynat"
+    },
+    "miplay_accessibility_prev": {
+      "en": "Previous song",
+      "tr": "Önceki şarkı"
+    },
+    "miplay_accessibility_seekbar": {
+      "en": "Progress bar",
+      "tr": "İlerleme çubuğu"
+    },
+    "miplay_accessibility_video_fastForward": {
+      "en": "Fast forward %d seconds",
+      "tr": "%d saniye ileri sar"
+    },
+    "miplay_accessibility_video_rewind": {
+      "en": "Rewind %d seconds",
+      "tr": "%d saniye geri sar"
+    },
+    "miplay_accessibility_volume": {
+      "en": "Volume",
+      "tr": "Ses"
+    },
+    "miplay_bluetooth_share_des_text": {
+      "en": "You can listen to media together with these earphones. For Xiaomi earphones, open the case or press and hold the button on it for %d seconds. For other earphones, reset them in Settings > Bluetooth, then connect again.",
+      "tr": "Bu kulaklıklarla medyayı birlikte dinleyebilirsiniz. Xiaomi kulaklıklar için kutuyu açın ve %d saniye üzerindeki tuşa basılı tutun. Diğer kulaklıklar için Ayarlar > Bluetooth menüsünde kulaklıkları sıfırlayın, ardından tekrar bağlanın."
+    },
+    "miplay_bluetooth_share_headphone_pairing": {
+      "en": "Add earphones to share audio",
+      "tr": "Sesi paylaşmak için kulaklık ekleyin"
+    },
+    "miplay_bluetooth_share_music_cancel_btn_content_des": {
+      "en": "Finished sharing audio",
+      "tr": "Ses paylaşımı bitti"
+    },
+    "miplay_bluetooth_share_music_together_btn_content_des": {
+      "en": "Add earphones to share audio",
+      "tr": "Sesi paylaşmak için kulaklık ekleyin"
+    },
+    "miplay_bluetooth_share_subTitle_text": {
+      "en": "Share device audio with another person",
+      "tr": "Cihaz sesini bir başkasıyla paylaşın"
+    },
+    "miplay_bluetooth_share_title_text": {
+      "en": "Share audio",
+      "tr": "Sesi paylaş"
+    },
+    "miplay_detail_divider_title": {
+      "en": "Speakers",
+      "tr": "Hoparlörler"
+    },
+    "miplay_detail_header_no_song": {
+      "en": "Not playing",
+      "tr": "Çalınmıyor"
+    },
+    "miplay_device_full_name": {
+      "en": "%2$s from the %1$s",
+      "tr": "%1$s konumundan %2$s konumuna"
+    },
+    "miplay_device_play_state_pause": {
+      "en": "Pause",
+      "tr": "Duraklat"
+    },
+    "miplay_device_play_state_playing": {
+      "en": "Playing",
+      "tr": "Oynatılıyor"
+    },
+    "miplay_device_type": {
+      "en": "Device type",
+      "tr": "Cihaz türü"
+    },
+    "miplay_device_type_name_car": {
+      "en": "Vehicle",
+      "tr": "Araç"
+    },
+    "miplay_device_type_name_default": {
+      "en": "Other devices",
+      "tr": "Diğer cihazlar"
+    },
+    "miplay_device_type_name_glasses": {
+      "en": "Glasses",
+      "tr": "Gözlük"
+    },
+    "miplay_device_type_name_headSet": {
+      "en": "Earphones",
+      "tr": "Kulaklık"
+    },
+    "miplay_device_type_name_hearing_aid": {
+      "en": "Hearing aid",
+      "tr": "İşitme cihazı"
+    },
+    "miplay_device_type_name_laptop": {
+      "en": "Computer",
+      "tr": "Bilgisayar"
+    },
+    "miplay_device_type_name_pad": {
+      "en": "Tablet",
+      "tr": "Tablet"
+    },
+    "miplay_device_type_name_phone": {
+      "en": "Phone",
+      "tr": "Telefon"
+    },
+    "miplay_device_type_name_speaker": {
+      "en": "Speaker",
+      "tr": "Hoparlör"
+    },
+    "miplay_device_type_name_surround": {
+      "en": "Stereo system",
+      "tr": "Stereo sistem"
+    },
+    "miplay_device_type_name_tv": {
+      "en": "TV",
+      "tr": "TV"
+    },
+    "miplay_device_type_name_watch": {
+      "en": "Watch",
+      "tr": "Saat"
+    },
+    "miplay_headset_lc3_hint": {
+      "en": "Turn off LC3 to be able to switch audio output to this device",
+      "tr": "Ses çıkışını bu cihaza geçirebilmek için LC3'ü kapatın"
+    },
+    "miplay_next_video": {
+      "en": "Next episode",
+      "tr": "Sonraki bölüm"
+    },
+    "miplay_not_support_hint": {
+      "en": "This feature isn't supported",
+      "tr": "Bu özellik desteklenmiyor"
+    },
+    "miplay_service_error_not_support": {
+      "en": "This action isn't supported",
+      "tr": "Bu işlem desteklenmiyor"
+    },
+    "miplay_service_timeout_toast": {
+      "en": "Connection timed out. Try again.",
+      "tr": "Bağlantı zaman aşımına uğradı. Tekrar deneyin."
+    },
+    "miplay_song_title_empty": {
+      "en": "No songs",
+      "tr": "Şarkı yok"
+    },
+    "miplay_subtext_toast_ad_routing_disallowed": {
+      "en": "Try again after the ad",
+      "tr": "Reklamdan sonra tekrar deneyin"
+    },
+    "miplay_subtext_toast_device_low_power": {
+      "en": "Unavailable for listening on",
+      "tr": "Dinlemek için kullanılamıyor"
+    },
+    "miplay_subtext_toast_downloaded_content_routing_disallowed": {
+      "en": "Can't play this track",
+      "tr": "Bu parça çalınamıyor"
+    },
+    "miplay_subtext_toast_error_unknown": {
+      "en": "Unavailable for listening on",
+      "tr": "Dinlemek için kullanılamıyor"
+    },
+    "miplay_subtext_toast_subscription_required": {
+      "en": "Premium required",
+      "tr": "Premium gerekli"
+    },
+    "miplay_subtext_toast_track_unsupported": {
+      "en": "Can't play this track",
+      "tr": "Bu parça çalınamıyor"
+    },
+    "miplay_subtext_toast_unauthorized": {
+      "en": "Unavailable for listening on",
+      "tr": "Dinlemek için kullanılamıyor"
+    },
+    "miplay_switch_local_device_when_in_audio_share_hint": {
+      "en": "End audio sharing and try again",
+      "tr": "Ses paylaşımını bitirin ve tekrar deneyin"
+    },
+    "miplay_tv_cast_retry_toast": {
+      "en": "Stop casting and try again",
+      "tr": "Yansıtmayı durdurun ve tekrar deneyin"
+    },
+    "miplay_tv_remote_control": {
+      "en": "Remote",
+      "tr": "Uzaktan kumanda"
+    },
+    "miplay_video_speed": {
+      "en": "%sX playback speed",
+      "tr": "%sX oynatma hızı"
+    },
+    "miui_dnd_count_down": {
+      "en": "Slide to set timer",
+      "tr": "Zamanlayıcıyı ayarlamak için kaydırın"
+    },
+    "miui_dnd_mode_off": {
+      "en": "DND is off",
+      "tr": "Rahatsız Etme Modu kapalı"
+    },
+    "miui_dnd_mode_on": {
+      "en": "DND is on",
+      "tr": "Rahatsız Etme Modu açık"
+    },
+    "miui_ringer_standard": {
+      "en": "Silent",
+      "tr": "Sessiz"
+    },
+    "miui_ringer_total": {
+      "en": "DND",
+      "tr": "Rahatsız Etme Modu"
+    },
+    "miui_screen_rotation_freeze_message": {
+      "en": "Locked screen orientation in landscape mode",
+      "tr": "Manzara modunda kilitli ekran yönü"
+    },
+    "miui_silent_mode_off": {
+      "en": "Silent mode is off",
+      "tr": "Sessiz mod kapalı"
+    },
+    "miui_silent_mode_on": {
+      "en": "Silent mode is on",
+      "tr": "Sessiz mod açık"
+    },
+    "miui_toast_zen_dnd_to_off": {
+      "en": "Calls and notifications won't be silenced anymore",
+      "tr": "Aramalar ve bildirimler artık susturulmayacaktır"
+    },
+    "miui_toast_zen_to_dnd": {
+      "en": "Calls and notifications will be silenced",
+      "tr": "Aramalar ve bildirimler susturulacaktır"
+    },
+    "miui_toast_zen_to_dnd_when_lock": {
+      "en": "Calls and notifications will be silenced when the device is locked",
+      "tr": "Cihaz kilitlendiğinde aramalar ve bildirimler susturulacaktır"
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "miuix_accessibility_title": {
+      "en": "Title",
+      "tr": "Başlık"
+    },
+    "miuix_appcompat_accessibility_collapse_state": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_appcompat_accessibility_expand_state": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "miuix_appcompat_accessibility_finish_edit_action_mode": {
+      "en": "Exit editing mode",
+      "tr": "Düzenleme modundan çık"
+    },
+    "miuix_appcompat_accessibility_new_message": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "miuix_appcompat_accessibility_start_edit_action_mode": {
+      "en": "Enter editing mode",
+      "tr": "Düzenleme moduna gir"
+    },
+    "miuix_appcompat_action_mode_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_action_mode_title_empty": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_action_sheet_default_message": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_confirm_description": {
+      "en": "Confirm",
+      "tr": "Onayla"
+    },
+    "miuix_appcompat_delete_description": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "miuix_appcompat_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_deselect_all_description": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "miuix_appcompat_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_search_input_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "miuix_appcompat_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_all_description": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_item": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_show_dialog_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_popup_show_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_progressbar_loading": {
+      "en": "Just a sec…",
+      "tr": "Yükleniyor"
+    },
+    "miuix_sbl_tracking_progress_labe_pull_to_refresh": {
+      "en": "Pull down to refresh",
+      "tr": "Yenilemek için aşağı çekin"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshed": {
+      "en": "Refreshed successfully",
+      "tr": "Başarıyla yenilendi"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshing": {
+      "en": "Refreshing…",
+      "tr": "Yenileniyor…"
+    },
+    "miuix_sbl_tracking_progress_labe_release_to_refresh": {
+      "en": "Release to refresh",
+      "tr": "Yenilemek için bırakın"
+    },
+    "miuix_sbl_tracking_progress_labe_up_nodata": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_none": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh_fail": {
+      "en": "Couldn't load items",
+      "tr": "Ögeler yüklenemedi"
+    },
+    "miuix_show_password": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "miuix_stretchablewidget_collapsed": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_stretchablewidget_expanded": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "mr_cast_button_connected": {
+      "en": "Cast. Connected",
+      "tr": "Yayınla. Bağlı"
+    },
+    "mr_cast_button_connecting": {
+      "en": "Cast. Connecting",
+      "tr": "Yayınla. Bağlanıyor"
+    },
+    "mr_cast_button_disconnected": {
+      "en": "Cast. Disconnected",
+      "tr": "Yayınla. Bağlı değil"
+    },
+    "mr_cast_dialog_title_view_placeholder": {
+      "en": "No info available",
+      "tr": "Bilgi yok"
+    },
+    "mr_chooser_searching": {
+      "en": "Finding devices",
+      "tr": "Cihazlar bulunuyor"
+    },
+    "mr_chooser_title": {
+      "en": "Cast to",
+      "tr": "Yayınlanacak yer:"
+    },
+    "mr_controller_album_art": {
+      "en": "Album art",
+      "tr": "Albüm kapağı"
+    },
+    "mr_controller_casting_screen": {
+      "en": "Casting screen",
+      "tr": "Ekran yayınlanıyor"
+    },
+    "mr_controller_close_description": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "mr_controller_collapse_group": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "mr_controller_disconnect": {
+      "en": "Disconnect",
+      "tr": "Bağlantıyı kes"
+    },
+    "mr_controller_expand_group": {
+      "en": "Expand",
+      "tr": "Genişlet"
+    },
+    "mr_controller_no_info_available": {
+      "en": "No info available",
+      "tr": "Bilgi yok"
+    },
+    "mr_controller_no_media_selected": {
+      "en": "No media selected",
+      "tr": "Medya seçilmedi"
+    },
+    "mr_controller_pause": {
+      "en": "Pause",
+      "tr": "Duraklat"
+    },
+    "mr_controller_play": {
+      "en": "Play",
+      "tr": "Oynat"
+    },
+    "mr_controller_stop": {
+      "en": "Stop",
+      "tr": "Durdur"
+    },
+    "mr_controller_stop_casting": {
+      "en": "Stop casting",
+      "tr": "Yayını durdur"
+    },
+    "mr_controller_volume_slider": {
+      "en": "Volume slider",
+      "tr": "Ses düzeyi kaydırma çubuğu"
+    },
+    "mr_dialog_default_group_name": {
+      "en": "Group",
+      "tr": "Grup"
+    },
+    "mr_dialog_groupable_header": {
+      "en": "Add a device",
+      "tr": "Cihaz ekleyin"
+    },
+    "mr_dialog_transferable_header": {
+      "en": "Play on a group",
+      "tr": "Bir grupta oynatın"
+    },
+    "mr_system_route_name": {
+      "en": "System",
+      "tr": "Sistem"
+    },
+    "mr_user_route_category_name": {
+      "en": "Devices",
+      "tr": "Cihazlar"
+    },
+    "msim_set_sub_not_supported_phone_in_call": {
+      "en": "Can't set during call",
+      "tr": "Arama sırasında ayarlanamıyor"
+    },
+    "mtrl_chip_close_icon_content_description": {
+      "en": "Remove %1$s",
+      "tr": "%1$s içeriğini kaldır"
+    },
+    "mtrl_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "mtrl_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "mtrl_picker_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "mtrl_picker_confirm": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "mtrl_picker_day_of_week_column_header": {
+      "en": "%1$s",
+      "tr": "Gün sütunu: %1$s"
+    },
+    "mtrl_picker_navigate_to_current_year_description": {
+      "en": "Navigate to current year %1$d",
+      "tr": "Geçerli yıla (%1$d) git"
+    },
+    "mtrl_picker_navigate_to_year_description": {
+      "en": "Navigate to year %1$d",
+      "tr": "%1$d yılına git"
+    },
+    "mtrl_picker_save": {
+      "en": "Save",
+      "tr": "Kaydet"
+    },
+    "mtrl_picker_toggle_to_calendar_input_mode": {
+      "en": "Switch to calendar input mode",
+      "tr": "Takvim giriş moduna geç"
+    },
+    "mtrl_picker_toggle_to_day_selection": {
+      "en": "Tap to switch to Calendar view",
+      "tr": "Takvim görünümüne geçmek için dokunun"
+    },
+    "mtrl_picker_toggle_to_text_input_mode": {
+      "en": "Switch to text input mode",
+      "tr": "Metin giriş moduna geç"
+    },
+    "mtrl_picker_toggle_to_year_selection": {
+      "en": "Tap to switch to year view",
+      "tr": "Yıl görünümüne geçmek için dokunun"
+    },
+    "mtrl_timepicker_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "mtrl_timepicker_confirm": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "multi_desktop_mode": {
+      "en": "Workstation",
+      "tr": "Çalışma yeri"
+    },
+    "night": {
+      "en": "Evening",
+      "tr": "Akşam"
+    },
+    "no_avaliable_application": {
+      "en": "No apps available",
+      "tr": "Kullanılabilir uygulama yok"
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "not_set": {
+      "en": "Not set",
+      "tr": "Ayarlanmadı"
+    },
+    "notification_control_center": {
+      "en": "Notifications & Control center",
+      "tr": "Bildirimler & Kontrol merkezi"
+    },
+    "notification_status_bar": {
+      "en": "Notifications & status bar",
+      "tr": "Bildirimler & durum çubuğu"
+    },
+    "offline": {
+      "en": "Offline",
+      "tr": "Çevrim dışı"
+    },
+    "online": {
+      "en": "Online",
+      "tr": "Çevrim içi"
+    },
+    "open_system_optimization": {
+      "en": "Turn on system optimization first",
+      "tr": "Önce sistem optimizasyonunu açın"
+    },
+    "password_toggle_content_description": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "phone_case_disassembly_prompt": {
+      "en": "Remove your phone case to use reverse wireless charging",
+      "tr": "Ters kablosuz şarjı kullanmak için telefon kılıfınızı çıkarın"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "power_off": {
+      "en": "Power off",
+      "tr": "Kapat"
+    },
+    "preference_copied": {
+      "en": "\"%1$s\" copied to clipboard.",
+      "tr": "\"%1$s\" panoya kopyalandı."
+    },
+    "qs_control_big_tile_state_closed": {
+      "en": "Off",
+      "tr": "Kapalı"
+    },
+    "qs_control_big_tile_state_closing": {
+      "en": "Turning off…",
+      "tr": "Kapatılıyor…"
+    },
+    "qs_control_big_tile_state_connected": {
+      "en": "Connected",
+      "tr": "Bağlanıldı"
+    },
+    "qs_control_big_tile_state_disconnected": {
+      "en": "Not connected",
+      "tr": "Bağlı değil"
+    },
+    "qs_control_big_tile_state_opened": {
+      "en": "On",
+      "tr": "Açık"
+    },
+    "qs_control_big_tile_state_opening": {
+      "en": "Turning on…",
+      "tr": "Açılıyor…"
+    },
+    "qs_control_big_tile_state_unavailable": {
+      "en": "Not available",
+      "tr": "Kullanılamıyor"
+    },
+    "qs_control_customize_other_tiles_title": {
+      "en": "Available toggles",
+      "tr": "Kullanılabilir geçişler"
+    },
+    "qs_control_customize_save_text": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "qs_control_customize_sub_title": {
+      "en": "Drag added toggles to rearrange them",
+      "tr": "Tekrar düzenlemek için eklenen geçişleri sürükleyin"
+    },
+    "qs_control_customize_title": {
+      "en": "Added toggles",
+      "tr": "Geçişler eklendi"
+    },
+    "qs_control_header_tiles_title": {
+      "en": "Control center",
+      "tr": "Kontrol merkezi"
+    },
+    "qs_customize_divider_label_packages_tiles_text": {
+      "en": "App toggles",
+      "tr": "Uygulama geçişleri"
+    },
+    "qs_customize_divider_label_system_tiles_text": {
+      "en": "System toggles",
+      "tr": "Sistem geçişleri"
+    },
+    "qs_customize_entry_button_text": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "qs_customize_header_title": {
+      "en": "Edit and sort",
+      "tr": "Düzenle ve sırala"
+    },
+    "qs_flip_content_description_add_operation": {
+      "en": "Add",
+      "tr": "Ekle"
+    },
+    "qs_flip_content_description_remove_operation": {
+      "en": "Remove",
+      "tr": "Kaldır"
+    },
+    "qs_flip_customize_header_sub_title": {
+      "en": "Drag added toggles to rearrange them",
+      "tr": "Tekrar düzenlemek için eklenen geçişleri sürükleyin"
+    },
+    "qs_flip_item_tile_added": {
+      "en": "Added toggles",
+      "tr": "Geçişler eklendi"
+    },
+    "qs_flip_item_tile_not_added": {
+      "en": "Available toggles",
+      "tr": "Kullanılabilir geçişler"
+    },
+    "qs_flip_tile_airplane": {
+      "en": "Airplane mode",
+      "tr": "Uçak modu"
+    },
+    "qs_flip_tile_autobrightness": {
+      "en": "Auto brightness",
+      "tr": "Otomatik parlaklık"
+    },
+    "qs_flip_tile_batterysaver": {
+      "en": "Battery saver",
+      "tr": "Pil tasarrufu"
+    },
+    "qs_flip_tile_bt": {
+      "en": "Bluetooth",
+      "tr": "Bluetooth"
+    },
+    "qs_flip_tile_flashlight": {
+      "en": "Flashlight",
+      "tr": "El feneri"
+    },
+    "qs_flip_tile_gps": {
+      "en": "Location",
+      "tr": "Konum"
+    },
+    "qs_flip_tile_hotspot": {
+      "en": "Hotspot",
+      "tr": "Bağlantı noktası"
+    },
+    "qs_flip_tile_mute": {
+      "en": "Silent",
+      "tr": "Sessiz"
+    },
+    "qs_flip_tile_nfc": {
+      "en": "NFC",
+      "tr": "NFC"
+    },
+    "qs_flip_tile_night": {
+      "en": "Dark mode",
+      "tr": "Karanlık mod"
+    },
+    "qs_flip_tile_papermode": {
+      "en": "Reading mode",
+      "tr": "Okuma modu"
+    },
+    "qs_flip_tile_quietmode": {
+      "en": "DND",
+      "tr": "Rahatsız Etme Modu"
+    },
+    "qs_flip_tile_rotation": {
+      "en": "Lock orientation",
+      "tr": "Yönü kilitle"
+    },
+    "qs_flip_tile_screenlock": {
+      "en": "Lock screen",
+      "tr": "Kilit ekranı"
+    },
+    "qs_flip_tile_screenrecorder": {
+      "en": "Record screen",
+      "tr": "Ekranı kaydet"
+    },
+    "qs_flip_tile_screenshot": {
+      "en": "Screenshot",
+      "tr": "Ekran görüntüsü"
+    },
+    "qs_flip_tile_setting_label": {
+      "en": "Outer screen Control center",
+      "tr": "Dış ekran kontrol merkezi"
+    },
+    "qs_flip_tile_vibrate": {
+      "en": "Vibration",
+      "tr": "Titreşim"
+    },
+    "qs_item_drag": {
+      "en": "Dragging",
+      "tr": "Sürükleme"
+    },
+    "qs_item_drag_and_sort": {
+      "en": "Drag to rearrange",
+      "tr": "Yeniden düzenlemek için sürükleyin"
+    },
+    "qs_position_hint": {
+      "en": "Placed at row %1$d, column %2$d",
+      "tr": "%1$d. satır, %2$d. sütuna yerleştirildi"
+    },
+    "quick_settings_aisubtitles_label": {
+      "en": "Smart subtitles",
+      "tr": "Akıllı alt yazılar"
+    },
+    "quick_settings_aitranslate_label": {
+      "en": "Mi AI Translate",
+      "tr": "Mi AI Çeviri"
+    },
+    "quick_settings_aitranslate_label_new": {
+      "en": "Translate",
+      "tr": "Çevir"
+    },
+    "quick_settings_camera_grip_charge": {
+      "en": "Charge via grip",
+      "tr": "Tutacak ile şarj et"
+    },
+    "quick_settings_carsickness": {
+      "en": "Motion sickness relief",
+      "tr": "Taşıt tutmasından kurtulma"
+    },
+    "quick_settings_hang_label": {
+      "en": "Floating windows",
+      "tr": "Kayan pencereler"
+    },
+    "quick_settings_hang_on": {
+      "en": "You can use floating windows now",
+      "tr": "Kayan pencereleri şimdi kullanabilirsiniz"
+    },
+    "quick_settings_milink_label": {
+      "en": "Cast",
+      "tr": "Yansıt"
+    },
+    "quick_settings_mishare_advert_all_close": {
+      "en": "Xiaomi Share is off",
+      "tr": "Xiaomi Share kapalı"
+    },
+    "quick_settings_mishare_advert_all_open": {
+      "en": "Xiaomi Share is on for %d minutes",
+      "tr": "Xiaomi Share %d dakikalığına açık"
+    },
+    "quick_settings_mishare_label": {
+      "en": "Xiaomi Share",
+      "tr": "Xiaomi Share"
+    },
+    "quick_settings_more_settings": {
+      "en": "More settings",
+      "tr": "Daha fazla ayar"
+    },
+    "quick_settings_scanner_label": {
+      "en": "Scanner",
+      "tr": "Tarayıcı"
+    },
+    "quick_settings_screenrecorder_label": {
+      "en": "Screen Recorder",
+      "tr": "Ekran kaydedici"
+    },
+    "quick_settings_uwbsh_label": {
+      "en": "Xiaomi Magic Control",
+      "tr": "Xiaomi Sihir Kontrolü"
+    },
+    "quick_settings_voice_trans_label": {
+      "en": "Interpret audio",
+      "tr": "Sesi çevir"
+    },
+    "quick_settings_voice_trans_label_new": {
+      "en": "Interpret",
+      "tr": "Çevir"
+    },
+    "quick_settings_wireless_label": {
+      "en": "Reverse wireless charging",
+      "tr": "Ters kablosuz şarj"
+    },
+    "reboot_info_auto_boot": {
+      "en": "Upcoming alarm: %s",
+      "tr": "Yaklaşan alarm: %s"
+    },
+    "reboot_info_shutdown_alarm": {
+      "en": "Shutdown alarm: %s",
+      "tr": "Kapatma alarmı: %s"
+    },
+    "restart": {
+      "en": "Reboot",
+      "tr": "Yeniden başlat"
+    },
+    "restart_hint": {
+      "en": "Press and hold the Power button for %d seconds to force reboot your device",
+      "tr": "Cihazınızı yeniden başlatmaya zorlamak için Güç tuşuna %d saniye basılı tutun"
+    },
+    "safe_media_volume_warning": {
+      "en": "Raise volume above recommended level?\n\n      Long exposure to loud sounds can cause hearing problems.",
+      "tr": "Ses, tavsiye edilen ses seviyesinin üzerine çıkarılsın mı?\n\n      Uzun süre yüksek sese maruz kalmak işitme sorunlarına yol açabilir."
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "shutdown_menu": {
+      "en": "Power off slider",
+      "tr": "Kapatma kaydırıcısı"
+    },
+    "slider_view_content_description": {
+      "en": "Slide up to power off or slide down to reboot",
+      "tr": "Kapatmak için yukarı veya yeniden başlatmak için aşağı kaydırın"
+    },
+    "smart_home_title": {
+      "en": "Smart devices",
+      "tr": "Akıllı cihazlar"
+    },
+    "state_app_continuity": {
+      "en": "Using app handoff",
+      "tr": "Uygulama handoff kullanılıyor"
+    },
+    "state_audio_cast": {
+      "en": "Casting audio via Xiaomi Smart Play",
+      "tr": "Xiaomi Smart Play aracılığıyla ses yansıtılıyor"
+    },
+    "state_call_synergy": {
+      "en": "Using call sync",
+      "tr": "Arama senkronizasyonu kullanılıyor"
+    },
+    "state_camera_synergy": {
+      "en": "Using cross-device camera",
+      "tr": "Cihazlar arası kamera kullanılıyor"
+    },
+    "state_cellular_synergy": {
+      "en": "Using wireless tethering",
+      "tr": "Kablosuz internet paylaşımı kullanılıyor"
+    },
+    "state_hid_synergy": {
+      "en": "Using cross-device controls",
+      "tr": "Cihazlar arası kontroller kullanılıyor"
+    },
+    "state_mirror": {
+      "en": "Casting in progress",
+      "tr": "Arama yansıtılıyor"
+    },
+    "state_music_playing": {
+      "en": "Playing music",
+      "tr": "Müzik çalınıyor"
+    },
+    "state_open": {
+      "en": "Toggled on",
+      "tr": "Açık"
+    },
+    "state_screen_synergy": {
+      "en": "Using Home screen+",
+      "tr": "Ana ekran+ kullanılıyor"
+    },
+    "state_take_photo": {
+      "en": "Using cross-device camera",
+      "tr": "Cihazlar arası kamera kullanılıyor"
+    },
+    "state_video_cast": {
+      "en": "Casting video via Xiaomi Smart Play",
+      "tr": "Xiaomi Smart Play aracılığıyla video yansıtılıyor"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "status_bar_setting_title": {
+      "en": "Control center & status bar",
+      "tr": "Kontrol merkezi & durum çubuğu"
+    },
+    "summary_collapsed_preference_list": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "super_volume_initial_remind_toast": {
+      "en": "Volume boost is on. Your device may heat up and use more power.",
+      "tr": "Ses artırma açık. Cihazınız ısınabilir ve daha fazla güç tüketebilir."
+    },
+    "super_volume_nearly_full_toast": {
+      "en": "Volume boost is on",
+      "tr": "Ses artırma açık"
+    },
+    "super_volume_text": {
+      "en": "200%",
+      "tr": "200%"
+    },
+    "super_volume_toast": {
+      "en": "Volume boost is on",
+      "tr": "Ses artırma açık"
+    },
+    "switch_bar_off": {
+      "en": "Off",
+      "tr": "Kapat"
+    },
+    "switch_bar_on": {
+      "en": "On",
+      "tr": "Aç"
+    },
+    "system_update": {
+      "en": "System update",
+      "tr": "Sistem güncelleme"
+    },
+    "the_anniversary_of_lifting_martial_law": {
+      "en": "Anniversary of Lifting Martial Law",
+      "tr": "Sıkıyönetim Kanunun Yıldönümü"
+    },
+    "the_anti_aggression_day": {
+      "en": "Anti-Aggression Day",
+      "tr": "Saldırganlık Karşıtı Günü"
+    },
+    "the_arbor_day": {
+      "en": "Arbor Day",
+      "tr": "Ağaç Dikme Günü"
+    },
+    "the_armed_forces_day": {
+      "en": "Armed Forces Day",
+      "tr": "Silahlı Kuvvetler Günü"
+    },
+    "the_armys_day": {
+      "en": "PLA Day",
+      "tr": "PLA Günü"
+    },
+    "the_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_chinese_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_christmas_day": {
+      "en": "Christmas",
+      "tr": "Noel"
+    },
+    "the_double_ninth_festival": {
+      "en": "Double Ninth Festival",
+      "tr": "Çift Dokuzuncu Festivali"
+    },
+    "the_dragon_boat_festival": {
+      "en": "Dragon Boat Festival",
+      "tr": "Ejderha Botu Festivali"
+    },
+    "the_easter_day": {
+      "en": "Easter",
+      "tr": "Paskalya"
+    },
+    "the_eve_of_the_spring_festival": {
+      "en": "Eve of Chinese New Year",
+      "tr": "Çin Yeni Yılı Arifesi"
+    },
+    "the_fifth_day": {
+      "en": "Fifth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Beşinci Günü"
+    },
+    "the_fools_day": {
+      "en": "April Fool's Day",
+      "tr": "1 Nisan Şaka Günü"
+    },
+    "the_forth_day": {
+      "en": "Fourth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Dördüncü Günü"
+    },
+    "the_hksar_establishment_day": {
+      "en": "Hong Kong SAR Establishment Day",
+      "tr": "Hong Kong SAR Kuruluş Günü"
+    },
+    "the_international_womens_day": {
+      "en": "Women's Day",
+      "tr": "Kadınlar Günü"
+    },
+    "the_laba_festival": {
+      "en": "Laba Festival",
+      "tr": "Laba Festivali"
+    },
+    "the_labour_day": {
+      "en": "Labor Day",
+      "tr": "İşçi Bayramı"
+    },
+    "the_lantern_festival": {
+      "en": "Lantern Festival",
+      "tr": "Fener Festivali"
+    },
+    "the_mid_autumn_festival": {
+      "en": "Mid-Autumn Festival",
+      "tr": "Ay Festivali"
+    },
+    "the_national_day": {
+      "en": "National Day",
+      "tr": "Ulusal Gün"
+    },
+    "the_national_father_day": {
+      "en": "Sun Yat-sen's Birthday",
+      "tr": "Sun Yat-sen'in Doğum Günü"
+    },
+    "the_new_years_day": {
+      "en": "New Year",
+      "tr": "Yeni Yıl"
+    },
+    "the_night_of_sevens": {
+      "en": "Qixi Festival",
+      "tr": "Qixi Festivali"
+    },
+    "the_partys_day": {
+      "en": "CPC Day",
+      "tr": "TBM Günü"
+    },
+    "the_peace_day": {
+      "en": "Remembrance Day",
+      "tr": "Anma Günü"
+    },
+    "the_retrocession_day": {
+      "en": "Retrocession Day",
+      "tr": "Gerileme Günü"
+    },
+    "the_second_day": {
+      "en": "Second day of Chinese New Year",
+      "tr": "Çin Yeni Yılının İkinci Günü"
+    },
+    "the_seventh_day": {
+      "en": "Seventh day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Yedinci Günü"
+    },
+    "the_sixth_day": {
+      "en": "Sixth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Altıncı Günü"
+    },
+    "the_spirit_festival": {
+      "en": "Ghost Festival",
+      "tr": "Hayalet Festivali"
+    },
+    "the_spring_festival": {
+      "en": "Chinese New Year",
+      "tr": "Çin Yeni Yılı"
+    },
+    "the_teachers_day": {
+      "en": "Teachers' Day",
+      "tr": "Öğretmenler Günü"
+    },
+    "the_third_day": {
+      "en": "Third day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Üçüncü Günü"
+    },
+    "the_tw_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_tw_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_united_nations_day": {
+      "en": "United Nations Day",
+      "tr": "Birleşmiş Milletler günü"
+    },
+    "the_valentines_day": {
+      "en": "Valentine's Day",
+      "tr": "Sevgililer Günü"
+    },
+    "the_water_lantern_festival": {
+      "en": "Water Lantern Festival",
+      "tr": "Su Feneri Festivali"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": "Zamanı ayarla"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "timer_1_hour": {
+      "en": "%d hour",
+      "tr": "%d saat"
+    },
+    "timer_2_hours": {
+      "en": "%d hours",
+      "tr": "%d saat"
+    },
+    "timer_30_minutes": {
+      "en": "%d minutes",
+      "tr": "%d dakika"
+    },
+    "timer_8_hours": {
+      "en": "%d hours",
+      "tr": "%d saat"
+    },
+    "timer_off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "torch_high_temperature_warning": {
+      "en": "Your device is overheated. Can't use torch now.",
+      "tr": "Cihazınız fazla ısınmış durumda. El feneri şimdi kullanılamıyor."
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "v7_preference_off": {
+      "en": "OFF",
+      "tr": "KAPALI"
+    },
+    "v7_preference_on": {
+      "en": "ON",
+      "tr": "AÇIK"
+    },
+    "volume_adjust_panel_title": {
+      "en": "Volume adjustment panel",
+      "tr": "Ses seviyesi ayar paneli"
+    },
+    "volume_dialog_accessibility_dismissed_message": {
+      "en": "Volume controls hidden",
+      "tr": "Ses kontrolleri gizlendi"
+    },
+    "volume_dialog_accessibility_shown_message": {
+      "en": "%s volume controls shown. Swipe up to dismiss.",
+      "tr": "%s ses kontrolleri görüntüleniyor. Kapatmak için yukarı doğru kaydırın."
+    },
+    "volume_dialog_shown_accessibility_talkback": {
+      "en": "Accessibility volume set to %1$s",
+      "tr": "Erişilebilirlik sesi seviyesi %1$s olarak ayarlandı"
+    },
+    "volume_dialog_shown_alarm_talkback": {
+      "en": "Alarm volume set to %1$s",
+      "tr": "Alarm sesi seviyesi %1$s olarak ayarlandı"
+    },
+    "volume_dialog_shown_call_talkback": {
+      "en": "Call volume set to %1$s",
+      "tr": "Arama sesi seviyesi %1$s olarak ayarlandı"
+    },
+    "volume_dialog_shown_music_talkback": {
+      "en": "Music volume set to %1$s",
+      "tr": "Müzik ses seviyesi %1$s olarak ayarlandı"
+    },
+    "volume_dialog_shown_notification_talkback": {
+      "en": "Notification volume set to %1$s",
+      "tr": "Bildirim sesi seviyesi %1$s olarak ayarlandı"
+    },
+    "volume_dialog_shown_ring_tone_talkback": {
+      "en": "Ringtone volume set to %1$s",
+      "tr": "Zil sesi seviyesi %1$s olarak ayarlandı"
+    },
+    "volume_dialog_shown_unknown_talkback": {
+      "en": "Volume set to %1$s",
+      "tr": "Ses seviyesi %1$s olarak ayarlandı"
+    },
+    "volume_dialog_shown_voice_assistant_talkback": {
+      "en": "Voice assistant volume set to %1$s",
+      "tr": "Sesli yardımcı ses seviyesi %1$s olarak ayarlandı"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wifi_is_off": {
+      "en": "Wi-Fi is off",
+      "tr": "Wi-Fi kapalı"
+    },
+    "wireless_charging_connected_message": {
+      "en": "Can't use reverse wireless charging when your device is charging wirelessly.",
+      "tr": "Cihazınız kablosuz şarj olurken ters kablosuz şarj kullanılamaz."
+    },
+    "wireless_charging_fg_control_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "wireless_charging_fg_control_messgae": {
+      "en": "Reverse wireless charging was turned off because there's less than %d%% of battery remaining. You can adjust settings to allow reverse wireless charging to work longer.",
+      "tr": "Ters kablosuz şarj, kalan pil %%%d oranından az olduğu için kapatıldı. Ters kablosuz şarj özelliğinin daha uzun süre çalışmasına izin vermek için ayarları yapabilirsiniz."
+    },
+    "wireless_charging_fg_control_ok": {
+      "en": "Adjust",
+      "tr": "Ayarla"
+    },
+    "wireless_charging_low_battery_level_message": {
+      "en": "Can't use reverse wireless charging when battery is less than %d%% charged.",
+      "tr": "Pil seviyesi %%%d oranından az olduğunda ters kablosuz şarj kullanılamaz."
+    },
+    "wireless_charging_ok": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "wireless_charging_saver_cancel": {
+      "en": "Turn off",
+      "tr": "Kapat"
+    },
+    "wireless_charging_saver_message": {
+      "en": "Battery saver is on now. Keep reverse wireless charging available?",
+      "tr": "Pil tasarrufu şimdi açık. Ters kablosuz şarj kullanılabilir olarak tutulsun mu?"
+    },
+    "wireless_charging_saver_ok": {
+      "en": "Keep",
+      "tr": "Tut"
+    },
+    "wireless_charging_tips_disable": {
+      "en": "Don't show again",
+      "tr": "Tekrar gösterme"
+    },
+    "wireless_charging_tips_message": {
+      "en": "Place the device you want to charge wirelessly (e.g. phone, smartwatch, earphones) on the back of this phone. Make sure this phone is at least %d%% charged before using reverse wireless charging.",
+      "tr": "Kablosuz olarak şarj etmek istediğiniz cihazı (ör. telefon, akıllı saat, kulaklık) bu telefonun arkasına yerleştirin. Ters kablosuz şarj özelliğini kullanmadan önce bu telefonun şarjının en az %%%d olduğundan emin olun."
+    },
+    "wireless_charging_tips_sub_message": {
+      "en": "The other device must support Qi wireless charging standard.",
+      "tr": "Diğer cihaz Qi kablosuz şarj standardını desteklemelidir."
+    },
+    "wireless_charging_tips_title": {
+      "en": "Reverse wireless charging",
+      "tr": "Ters kablosuz şarj"
+    },
+    "wordless_mode_subtitle_text": {
+      "en": "Turn on to show icon labels in Control center",
+      "tr": "Kontrol merkezi'nde simge etiketlerini göstermek için açın"
+    },
+    "wordless_mode_title_text": {
+      "en": "Show icon labels in Control center",
+      "tr": "Kontrol merkezi'nde simge etiketlerini göster"
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": "Dün"
+    }
+  },
+  "plurals": {
+    "abbrev_a_hour_ago": {
+      "en": {
+        "other": "%d hour ago"
+      },
+      "tr": {
+        "one": "%d saat önce",
+        "other": "%d saat önce"
+      }
+    },
+    "abbrev_half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "abbrev_in_a_hour": {
+      "en": {
+        "other": "In %d hour"
+      },
+      "tr": {
+        "one": "%d saat içinde",
+        "other": "%d saat içinde"
+      }
+    },
+    "abbrev_in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "abbrev_in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "abbrev_in_num_minutes": {
+      "en": {
+        "one": "In %d min",
+        "other": "In %d mins"
+      },
+      "tr": {
+        "one": "%d dk. içerisinde",
+        "other": "%d dk. içerisinde"
+      }
+    },
+    "abbrev_less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "abbrev_num_minutes_ago": {
+      "en": {
+        "one": "%d min ago",
+        "other": "%d mins ago"
+      },
+      "tr": {
+        "one": "%d dk. önce",
+        "other": "%d dk. önce"
+      }
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {
+        "one": "1 dakika içerisinde",
+        "other": "%d dakika içerisinde"
+      }
+    },
+    "less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "miuix_appcompat_items_selected": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "num_minutes_ago": {
+      "en": {
+        "one": "1 minute ago",
+        "other": "%d minutes ago"
+      },
+      "tr": {
+        "one": "1 dakika önce",
+        "other": " %d dakika önce"
+      }
+    }
+  },
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "systemui_plugin",
+    "phase": "phase1_core",
+    "label": "Kontrol Merkezi & Ses (SystemUI Plugin)",
+    "target_package": "miui.systemui.plugin",
+    "apk_path": "work/hyperos4_apks/systemui_plugin.apk"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "phase1_core": [
+    {
+      "key": "framework_res",
+      "label": "Android Çekirdek (framework-res)",
+      "target_package": "android",
+      "apk_path": "system_a/system/framework/framework-res.apk",
+      "inject_special_locale_framework": true
+    },
+    {
+      "key": "framework_ext_res",
+      "label": "HyperOS Çekirdek (framework-ext-res)",
+      "target_package": "com.miui.rom",
+      "apk_path": "system_ext_a/framework/framework-ext-res/framework-ext-res.apk"
+    },
+    {
+      "key": "miuisystem",
+      "label": "HyperOS Sistem SDK (miuisystem)",
+      "target_package": "com.miui.system",
+      "apk_path": "system_ext_a/app/miuisystem/miuisystem.apk"
+    },
+    {
+      "key": "systemui",
+      "label": "Durum Çubuğu & Kilit Ekranı (SystemUI)",
+      "target_package": "com.android.systemui",
+      "apk_path": "system_ext_a/priv-app/MiuiSystemUI/MiuiSystemUI.apk"
+    },
+    {
+      "key": "systemui_plugin",
+      "label": "Kontrol Merkezi & Ses (SystemUI Plugin)",
+      "target_package": "miui.systemui.plugin",
+      "apk_path": "product_a/app/MiuiSystemUIPlugin/MiuiSystemUIPlugin.apk"
+    },
+    {
+      "key": "miui_home",
+      "label": "Ana Ekran / Başlatıcı (MiuiHome)",
+      "target_package": "com.miui.home",
+      "apk_path": "product_a/priv-app/MiuiHome/MiuiHome.apk"
+    },
+    {
+      "key": "settings",
+      "label": "Ayarlar (Settings)",
+      "target_package": "com.android.settings",
+      "apk_path": "system_ext_a/priv-app/Settings/Settings.apk",
+      "inject_special_locale_settings": true,
+      "include_unlocalized_en": true
+    }
+  ],
+  "phase2_settings_modules": [
+    {"key": "security_center", "label": "Güvenlik & Pil & Uygulamalar (SecurityCenter)", "target_package": "com.miui.securitycenter", "apk_path": "product_a/priv-app/SecurityCenter/SecurityCenter.apk"},
+    {"key": "security_add", "label": "Oyun Turbo & Güvenlik Eklentisi (SecurityAdd)", "target_package": "com.miui.securityadd", "apk_path": "product_a/app/SecurityAdd/SecurityAdd.apk"},
+    {"key": "security_core", "label": "Çift Uygulama & İkinci Alan (SecurityCoreAdd)", "target_package": "com.miui.securitycore", "apk_path": "product_a/app/SecurityCoreAdd/SecurityCoreAdd.apk"},
+    {"key": "auth_manager", "label": "İzin Yöneticisi (AuthManager)", "target_package": "com.lbe.security.miui", "apk_path": "system_ext_a/priv-app/AuthManager/AuthManager.apk"},
+    {"key": "power_keeper", "label": "Pil Tasarrufu & Arka Plan (PowerKeeper)", "target_package": "com.miui.powerkeeper", "apk_path": "system_ext_a/app/PowerKeeper/PowerKeeper.apk"},
+    {"key": "misettings", "label": "Ekran Süresi & Xiaomi Ek Ayarlar (MiSettings)", "target_package": "com.xiaomi.misettings", "apk_path": "product_a/priv-app/MiSettings/MiSettings.apk"},
+    {"key": "notification_center", "label": "Bildirimler & Durum Çubuğu Alt Ayarları", "target_package": "com.miui.notification", "apk_path": "product_a/app/NotificationCenter/NotificationCenter.apk"},
+    {"key": "miui_aod", "label": "Her Zaman Açık Ekran (MiuiAod)", "target_package": "com.miui.aod", "apk_path": "product_a/priv-app/MiuiAod/MiuiAod.apk"},
+    {"key": "miui_wallpaper", "label": "Duvar Kağıdı (MiuiWallpaper)", "target_package": "com.miui.miwallpaper", "apk_path": "product_a/app/MiuiWallpaper/MiuiWallpaper.apk"},
+    {"key": "theme_manager", "label": "Temalar & Kişiselleştirme (ThemeManager)", "target_package": "com.android.thememanager", "apk_path": "product_a/app/ThemeManager/ThemeManager.apk"},
+    {"key": "personal_assistant", "label": "Uygulama Kasası / Sol Ekran (PersonalAssistant)", "target_package": "com.miui.personalassistant", "apk_path": "product_a/priv-app/PersonalAssistant/PersonalAssistant.apk"},
+    {"key": "teleservice", "label": "SIM Kartlar & Mobil Ağlar (TeleService)", "target_package": "com.android.phone", "apk_path": "system_a/system/priv-app/TeleService/TeleService.apk"},
+    {"key": "telecom", "label": "Arama Yönetimi (Telecom)", "target_package": "com.android.server.telecom", "apk_path": "system_a/system/priv-app/Telecom/Telecom.apk"},
+    {"key": "hyper_phone", "label": "HyperOS Arama Arayüzü (HyperPhone)", "target_package": "com.xiaomi.phone", "apk_path": "system_ext_a/priv-app/HyperPhone/HyperPhone.apk"},
+    {"key": "miui_bluetooth", "label": "Bluetooth Aksesuarlar (MiuiBluetooth)", "target_package": "com.xiaomi.bluetooth", "apk_path": "system_ext_a/app/MiuiBluetooth/MiuiBluetooth.apk"},
+    {"key": "mi_share", "label": "Xiaomi Paylaşım (MiShare)", "target_package": "com.miui.mishare.connectivity", "apk_path": "product_a/priv-app/MiShare/MiShare.apk"},
+    {"key": "mirror", "label": "Ekran Yansıtma & Çoklu Cihaz (Mirror)", "target_package": "com.xiaomi.mirror", "apk_path": "product_a/priv-app/Mirror/Mirror.apk"},
+    {"key": "milink_service", "label": "Bağlantı & Yansıtma (MiLinkService)", "target_package": "com.milink.service", "apk_path": "product_a/app/MiLinkService/MiLinkService.apk"},
+    {"key": "miui_wifi_dialog", "label": "Wi-Fi İletişim Kutusu (MiuiWifiDialog)", "target_package": "com.android.wifi.dialog", "apk_path": "system_ext_a/priv-app/MiuiWifiDialog/MiuiWifiDialog.apk"},
+    {"key": "xiaomi_account", "label": "Xiaomi Hesabı (XiaomiAccount)", "target_package": "com.xiaomi.account", "apk_path": "product_a/app/XiaomiAccount/XiaomiAccount.apk"},
+    {"key": "cloud_service", "label": "Xiaomi Bulut (CloudService)", "target_package": "com.miui.cloudservice", "apk_path": "product_a/app/CloudService/CloudService.apk"},
+    {"key": "cloud_backup", "label": "Bulut Yedekleme (CloudBackup)", "target_package": "com.miui.cloudbackup", "apk_path": "product_a/priv-app/CloudBackup/CloudBackup.apk"},
+    {"key": "updater", "label": "Sistem Güncelleyici (Updater)", "target_package": "com.android.updater", "apk_path": "product_a/app/Updater/Updater.apk"},
+    {"key": "settings_intelligence", "label": "Ayarlar Arama (SettingsIntelligence)", "target_package": "com.android.settings.intelligence", "apk_path": "product_a/priv-app/SettingsIntelligence/SettingsIntelligence.apk"}
+  ],
+  "phase3_apps": [
+    {"key": "camera", "label": "Kamera (MiuiCamera)", "target_package": "com.android.camera", "apk_path": "product_a/priv-app/MiuiCamera/MiuiCamera.apk"},
+    {"key": "gallery", "label": "Galeri (MiuiGallery)", "target_package": "com.miui.gallery", "apk_path": "product_a/priv-app/MiuiGallery/MiuiGallery.apk"},
+    {"key": "media_editor", "label": "Fotoğraf & Video Düzenleyici (MiMediaEditor)", "target_package": "com.miui.mediaeditor", "apk_path": "product_a/app/MiMediaEditor/MiMediaEditor.apk"},
+    {"key": "deskclock", "label": "Saat & Alarm (DeskClock)", "target_package": "com.android.deskclock", "apk_path": "product_a/app/DeskClock/DeskClock.apk"},
+    {"key": "contacts", "label": "Kişiler & Çevirici (Contacts)", "target_package": "com.android.contacts", "apk_path": "product_a/priv-app/Contacts/Contacts.apk"},
+    {"key": "mms", "label": "Mesajlar (Mms)", "target_package": "com.android.mms", "apk_path": "product_a/priv-app/Mms/Mms.apk"},
+    {"key": "file_explorer", "label": "Dosya Yöneticisi (FileExplorer)", "target_package": "com.android.fileexplorer", "apk_path": "product_a/app/FileExplorer/FileExplorer.apk"},
+    {"key": "notes", "label": "Notlar (Notes)", "target_package": "com.miui.notes", "apk_path": "product_a/app/Notes/Notes.apk"},
+    {"key": "calendar", "label": "Takvim (Calendar)", "target_package": "com.android.calendar", "apk_path": "product_a/priv-app/Calendar/Calendar.apk"},
+    {"key": "weather", "label": "Hava Durumu (Weather)", "target_package": "com.miui.weather2", "apk_path": "product_a/priv-app/Weather/Weather.apk"},
+    {"key": "calculator", "label": "Hesap Makinesi (Calculator)", "target_package": "com.miui.calculator", "apk_path": "product_a/app/Calculator/Calculator.apk"},
+    {"key": "screen_recorder", "label": "Ekran Kaydedici (MiuiScreenRecorder)", "target_package": "com.miui.screenrecorder", "apk_path": "product_a/app/MiuiScreenRecorder/MiuiScreenRecorder.apk"},
+    {"key": "screenshot", "label": "Ekran Görüntüsü (MiuiScreenshot)", "target_package": "com.miui.screenshot", "apk_path": "product_a/app/MiuiScreenshot/MiuiScreenshot.apk"}
+  ]
+}

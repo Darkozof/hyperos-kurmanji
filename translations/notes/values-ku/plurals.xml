@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Berî %d saetê</item>
+        <item quantity="other">Berî %d saetan</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Berî nîv saetê</item>
+        <item quantity="other">Berî nîv saetê</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Di nava %d saetê de</item>
+        <item quantity="other">Di nava %d saetan de</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Di nava nîv saetê de</item>
+        <item quantity="other">Di nava nîv saetê de</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Demildest</item>
+        <item quantity="other">Demildest</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Di nava %d dq. de</item>
+        <item quantity="other">Di nava %d dq. de</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Hê niha</item>
+        <item quantity="other">Hê niha</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">Berî %d dq.</item>
+        <item quantity="other">Berî %d dq.</item>
+    </plurals>
+    <plurals name="ai_cannot_add_content_toast_text">
+        <item quantity="one">Her nîşe nikare ji %1$s karakterî derbas bibe. Naveroka zêdetir nayê zêdekirin.</item>
+        <item quantity="other">Her nîşe nikare ji %1$s karakteran derbas bibe. Naveroka zêdetir nayê zêdekirin.</item>
+    </plurals>
+    <plurals name="ai_cannot_useAI_toast_text">
+        <item quantity="one">Ji bo nîşeyên ji %1$s karakterî zêdetir Nivîsandina AI nayê bikaranîn</item>
+        <item quantity="other">Ji bo nîşeyên ji %1$s karakteran zêdetir Nivîsandina AI nayê bikaranîn</item>
+    </plurals>
+    <plurals name="ai_content_exceeded_warn">
+        <item quantity="one">Naveroka vê nîşeyê ji sînorên pêvajoya AI derbas dibe. Herî zêde %1$s karakterî binivîse û dîsa biceribîne.</item>
+        <item quantity="other">Naveroka vê nîşeyê ji sînorên pêvajoya AI derbas dibe. Herî zêde %1$s karakteran binivîse û dîsa biceribîne.</item>
+    </plurals>
+    <plurals name="ai_correct_mistakes">
+        <item quantity="one">%1$s çewtî hat serrastkirin</item>
+        <item quantity="other">%1$s çewtî hatin serrastkirin</item>
+    </plurals>
+    <plurals name="ai_tag_words_more_than">
+        <item quantity="one">%1$s+ karakter</item>
+        <item quantity="other">%1$s+ karakter</item>
+    </plurals>
+    <plurals name="ai_word_count_exceed_title">
+        <item quantity="one">Naveroka ji %1$s karakterî zêdetir nayê çêkirin</item>
+        <item quantity="other">Naveroka ji %1$s karakteran zêdetir nayê çêkirin</item>
+    </plurals>
+    <plurals name="alert_message_batch_delete">
+        <item quantity="one">%1$d nîşeya hilbijartî were jêbirin?</item>
+        <item quantity="other">%1$d nîşeyên hilbijartî werin jêbirin?</item>
+    </plurals>
+    <plurals name="alert_message_delete">
+        <item quantity="one">%1$s hêman were jêbirin?</item>
+        <item quantity="other">%1$s hêman werin jêbirin?</item>
+    </plurals>
+    <plurals name="batch_pin_success">
+        <item quantity="one">%1$d nîşe hat sabîtkirin</item>
+        <item quantity="other">%1$d nîşe hatin sabîtkirin</item>
+    </plurals>
+    <plurals name="batch_unpin_success">
+        <item quantity="one">Sabîtkirina %1$d nîşeyê hat rakirin</item>
+        <item quantity="other">Sabîtkirina %1$d nîşeyan hat rakirin</item>
+    </plurals>
+    <plurals name="cd_folder_note_count">
+        <item quantity="one">%d nîşe</item>
+        <item quantity="other">%d nîşe</item>
+    </plurals>
+    <plurals name="cd_photo_index">
+        <item quantity="one">Wêneyê %d</item>
+        <item quantity="other">Wêneyê %d</item>
+    </plurals>
+    <plurals name="cd_photo_total">
+        <item quantity="one">Bi giştî %d wêne</item>
+        <item quantity="other">Bi giştî %d wêne</item>
+    </plurals>
+    <plurals name="cd_playback_forward">
+        <item quantity="one">%d çirkeyê pêşve bibe</item>
+        <item quantity="other">%d çirkeyan pêşve bibe</item>
+    </plurals>
+    <plurals name="cd_playback_rewind">
+        <item quantity="one">%d çirkeyê paşve bibe</item>
+        <item quantity="other">%d çirkeyan paşve bibe</item>
+    </plurals>
+    <plurals name="cd_playback_speed_float">
+        <item quantity="one">Leza lêdanê %.1fX</item>
+        <item quantity="other">Leza lêdanê %.1fX</item>
+    </plurals>
+    <plurals name="cd_playback_speed_int">
+        <item quantity="one">Leza lêdanê %dX</item>
+        <item quantity="other">Leza lêdanê %dX</item>
+    </plurals>
+    <plurals name="cd_time_hours">
+        <item quantity="one">%d saet</item>
+        <item quantity="other">%d saet</item>
+    </plurals>
+    <plurals name="cd_time_minutes">
+        <item quantity="one">%d xulek</item>
+        <item quantity="other">%d xulek</item>
+    </plurals>
+    <plurals name="cd_time_seconds">
+        <item quantity="one">%d çirke</item>
+        <item quantity="other">%d çirke</item>
+    </plurals>
+    <plurals name="chat_history_batch_delete_message">
+        <item quantity="one">%1$d tomarka dîrokê ya hilbijartî dê bi herdemî were jêbirin û nayê vegerandin. Jêbirinê piştrast dikî?</item>
+        <item quantity="other">%1$d tomarên dîrokê yên hilbijartî dê bi herdemî werin jêbirin û nayên vegerandin. Jêbirinê piştrast dikî?</item>
+    </plurals>
+    <plurals name="chat_history_message_count">
+        <item quantity="one">%1$d peyam</item>
+        <item quantity="other">%1$d peyam</item>
+    </plurals>
+    <plurals name="cloud_banner_notes_unsync">
+        <item quantity="one">%1$d nîşe hîn bi Xiaomi Cloudê re nehatiye hevdemkirin</item>
+        <item quantity="other">%1$d nîşe hîn bi Xiaomi Cloudê re nehatine hevdemkirin</item>
+    </plurals>
+    <plurals name="cloud_banner_sync_done_notes">
+        <item quantity="one">%d nîşe</item>
+        <item quantity="other">%d nîşe</item>
+    </plurals>
+    <plurals name="cloud_banner_sync_done_todos">
+        <item quantity="one">%d peywir</item>
+        <item quantity="other">%d peywir</item>
+    </plurals>
+    <plurals name="cloud_banner_todos_unsync">
+        <item quantity="one">%1$d peywir bi Xiaomi Cloud re nayê hevdemkirin</item>
+        <item quantity="other">%1$d peywir bi Xiaomi Cloud re nayên hevdemkirin</item>
+    </plurals>
+    <plurals name="cloud_state_unsynced_count">
+        <item quantity="one">%1$s hêman nehat hevdemkirin</item>
+        <item quantity="other">%1$s hêman nehatin hevdemkirin</item>
+    </plurals>
+    <plurals name="corrected_title">
+        <item quantity="one">%1$s serrastkirin</item>
+        <item quantity="other">%1$s serrastkirin</item>
+    </plurals>
+    <plurals name="date_calculate_days_after">
+        <item quantity="one">Piştî %1$d rojê</item>
+        <item quantity="other">Piştî %1$d rojan</item>
+    </plurals>
+    <plurals name="date_calculate_days_ago">
+        <item quantity="one">Berî %1$d rojê</item>
+        <item quantity="other">Berî %1$d rojan</item>
+    </plurals>
+    <plurals name="fold_num">
+        <item quantity="one">%d peldank</item>
+        <item quantity="other">%d peldank</item>
+    </plurals>
+    <plurals name="folder_batch_delete_message">
+        <item quantity="one">Ma hûn dixwazin %1$d peldanka hilbijartî jê bibin?</item>
+        <item quantity="other">Ma hûn dixwazin %1$d peldankên hilbijartî jê bibin?</item>
+    </plurals>
+    <plurals name="folder_selected_count">
+        <item quantity="one">%d hêmana hilbijartî</item>
+        <item quantity="other">%d hêmanên hilbijartî</item>
+    </plurals>
+    <plurals name="format_move_notes_out_folder">
+        <item quantity="one">%1$s nîşe ji peldankê hat rakirin</item>
+        <item quantity="other">%1$s nîşe ji peldankê hatin rakirin</item>
+    </plurals>
+    <plurals name="format_move_notes_to_folder">
+        <item quantity="one">%1$s nîşe bo %2$s hat guhestin</item>
+        <item quantity="other">%1$s nîşe bo %2$s hatin guhestin</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">Berî nîv saetê</item>
+        <item quantity="other">Berî nîv saetê</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Di nava 1 saetê de</item>
+        <item quantity="other">Di nava 1 saetê de</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Di nava nîv saetê de</item>
+        <item quantity="other">Di nava nîv saetê de</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Demildest</item>
+        <item quantity="other">Demildest</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">di nava %d deqîqeyan de</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Hê niha</item>
+        <item quantity="other">Hê niha</item>
+    </plurals>
+    <plurals name="migration_banner_sync_text">
+        <item quantity="one">%d nîşe hate dîtin. Ji bo dîtinê û vekirina taybetmendiyên jîriya çêkirî veguherînin formata nû.</item>
+        <item quantity="other">%d nîşe hatin dîtin. Ji bo dîtinê û vekirina taybetmendiyên jîriya çêkirî veguherînin formata nû.</item>
+    </plurals>
+    <plurals name="migration_completed">
+        <item quantity="one">%1$d hêman bi serkeftî hate veguhestin</item>
+        <item quantity="other">%1$d hêman bi serkeftî hatin veguhestin</item>
+    </plurals>
+    <plurals name="migration_completed_fail_count">
+        <item quantity="one">%d hêman nehate veguhestin</item>
+        <item quantity="other">%d hêman nehatin veguhestin</item>
+    </plurals>
+    <plurals name="migration_completed_success_count">
+        <item quantity="one">%d hêman bi serkeftî hate veguhestin</item>
+        <item quantity="other">%d hêman bi serkeftî hatin veguhestin</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d hêman hat hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="move_to_folder_success">
+        <item quantity="one">%1$d nîşe bo \"%2$s\" hate guhestin</item>
+        <item quantity="other">%1$d nîşe bo \"%2$s\" hatin guhestin</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="one">%d hêmana hilbijartî</item>
+        <item quantity="other">%d hêmanên hilbijartî</item>
+    </plurals>
+    <plurals name="note_num">
+        <item quantity="one">%d nîşe</item>
+        <item quantity="other">%d nîşe</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">Berî %d deqeyan</item>
+    </plurals>
+    <plurals name="pc_todo_search_result">
+        <item quantity="one">%1$s peywir hat dîtin</item>
+        <item quantity="other">%1$s peywir hatin dîtin</item>
+    </plurals>
+    <plurals name="private_notes_selected_count">
+        <item quantity="one">%d hêmana hilbijartî</item>
+        <item quantity="other">%d hêmanên hilbijartî</item>
+    </plurals>
+    <plurals name="recently_deleted_confirm_delete_message">
+        <item quantity="one">%1$d nîşeyê bi temamî jê bibe?</item>
+        <item quantity="other">%1$d nîşeyan bi temamî jê bibe?</item>
+    </plurals>
+    <plurals name="recently_deleted_selected_count">
+        <item quantity="one">%d hêman hate hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="recently_deleted_subtitle">
+        <item quantity="one">Hêmanên jêbirî dikarin di nav %d rojî de werin vegerandin</item>
+        <item quantity="other">Hêmanên jêbirî dikarin di nav %d rojan de werin vegerandin</item>
+    </plurals>
+    <plurals name="record_last_ten_seconds_reminder">
+        <item quantity="one">%d çirke ma</item>
+        <item quantity="other">%d çirke man</item>
+    </plurals>
+    <plurals name="search_found_notes">
+        <item quantity="one">%1$d encam hate dîtin</item>
+        <item quantity="other">%1$d encam hatin dîtin</item>
+    </plurals>
+    <plurals name="search_match_count">
+        <item quantity="one">%1$d encam hate dîtin</item>
+        <item quantity="other">%1$d encam hatin dîtin</item>
+    </plurals>
+    <plurals name="sync_all_done_1">
+        <item quantity="one">%d nîşe</item>
+        <item quantity="other">%d nîşe</item>
+    </plurals>
+    <plurals name="sync_all_done_2">
+        <item quantity="one">%d peywir</item>
+        <item quantity="other">%d peywir</item>
+    </plurals>
+    <plurals name="sync_notes_and_todos_unsync_1">
+        <item quantity="one">%d nîşe</item>
+        <item quantity="other">%d nîşe</item>
+    </plurals>
+    <plurals name="sync_notes_and_todos_unsync_2">
+        <item quantity="one">%d peywir</item>
+        <item quantity="other">%d peywir</item>
+    </plurals>
+    <plurals name="sync_notes_unsync">
+        <item quantity="one">%1$d nîşe bi Xiaomi Cloud re ne hevdem e</item>
+        <item quantity="other">%1$d nîşe bi Xiaomi Cloud re ne hevdem in</item>
+    </plurals>
+    <plurals name="sync_todos_unsync">
+        <item quantity="one">%1$d peywir bi Xiaomi Cloud re ne hevdem e</item>
+        <item quantity="other">%1$d peywir bi Xiaomi Cloud re ne hevdem in</item>
+    </plurals>
+    <plurals name="toast_notes_unhidden_count">
+        <item quantity="one">Veşartina %1$s nîşeyê bi serkeftî hat rakirin</item>
+        <item quantity="other">Veşartina %1$s nîşeyan bi serkeftî hat rakirin</item>
+    </plurals>
+    <plurals name="todo_N_days_after">
+        <item quantity="one">Di %1$d rojê de</item>
+        <item quantity="other">Di %1$d rojan de</item>
+    </plurals>
+    <plurals name="todo_N_days_ago">
+        <item quantity="one">Berî %1$d rojê</item>
+        <item quantity="other">Berî %1$d rojan</item>
+    </plurals>
+    <plurals name="todo_alert_message_delete">
+        <item quantity="one">%1$s peywir bê jêbirin?</item>
+        <item quantity="other">%1$s peywir bên jêbirin?</item>
+    </plurals>
+    <plurals name="todo_count_format">
+        <item quantity="one">%1$d peywir</item>
+        <item quantity="other">%1$d peywir</item>
+    </plurals>
+    <plurals name="todo_event_description_days_ago">
+        <item quantity="one">Berî %1$d rojê</item>
+        <item quantity="other">Berî %1$d rojan</item>
+    </plurals>
+    <plurals name="todo_event_description_days_later">
+        <item quantity="one">Di %1$d rojê de</item>
+        <item quantity="other">Di %1$d rojan de</item>
+    </plurals>
+    <plurals name="todo_terms">
+        <item quantity="one">%1$s peywir</item>
+        <item quantity="other">%1$s peywir</item>
+    </plurals>
+    <plurals name="wearable_completion_title">
+        <item quantity="one">%d nîşe hate afirandin</item>
+        <item quantity="other">%d nîşe hatin afirandin</item>
+    </plurals>
+    <plurals name="word_count">
+        <item quantity="one">%d karakter</item>
+        <item quantity="other">%d karakter</item>
+    </plurals>
+    <plurals name="wv_note_editor_word_count">
+        <item quantity="one">%1$d karakter</item>
+        <item quantity="other">%1$d karakter</item>
+    </plurals>
+</resources>

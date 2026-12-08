@@ -1,0 +1,2915 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_menu_overflow_description": {
+      "en": "More options",
+      "tr": "Diğer seçenekler"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_activity_chooser_view_see_all": {
+      "en": "See all",
+      "tr": "Tümünü göster"
+    },
+    "abc_activitychooserview_choose_application": {
+      "en": "Choose an app",
+      "tr": "Bir uygulama seçin"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_query": {
+      "en": "Search query",
+      "tr": "Arama sorgusu"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_shareactionprovider_share_with": {
+      "en": "Share with",
+      "tr": "Şununla paylaş:"
+    },
+    "abc_shareactionprovider_share_with_application": {
+      "en": "Share with %s",
+      "tr": "%s ile paylaş"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "accessibility_sliding_button_state_description_off": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "accessibility_sliding_button_state_description_on": {
+      "en": "Turned on",
+      "tr": "Açıldı"
+    },
+    "accessibility_tab_state_description_unselect": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "ai_call_account_login": {
+      "en": "Sign in",
+      "tr": "Oturum aç"
+    },
+    "ai_call_account_not_logged_in_message": {
+      "en": "Sign in to your Xiaomi Account first.",
+      "tr": "Önce Xiaomi Hesabınızda oturum açın."
+    },
+    "ai_call_anti_harass_hero_subtitle": {
+      "en": "Use AI when you don't want to answer",
+      "tr": "Cevap vermek istemediğinizde AI'ı kullanın"
+    },
+    "ai_call_anti_harass_hero_title": {
+      "en": "Automatically filter spam calls",
+      "tr": "Spam aramalarını otomatik olarak filtrele"
+    },
+    "ai_call_anti_miss_hero_subtitle": {
+      "en": "Use AI when you can't answer",
+      "tr": "Cevap veremediğinizde AI'ı kullanın"
+    },
+    "ai_call_anti_miss_hero_title": {
+      "en": "Answer calls during meetings",
+      "tr": "Toplantılar sırasında aramaları yanıtla"
+    },
+    "ai_call_capability_failed_ok": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "ai_call_capability_failed_title": {
+      "en": "Couldn't open AI Call Assistant",
+      "tr": "AI Arama Asistanı açılamadı"
+    },
+    "ai_call_cta_go_authorize": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "ai_call_cta_not_authorized": {
+      "en": "Agree to User Agreement and Privacy Policy in Xiaomi Hyper XiaoAi first.",
+      "tr": "Önce Xiaomi Hyper XiaoAi'da Kullanıcı Sözleşmesi ve Gizlilik Politikası'nı kabul edin."
+    },
+    "ai_call_detail_date_format_12": {
+      "en": "MM/dd h:mm aa",
+      "tr": "dd/MM h:mm aa"
+    },
+    "ai_call_detail_date_format_24": {
+      "en": "MM/dd HH:mm",
+      "tr": "dd/MM HH:mm"
+    },
+    "ai_call_detail_title": {
+      "en": "AI answer details",
+      "tr": "AI yanıt ayrıntıları"
+    },
+    "ai_call_incoming_duration": {
+      "en": "Incoming (%1$s %2$s)",
+      "tr": "Gelen (%1$s %2$s)"
+    },
+    "ai_call_missed_duration": {
+      "en": "Missed call",
+      "tr": "Cevapsız arama"
+    },
+    "ai_call_more_settings_in_miclaw": {
+      "en": "You can find more options in Xiaomi Hyper XiaoAi",
+      "tr": "Xiaomi Hyper XiaoAi'de daha fazla seçenek bulabilirsiniz"
+    },
+    "ai_call_notes": {
+      "en": "Call notes",
+      "tr": "Arama notları"
+    },
+    "ai_call_notes_not_available": {
+      "en": "Couldn't open Notes",
+      "tr": "Notlar açılamadı"
+    },
+    "ai_call_osbot_not_installed": {
+      "en": "Install Xiaomi Hyper XiaoAi first",
+      "tr": "Önce Xiaomi Hyper XiaoAi yükleyin"
+    },
+    "ai_call_osbot_version_too_low": {
+      "en": "Update Xiaomi Hyper XiaoAi to the latest version first.",
+      "tr": "Önce Xiaomi Hyper XiaoAi'ı son sürümüne güncelleyin."
+    },
+    "ai_call_outgoing_duration": {
+      "en": "Outgoing (%1$s %2$s)",
+      "tr": "Giden (%1$s %2$s)"
+    },
+    "ai_call_play": {
+      "en": "Play",
+      "tr": "Oyna"
+    },
+    "ai_call_quick_reply_desc": {
+      "en": "Select a suggestion to quickly reply",
+      "tr": "Hızlıca yanıt vermek için bir öneri seçin"
+    },
+    "ai_call_quick_reply_section_title": {
+      "en": "Suggested replies",
+      "tr": "Önerilen yanıtlar"
+    },
+    "ai_call_quick_reply_summary": {
+      "en": "Show suggestions to quickly reply for deliveries and other scenarios",
+      "tr": "Teslimatlar ve diğer senaryolar için hızlı yanıt önerilerini göster"
+    },
+    "ai_call_quick_reply_title": {
+      "en": "Suggested replies",
+      "tr": "Önerilen yanıtlar"
+    },
+    "ai_call_record_detail_title": {
+      "en": "Call history details",
+      "tr": "Arama geçmişi ayrıntıları"
+    },
+    "ai_call_recording_item": {
+      "en": "Call recording %d",
+      "tr": "Arama kaydı %d"
+    },
+    "ai_call_recording_label": {
+      "en": "Call recording",
+      "tr": "Arama kaydı"
+    },
+    "ai_call_section_anti_harass": {
+      "en": "Anti-spam",
+      "tr": "İstenmeyen e-posta engelleme"
+    },
+    "ai_call_section_anti_miss": {
+      "en": "Don't miss calls",
+      "tr": "Aramaları kaçırma"
+    },
+    "ai_call_setting_auto_answer": {
+      "en": "Pick up automatically",
+      "tr": "Otomatik olarak yanıtla"
+    },
+    "ai_call_setting_auto_answer_time": {
+      "en": "Auto pick-up delay",
+      "tr": "Otomatik yanıtlama gecikmesi"
+    },
+    "ai_call_setting_auto_answer_type": {
+      "en": "Apply to these categories",
+      "tr": "Bu kategorilere uygula"
+    },
+    "ai_call_setting_title": {
+      "en": "AI Call Assistant settings",
+      "tr": "AI Arama Asistanı ayarları"
+    },
+    "ai_call_setting_voice_gender": {
+      "en": "Voice",
+      "tr": "Sesli"
+    },
+    "ai_call_summary_disclaimer": {
+      "en": "This content is AI-generated and provided for your reference only",
+      "tr": "Bu içerik AI ile üretilmiş olup yalnızca referans amaçlıdır"
+    },
+    "ai_call_summary_title": {
+      "en": "Call summary",
+      "tr": "Arama özeti"
+    },
+    "ai_call_time_disabled": {
+      "en": "Off",
+      "tr": "Kapalı"
+    },
+    "ai_call_time_immediately": {
+      "en": "None",
+      "tr": "Hiçbiri"
+    },
+    "ai_call_type_ad": {
+      "en": "Ads",
+      "tr": "Reklamlar"
+    },
+    "ai_call_type_delivery": {
+      "en": "Delivery",
+      "tr": "Teslimat"
+    },
+    "ai_call_type_education": {
+      "en": "Education",
+      "tr": "Eğitim"
+    },
+    "ai_call_type_high_risk": {
+      "en": "High risk",
+      "tr": "Yüksek risk"
+    },
+    "ai_call_type_insurance": {
+      "en": "Insurance",
+      "tr": "Sigorta"
+    },
+    "ai_call_type_loan": {
+      "en": "Loans",
+      "tr": "Krediler"
+    },
+    "ai_call_type_realestate": {
+      "en": "Real estate",
+      "tr": "Emlak"
+    },
+    "ai_call_type_renovation": {
+      "en": "Home repair",
+      "tr": "Ev onarımı"
+    },
+    "ai_call_type_stranger": {
+      "en": "Unknown number",
+      "tr": "Bilinmeyen numara"
+    },
+    "ai_call_voice_control_desc": {
+      "en": "Answer and end calls using voice commands or ask AI to pick up for you",
+      "tr": "Sesli komutları kullanarak aramaları yanıtlayıp sonlandırın veya AI'dan sizin yerinize yanıtlamasını isteyin"
+    },
+    "ai_call_voice_control_title": {
+      "en": "Voice controls",
+      "tr": "Sesli kontroller"
+    },
+    "ai_call_voice_female": {
+      "en": "Female",
+      "tr": "Kadın"
+    },
+    "ai_call_voice_male": {
+      "en": "Male",
+      "tr": "Erkek"
+    },
+    "ai_call_voice_reminder_desc": {
+      "en": "Receive voice notifications about incoming calls from Xiaomi Hyper XiaoAi",
+      "tr": "Gelen aramalar hakkında Xiaomi Hyper XiaoAi'den sesli bildirimler alın"
+    },
+    "ai_call_voice_reminder_title": {
+      "en": "Voice notifications",
+      "tr": "Sesli bildirimler"
+    },
+    "align_satellite_model_call": {
+      "en": "Call",
+      "tr": "Çevir"
+    },
+    "align_satellite_model_exit": {
+      "en": "Exit",
+      "tr": "Çıkış"
+    },
+    "align_satellite_model_mms": {
+      "en": "Message",
+      "tr": "Mesaj"
+    },
+    "align_satellite_model_use": {
+      "en": "Start",
+      "tr": "Başlat"
+    },
+    "align_satellite_model_use_exp": {
+      "en": "Finish",
+      "tr": "Bitir"
+    },
+    "always_enable_mms": {
+      "en": "Always receive MMS",
+      "tr": "Her zaman MMS al"
+    },
+    "always_enable_mms_summary": {
+      "en": "Receive MMS even when mobile data is off",
+      "tr": "Mobil veri kapalıyken dahi MMS al"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "business_hall_settings_summary": {
+      "en": "Control your calls and data usage",
+      "tr": "Aramalarınızı ve veri kullanımını kontrol edin"
+    },
+    "business_hall_settings_title": {
+      "en": "Carrier plan settings",
+      "tr": "Operatör planı ayarları"
+    },
+    "calendar_date_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "calendar_date_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "calibrate_rotate_again": {
+      "en": "Try again",
+      "tr": "Tekrar dene"
+    },
+    "calibrate_rotate_tip": {
+      "en": "Tilt your device sharply to roll the ball around the circle",
+      "tr": "Topu dairenin etrafında yuvarlamak için cihazınızı keskin bir şekilde eğin"
+    },
+    "call_enhancement_category_title": {
+      "en": "Call enhancement",
+      "tr": "Arama geliştirme"
+    },
+    "call_notification_answer_action": {
+      "en": "Answer",
+      "tr": "Yanıtla"
+    },
+    "call_notification_answer_video_action": {
+      "en": "Video",
+      "tr": "Video"
+    },
+    "call_notification_decline_action": {
+      "en": "Decline",
+      "tr": "Reddet"
+    },
+    "call_notification_hang_up_action": {
+      "en": "Hang Up",
+      "tr": "Kapat"
+    },
+    "call_notification_incoming_text": {
+      "en": "Incoming call",
+      "tr": "Gelen arama"
+    },
+    "call_notification_ongoing_text": {
+      "en": "Ongoing call",
+      "tr": "Devam eden arama"
+    },
+    "call_notification_screening_text": {
+      "en": "Screening an incoming call",
+      "tr": "Gelen arama süzülüyor"
+    },
+    "call_summary_auto_list_all": {
+      "en": "All",
+      "tr": "Tümü"
+    },
+    "call_summary_auto_list_manage_remove_some_no_summary": {
+      "en": "If you remove these numbers, call summaries will be automatically created for them. Remove now?",
+      "tr": "Bu numaraları kaldırırsanız arama özetleri onlar için otomatik olarak oluşturulacaktır. Şimdi kaldırılsın mı?"
+    },
+    "call_summary_auto_list_manage_remove_some_summary": {
+      "en": "If you remove these numbers, call summaries won't be automatically created for them. Remove now?",
+      "tr": "Bu numaraları kaldırırsanız arama özetleri onlar için otomatik olarak oluşturulmayacaktır. Şimdi kaldırılsın mı?"
+    },
+    "call_summary_auto_list_manage_remove_title": {
+      "en": "Remove these numbers?",
+      "tr": "Bu numaralar kaldırılsın mı?"
+    },
+    "call_summary_auto_list_some_no_summary": {
+      "en": "Exceptions",
+      "tr": "İstisnalar"
+    },
+    "call_summary_auto_list_some_summary": {
+      "en": "Selected contacts",
+      "tr": "Seçili kişiler"
+    },
+    "call_summary_auto_list_title": {
+      "en": "Calls to summarize",
+      "tr": "Özetlenecek aramalar"
+    },
+    "call_summary_auto_summary": {
+      "en": "Automatically create call topics and summaries, and save call recordings",
+      "tr": "Otomatik olarak arama konuları ve özetleri oluşturun ve arama kayıtlarını saklayın"
+    },
+    "call_summary_auto_title": {
+      "en": "Summarize calls automatically",
+      "tr": "Aramaları otomatik olarak özetle"
+    },
+    "call_summary_capability_failed_title": {
+      "en": "Can't turn this feature on",
+      "tr": "Bu özellik açılamıyor"
+    },
+    "call_summary_contacts_capability_low": {
+      "en": "Update Contacts to the latest version.",
+      "tr": "Kişileri son sürüme güncelleyin."
+    },
+    "call_summary_contacts_not_installed": {
+      "en": "Install Contacts.",
+      "tr": "Kişileri yükle"
+    },
+    "call_summary_cta_bind_failed_ok": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "call_summary_cta_osbot_not_installed": {
+      "en": "Install Xiaomi Hyper XiaoAi.",
+      "tr": "Xiaomi Hyper XiaoAi yüklensin mi."
+    },
+    "call_summary_cta_osbot_version_low": {
+      "en": "Update Xiaomi Hyper XiaoAi to the latest version.",
+      "tr": "Xiaomi Hyper XiaoAi'ı son sürümüne güncelleyin."
+    },
+    "call_summary_footer_text": {
+      "en": "Call recordings are uploaded to the cloud to generate call topics and summaries with AI. Recordings and summary files are stored on your device. To meet compliance requirements, summaries will be deleted after being stored in the cloud for a period of time.",
+      "tr": "Arama kayıtları, AI aracılığıyla arama konuları ve özetleri oluşturmak üzere cloud'a yüklenir. Kayıtlar ve özet dosyaları cihazınızda yerel olarak saklanır. Mevzuata uyum gerekliliklerini karşılamak için özetler cloud'da belirli bir süre saklandıktan sonra silinecektir."
+    },
+    "call_summary_hide_add": {
+      "en": "Add",
+      "tr": "Ekle"
+    },
+    "call_summary_hide_add_type_title": {
+      "en": "Select how to add",
+      "tr": "Nasıl ekleneceğini seçin"
+    },
+    "call_summary_hide_delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "call_summary_hide_input_hint": {
+      "en": "Enter phone number",
+      "tr": "Telefon numarasını girin"
+    },
+    "call_summary_hide_input_title": {
+      "en": "Add number",
+      "tr": "Numara ekle"
+    },
+    "call_summary_hide_manual_input": {
+      "en": "Enter phone number",
+      "tr": "Telefon numarasını girin"
+    },
+    "call_summary_hide_pick_contact": {
+      "en": "From contacts",
+      "tr": "Kişilerden"
+    },
+    "call_summary_hide_removed": {
+      "en": "Removed successfully",
+      "tr": "Başarıyla kaldırıldı"
+    },
+    "call_summary_history_summary": {
+      "en": "Show key points from recent calls with this number during incoming calls",
+      "tr": "Gelen aramalar sırasında bu numarayla yapılan son aramalardaki önemli noktaları göster"
+    },
+    "call_summary_history_title": {
+      "en": "Show previous call summaries",
+      "tr": "Önceki arama özetlerini göster"
+    },
+    "call_summary_identity_summary": {
+      "en": "Show AI-generated labels for unknown callers based on previous call summaries",
+      "tr": "Önceki arama özetlerine dayanarak bilinmeyen arayanlar için AI tarafından oluşturulan etiketleri göster"
+    },
+    "call_summary_identity_title": {
+      "en": "Show caller labels",
+      "tr": "Arayan kişi etiketlerini göster"
+    },
+    "call_summary_lock_screen_summary": {
+      "en": "Show caller labels and previous call summaries on the Lock screen when these features are turned on",
+      "tr": "Bu özellikler açıkken Kilit ekranında arayan kişi etiketlerini ve önceki arama özetlerini göster"
+    },
+    "call_summary_lock_screen_title": {
+      "en": "Display on Lock screen",
+      "tr": "Kilit ekranında göster"
+    },
+    "call_summary_privacy_dialog_agree": {
+      "en": "Agree",
+      "tr": "Kabul et"
+    },
+    "call_summary_privacy_dialog_disagree": {
+      "en": "Don't agree",
+      "tr": "Reddet"
+    },
+    "call_summary_privacy_dialog_message": {
+      "en": "With Call summary, you can automatically record calls and create call topics and summaries during calls.<br/><br/><b>To provide these features, this service needs to connect to the network and will transfer call audio to a third party cloud service for processing. To meet regulatory requirements, call transcripts are stored in the cloud for a period of time.</b> By turning on this service, you're agreeing to our <a href=%1$s>Call Summary User Agreement</a> and <a href=%2$s>Call Summary Privacy Policy</a>.\" Data:0,509\n      (ca) (styled string) \"Amb el resum de trucades, podeu gravar automàticament les trucades i crear temes i resums de trucades durant les trucades.<br/><br/><b>Per proporcionar aquestes funcions, aquest servei s'ha de connectar a la xarxa i transferirà l'àudio de la trucada a un servei al núvol de tercers per al seu processament. Per complir els requisits normatius, les transcripcions de trucades s'emmagatzemen al núvol durant un període de temps.</b> En activar aquest servei, accepteu el nostre <a href=%1$s>Acord d'usuari del resum de trucades</a> i la <a href=%2$s>Política de privadesa del resum de trucades</a>.\" Data:0,595\n      (da) (styled string) \"Med Opkaldsopsummering kan du automatisk optage opkald og oprette emner og opsummeringer under opkald.<br/><br/><b>For at kunne levere disse funktioner skal tjenesten oprette forbindelse til netværket og overføre opkaldslyd til en tredjeparts cloudtjeneste til behandling. For at overholde myndighedskrav opbevares transskriptioner af opkald i skyen i en periode.</b> Ved at slå tjenesten til accepterer du vores <a href=%1$s>brugeraftale for opkaldsopsummering</a> og <a href=%2$s>privatlivspolitik for opkaldsopsummering</a>.\" Data:0,526\n      (ja) (styled string) \"通話要約を利用すれば、自動的に通話を録音し、通話中にトピックと要約を作成できます。<br/><br/><b>これらの機能を提供するため、このサービスはネットワークに接続する必要があり、通話音声をサードパーティのクラウドサービスに転送して処理を実行します。</b>このサービスをオンにすることで、<a href=%1$s>通話要約 利用規約</a>と<a href=%2$s>通話要約 プライバシーポリシー</a>に同意したものとみなされます。\" Data:0,220\n      (nb) (styled string) \"Med Samtalesammendrag kan du automatisk ta opp samtaler og opprette samtaleemner og -sammendrag under samtaler.<br/><br/><b>For å kunne levere disse funksjonene må denne tjenesten koble til nettverket og vil overføre lyd fra samtaler til en ekstern nettskytjeneste for behandling. For å oppfylle regulatoriske krav lagres transkripsjoner av samtalene i nettskyen i en bestemt tidsperiode.</b> Ved å aktivere denne tjenesten godtar du <a href=%1$s>brukeravtalen for Samtalesammendrag</a> og <a href=%2$s>personvernerklæringen for Samtalesammendrag</a>.\" Data:0,550\n      (be) (styled string) \"З дапамогай «Зводкі выклікаў» вы можаце аўтаматычна запісваць выклікі і ствараць тэмы і зводкі падчас выклікаў.<br/><br/><b>Для прадастаўлення гэтых функцый гэтаму сэрвісу неабходна падключыцца да сеткі і ён будзе перадаваць аўдыё выкліку старонняму воблачнаму сэрвісу для апрацоўкі. Каб задаволіць нарматыўныя патрабаванні, стэнаграмы выклікаў захоўваюцца ў воблаку на працягу пэўнага перыяду часу.</b> Уключаючы гэты сэрвіс, вы згаджаецеся з нашым <a href=%1$s>Карыстальніцкім пагадненнем для «Зводкі выклікаў»</a> і <a href=%2$s>Палітыкай прыватнасці для «Зводкі выклікаў»</a>.\" Data:0,579\n      (de) (styled string) \"Mit der Anrufzusammenfassung kannst du Anrufe automatisch aufnehmen und während des Anrufs Themen und Zusammenfassungen erstellen.<br/><br/><b>Um diese Funktionen bereitzustellen, muss dieser Dienst eine Verbindung zum Netzwerk herstellen und überträgt die Gesprächsdaten zur Verarbeitung an den Cloud-Dienst eines Drittanbieters. Um den gesetzlichen Anforderungen gerecht zu werden, werden Anrufprotokolle für einen bestimmten Zeitraum in der Cloud gespeichert.</b> Wenn du diesen Dienst einschaltest, stimmst du unserer <a href=%1$s>Nutzervereinbarung für Anrufzusammenfassung</a> und <a href=%2$s>Datenschutzerklärung für Anrufzusammenfassung</a> zu.\" Data:0,652\n      (bg) (styled string) \"С „Резюме на повикванията“ можеш автоматично да записваш обаждания и да създаваш теми и обобщения по време на тях.<br/><br/><b>За да предоставя тези функции, услугата трябва да се свързва с мрежата и ще прехвърля звука от обажданията към облачна услуга на трета страна за обработка. За да се спазят регулаторните изисквания, транскрипциите на обажданията се съхраняват в облака за определен период от време.</b> С включването на услугата приемаш нашето <a href=%1$s>Потребителско споразумение за „Резюме на повикванията“</a> и нашата <a href=%2$s>Политика за поверителност на „Резюме на повикванията“</a>.\" Data:0,604\n      (th) (styled string) \"ด้วยฟังก์ชันสรุปการโทร คุณสามารถบันทึกการโทรและสร้างหัวข้อและสรุปการโทรโดยอัตโนมัติระหว่างการโทรได้<br/><br/><b>เพื่อให้สามารถใช้งานฟังก์ชันเหล่านี้ได้ บริการนี้จำเป็นต้องเชื่อมต่อกับเครือข่ายและจะถ่ายโอนเสียงการโทรไปยังบริการคลาวด์ของบุคคลที่สามเพื่อประมวลผล เพื่อให้เป็นไปตามข้อกำหนดทางกฎหมาย บันทึกการโทรจะถูกจัดเก็บไว้ในคลาวด์เป็นระยะเวลาหนึ่ง</b> การเปิดใช้งานบริการนี้หมายความว่าคุณยอมรับ <a href=%1$s>ข้อตกลงการใช้งานสรุปการโทร</a> และ <a href=%2$s>นโยบายความเป็นส่วนตัวสรุปการโทร</a> ของเรา\" Data:0,497\n      (fi) (styled string) \"Puheluyhteenvedon avulla voit tallentaa puhelut automaattisesti sekä luoda puheluaiheita ja -yhteenvetoja puhelujen aikana.<br/><br/><b>Näiden toimintojen tarjoamiseksi palvelun on muodostettava yhteys Internetiin, ja puhelujen ääni siirretään kolmannen osapuolen pilvipalveluun käsiteltäväksi. Viranomaisvaatimusten täyttämiseksi puheluiden litteroinnit tallennetaan pilveen määräajaksi.</b> Ottamalla tämän palvelun käyttöön hyväksyt <a href=%1$s>Puheluyhteenvedon käyttäjäsopimuksen</a> ja <a href=%2$s>Puheluyhteenvedon tietosuojakäytännön</a>.\" Data:0,547\n      (hi) (styled string) \"कॉल के सार की मदद से, आप कॉल को अपने-आप रिकॉर्ड कर सकते हैं और कॉल के दौरान कॉल के विषय और सारांश लिख सकते हैं.<br/><br/><b>इन फ़ीचर्स को उपलब्ध कराने के लिए, इस सेवा को नेटवर्क से कनेक्ट होना होगा और प्रोसेसिंग के लिए कॉल ऑडियो को किसी तृतीय-पक्ष क्लाउड सेवा पर भेजना होगा. नियमों का पालन करने के लिए, कॉल ट्रांसक्रिप्ट को कुछ समय के लिए क्लाउड पर सेव किया जाता है.</b> इस सेवा को चालू करके, आप हमारे <a href=%1$s>कॉल का सार उपयोगकर्ता अनुबंध</a> और <a href=%2$s>कॉल का सार गोपनीयता नीति</a> से सहमत होते हैं.\" Data:0,508\n      (vi) (styled string) \"Với Tóm tắt cuộc gọi, bạn có thể tự động ghi âm cuộc gọi và tạo chủ đề cũng như tóm tắt cuộc gọi trong khi gọi.<br/><br/><b>Để cung cấp các tính năng này, dịch vụ này cần kết nối với mạng và sẽ chuyển âm thanh cuộc gọi đến dịch vụ đám mây của bên thứ ba để xử lý. Để đáp ứng các yêu cầu pháp lý, chuyển đổi cuộc gọi được lưu trữ trên đám mây trong một khoảng thời gian nhất định.</b> Bằng cách bật dịch vụ này, bạn đồng ý với <a href=%1$s>Thỏa thuận Người dùng Tóm tắt Cuộc gọi</a> và <a href=%2$s>Chính sách Riêng tư Tóm tắt Cuộc gọi</a>.\" Data:0,538\n      (sk) (styled string) \"Pomocou funkcie „Súhrn hovorov“ môžete automaticky nahrávať hovory a počas nich vytvárať témy a súhrny hovorov.<br/><br/><b>Aby mohla táto služba poskytovať uvedené funkcie, musí sa pripojiť k sieti a zvuk hovoru bude na spracovanie odoslaný do cloudovej služby tretej strany. V súlade s regulačnými požiadavkami sa prepisy hovorov uchovajú v cloude po určitú dobu.</b> Aktiváciou tejto služby vyjadrujete súhlas s našimi zmluvami <a href=%1$s>Podmienky používania súhrnu hovorov</a> a <a href=%2$s>Zásady ochrany osobných údajov súhrnu hovorov</a>.\" Data:0,548\n      (uk) (styled string) \"За допомогою Зведення викликів ви можете автоматично записувати розмови та створювати теми, а також зведення під час викликів.<br/><br/><b>Для надання цих функцій послузі потрібне підключення до інтернету, а аудіодані викликів будуть надсилатися сторонньому хмарному сервісу для обробки. Відповідно до нормативних вимог розшифрування викликів будуть зберігатися у хмарі протягом певного часу.</b> Активуючи цю послугу, ви приймаєете наші документами: <a href=%1$s>Угоду користувача</a> та <a href=%2$s>Політику конфіденційності функції Зведення викликів</a>.\" Data:0,557\n      (el) (styled string) \"Με την Περίληψη κλήσης, μπορείτε να καταγράφετε αυτόματα κλήσεις και να δημιουργείτε θέματα και περιλήψεις κλήσεων κατά τη διάρκεια των κλήσεων.<br/><br/><b>Για να παρέχει αυτές τις λειτουργίες, αυτή η υπηρεσία πρέπει να συνδεθεί στο δίκτυο και θα μεταφέρει τον ήχο κλήσης σε μια υπηρεσία σύννεφου τρίτου μέρους για επεξεργασία. Για την εκπλήρωση των κανονιστικών απαιτήσεων, οι μεταγραφές κλήσεων αποθηκεύονται στο σύννεφο για ένα χρονικό διάστημα.</b> Ενεργοποιώντας αυτήν την υπηρεσία, αποδέχεστε τη <a href=%1$s>Συμφωνία Χρήστη Περίληψης κλήσης</a> και την <a href=%2$s>Πολιτική Απορρήτου Περίληψης κλήσης</a>.\" Data:0,613\n      (nl) (styled string) \"Met oproepsamenvatting kunt u automatisch oproepen opnemen en onderwerpen en samenvattingen tijdens oproepen aanmaken.<br/><br/><b>Om deze functies aan te bieden, moet deze service verbinding met het netwerk maken en audio voor verwerking naar een externe cloud-service overdragen. Om aan de wettelijke bepalingen te voldoen, worden gesprekstranscripties een bepaalde periode in de cloud opgeslagen.</b> Door deze service in te schakelen, gaat u akkoord met onze <a href=%1$s>gebruikersovereenkomst voor Oproepsamenvatting</a> en het <a href=%2$s>privacybeleid van Oproepsamenvatting</a>.\" Data:0,587\n      (pl) (styled string) \"Funkcja „Podsumowanie rozmów” umożliwia automatyczne nagrywanie rozmów oraz tworzenie tematów i podsumowań w trakcie połączeń..<br/><br/><b>Do prawidłowego działania usługa wymaga połączenia z siecią. Ponadto przesyła dźwięk rozmowy do zewnętrznej usługi w chmurze do przetworzenia. Zgodnie z wymogami prawnymi transkrypcje rozmów są przechowywane w chmurze przez określony czas.</b> Aktywacja usługi jest równoznaczna z akceptacją <a href=%1$s>Umowy Użytkownika funkcji Podsumowanie rozmów</a> oraz <a href=%2$s>Polityki Prywatności funkcji Podsumowanie rozmów</a>.\" Data:0,565\n      (sl) (styled string) \"S funkcijo Povzetek klica lahko samodejno snemate klice in sproti ustvarjate teme ter povzetke.<br/><br/><b>Za zagotavljanje teh funkcij se mora ta storitev povezati z omrežjem, da bo prenesla zvok klica za obdelavo v storitev tretje osebe v oblaku. Za izpolnjevanje zakonskih zahtev se prepisi klicev določen čas hranijo v oblaku.</b> Z vklopom te storitve se strinjate z našim <a href=%1$s>Uporabniškim dogovorom o povzemanju klicev</a> in <a href=%2$s>Pravilnikom o zasebnosti za povzemanje klicev</a>.\" Data:0,504\n      (in) (styled string) \"Dengan Ringkasan panggilan, Anda dapat otomatis merekam panggilan serta membuat topik dan ringkasan panggilan selama panggilan berlangsung.<br/><br/><b>Untuk menyediakan fitur ini, layanan harus terhubung ke jaringan dan akan mengirimkan audio panggilan ke layanan cloud pihak ketiga untuk diproses. Untuk memenuhi persyaratan kepatuhan regulasi, transkrip panggilan akan disimpan di cloud selama jangka waktu tertentu.</b> Dengan menghidupkan layanan ini, Anda menyetujui <a href=%1$s>Perjanjian Pengguna Ringkasan Panggilan</a> dan <a href=%2$s>Kebijakan Privasi Ringkasan Panggilan</a>.\" Data:0,588\n      (ko) (styled string) \"통화 요약을 사용하면 자동으로 통화를 녹음하고 통화 중에 통화 주제와 요약을 생성할 수 있습니다.<br/><br/><b>이러한 기능을 제공하기 위해 이 서비스는 네트워크에 연결되어 있어야 하며 처리를 위해 타사 클라우드 서비스로 통화 오디오를 전송합니다. 규제 요구 사항을 충족하기 위해 통화 텍스트 변환 내용은 일정 기간 동안 클라우드에 저장됩니다.</b> 이 서비스를 켜면 당사의 <a href=%1$s>통화 요약 이용약관</a> 및 <a href=%2$s>통화 요약 개인정보 처리방침</a>에 동의하는 것으로 간주됩니다.\" Data:0,293\n      (ro) (styled string) \"Cu funcția Rezumatul apelurilor, puteți înregistra automat apelurile și puteți crea subiecte și rezumate ale apelurilor în timpul apelurilor.<br/><br/><b>Pentru a oferi aceste funcții, acest serviciu trebuie să se conecteze la rețea și va transfera sunetul apelului către un serviciu cloud terță parte pentru procesare. Pentru a îndeplini cerințele de reglementare, transcrierile apelurilor sunt stocate în cloud pentru o perioadă de timp.</b> Prin activarea acestui serviciu, sunteți de acord cu <a href=%1$s>Acordul utilizatorului pentru Rezumatul apelului</a> și <a href=%2$s>Politica de confidențialitate pentru Rezumatul apelului</a>.\" Data:0,638\n      (ar) (styled string) \"تتيح لك ميزة ملخص المكالمة تسجيل المكالمات تلقائياً وإنشاء مواضيع وملخصات لها أثناء إجرائها.<br/><br/><b>لتوفير هذه الميزات، تحتاج الخدمة إلى الاتصال بالشبكة وستقوم بنقل صوت المكالمة إلى خدمة سحابية تابعة لجهة خارجية لمعالجته. وللامتثال للمتطلبات التنظيمية، يتم تخزين نصوص المكالمات في السحابة لفترة زمنية محددة.</b> عند تفعيل هذه الخدمة، فإنك توافق على <a href=%1$s>اتفاقية مستخدم ميزة ملخص المكالمة</a> و<a href=%2$s>سياسة الخصوصية الخاصة بميزة ملخص المكالمة</a>.\" Data:0,464\n      (fr) (styled string) \"Avec le résumé d'appel, vous pouvez enregistrer automatiquement vos appels et créer des sujets et des résumés pendant les appels.<br/><br/><b>Pour fournir ces fonctionnalités, ce service doit se connecter au réseau et transférer l'audio des appels vers un service cloud tiers pour traitement. Afin de respecter les exigences réglementaires, les transcriptions d'appels sont stockées dans le cloud pendant une certaine période.</b> En activant ce service, vous acceptez notre <a href=%1$s>Accord Utilisateur de résumé d'appel</a> et notre <a href=%2$s>Politique de confidentialité du résumé d'appel</a>.\" Data:0,601\n      (hr) (styled string) \"Uz značajku Sažetak poziva možete automatski snimati pozive te tijekom poziva stvarati teme i sažetke razgovora.<br/><br/><b>Kako bi omogućila ove značajke, usluga se mora povezati s mrežom i prenijeti audiosadržaj poziva na vanjsku uslugu u oblaku radi obrade. Radi usklađenosti s regulatornim zahtjevima, transkripti poziva određeno se vrijeme pohranjuju u cloudu.</b> Aktiviranjem ove usluge pristajete na naš <a href=%1$s>Korisnički ugovor za Sažetak poziva</a> i <a href=%2$s>Pravila o zaštiti privatnosti za Sažetak poziva</a>.\" Data:0,532\n      (sr) (styled string) \"Помоћу сажетака позива можете аутоматски снимати позиве и креирати теме и сажетке позива.<br/><br/><b>Да би се ове функције пружиле, ова услуга мора да се повеже на мрежу и преносиће звук позива у услугу у cloud-у треће стране ради обраде. Да би се испунили регулаторни захтеви, транскрипти позива се чувају у cloud-у одређени временски период.</b> Укључивањем ове услуге, прихватате наш <a href=%1$s>Кориснички уговор за Сажетак позива</a> и <a href=%2$s>Правила о приватности за Сажетак позива</a>.\" Data:0,499\n      (tr) (styled string) \"Arama özeti özelliği ile aramaları otomatik olarak kaydedebilir ve aramalar sırasında arama konuları ve özetleri oluşturabilirsiniz.<br/><br/><b>Bu özellikleri sağlamak için bu hizmetin ağa bağlanması ve arama sesinin işlenmek üzere üçüncü taraf bir cloud hizmetine aktarması gerekmektedir. Mevzuat gerekliliklerini karşılamak amacıyla arama dökümleri belirli bir süre cloud'da saklanır.</b> Bu hizmeti açarak <a href=%1$s>Arama Özeti Kullanıcı Sözleşmesi'ni</a> ve <a href=%2$s>Arama Özeti Gizlilik Politikası'nı</a> kabul ediyorsunuz.\" Data:0,535\n      (bs) (styled string) \"Uz Sažetak poziva možete automatski snimati pozive i kreirati teme poziva i sažetke tokom poziva.<br/><br/><b>Za pružanje ovih funkcija, ova usluga treba se povezati na mrežu i prenijet će zvuk poziva u cloud uslugu treće strane radi obrade. Radi ispunjavanja regulatornih zahtjeva, transkripti poziva čuvaju se na cloudu određeni vremenski period.</b> Uključivanjem ove usluge prihvatate naš <a href=%1$s>Sažetak poziva Korisnički ugovor</a> i <a href=%2$s>Sažetak poziva Odredbe o privatnosti </a>.\" Data:0,499\n      (cs) (styled string) \"Služba Shrnutí hovoru vám umožňuje automaticky nahrávat hovory a vytvářet během nich témata a shrnutí hovorů.<br/><br/><b>Aby mohla tato služba poskytovat uvedené funkce, musí se připojit k síti a přenášet zvuk hovoru do cloudové služby třetí strany za účelem zpracování. V souladu s regulačními požadavky jsou přepisy hovorů po určitou dobu uchovávány v cloudu.</b> Zapnutím této služby vyjadřujete svůj souhlas se <a href=%1$s>Smluvními podmínkami Shrnutí hovoru</a> a <a href=%2$s>Zásadami ochrany osobních údajů Shrnutí hovoru</a>.\" Data:0,534\n      (es) (styled string) \"Con Resumen de llamadas, puedes grabar llamadas automáticamente y crear temas y resúmenes de llamadas durante las mismas.<br/><br/><b>Para ofrecer estas funciones, este servicio necesita conectarse a la red y transferirá el audio de las llamadas a un servicio en la nube de terceros para su procesamiento. Para cumplir con los requisitos normativos, las transcripciones de las llamadas se almacenan en la nube durante un periodo de tiempo.</b> Al activar este servicio, aceptas nuestro <a href=%1$s>Acuerdo de Usuario de Resumen de llamadas</a> y nuestra <a href=%2$s>Política de Privacidad de Resumen de llamadas</a>.\" Data:0,617\n      (it) (styled string) \"Con Riepilogo chiamata puoi registrare automaticamente le chiamate e creare temi e riepiloghi durante le chiamate.<br/><br/><b>Per fornire queste funzioni il servizio necessita di connettersi alla rete e trasferirà l'audio delle chiamate a un servizio cloud di terze parti per l'elaborazione. Per rispettare i requisiti normativi, le trascrizioni delle chiamate vengono archiviate nel cloud per un determinato periodo di tempo.</b> Attivando questo servizio, accetti l'<a href=%1$s>Accordo utente di Riepilogo chiamata</a> e la nostra <a href=%2$s>Informativa sulla privacy di Riepilogo chiamata</a>.\" Data:0,599\n      (lt) (styled string) \"Naudodamiesi Skambučių suvestinės funkcija, galite automatiškai įrašyti skambučius ir kurti skambučių temas bei suvestines skambučių metu.<br/><br/><b>Norėdami teikti šias funkcijas, ši paslauga turi prisijungti prie tinklo ir perduos skambučių garso įrašus apdoroti trečiosios šalies debesų paslaugai. Siekiant laikytis teisės aktų reikalavimų, skambučių įrašai tam tikrą laiką saugomi debesyje.</b> Įjungdami šią paslaugą, sutinkate su mūsų <a href=%1$s>Skambučių suvestinių naudotojo sutartimi</a> ir <a href=%2$s>Skambučių suvestinių privatumo politika</a>.\" Data:0,560\n      (hu) (styled string) \"A Hívásösszefoglalóval automatikusan rögzítheti a hívásokat, valamint a hívás során hívási témákat és összefoglalókat hozhat létre.<br/><br/><b>E funkciók biztosítása érdekében a szolgáltatásnak csatlakoznia kell a hálózathoz, és a hívás hanganyagát feldolgozás céljából egy harmadik fél felhőszolgáltatásába továbbítja. A szabályozási követelményeknek való megfelelés érdekében a hívásjegyzőkönyveket egy bizonyos ideig a felhőben tároljuk.</b> A szolgáltatás bekapcsolásával elfogadja a <a href=%1$s>Hívásösszefoglaló felhasználói szerződésünket</a> és a <a href=%2$s>Hívásösszefoglaló adatvédelmi irányelveinket</a>.\" Data:0,618\n      (ru) (styled string) \"С помощью «Сводки звонков» вы можете автоматически записывать разговоры и создавать темы и сводки во время звонков.<br/><br/><b>Для предоставления этих функций службе требуется подключение к сети, а аудиоданные звонков будут передаваться стороннему облачному сервису для обработки. В соответствии с нормативными требованиями расшифровки звонков хранятся в облаке в течение определенного времени.</b> Включая эту службу, вы соглашаетесь с нашими документами: <a href=%1$s>Условия использования «Сводки звонков»</a> и <a href=%2$s>Политика конфиденциальности «Сводки звонков»</a>.\" Data:0,577\n      (lv) (styled string) \"Izmantojot funkciju Zvanu kopsavilkums, jūs varat automātiski ierakstīt sarunas un izveidot tēmas un kopsavilkumus zvanu laikā.<br/><br/><b>Lai nodrošinātu šīs funkcijas, pakalpojumam ir nepieciešams tīkla savienojums, un zvanu audio dati tiks nosūtīti apstrādei trešās puses mākoņa pakalpojumam. Saskaņā ar normatīvajām prasībām zvanu transkripcijas tiek glabātas mākonī noteiktu laiku.</b> Ieslēdzot šo pakalpojumu, jūs piekrītat mūsu noteikumiem: <a href=%1$s>Zvanu kopsavilkuma lietošanas noteikumi</a> un <a href=%2$s>Zvanu kopsavilkuma konfidencialitātes politika</a>.\" Data:0,573\n      (sv) (styled string) \"Med Samtalssammanfattning kan du automatiskt spela in samtal och skapa samtalsämnen och sammanfattningar under samtal.<br/><br/><b>För att tillhandahålla dessa funktioner behöver tjänsten ansluta till nätverket och överföra samtalsljud till en molntjänst från en tredje part för bearbetning. För att uppfylla gällande regelkrav lagras samtalstranskriptioner i molnet under en viss tid.</b> Genom att aktivera tjänsten godkänner du vårt <a href=%1$s>Användaravtal för Samtalssammanfattning</a> och vår <a href=%2$s>Integritetspolicy för Samtalssammanfattning</a>.\" Data:0,561\n      (sw) (styled string) \"Kwa kutumia muhtasari wa Simu, unaweza kurekodi simu kiotomatiki na kuunda mada na mihtasari ya simu wakati wa simu.<br/><br/><b>Ili kutoa vipengele hivi, huduma hii inahitaji kuunganishwa kwenye mtandao na itahamisha sauti ya simu kwa huduma ya wingu ya wahusika wengine kwa ajili ya kuchakatwa. Ili kukidhi mahitaji ya udhibiti, manukuu ya simu huhifadhiwa kwenye wingu kwa muda.</b> Kwa kuwasha huduma hii, unakubaliana na <a href=%1$s>Makubaliano ya Mtumiaji ya Muhtasari wa Simu</a> na <a href=%2$s>Sera ya Faragha ya Muhtasari wa Simu</a>.\" Data:0,544\n      (lo-rLA) (styled string) \"ດ້ວຍສະຫຼຸບການໂທ, ທ່ານສາມາດບັນທຶກການໂທແລະສ້າງຫົວຂໍ້ການໂທແລະສະຫຼຸບໃນລະຫວ່າງການໂທໄດ້ໂດຍອັດຕະໂນມັດ.<br/><br/><b>ເພື່ອສະໜອງຄຸນສົມບັດເຫຼົ່ານີ້, ການບໍລິການນີ້ຈຳເປັນຕ້ອງເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍແລະຈະໂອນສາຍການໂທໄປຫາບໍລິການ Cloud ພາກສ່ວນທີສາມເພື່ອປະມວນຜົນ. ເພື່ອສອດຄ່ອງຕາມກົດລະບຽບ, ບັນທຶກສຽງການໂທຈະຖືກຈັດເກັບໄວ້ໃນ Cloud ເປັນໄລຍະເວລາໜຶ່ງ.</b> ໂດຍການເປີດໃຊ້ບໍລິການນີ້, ທ່ານເຫັນດີກັບ <a href=%1$s>ຂໍ້ຕົກລົງຂອງຜູ້ນຳໃຊ້ສະຫຼຸບການໂທ</a> ແລະ <a href=%2$s>​ນະ​ໂຍບາຍ​ຄວາມ​ເປັນ​ສ່ວນ​ຕົວສະຫຼຸບການໂທ</a>.\" Data:0,475\n      (en-rGB) (styled string) \"With Call summary, you can automatically record calls and create call topics and summaries during calls.<br/><br/><b>To provide these features, this service needs to connect to the network and will transfer call audio to a third party cloud service for processing. To meet regulatory requirements, call transcripts are stored in the cloud for a period of time.</b> By turning on this service, you're agreeing to our <a href=%1$s>Call Summary User Agreement</a> and <a href=%2$s>Call Summary Privacy Policy</a>.\" Data:0,509\n      (bn-rBD) (styled string) \"কল সামারি-র মাধ্যমে আপনি অটোমেটিক কল রেকর্ড করতে পারেন এবং কলের সময় আলোচনার বিষয়বস্তু ও সারাংশ তৈরি করতে পারেন।<br/><br/><b>এই সুবিধাগুলো প্রদান করার জন্য সার্ভিস নেটওয়ার্কের সাথে কানেক্ট হতে হয় এবং প্রসেস করার জন্য কলের অডিও একটি তৃতীয় পক্ষের ক্লাউড সার্ভিস ট্রান্সফার করতে হয়। আইনি বা নিয়ন্ত্রণমূলক প্রয়োজনীয়তা পূরণের লক্ষ্যে, কলের ট্রান্সক্রিপ্ট নির্দিষ্ট সময়ের জন্য ক্লাউডে সেভ করা হয়।</b> এই সার্ভি চালু করার অর্থ আপনি আমাদের<a href=%1$s>কল সামারি ব্যবহারকারীর চুক্তি</a> এবং <a href=%2$s>কল সামারি গোপনীয়তা নীতি</a>-র সাথে রাজি হয়েছে।\" Data:0,539\n      (et-rEE) (styled string) \"Funktsiooniga „Kõne kokkuvõte“ saate kõnesid automaatselt salvestada ning kõne ajal luua kõne teemasid ja kokkuvõtteid.<br/><br/><b>Nende funktsioonide pakkumiseks peab teenus looma ühenduse võrguga ja edastab kõne heli töötlemiseks kolmanda osapoole pilveteenusesse. Regulatiivsete nõuete täitmiseks säilitatakse kõnede transkriptsioone teatud aja jooksul pilves.</b> Teenuse sisselülitamisega nõustute meie <a href=%1$s>kõne kokkuvõtte kasutajalepingu</a> ja <a href=%2$s>kõne kokkuvõtte privaatsuspoliitikaga</a>.\" Data:0,515\n      (ka-rGE) (styled string) \"ზარის შეჯამებით შეგიძლიათ ავტომატურად ჩაწეროთ ზარები და შექმნათ ზარების თემები და შეჯამებები ზარების დროს.<br/><br/><b>ამ ფუნქციების უზრუნველსაყოფად, ამ სერვისს სჭირდება ქსელთან დაკავშირება და ზარის აუდიოს გადასცემს მესამე მხარის Cloud სერვისს დასამუშავებლად. მარეგულირებელი მოთხოვნების დასაკმაყოფილებლად, ზარის ტრანსკრიპტები ინახება Cloud-ში გარკვეული პერიოდის განმავლობაში.</b> ამ სერვისის ჩართვით თქვენ ეთანხმებით ჩვენს <a href=%1$s>ზარების სამომხმარებლო შეთანხმებასა</a> და <a href=%2$s>ზარის შეჯამების კონფიდენციალურობის პოლიტიკას</a>.\" Data:0,539\n      (ha-rNG) (styled string) \"Tare da taƙaitaccen bayani game da kira, zaku iya yin rikodin kira ta atomatik da ƙirƙirar batutuwan kira da taƙaitawa yayin kira.<br/><br/><b>Don samar da waɗannan fasalulluka, wannan sabis ɗin yana buƙatar haɗawa da hanyar sadarwa kuma zai canja wurin sautin kira zuwa sabis na cloud na ɓangare na uku don sarrafawa. Don cika buƙatun ƙa'idoji, ana adana bayanan kira a cikin cloud na tsawon lokaci.</b> Kunna wannan sabis ɗin, na nufin cewa ka amince da <a href=%1$s>Yarjejjeniyar Mai Amfani na Takaitaccen Kira</a> da <a href=%2$s>Sharuddan bayanai na Takaitaccen Kira</a>.\" Data:0,575\n      (km-rKH) (styled string) \"ជាមួយនឹងមុខងារការសង្ខេបការហៅទូរសព្ទ អ្នកអាចថតការហៅទូរសព្ទដោយស្វ័យប្រវត្ត ព្រមទាំងបង្កើតប្រធានបទ និងការសង្ខេបនៃការហៅទូរសព្ទបានក្នុងអំឡុងពេលកំពុងហៅទូរសព្ទ។<br/><br/><b> ដើម្បីផ្តល់នូវមុខងារទាំងនេះ សេវាកម្មនេះចាំបាច់ត្រូវភ្ជាប់ទៅកាន់បណ្តាញ ហើយនឹងបញ្ជូនសំឡេងនៃការហៅទូរសព្ទទៅកាន់សេវាកម្មលើ Cloud របស់តតិយជនដើម្បីធ្វើការដំណើរការ។ ដើម្បីអនុលោមតាមតម្រូវការនៃបទប្បញ្ញត្តិ អត្ថបទដែលបានកត់ត្រាពីការហៅទូរសព្ទនឹងត្រូវបានរក្សាទុកនៅលើ Cloud ក្នុងរយៈពេលកំណត់មួយ។</b> តាមរយៈការបើកសេវាកម្មនេះ មានន័យថាអ្នកយល់ព្រម <a href=%1$s>កិច្ចព្រមព្រៀងអ្នកប្រើប្រាស់ការសង្ខេបការហៅទូរសព្ទ</a> និង <a href=%2$s>គោលការណ៍ឯកជនភាពការសង្ខេបការហៅទូរសព្ទរបស់យើងខ្ញុំ</a>។\" Data:0,631\n      (zh-rHK) (styled string) \"歡迎使用「通話摘要」。「通話摘要」支援在通話過程中自動錄音，並生成通話主題與摘要內容。<br/><br/><b>為實現上述功能，本服務需連網並將通話語音傳輸至第三方雲端處理，為滿足合規要求，轉寫內容會在雲端儲存一段時間後刪除。</b>啟用該服務，即表示您同意上述內容及我們的<a href=%1$s>通話摘要用戶協議</a>與<a href=%2$s>通話摘要私隱政策</a>\" Data:0,187\n      (mk-rMK) (styled string) \"Со Резиме на повик можете автоматски да снимате повици и да создавате теми и резимеа на повик за време на повици.<br/><br/><b>За да ви ги обезбеди овие функции, оваа услуга треба да се поврзе на интернет и ќе го пренесе аудиото на повик за обработка кај услуги во cloud на трета страна. За да се исполнат регулаторните барања, транскриптите од повик се складираат во cloud одредено време.</b> Со вклучување на оваа услуга, се согласувате со <a href=%1$s>Корисничкиот договор на Резиме на повик</a> и <a href=%2$s>Политиката за приватност на Резиме на повик</a>.\" Data:0,560\n      (ur-rPK) (styled string) \"کال کے خلاصے کے ساتھ، آپ کال کے دوران خودکار طور پر کال ریکارڈ کر سکتے ہیں اور کال کے عنوانات اور خلاصے بنا سکتے ہیں۔<br/><br/><b>یہ فیچر فراہم کرنے کے لیے، اس سروس کو نیٹ ورک سے منسلک ہونے کی ضرورت ہوتی ہے اور یہ کال آڈیو کو فریق ثالث کلاؤڈ سروس کو پروسیسنگ کے لیے منتقل کرے گی۔ ریگولیٹری تقاضوں کو پورا کرنے کے لیے، کال ٹرانسکرپٹ کو ایک مدت کے لیے کلاؤڈ میں محفوظ کیا جاتا ہے۔</b> اس سروس کو آن کر کے، آپ ہمارے <a href=%1$s>کال خلاصہ کا صارف معاہدہ</a> اور <a href=%2$s>کال خلاصہ کی رازداری پالیسی</a> سے اتفاق کرتے ہیں۔\" Data:0,521\n      (sq-rAL) (styled string) \"Me Përmbledhjen e Thirrjeve, ju mund të regjistroni automatikisht thirrjet dhe të krijoni tema dhe përmbledhje të thirrjeve gjatë thirrjeve.<br/><br/><b>Për të ofruar këto funksione, ky shërbim duhet të lidhet me rrjetin dhe do të transferojë audion e thirrjes në një shërbim cloud të palës së tretë për përpunim. Për të përmbushur kërkesat rregullatore, transkriptet e thirrjeve ruhen në cloud për një periudhë kohore.</b> Duke e aktivizuar këtë shërbim, ju bini dakord me <a href=%1$s>Marrëveshjen tonë të Përdoruesit të Përmbledhjes së Thirrjeve</a> dhe <a href=%2$s>Politikën e Privatësisë së Përmbledhjes së Thirrjeve</a>.\" Data:0,626\n      (iw-rIL) (styled string) \"'סיכום שיחה' מאפשר להקליט שיחות וליצור נושאי שיחה וסיכומים תוך כדי שיחה באופן אוטומטי.<br/><br/><b>כדי לספק את המאפיינים האלה, שירות זה צריך להתחבר לרשת, והוא יעביר את תוכן השמע של השיחה לשירות ענן חיצוני לצורך עיבוד. כדי לעמוד בדרישות הרגולציה, תמלולי השיחות מאוחסנים בענן למשך פרק זמן מסוים.</b>הפעלת מאפיין זה מהווה הסכמה <a href=%1$s>להסכם המשתמש עבור 'סיכום שיחה'</a> וגם <a href=%2$s>למדיניות הפרטיות עבור 'סיכום שיחה'</a>.\" Data:0,428\n      (hy-rAM) (styled string) \"Զանգերի ամփոփման միջոցով դուք կարող եք ավտոմատ կերպով ձայնագրել զանգերը և ստեղծել զանգերի թեմաներ ու ամփոփումներ զանգերի ընթացքում։<br/><br/><b>Այս գործառույթները տրամադրելու համար այս ծառայությունը պետք է միանա ցանցին և փոխանցի զանգերի աուդիոն երրորդ կողմի Cloud ծառայության՝ մշակման համար։ Կարգավորող պահանջները բավարարելու համար զանգերի վերծանումները պահվում են Cloud-ում որոշակի ժամանակահատվածում։</b> Այս ծառայությունը միացնելով՝ դուք' համաձայնում եք մեր <a href=%1$s>Զանգերի ամփոփագրի օգտագործողի պայմանագրի</a> և <a href=%2$s>Զանգերի ամփոփագրի գաղտնիության քաղաքականության</a> հետ։\" Data:0,587\n      (my-rMM) (styled string) \"ခေါ်ဆိုမှုအကျဉ်းချုပ်တွင် ဖုန်းပြောစဉ် ခေါ်ဆိုမှုများကို အလိုအလျောက်အသံသွင်းပြီး ခေါ်ဆိုမှုအကြောင်းအရာများနှင့် အကျဉ်းချုပ်များ ဖန်တီးနိုင်သည်။<br/><br/><b>ဤအင်္ဂါရပ်များပံ့ပိုးနိုင်ရန် ဤဝန်ဆောင်မှုက ကွန်ရက်ချိတ်ပြီး ခေါ်ဆိုမှုအသံကို ပြင်ပပါတီကလောက်ဝန်ဆောင်မှုသို့ ဆောင်ရွက်ရန် လွှဲပြောင်းနိုင်သည်။ ဥပဒေလိုအပ်ချက်များနှင့်ကိုက်ညီရန် ခေါ်ဆိုမှုစာသားများကို ကလောက်၌ ကာလတစ်ခုတာ သိမ်းထားပါမည်။</b> ဤအင်္ဂါရပ်ကို ဖွင့်ခြင်းဖြင့် သင်သည် ကျွန်ုပ်တို့၏ <a href=%1$s>ခေါ်ဆိုမှုအကျဉ်းချုပ် အသုံးပြုသူသဘောတူညီချက်</a> နှင့် <a href=%2$s>ခေါ်ဆိုမှုအကျဉ်းချုပ် ကိုယ်ရေးအချက်အလက်လုံခြုံမှုမူဝါဒ</a> ကို သဘောတူရာရောက်သည်။\" Data:0,605\n      (zh-rCN) (styled string) \"欢迎使用通话摘要。通话摘要支持在通话过程中自动录音，并生成通话主题与摘要内容。<br/><br/><b>为实现上述功能，本服务需联网并将通话语音传输至第三方云端处理，为满足合规要求，转写内容会在云端存储一段时间后删除。</b>启用该服务，即表示您同意上述内容及我们的<a href=%1$s>通话摘要用户协议</a>与<a href=%2$s>通话摘要隐私政策</a>\" Data:0,183\n      (pa-rIN) (styled string) \"ਕਾਲ ਦੇ ਸਾਰ ਨਾਲ, ਤੁਸੀਂ ਕਾਲਾਂ ਦੌਰਾਨ ਆਪਣੇ ਆਪ ਕਾਲਾਂ ਰਿਕਾਰਡ ਕਰ ਸਕਦੇ ਹੋ ਅਤੇ ਕਾਲ ਦੇ ਸਿਰਲੇਖ ਅਤੇ ਸਾਰ ਸਿਰਜ ਸਕਦੇ ਹੋ।<br/><br/><b>ਇਹ ਸਹੂਲਤਾਂ ਪ੍ਰਦਾਨ ਕਰਨ ਲਈ, ਇਸ ਸੇਵਾ ਨੂੰ ਨੈੱਟਵਰਕ ਨਾਲ ਕਨੈਕਟ ਕਰਨਾ ਪਵੇਗਾ ਅਤੇ ਪ੍ਰੋਸੈੱਸ ਕਰਨ ਲਈ ਕਾਲ ਆਡੀਓ ਨੂੰ ਤੀਜੀ ਧਿਰ ਕਲਾਉਡ ਸੇਵਾ ਨੂੰ ਟ੍ਰਾਂਸਫ਼ਰ ਕਰਨਾ ਪਵੇਗਾ। ਨਿਯਮਿਤ ਲੋੜਾਂ ਨੂੰ ਪੂਰਾ ਕਰਨ ਲਈ, ਕਾਲ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟਸ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਕਲਾਉਡ ਵਿੱਚ ਸਟੋਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।</b> ਇਸ ਸੇਵਾ ਨੂੰ ਚਾਲੂ ਕਰਕੇ, ਤੁਸੀਂ ਸਾਡੇ <a href=%1$s>ਕਾਲ ਸਾਰ ਦਾ ਵਰਤੋਂਕਾਰ ਸਮਝੌਤਾ</a> ਅਤੇ <a href=%2$s>ਕਾਲ ਸਾਰ ਦੀ ਪਰਦੇਦਾਰੀ ਨੀਤੀ</a> ਲਈ ਸਹਿਮਤੀ ਦੇ ਰਹੇ ਹੋ।\" Data:0,506\n      (ta-rIN) (styled string) \"அழைப்புச் சுருக்கத்துடன் உங்களால் தானாகஇவ் அழைப்புகளை ரெக்கார்டு செய்ய முடியும் மற்றும் அழைப்பின்போது அழைப்புத் தலைப்புகளையும் சுருக்கங்களையும் உருவாக்க முடியும்.<br/><br/><b>இந்த அம்சங்களை வழங்குவதற்கு, இந்தச் சேவையானது நெட்வொர்க்கில் இணைந்திட வேண்டும் மற்றும் அழைப்பு ஆடியோவானது மூன்றாம் தரப்பு கிளவுட் சேவைக்கு செயலாக்குவதற்காக அனுப்பப்படும். ஒழுங்குமுறைத் தேவைகளைப் பூர்த்தி செய்வதற்காக அழைப்பு டிரான்ஸ்கிரிப்ட்கள் குறிப்பிட்ட காலத்திற்கு கிளவுட்டில் சேமிக்கப்படும்.</b> இந்தச் சேவையை ஆன் செய்வதன் மூலம் எங்களது <a href=%1$s>அழைப்புச் சுருக்க பயனர் ஒப்பந்தம்</a> மற்றும் <a href=%2$s>அழைப்புச் சுருக்க தனியுரிமைக் கொள்கையை</a> ஏற்கிறீர்கள்.\" Data:0,643\n      (ne-rIN) (styled string) \"कल सारांशको साथ, तपाईंले कलहरू स्वचालित रूपमा रेकर्ड गर्न सक्नुहुन्छ र कलको समयमा कल विषयहरू र सारांशहरू सिर्जना गर्न सक्नुहुन्छ।<br/><br/><b>यी सुविधाहरू प्रदान गर्न, यो सेवा नेटवर्कमा जडान हुन आवश्यक छ र प्रशोधनको लागि कल अडियो तेस्रो पक्ष क्लाउड सेवामा स्थानान्तरण गर्नेछ। नियामक आवश्यकताहरू पूरा गर्न, कल ट्रान्सक्रिप्टहरू समय अवधिको लागि क्लाउडमा भण्डारण गरिन्छन्।</b> यो सेवा सक्रिय गरेर, तपाईं हाम्रो <a href=%1$s>कल सारांश प्रयोगकर्ता सम्झौता</a> र <a href=%2$s>कल सारांश गोपनीयता नीति</a>मा सहमत हुनुहुन्छ।\" Data:0,514\n      (te-rIN) (styled string) \"కాల్ సారాంశంతో, మీరు కాల్‌లను స్వయంచాలకంగా రికార్డ్ చేయగలరు మరియు కాల్‌లు మాట్లాడుతున్నప్పుడు కాల్ టాపిక్స్ మరియు సారాంశాలను రూపొందించగలరు.<br/><br/><b>ఈ ఫీచర్‌లను అందించడానికి, ఈ సేవ నెట్‌వర్క్‌కు కనెక్ట్ కావాలి మరియు ప్రాసెసింగ్ కోసం కాల్ ఆడియోను మూడవ పక్ష క్లౌడ్ సేవకు బదిలీ చేస్తుంది. రెగ్యులటరీ ఆవశ్యకతలకు అనుకూలంగా ఉండేందుకు, కొంత సమయంపాటు కాల్ ట్రాన్‌స్క్రిప్ట్‌లు క్లౌడ్‌లో నిల్వ చేయబడతాయి.</b> ఈ సేవను ఆన్ చేయడం ద్వారా, మీరు మా <a href=%1$s>కాల్ సారాంశం వినియోగదారు ఒప్పందం</a> మరియు <a href=%2$s>కాల్ సారాంశం గోప్యతా విధానం</a> అంగీకరిస్తున్నారు.\" Data:0,555\n      (ml-rIN) (styled string) \"കോൾ സംഗ്രഹം ഉപയോഗിച്ച്, കോൾ ചെയ്തുകൊണ്ടിരിക്കുമ്പോൾ കോളുകൾ സ്വയമേവ റെക്കോർഡ് ചെയ്യാനും കോൾ വിഷയങ്ങളും സംഗ്രഹങ്ങളും തയ്യാറാക്കാനും നിങ്ങൾക്ക് സാധിക്കും.<br/><br/><b>ഈ ഫീച്ചറുകൾ ലഭ്യമാക്കുന്നതിന്, ഈ സേവനത്തിന് നെറ്റ്‌വർക്ക് കണക്ഷൻ ആവശ്യമാണ്, കൂടാതെ പ്രോസസ്സിംഗിനായി കോൾ ഓഡിയോ ഒരു മൂന്നാം കക്ഷി ക്ലൗഡ് സേവനത്തിലേക്ക് കൈമാറുകയും ചെയ്യും. നിയമപരമായ ആവശ്യകതകൾ പാലിക്കുന്നതിനായി, കോൾ ട്രാൻസ്ക്രിപ്റ്റുകൾ കുറച്ചു കാലത്തേക്ക് ക്ലൗഡിൽ സൂക്ഷിക്കുന്നതാണ്.</b> ഈ സേവനം ഓൺ ചെയ്യുന്നതിലൂടെ, ഞങ്ങളുടെ <a href=%1$s>കോൾ സംഗ്രഹ ഉപയോക്തൃ ഉടമ്പടി</a>, <a href=%2$s>കോൾ സംഗ്രഹ സ്വകാര്യതാ നയം</a> എന്നിവ നിങ്ങൾ അംഗീകരിക്കുന്നു.\" Data:0,603\n      (bn-rIN) (styled string) \"কল সামারি-র মাধ্যমে আপনি অটোমেটিক কল রেকর্ড করতে পারেন এবং কলের সময় আলোচনার বিষয়বস্তু ও সারাংশ তৈরি করতে পারেন।<br/><br/><b>এই সুবিধাগুলো প্রদান করার জন্য সার্ভিস নেটওয়ার্কের সাথে কানেক্ট হতে হয় এবং প্রসেস করার জন্য কলের অডিও একটি তৃতীয় পক্ষের ক্লাউড সার্ভিস ট্রান্সফার করতে হয়। আইনি বা নিয়ন্ত্রণমূলক প্রয়োজনীয়তা পূরণের লক্ষ্যে, কলের ট্রান্সক্রিপ্ট নির্দিষ্ট সময়ের জন্য ক্লাউডে সেভ করা হয়।</b> এই সার্ভি চালু করার অর্থ আপনি আমাদের<a href=%1$s>কল সামারি ব্যবহারকারীর চুক্তি</a> এবং <a href=%2$s>কল সামারি গোপনীয়তা নীতি</a>-র সাথে রাজি হয়েছে।\" Data:0,539\n      (en-rIN) (styled string) \"With Call summary, you can automatically record calls and create call topics and summaries during calls.<br/><br/><b>To provide these features, this service needs to connect to the network and will transfer call audio to a third party cloud service for processing. To meet regulatory requirements, call transcripts are stored in the cloud for a period of time.</b> By turning on this service, you're agreeing to our <a href=%1$s>Call Summary User Agreement</a> and <a href=%2$s>Call Summary Privacy Policy</a>.\" Data:0,509\n      (kn-rIN) (styled string) \"ಕರೆ ಸಾರಾಂಶದ ಮೂಲಕ, ನೀವು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಕರೆಗಳನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಬಹುದು ಹಾಗೂ ಕರೆಗಳ ಸಂದರ್ಭದಲ್ಲಿ ಕರೆ ವಿಷಯಗಳನ್ನು ಹಾಗೂ ಸಾರಾಂಶಗಳನ್ನು ರಚಿಸಬಹುದು.<br/><br/><b>ಈ ಫೀಚರ್‌ಗಳನ್ನು ಒದಗಿಸಲು, ಈ ಸೇವೆಯನ್ನು ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಕನೆಕ್ಟ್ ಮಾಡಬೇಕಾಗುತ್ತದೆ ಹಾಗೂ ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಲು ಆಡಿಯೊ ಕರೆಯನ್ನು ಥರ್ಡ್‌ ಪಾರ್ಟಿ ಕ್ಲೌಡ್‌ಗೆ ವರ್ಗಾಯಿಸಬೇಕಾಗುತ್ತದೆ. ನಿಯಂತ್ರಕ ಅಗತ್ಯಗಳಿಗೆ ಬದ್ಧವಾಗಿರಲು, ಕೆಲವು ಅವಧಿಯ ತನಕ ಕರೆ ಲಿಪ್ಯಂತರಗಳನ್ನು ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗುತ್ತದೆ.</b> ಈ ಸೇವೆಯನ್ನು ಆನ್ ಮಾಡುವ ಮೂಲಕ, ನೀವು ನಮ್ಮ <a href=%1$s>ಕರೆ ಸಾರಾಂಶ ಬಳಕೆದಾರ ಒಪ್ಪಂದ</a> ಮತ್ತು<a href=%2$s>ಕರೆ ಸಾರಾಂಶ ಗೌಪ್ಯತೆ ನೀತಿ</a>ಗಳಿಗೆ ಸಮ್ಮತಿಸುತ್ತಿದ್ದೀರಿ.\" Data:0,550\n      (mr-rIN) (styled string) \"कॉल सारांशाच्या साहाय्याने, तुम्ही कॉल चालू असताना आपोआप कॉल रेकॉर्ड करू शकता आणि कॉलचे विषय व सारांश तयार करू शकता.<br/><br/><b>ही वैशिष्ट्ये प्रदान करण्यासाठी, या सेवेला नेटवर्कशी कनेक्ट करणे आवश्यक आहे आणि ती कॉल ऑडिओ प्रक्रियेसाठी थर्ड-पार्टी क्लाऊड सेवेवर हस्तांतरित करेल. नियामक आवश्यकतांची पूर्तता करण्यासाठी, कॉल ट्रान्सक्रिप्ट्स ठराविक कालावधीसाठी क्लाऊडमध्ये स्टोअर केले जातात.</b> ही सेवा चालू करून, तुम्ही आमच्या <a href=%1$s>कॉल सारांश वापरकर्ता करार</a> आणि <a href=%2$s>कॉल सारांश गोपनीयता धोरण</a> यांना सहमती देत ​​आहात.\" Data:0,536\n      (or-rIN) (styled string) \"କଲ୍ ସାରାଂଶ ସହିତ, ଆପଣ ସ୍ୱତଃ ଭାବରେ କଲ୍ ରେକର୍ଡ କରିପାରିବେ ଏବଂ କଲ୍ ସମୟରେ ବିଷୟ ଓ ସାରାଂଶ ପ୍ରସ୍ତୁତ କରିପାରିବେ।<br/><br/><b>ଏହି ଫିଚରଗୁଡ଼ିକ ପ୍ରଦାନ କରିବା ପାଇଁ, ଏହି ସେବା ନେଟୱାର୍କ ସହିତ ସଂଯୁକ୍ତ ହେବା ଦରକାର ଏବଂ ପ୍ରକ୍ରିୟାକରଣ ପାଇଁ କଲ୍ ଅଡିଓକୁ ଏକ ତୃତୀୟ-ପକ୍ଷ କ୍ଲାଉଡ୍ ସେବାକୁ ସ୍ଥାନାନ୍ତର କରିବ। ରେଗୁଲେଟୋରୀ ଆବଶ୍ୟକତା ପୂରଣ କରିବା ପାଇଁ, କଲ୍ ଟ୍ରାନ୍ସକ୍ରିପ୍ଟଗୁଡ଼ିକୁ କିଛି ସମୟ ପାଇଁ କ୍ଲାଉଡ୍‌ରେ ସଂରକ୍ଷିତ ରଖାଯାଏ।</b> ଏହି ସେବାକୁ ଚାଲୁ କରିବା ଦ୍ୱାରା, ଆପଣ ଆମର <a href=%1$s>କଲ୍ ସାରାଂଶ ଉପଭୋକ୍ତା ଚୁକ୍ତି</a> ଏବଂ <a href=%2$s>କଲ୍ ସାରାଂଶ ଗୋପନୀୟତା ନୀତି</a> ସହିତ ସହମତ ହେଉଛନ୍ତି।\" Data:0,524\n      (ur-rIN) (styled string) \"کال کے خلاصے کے ساتھ، آپ کال کے دوران خودکار طور پر کال ریکارڈ کر سکتے ہیں اور کال کے عنوانات اور خلاصے بنا سکتے ہیں۔<br/><br/><b>یہ فیچر فراہم کرنے کے لیے، اس سروس کو نیٹ ورک سے منسلک ہونے کی ضرورت ہوتی ہے اور یہ کال آڈیو کو فریق ثالث کلاؤڈ سروس کو پروسیسنگ کے لیے منتقل کرے گی۔ ریگولیٹری تقاضوں کو پورا کرنے کے لیے، کال ٹرانسکرپٹ کو ایک مدت کے لیے کلاؤڈ میں محفوظ کیا جاتا ہے۔</b> اس سروس کو آن کر کے، آپ ہمارے <a href=%1$s>کال خلاصہ کا صارف معاہدہ</a> اور <a href=%2$s>کال خلاصہ کی رازداری پالیسی</a> سے اتفاق کرتے ہیں۔\" Data:0,521\n      (as-rIN) (styled string) \"কল সাৰাংশৰ সৈতে আপুনি কলৰ সময়ত স্বয়ংক্ৰিয়ভাৱে কল ৰেকৰ্ড আৰু কল বিষয় আৰু সাৰাংশসমূহ সৃষ্টি কৰিব পাৰে।<br/><br/><b>এই বৈশিষ্ট্যসমূহ প্ৰদান কৰিবলৈ, এই সেৱাই নেটৱৰ্কৰ সৈতে সংযোগ কৰিব লাগিব আৰু সংসাধনৰ বাবে কল অডিঅ' এটা তৃতীয় পক্ষৰ ক্লাউড সেৱালৈ স্থানান্তৰ কৰিব। বিধিনিয়ামক প্ৰয়োজনীয়তাসমূহ পূৰণ কৰিবলৈ কল ট্ৰান্সক্ৰিপ্টসমূহ ক্লাউডত এক সময়কালৰ বাবে সঞ্চয় কৰা হয়।</b> এই সেৱা অন কৰি আপুনি আমাৰ <a href=%1$s>কল সাৰাংশৰ ব্যৱহাৰকাৰী চুক্তি</a> আৰু <a href=%2$s>কল সাৰাংশৰ গোপনীয়তাৰ নীতি</a>-ত সন্মত হৈছে।\" Data:0,499\n      (gu-rIN) (styled string) \"Call Summary (કૉલ સારાંશ) સુવિધા વડે, તમે આપમેળે કૉલ રેકોર્ડ કરી શકો છો અને કૉલ દરમિયાન તેના વિષયો તથા સારાંશ તૈયાર કરી શકો છો.<br/><br/><b>આ સુવિધાઓ પૂરી પાડવા માટે, આ સેવાએ નેટવર્ક સાથે કનેક્ટ થવું જરૂરી છે અને તે પ્રોસેસિંગ માટે કૉલના ઓડિયોને થર્ડ-પાર્ટી ક્લાઉડ સેવા પર ટ્રાન્સફર કરશે. નિયમનકારી જરૂરિયાતોને પૂર્ણ કરવા માટે, કૉલના ટ્રાન્સક્રિપ્ટ્સ અમુક સમયગાળા માટે ક્લાઉડમાં સંગ્રહિત કરવામાં આવે છે.</b> આ સેવા ચાલુ કરીને, તમે અમારા <a href=%1$s>Call Summary User Agreement</a> (કૉલ સારાંશ ઉપયોગકર્તા કરાર) અને <a href=%2$s>કૉલ સારાંશ પ્રાઇવસી પોલિસી</a> સાથે સંમત થાઓ છો.\" Data:0,575\n      (ne-rNP) (styled string) \"कल सारांशको साथ, तपाईंले कलहरू स्वचालित रूपमा रेकर्ड गर्न सक्नुहुन्छ र कलको समयमा कल विषयहरू र सारांशहरू सिर्जना गर्न सक्नुहुन्छ।<br/><br/><b>यी सुविधाहरू प्रदान गर्न, यो सेवा नेटवर्कमा जडान हुन आवश्यक छ र प्रशोधनको लागि कल अडियो तेस्रो पक्ष क्लाउड सेवामा स्थानान्तरण गर्नेछ। नियामक आवश्यकताहरू पूरा गर्न, कल ट्रान्सक्रिप्टहरू समय अवधिको लागि क्लाउडमा भण्डारण गरिन्छन्।</b> यो सेवा सक्रिय गरेर, तपाईं हाम्रो <a href=%1$s>कल सारांश प्रयोगकर्ता सम्झौता</a> र <a href=%2$s>कल सारांश गोपनीयता नीति</a>मा सहमत हुनुहुन्छ।\" Data:0,514\n      (pt-rBR) (styled string) \"Com o Resumo de chamadas, você pode gravar automaticamente as chamadas e criar tópicos e resumos durante elas.<br/><br/><b>Para fornecer estes recursos, este serviço precisa se conectar à rede e irá transferir o áudio da chamada para um serviço na nuvem de terceiros para processamento. Para atender a requisitos regulatórios, as transcrições de chamadas são armazenadas na nuvem por um período.</b> Ao ativar este recurso, estará a aceitar o nosso <a href=%1$s>Contrato do Usuário do Resumo de Chamadas</a> e a <a href=%2$s>Política de Privacidade do Reusmo de Chamadas</a>.\" Data:0,574\n      (fa-rIR) (styled string) \"با خلاصه تماس می‌توانید تماس‌ها را به‌صورت خودکار ضبط کنید و هنگام تماس، موضوع و خلاصه تماس را ایجاد کنید.<br/><br/><b>برای ارائه این قابلیت‌ها، این سرویس باید به شبکه متصل شود و صدای تماس را برای پردازش به یک سرویس ابری شخص ثالث منتقل کند. برای رعایت الزامات قانونی، متن تماس‌ها برای مدت‌زمان مشخصی در فضای ابری ذخیره می‌شود.</b> با فعال کردن این سرویس، شما با <a href=%1$s>توافق‌نامه کاربر «خلاصه تماس»</a> و <a href=%2$s>سیاست حفظ حریم خصوصی «خلاصه تماس»</a> موافقت می‌کنید.\" Data:0,476\n      (gl-rES) (styled string) \"Con Resumo de chamadas, podes gravar chamadas automaticamente e crear temas e resumos de chamadas durante as mesmas.<br/><br/><b>Para ofrecer estas funcións, este servizo necesita conectarse á rede e trsnferirá o audio das chamadas a un servizo na nube de terceiros para o seu procesamento. Para cumprir cos requisitos normativos, as transcripcións das chamadas almacénanse na nube durante un período de tempo.</b> Ao activar este servizo, aceptas o noso <a href=%1$s>Acordo de Usuario do Resumo de chamadas</a> e a nosa <a href=%2$s>Política de privacidade do Resumo de chamadas</a>.\" Data:0,583\n      (eu-rES) (styled string) \"Deien laburpenaren bidez, deiak automatikoki graba ditzakezu, baita deietan zehar gaiak eta laburpenak sortu ere.<br/><br/><b>Funtzio horiek eskaintzeko, zerbitzuak sarera konektatu behar du, eta deiaren audioa hirugarren baten hodei-zerbitzu batera transferituko du prozesatzeko. Araudi-eskakizunak betetzeko, deien transkripzioak hodeian gordetzen dira denbora-tarte batez.</b> Zerbitzu hau aktibatzean, <a href=%1$s>Deien laburpenaren erabiltzaile-akordioa</a> eta <a href=%2$s>Deien laburpenaren pribatutasun-politika</a> onartzen dituzu.\" Data:0,541\n      (es-rUS) (styled string) \"Con Resumen de llamadas, puede grabar llamadas automáticamente y crear temas y resúmenes de llamadas durante las mismas.<br/><br/><b>Para ofrecer estas funciones, este servicio necesita conectarse a la red y transferirá el audio de las llamadas a un servicio en la nube de terceros para su procesamiento. Para cumplir con los requisitos normativos, las transcripciones de las llamadas se almacenan en la nube durante un periodo de tiempo.</b> Al activar este servicio, acepta nuestro <a href=%1$s>Acuerdo de Usuario de Resumen de Llamadas</a> y nuestra <a href=%2$s>Política de Privacidad de Resumen de Llamadas</a>.\" Data:0,615\n      (mt-rMT) (styled string) \"Grazzi għat-Taqsiriet tas-sejħiet tista' tirreġistra s-sejħiet u tislet is-suġġett u t-taqsira tas-sejħa waqt is-sejħa nnifisha.<br/><br/><b>Das-servizz jeħtieġlu jaqbad mal-internet u se jibgħat il-ħoss tas-sejħa lil servizz tal-cloud barrani biex jipproċessah biex jaħdem kif suppost. Biex nimxu ma' dak li jitolbu minna l-liġijiet, it-traskrizzjonijiet tas-sejħiet se jinżammu għal xi żmien fil-cloud.</b> Meta tixgħel das-servizz tkun qed taqbel mal-<a href=%1$s>Ftehim tal-Utent tat-Taqsiriet tas-Sejħiet</a> u mal-<a href=%2$s>Politika tal-Privatezza tat-Taqsiriet tas-Sejħiet</a>.\" Data:0,586\n      (pt-rPT) (styled string) \"Com o Resumo de chamadas, pode gravar automaticamente as chamadas e criar tópicos e resumos durante elas.<br/><br/><b>Para fornecer estes recursos, este serviço precisa se ligar à rede e irá transferir o áudio da chamada para um serviço na nuvem de terceiros para processamento. Para atender a requisitos regulatórios, as transcrições de chamadas são armazenadas na nuvem por um período.</b> Ao ativar este recurso, estará a aceitar o nosso <a href=%1$s>Contrato do Utilizador do Resumo de Chamadas</a> e a <a href=%2$s>Política de Privacidade do Reusmo de Chamadas</a>.\" Data:0,569\n      (en-rAU) (styled string) \"With Call summary, you can automatically record calls and create call topics and summaries during calls.<br/><br/><b>To provide these features, this service needs to connect to the network and will transfer call audio to a third party cloud service for processing. To meet regulatory requirements, call transcripts are stored in the cloud for a period of time.</b> By turning on this service, you're agreeing to our <a href=%1$s>Call Summary User Agreement</a> and <a href=%2$s>Call Summary Privacy Policy</a>.\" Data:0,509\n      (zh-rTW) (styled string) \"歡迎使用「通話摘要」。「通話摘要」支援在通話過程中自動錄音，並生成通話主題與摘要內容。<br/><br/><b>為實現上述功能，本服務需連網並將通話語音傳輸至第三方雲端處理，為滿足合規要求，轉寫內容會在雲端儲存一段時間後刪除。</b>啟用該服務，即表示您同意上述內容及我們的<a href=%1$s>通話摘要用戶協議</a>與<a href=%2$s>通話摘要隱私政策</a>\" Data:0,187\n      (ms-rMY) (styled string) \"Dengan Ringkasan panggilan, anda boleh merakam panggilan secara automatik serta menjana topik dan ringkasan panggilan semasa panggilan berlangsung.<br/><br/><b>Untuk menyediakan ciri-ciri ini, perkhidmatan ini perlu bersambung ke rangkaian dan akan memindahkan audio panggilan ke perkhidmatan cloud pihak ketiga untuk tujuan pemprosesan. Bagi mematuhi keperluan kawal selia, transkrip panggilan disimpan di cloud untuk tempoh masa tertentu.</b> Dengan mengaktifkan perkhidmatan ini, anda bersetuju dengan <a href=%1$s>Perjanjian Pengguna Ringkasan Panggilan</a> dan <a href=%2$s>Dasar Privasi Ringkasan Panggilan</a> kami.\" Data:0,621\n      (az-rAZ) (styled string) \"Zəng xülasəsi ilə siz zəngləri avtomatik yaza və zənglər zamanı zəng mövzuları və xülasələri yarada bilərsiniz.<br/><br/><b>Bu funksiyaları təmin etmək üçün bu xidmət şəbəkəyə qoşulmalı və emal üçün zəng səsini üçüncü tərəfin cloud xidmətinə ötürməlidir. Tənzimləyici tələblərə cavab vermək üçün zəng transkriptləri müəyyən müddət ərzində cloud-da saxlanılır.</b> Bu xidməti aktivləşdirməklə, <a href=%1$s>Zəng Xülasəsi İstifadəçi Sazişini</a> və <a href=%2$s>Zəng Xülasəsi Gizlilik Siyasətini</a> qəbul edirsiniz.\" Data:0,513\n      (kk-rKZ) (styled string) \"Қоңыраулар қорытындылары арқылы қоңырауларды автоматты түрде жазып алуға және қоңыраулар кезінде қоңырау тақырыптары мен қорытындыларын жасауға болады.<br/><br/><b>Бұл мүмкіндіктерді қамтамасыз ету үшін бұл қызмет желіге қосылуы керек және қоңырау дыбысын өңдеу үшін үшінші тарап cloud қызметіне жібереді. Реттеуші талаптарға сай болу үшін қоңырау транскрипциялары cloud-та белгілі бір уақыт аралығында сақталады.</b> Бұл қызметті қосу арқылы сіз біздің <a href=%1$s>Қоңыраулар қорытындылары Пайдаланушы Келісімі</a> және <a href=%2$s>Қоңыраулар қорытындылары Құпиялылық Саясаты</a> шарттарына келісесіз.\" Data:0,603\n      (uz-rUZ) (styled string) \"Qo‘ng‘iroqlar xulosasi yordamida siz qo‘ng‘iroqlarni avtomatik ravishda yozib olishingiz va qo‘ng‘iroqlar paytida qo‘ng‘iroq mavzulari va xulosalarini yaratishingiz mumkin.<br/><br/><b>Ushbu funksiyalarni taqdim etish uchun ushbu xizmat tarmoqqa ulanishi kerak va qo‘ng‘iroq audiosini qayta ishlash uchun uchinchi tomon bulut xizmatiga o‘tkazadi. Normativ talablarga javob berish uchun qo‘ng‘iroq transkriptlari ma‘lum vaqt davomida bulutda saqlanadi.</b> Ushbu xizmatni yoqish orqali siz bizning <a href=%1$s>Qo‘ng‘iroq Xulosasining Foydalanuvchi shartnomasi</a> va <a href=%2$s>Qo‘ng‘iroq Xulosasining Maxfiylik Siyosatiga</a> rozilik bildirasiz.\" Data:0,647\n    resource 0x7f10009b string/call_summary_privacy_dialog_title\n      () \"Call summary",
+      "tr": "Arama özeti"
+    },
+    "call_summary_setting_title": {
+      "en": "Call summary",
+      "tr": "Arama özeti"
+    },
+    "cellular_network_title": {
+      "en": "Cellular network debugging",
+      "tr": "Hücresel ağ hata ayıklama"
+    },
+    "change_data_sim_4g_only_prompt": {
+      "en": "SIM %1$s only supports 4G. When SIM %2$s isn't your default SIM for mobile data, SIM card might not work normally. Switch now?",
+      "tr": "SIM %1$s yalnızca 4G desteklidir. SIM %2$s sizin mobil veri için varsayılan SIM kartınız değilse, SIM kartı normal çalışmayabilir. Şimdi değiştirilsin mi?"
+    },
+    "china_mobile_palm_category": {
+      "en": "Carrier services",
+      "tr": "Operatör hizmetleri"
+    },
+    "china_mobile_palm_title": {
+      "en": "CMCC Online Service Hall",
+      "tr": "CMCC Çevrimiçi Hizmet Salonu"
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": "Temizle"
+    },
+    "close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "cmcc_ut_data_enable_prompt": {
+      "en": "This service requires mobile data connection. Turn it on to continue.",
+      "tr": "Bu hizmet mobil veri bağlantısına ihtiyaç duymaktadır. Devam etmek için veri bağlantısını açın."
+    },
+    "conditional_handover_dialog_title": {
+      "en": "Conditional handover",
+      "tr": "Şartlı devir"
+    },
+    "conditional_handover_summary": {
+      "en": "Use CHO for debugging. Only available when your protocol version is set to R16 or R17 and when provided by your carrier.",
+      "tr": "Hata ayıklama için CHO kullanın: Yalnızca protokol sürümü R16'ya veya R17'ye ayarlandığında ve operatörünüz tarafından sağlandığında geçerlidir."
+    },
+    "conditional_handover_switch_title": {
+      "en": "Conditional handover",
+      "tr": "Şartlı devir"
+    },
+    "confirm_phone_number": {
+      "en": "Confirm phone numbers",
+      "tr": "Telefon numaralarını doğrula"
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "coverage_enhancement_category_title": {
+      "en": "Coverage enhancement",
+      "tr": "Kapsam geliştirme"
+    },
+    "data_enable_always_warn": {
+      "en": "Ask whether to use mobile data",
+      "tr": "Mobil verinin kullanıp kullanılmayacağını sor"
+    },
+    "data_enable_summary": {
+      "en": "Allow this device to use mobile data",
+      "tr": "Bu cihazın mobil veri kullanmasına izin ver"
+    },
+    "data_enable_warning": {
+      "en": "Allowing to always use mobile data may generate additional charges outside of your carrier plan. Connect anyway?",
+      "tr": "Her zaman mobil verinin kullanılmasına izin vermek operatör planınızın dışında ek ücretler oluşturabilir. Yine de bağlanılsın mı?"
+    },
+    "data_enabled": {
+      "en": "Mobile data",
+      "tr": "Mobil veri"
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": "Çin Geleneksel Takvimi"
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": "Tarih ve saati ayarla"
+    },
+    "debug_networking_category": {
+      "en": "Networking",
+      "tr": "Ağ"
+    },
+    "dial_settings_screen_title": {
+      "en": "Dialer settings",
+      "tr": "Çevirici ayarları"
+    },
+    "dialog_network_priority_title": {
+      "en": "Priority network",
+      "tr": "Öncelikli ağ"
+    },
+    "disable_esim_dialog_summary": {
+      "en": "If you turn off eSIM, you won't be able to use eSIM. Turn off anyway?",
+      "tr": "eSIM'i kapatırsanız eSIM 'i kullanamayacaksınız. Yine de kapatılsın mı?"
+    },
+    "disable_esim_dialog_title": {
+      "en": "Turn off eSIM",
+      "tr": "eSIM'i kapat"
+    },
+    "disable_esim_error_toast_message": {
+      "en": "Couldn't turn off eSIM",
+      "tr": "eSIM kapatılamadı"
+    },
+    "disable_esim_progress_activating_message": {
+      "en": "Turning off eSIM…",
+      "tr": "eSIM kapatılıyor…"
+    },
+    "disabled_by_admin": {
+      "en": "Disabled by administrator",
+      "tr": "Yönetici tarafından devre dışı bırakıldı"
+    },
+    "dsda_switch_summary": {
+      "en": "When in 5G network environment, allow both SIM cards to use mobile data and make calls simultaneously",
+      "tr": "5G ağ ortamındayken, her iki SIM kartın da mobil verileri kullanmasına ve aynı anda arama yapmasına izin verin"
+    },
+    "dsda_switch_title": {
+      "en": "Dual active mode",
+      "tr": "Çift aktif mod"
+    },
+    "dual_4g_switch_summary": {
+      "en": "Allow 4G connectivity for both SIM slots",
+      "tr": "İki SIM yuvası için 4G bağlantısına izin verin"
+    },
+    "dual_4g_switch_title": {
+      "en": "Dual 4G",
+      "tr": "Çift 4G"
+    },
+    "dual_sim_smart_call_forward_summary": {
+      "en": "Forward calls to the other SIM when they can't be accepted",
+      "tr": "Kabul edilmediklerinde aramaları diğer SIM'e yönlendirin"
+    },
+    "dual_sim_smart_call_forward_title": {
+      "en": "Forward to the other SIM",
+      "tr": "Diğer SIM'e yönlendir"
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "enable_crbt_pref_summary": {
+      "en": "Don't show profile videos for incoming calls while testing",
+      "tr": "Test sırasında gelen aramalar için profil videolarını gösterme"
+    },
+    "enable_crbt_pref_title": {
+      "en": "Turn off profile videos for incoming calls",
+      "tr": "Gelen aramalar için profil videosunu kapat"
+    },
+    "enable_dual_4g_prompt_when_turn_on_volte": {
+      "en": "VoLTE requires 4G connectivity for both SIM slots. Switch to Dual 4G now?",
+      "tr": "VoLTE, her iki SIM yuvası için bağlantı gerektiriyor. Çift 4G özelliğine geçilsin mi?"
+    },
+    "enable_esim_dialog_summary": {
+      "en": "If you turn on eSIM, you won't be able to use your current SIM %s. Turn on eSIM anyway?",
+      "tr": "eSIM'i açarsanız mevcut SIM %s'i kullanamayacaksınız. eSIM yine de açılsın mı?"
+    },
+    "enable_esim_dialog_title": {
+      "en": "Turn on eSIM",
+      "tr": "eSIM'i aç"
+    },
+    "enable_esim_error_toast_message": {
+      "en": "Couldn't turn on eSIM",
+      "tr": "eSIM açılamadı"
+    },
+    "enable_esim_progress_activating_message": {
+      "en": "Turning on eSIM…",
+      "tr": "eSIM açılıyor…"
+    },
+    "enable_esim_summary": {
+      "en": "Disable SIM %s after turning on",
+      "tr": "Açtıktan sonra SIM %s devre dışı bırakın"
+    },
+    "enable_esim_title": {
+      "en": "Turn on eSIM",
+      "tr": "eSIM'i aç"
+    },
+    "enable_preferred_network_type_summary": {
+      "en": "View and set your network type in Settings > Mobile networks > SIM card",
+      "tr": "Ayarlar > Mobil ağlar > SIM kart menüsünde ağ türünüzü görüntüleyin ve ayarlayın"
+    },
+    "enable_preferred_network_type_title": {
+      "en": "Show preferred network type menu",
+      "tr": "Tercih edilen ağ türü menüsünü göster"
+    },
+    "enabled_by_admin": {
+      "en": "Enabled by administrator",
+      "tr": "Yönetici tarafından etkinleştirildi"
+    },
+    "enhanced_4g_lte_mode_off_failed": {
+      "en": "Couldn't turn off VoLTE.",
+      "tr": "VoLTE kapatılamadı."
+    },
+    "enhanced_4g_lte_mode_on_failed": {
+      "en": "Couldn't turn on VoLTE.",
+      "tr": "VoLTE açılamadı."
+    },
+    "enhanced_certainty_category_title": {
+      "en": "Deterministic networking enhancement",
+      "tr": "Deterministik ağ geliştirme"
+    },
+    "enter_esim_manager_title": {
+      "en": "Manage eSIM",
+      "tr": "eSIM'i yönet"
+    },
+    "enter_mep_esim_manager_title": {
+      "en": "Manage SIM",
+      "tr": "SIM'i yönet"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "esim_setting_title": {
+      "en": "eSIM settings",
+      "tr": "eSIM ayarları"
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "expand_button_title": {
+      "en": "Advanced",
+      "tr": "Gelişmiş"
+    },
+    "fiveg_hosted_mode_summary": {
+      "en": "Select best network automatically to save battery",
+      "tr": "Pil tasarrufu için en iyi ağı otomatik seç"
+    },
+    "fiveg_hosted_mode_title": {
+      "en": "5G Smart Switch",
+      "tr": "5G Akıllı Anahtar"
+    },
+    "fiveg_network_mode_default": {
+      "en": "Auto",
+      "tr": "Otomatik"
+    },
+    "fiveg_network_mode_nsa": {
+      "en": "NSA",
+      "tr": "NSA"
+    },
+    "fiveg_network_mode_sa_nsa": {
+      "en": "SA+NSA",
+      "tr": "SA+NSA"
+    },
+    "fiveg_network_mode_title": {
+      "en": "Select 5G network mode",
+      "tr": "5G ağ modunu seçin"
+    },
+    "fiveg_network_title": {
+      "en": "5G networks",
+      "tr": "5G ağları"
+    },
+    "fiveg_nrca_switch_summary": {
+      "en": "Improve 5G connection for testing environments",
+      "tr": "Test ortamları için 5G bağlantısını iyileştirin"
+    },
+    "fiveg_nrca_switch_title": {
+      "en": "5G carrier aggregation",
+      "tr": "5G operatör birleştirme"
+    },
+    "fiveg_plus_switch_title": {
+      "en": "5G+",
+      "tr": "5G+"
+    },
+    "fiveg_sa_switch_open_dialog_content": {
+      "en": "5G connection might be unstable in standalone mode, which might affect telephony services. Turn on SA mode anyway?",
+      "tr": "5G bağlantısı, santral servislerini etkileyebilen bağımsız modda sabit olamayabilir. Bağımsız mod yine de açılsın mı?"
+    },
+    "fiveg_sa_switch_open_dialog_title": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "fiveg_sa_switch_summary": {
+      "en": "Use SA network on secondary SIM (only for testing)",
+      "tr": "İkinci SIM'de SA ağını kullanın (yalnızca test için)"
+    },
+    "fiveg_sa_switch_title": {
+      "en": "Use SA network",
+      "tr": "SA ağını kullan"
+    },
+    "fiveg_sa_switch_warning_toast": {
+      "en": "Reboot your device to apply changes",
+      "tr": "Değişiklikleri uygulamak için cihazınızı yeniden başlatın"
+    },
+    "fiveg_sa_vice_switch_title": {
+      "en": "SA on secondary SIM",
+      "tr": "İkinci SIM'de SA"
+    },
+    "fiveg_switch_title": {
+      "en": "Use 5G networks",
+      "tr": "5G ağlarını kullan"
+    },
+    "fiveg_vonr_switch_summary": {
+      "en": "Use VoNR in 5G network environments to improve calling experience. This feature is provided for testing purposes only.",
+      "tr": "Arama deneyimini iyileştirmek için 5G ağ ortamlarında VoNR kullanın. Bu özellik yalnızca test amaçlı sağlanmaktadır."
+    },
+    "fiveg_vonr_switch_title": {
+      "en": "VoNR settings",
+      "tr": "VoNR ayarları"
+    },
+    "fivega_dialog_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "fivega_dialog_summary": {
+      "en": "Turning on this feature may cause network compatibility issues. Turn on anyway?",
+      "tr": "Bu özelliğin açılması ağ uyumluluk sorunlarına neden olabilir. Yine de açılsın mı?"
+    },
+    "fivega_enhanced_network_gl_summary": {
+      "en": "Advanced 5G network connectivity for testing",
+      "tr": "Test için gelişmiş 5G ağ bağlantısı"
+    },
+    "fivega_enhanced_network_gl_title": {
+      "en": "5G+ network options",
+      "tr": "5G+ ağ seçenekleri"
+    },
+    "fivega_enhanced_network_summary": {
+      "en": "Advanced 5G network connectivity for testing",
+      "tr": "Test için gelişmiş 5G ağ bağlantısı"
+    },
+    "fivega_enhanced_network_title": {
+      "en": "5G-A network options",
+      "tr": "5G-A ağ seçenekleri"
+    },
+    "fivega_feature_dialog_ok": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "fivega_protocol_dialog_ok": {
+      "en": "Switch",
+      "tr": "Değiştir"
+    },
+    "fivega_switch_summary": {
+      "en": "Advanced 5G network connectivity for testing (available when provided by your carrier)",
+      "tr": "Test için gelişmiş 5G ağ bağlantısı (operatörünüz tarafından sağlandığında kullanılabilir)"
+    },
+    "fivega_switch_title": {
+      "en": "NR CA",
+      "tr": "NR CA"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "force_edit_apn_summary": {
+      "en": "When this feature is turned on, you'll be able to see and change hidden APNs. This feature is only for testing.",
+      "tr": "Bu özellik açıldığında gizli ANP'leri görebilecek ve değiştirebileceksiniz. Bu özellik yalnızca test etmek içindir."
+    },
+    "force_edit_apn_title": {
+      "en": "Force edit APN",
+      "tr": "APN'yi düzenlemeye zorla"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "full_power_mode_summary": {
+      "en": "Use PC1.5 for debugging. Only available when your protocol version is set to R16 or R17. Actual effect depends on your carrier network.",
+      "tr": "Hata ayıklama için PC1.5 kullanın. Yalnızca protokol sürümü R16'ya veya R17'ye ayarlandığında geçerlidir. Gerçek etki operatör ağına bağlıdır."
+    },
+    "full_power_mode_switch_title": {
+      "en": "Full power transmission",
+      "tr": "Tam güç iletimi"
+    },
+    "gsm_umts_network_preferences_dialogtitle": {
+      "en": "Network mode",
+      "tr": "Ağ modu"
+    },
+    "gsm_umts_network_preferences_title": {
+      "en": "Network mode",
+      "tr": "Ağ modu"
+    },
+    "hom_dialog_title": {
+      "en": "High order modulation",
+      "tr": "Yüksek dereceli modülasyon"
+    },
+    "hom_switch_summary": {
+      "en": "Use 1024QAM for debugging. Only available when your protocol version is set to R17.",
+      "tr": "Hata ayıklama için 1024QAM kullanın. Yalnızca protokol sürümü R17'ye ayarlandığında geçerlidir."
+    },
+    "hom_switch_title": {
+      "en": "1024QAM",
+      "tr": "1024QAM"
+    },
+    "intelligent_dual_sim_summary": {
+      "en": "Use mobile data of the secondary SIM to boost connection speed",
+      "tr": "Bağlantı hızını arttırmak içi ikincil SIM'in mobil verisini kullanın"
+    },
+    "intelligent_dual_sim_title": {
+      "en": "Smart dual SIM",
+      "tr": "Akıllı çift SIM"
+    },
+    "international_roaming_setting": {
+      "en": "Data roaming",
+      "tr": "Veri dolaşımı"
+    },
+    "last_sim_callback_summary": {
+      "en": "When making calls from call history, use a SIM card that was used during the previous call with this contact",
+      "tr": "Arama geçmişinden arama yaparken, bu kişi ile gerçekleştirilen son aramada kullanılan SIM kartını kullanın"
+    },
+    "last_sim_callback_title": {
+      "en": "Remember SIM preferences",
+      "tr": "SIM tercihlerini hatırla"
+    },
+    "low_latency_enhancement_category_title": {
+      "en": "Low latency enhancement",
+      "tr": "Düşük gecikme geliştirme"
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "miuix_accessibility_title": {
+      "en": "Title",
+      "tr": "Başlık"
+    },
+    "miuix_appcompat_accessibility_collapse_state": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_appcompat_accessibility_expand_state": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "miuix_appcompat_accessibility_finish_edit_action_mode": {
+      "en": "Exit editing mode",
+      "tr": "Düzenleme modundan çık"
+    },
+    "miuix_appcompat_accessibility_new_message": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "miuix_appcompat_accessibility_start_edit_action_mode": {
+      "en": "Enter editing mode",
+      "tr": "Düzenleme moduna gir"
+    },
+    "miuix_appcompat_action_mode_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_action_mode_title_empty": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_action_sheet_default_message": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_confirm_description": {
+      "en": "Confirm",
+      "tr": "Onayla"
+    },
+    "miuix_appcompat_delete_description": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "miuix_appcompat_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_deselect_all_description": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "miuix_appcompat_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_search_input_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "miuix_appcompat_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_all_description": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_item": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_show_dialog_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_popup_show_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_progressbar_loading": {
+      "en": "Just a sec…",
+      "tr": "Yükleniyor"
+    },
+    "miuix_sbl_tracking_progress_labe_pull_to_refresh": {
+      "en": "Pull down to refresh",
+      "tr": "Yenilemek için aşağı çekin"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshed": {
+      "en": "Refreshed successfully",
+      "tr": "Başarıyla yenilendi"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshing": {
+      "en": "Refreshing…",
+      "tr": "Yenileniyor…"
+    },
+    "miuix_sbl_tracking_progress_labe_release_to_refresh": {
+      "en": "Release to refresh",
+      "tr": "Yenilemek için bırakın"
+    },
+    "miuix_sbl_tracking_progress_labe_up_nodata": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_none": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh_fail": {
+      "en": "Couldn't load items",
+      "tr": "Ögeler yüklenemedi"
+    },
+    "miuix_show_password": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "miuix_stretchablewidget_collapsed": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_stretchablewidget_expanded": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "mobile_networks": {
+      "en": "Mobile network settings",
+      "tr": "Mobil ağ ayarları"
+    },
+    "mobile_settings_screen_title": {
+      "en": "Mobile data",
+      "tr": "Mobil veri"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "msim_general_setting": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "msim_setting_categery_title": {
+      "en": "SIM card settings",
+      "tr": "SIM kart ayarları"
+    },
+    "msim_setting_default_data": {
+      "en": "Data SIM",
+      "tr": "Veri SİM"
+    },
+    "msim_setting_default_data_description": {
+      "en": "Data SIM %d",
+      "tr": "Veri SIM %d"
+    },
+    "msim_setting_default_sms": {
+      "en": "SIM for SMS",
+      "tr": "SMS için SIM"
+    },
+    "msim_setting_default_sms_description": {
+      "en": "SIM %d for SMS",
+      "tr": "SMS için SIM %d"
+    },
+    "msim_setting_default_voice": {
+      "en": "Default for calls",
+      "tr": "Çağrılar için varsayılan"
+    },
+    "msim_setting_default_voice_description": {
+      "en": "SIM %d for calls",
+      "tr": "Aramalar için SIM %d"
+    },
+    "msim_setting_install_virtual_sim_install": {
+      "en": "Install",
+      "tr": "Yükle"
+    },
+    "msim_setting_install_virtual_sim_message": {
+      "en": "Install Mi Carrier Services to buy SIM cards and manage your carrier plan.",
+      "tr": "SIM kart satın almak ve operatör planını yönetmek için Mi Operatör Hizmetlerini kurun."
+    },
+    "msim_setting_install_virtual_sim_tip": {
+      "en": "Mi Carrier Services",
+      "tr": "Mi Operatör Hizmetleri"
+    },
+    "msim_setting_no_sim_indicator": {
+      "en": "No SIM card",
+      "tr": "SIM kart yok"
+    },
+    "msim_setting_no_sim_number": {
+      "en": "Not set",
+      "tr": "Ayarlı değil"
+    },
+    "msim_setting_no_sim_package_info": {
+      "en": "No balance info",
+      "tr": "Bakiye bilgisi yok"
+    },
+    "msim_setting_pop_text": {
+      "en": "Select SIM card to dial",
+      "tr": "Aramak için SIM kartı seçin"
+    },
+    "msim_setting_screen_title": {
+      "en": "SIM cards & mobile networks",
+      "tr": "SIM kartlar & mobil ağlar"
+    },
+    "msim_setting_set_package": {
+      "en": "Select plan",
+      "tr": "Plan seçin"
+    },
+    "msim_setting_sms_pop_text": {
+      "en": "Select when sending SMS",
+      "tr": "SMS gönderirken seç"
+    },
+    "net_slicing_dialog_title": {
+      "en": "Network slicing",
+      "tr": "Ağ dilimleme"
+    },
+    "net_slicing_switch_summary": {
+      "en": "Used for deterministic networking enhancement for debugging and is available only when provided by your carrier.",
+      "tr": "Hata ayıklama amacıyla deterministik ağ geliştirmesi için kullanılır ve yalnızca operatörünüz tarafından sağlandığında kullanılabilir."
+    },
+    "net_slicing_switch_title": {
+      "en": "5G Slicing",
+      "tr": "5G dilimleme"
+    },
+    "network_id": {
+      "en": "Network ID",
+      "tr": "Ağ kimliği"
+    },
+    "network_mode_updating_title": {
+      "en": "Network Type",
+      "tr": "Ağ türü"
+    },
+    "network_settings_title": {
+      "en": "Mobile networks",
+      "tr": "Mobil ağlar"
+    },
+    "networks_title": {
+      "en": "Select carrier",
+      "tr": "Operatör seçin"
+    },
+    "night": {
+      "en": "Evening",
+      "tr": "Akşam"
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "not_set": {
+      "en": "Not set",
+      "tr": "Ayarlanmadı"
+    },
+    "nrca_need_reset": {
+      "en": "Reboot your device to apply changes",
+      "tr": "Değişiklikleri uygulamak için cihazınızı yeniden başlatın"
+    },
+    "nrca_registered": {
+      "en": "Registered",
+      "tr": "Kayıtlı"
+    },
+    "nrca_switch_title": {
+      "en": "Use 5G carrier aggregation",
+      "tr": "5G operatör birleştirmeyi kullanın"
+    },
+    "nrca_type_title": {
+      "en": "Carrier aggregation status",
+      "tr": "Operatör toplama durumu"
+    },
+    "nrca_unregistered": {
+      "en": "Unregistered",
+      "tr": "Kayıtsız"
+    },
+    "opened_dual_4g_confirm_prompt_with_sim": {
+      "en": "SIM %1$s only supports 4G. To make sure your SIM card works normally, dual 4G was turned on.",
+      "tr": "%1$s SIM kartı yalnızca 4G desteklidir. SIM kartınızın normal olarak çalıştığından emin olmak için, çift 4G açıldı."
+    },
+    "other_settings_screen_title": {
+      "en": "Other settings",
+      "tr": "Diğer ayarlar"
+    },
+    "overseas_roaming_setting": {
+      "en": "Data roaming",
+      "tr": "Veri dolaşımı"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "power_consumption_enhancement_category_title": {
+      "en": "Power consumption enhancement",
+      "tr": "Güç tüketimi geliştirme"
+    },
+    "preference_copied": {
+      "en": "\"%1$s\" copied to clipboard.",
+      "tr": "\"%1$s\" panoya kopyalandı."
+    },
+    "preferred_network_type_3g_only_warning": {
+      "en": "Your SIM card must support 3G to connect to the network.",
+      "tr": "Ağa bağlanabilmek için SIM kartınızın 3G hizmetini desteklemesi gerekmektedir."
+    },
+    "preferred_network_type_pref_entries_3g_non_preferred_mx_at": {
+      "en": "3G/2G",
+      "tr": "3G/2G"
+    },
+    "preferred_network_type_pref_entries_3g_preferred": {
+      "en": "Prefer 3G",
+      "tr": "3G öncelikli"
+    },
+    "preferred_network_type_pref_entries_3g_preferred_cdma": {
+      "en": "Prefer 3G (CDMA)",
+      "tr": "3G (CDMA) öncelikli"
+    },
+    "preferred_network_type_pref_entries_3g_preferred_jp_kd": {
+      "en": "3G",
+      "tr": "3G"
+    },
+    "preferred_network_type_pref_entries_3g_preferred_jp_sb": {
+      "en": "3G/GSM",
+      "tr": "3G/GSM"
+    },
+    "preferred_network_type_pref_entries_3g_preferred_lm_cr": {
+      "en": "WCDMA/GSM auto",
+      "tr": "WCDMA/GSM otomatik"
+    },
+    "preferred_network_type_pref_entries_3g_preferred_mx_at": {
+      "en": "3G/2G (3G preferred)",
+      "tr": "3G/2G (3G tercih edilen)"
+    },
+    "preferred_network_type_pref_entries_3g_preferred_mx_telcel": {
+      "en": "WCDMA/GSM auto",
+      "tr": "WCDMA/GSM otomatik"
+    },
+    "preferred_network_type_pref_entries_3g_preferred_rome": {
+      "en": "2G/3G",
+      "tr": "2G/3G"
+    },
+    "preferred_network_type_pref_entries_4g_non_preferred_mx_at": {
+      "en": "4G/3G/2G",
+      "tr": "4G/3G/2G"
+    },
+    "preferred_network_type_pref_entries_4g_preferred": {
+      "en": "Prefer LTE",
+      "tr": "LTE öncelikli"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_cdma": {
+      "en": "Prefer 4G (CDMA)",
+      "tr": "4G (CDMA) öncelikli"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_custom": {
+      "en": "Prefer 4G",
+      "tr": "4G öncelikli"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_dtag": {
+      "en": "2G/3G/4G",
+      "tr": "2G/3G/4G"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_jp_kd": {
+      "en": "4G",
+      "tr": "4G"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_jp_sb": {
+      "en": "4G/3G/GSM",
+      "tr": "4G/3G/GSM"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_lm_cr": {
+      "en": "LTE/WCDMA/GSM auto",
+      "tr": "LTE/WCDMA/GSM otomatik"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_mx_at": {
+      "en": "4G/3G/2G (Auto)",
+      "tr": "4G/3G/2G (Otomatik)"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_mx_telcel": {
+      "en": "LTE/WCDMA/GSM auto",
+      "tr": "LTE/WCDMA/GSM otomatik"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_rome": {
+      "en": "2G/3G/4G",
+      "tr": "2G/3G/4G"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_uk_ee": {
+      "en": "4G/3G/2G",
+      "tr": "4G/3G/2G"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_vd": {
+      "en": "4G/3G/2G auto",
+      "tr": "4G/3G/2G otomatik"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_za_mt": {
+      "en": "2G/3G/4G auto",
+      "tr": "2G/3G/4G otomatik"
+    },
+    "preferred_network_type_pref_entries_4g_preferred_za_mtn": {
+      "en": "2G/3G/4G auto",
+      "tr": "2G/3G/4G otomatik"
+    },
+    "preferred_network_type_pref_entries_5g_preferred": {
+      "en": "Prefer 5G",
+      "tr": "5G öncelikli"
+    },
+    "preferred_network_type_pref_entries_5g_preferred_dtag": {
+      "en": "2G/3G/4G/5G",
+      "tr": "2G/3G/4G/5G"
+    },
+    "preferred_network_type_pref_entries_5g_preferred_jp_kd": {
+      "en": "5G (Recommended)",
+      "tr": "5G (Önerilen)"
+    },
+    "preferred_network_type_pref_entries_5g_preferred_jp_sb": {
+      "en": "5G/4G/3G/GSM",
+      "tr": "5G/4G/3G/GSM"
+    },
+    "preferred_network_type_pref_entries_5g_preferred_lm_cr": {
+      "en": "5G/LTE/WCDMA/GSM auto",
+      "tr": "5G/LTE/WCDMA/GSM otomatik"
+    },
+    "preferred_network_type_pref_entries_5g_preferred_mx_at": {
+      "en": "5G/4G/3G/2G (Auto)",
+      "tr": "5G/4G/3G/2G (Otomatik)"
+    },
+    "preferred_network_type_pref_entries_5g_preferred_mx_telcel": {
+      "en": "5G/LTE/WCDMA/GSM auto",
+      "tr": "5G/LTE/WCDMA/GSM otomatik"
+    },
+    "preferred_network_type_pref_entries_5g_preferred_rome": {
+      "en": "2G/3G/4G/5G",
+      "tr": "2G/3G/4G/5G"
+    },
+    "preferred_network_type_pref_entries_5g_preferred_uk_ee": {
+      "en": "5G/4G/3G/2G",
+      "tr": "5G/4G/3G/2G"
+    },
+    "preferred_network_type_pref_entries_5g_preferred_vd": {
+      "en": "5G/4G/3G/2G auto",
+      "tr": "5G/4G/3G/2G otomatik"
+    },
+    "preferred_network_type_pref_entries_5g_preferred_za_mt": {
+      "en": "2G/3G/4G/5G auto",
+      "tr": "2G/3G/4G/5G otomatik"
+    },
+    "preferred_network_type_pref_entries_5g_preferred_za_mtn": {
+      "en": "2G/3G/4G/5G auto",
+      "tr": "2G/3G/4G/5G otomatik"
+    },
+    "preferred_network_type_pref_entries_auto": {
+      "en": "Automatic",
+      "tr": "Otomatik"
+    },
+    "preferred_network_type_pref_entries_global": {
+      "en": "Global",
+      "tr": "Küresel"
+    },
+    "preferred_network_type_pref_entries_only_2g": {
+      "en": "2G only",
+      "tr": "Yalnızca 2G"
+    },
+    "preferred_network_type_pref_entries_only_2g_jp_sb": {
+      "en": "GSM",
+      "tr": "GSM"
+    },
+    "preferred_network_type_pref_entries_only_2g_lm_cr": {
+      "en": "GSM only",
+      "tr": "Yalnızca GSM"
+    },
+    "preferred_network_type_pref_entries_only_2g_mx_telcel": {
+      "en": "GSM only",
+      "tr": "Yalnızca GSM"
+    },
+    "preferred_network_type_pref_entries_only_3g": {
+      "en": "3G only",
+      "tr": "Yalnızca 3G"
+    },
+    "preferred_network_type_pref_entries_only_3g_lm_cr": {
+      "en": "WCDMA only",
+      "tr": "Yalnızca WCDMA"
+    },
+    "preferred_network_type_pref_entries_only_3g_mx_telcel": {
+      "en": "WCDMA only",
+      "tr": "Yalnızca WCDMA"
+    },
+    "preferred_network_type_pref_entries_only_4g": {
+      "en": "LTE only",
+      "tr": "Yalnızca LTE"
+    },
+    "preferred_network_type_pref_entries_only_support_4g_preferred_jp_kd": {
+      "en": "4G (Recommended)",
+      "tr": "4G (Önerilen)"
+    },
+    "preferred_network_type_title": {
+      "en": "Preferred network type",
+      "tr": "Tercih edilen ağ türü"
+    },
+    "preferred_wificall_title": {
+      "en": "Network preferences",
+      "tr": "Ağ tercihleri"
+    },
+    "protocol_standards_category_title": {
+      "en": "Protocol standards",
+      "tr": "Protokol standartları"
+    },
+    "protocol_standards_dialog_summary": {
+      "en": "Switching the protocol version may cause network compatibility issues. Switch anyway?",
+      "tr": "Protokol sürümünü değiştirmek az uyumluluk sorunlarına neden olabilir. Yine de değiştirilsin mi?"
+    },
+    "protocol_standards_dialog_title": {
+      "en": "Switch protocol version",
+      "tr": "Protokol sürümünü değiştir"
+    },
+    "protocol_standards_r15": {
+      "en": "R15",
+      "tr": "R15"
+    },
+    "protocol_standards_r16": {
+      "en": "R16",
+      "tr": "R16"
+    },
+    "protocol_standards_r17": {
+      "en": "R17",
+      "tr": "R17"
+    },
+    "protocol_version_summary": {
+      "en": "3GPP protocol version selection for debugging. Switching will render some options unavailable.",
+      "tr": "Hata ayıklama için 3GPP protokol sürümü seçimi. Geçiş yapmak bazı seçenekleri kullanılmaz hale getirecektir."
+    },
+    "protocol_version_switch_title": {
+      "en": "Protocol version",
+      "tr": "Protokol sürümü"
+    },
+    "r16_power_dialog_title": {
+      "en": "Terminal power saving",
+      "tr": "Terminal güç tasarrufu"
+    },
+    "r16_power_switch_summary": {
+      "en": "Use WUS for debugging. Only available when your protocol version is set to R16 or R17 and when provided by your carrier.",
+      "tr": "Hata ayıklama için WUS kullanın: Yalnızca protokol sürümü R16'ya veya R17'ye ayarlandığında ve operatörünüz tarafından sağlandığında geçerlidir."
+    },
+    "r16_power_switch_title": {
+      "en": "Power Saving",
+      "tr": "Güç tasarrufu"
+    },
+    "roaming": {
+      "en": "Roaming",
+      "tr": "Mobil ağ bağlantısı kesildi"
+    },
+    "roaming_preferred_wificall_title": {
+      "en": "Network preferences (Roaming)",
+      "tr": "Ağ tercihleri (Dolaşım)"
+    },
+    "satellite_call_assistant": {
+      "en": "Call settings",
+      "tr": "Arama ayarları"
+    },
+    "satellite_call_failed": {
+      "en": "Signal interrupted. Try again.",
+      "tr": "Sinyal kesintiye uğradı. Tekrar deneyin."
+    },
+    "satellite_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "satellite_debug_antenna": {
+      "en": "Antenna",
+      "tr": "Anten"
+    },
+    "satellite_debug_azimuth": {
+      "en": "Azimuth",
+      "tr": "Azimut"
+    },
+    "satellite_debug_compass": {
+      "en": "Compass",
+      "tr": "Pusula"
+    },
+    "satellite_debug_evevation": {
+      "en": "Evevation",
+      "tr": "Yükseklik"
+    },
+    "satellite_debug_satellite": {
+      "en": "Satellite",
+      "tr": "Uydu"
+    },
+    "satellite_diable_earpiece": {
+      "en": "Can't use earpiece with satellite calls",
+      "tr": "Uydu aramalarında kulaklığı kullanamıyorum"
+    },
+    "satellite_dialog_button": {
+      "en": "Floating window",
+      "tr": "Kayan pencere"
+    },
+    "satellite_dialog_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "satellite_dialog_cancel_exp": {
+      "en": "Cancel",
+      "tr": "İptal et"
+    },
+    "satellite_enhanced_paging_mode": {
+      "en": "Enhanced paging is on",
+      "tr": "Gelişmiş sayfalama açık"
+    },
+    "satellite_enhanced_paging_notification": {
+      "en": "Enhanced paging alerts",
+      "tr": "Gelişmiş sayfalama uyarıları"
+    },
+    "satellite_enhanced_paging_notification_message": {
+      "en": "Point your device toward the satellite to view",
+      "tr": "Görüntülemek için cihazınızı uyduya doğru tutun"
+    },
+    "satellite_enhanced_paging_notification_title": {
+      "en": "You received a new call or message",
+      "tr": "Yeni bir arama veya mesaj aldınız"
+    },
+    "satellite_get_gps_timeout": {
+      "en": "Can't get location info. Stay in an open area and avoid objects that block the signal.",
+      "tr": "Konum bilgisi alınamadı. Açık bir alanda kalın ve sinyali engelleyen nesnelerden kaçının."
+    },
+    "satellite_guide_azimuth": {
+      "en": "Move until the satellite is in the scanning area",
+      "tr": "Uydu tarama alanına gelene kadar hareket ettirin"
+    },
+    "satellite_guide_azimuth_floating": {
+      "en": "Enter the scanning area",
+      "tr": "Tarama alanına girin"
+    },
+    "satellite_guide_azimuth_in": {
+      "en": "Satellite is in the scanning area",
+      "tr": "Uydu tarama alanında"
+    },
+    "satellite_guide_azimuth_in_floating": {
+      "en": "Satellite is in the scanning area",
+      "tr": "Uydu tarama alanında"
+    },
+    "satellite_guide_azimuth_leave": {
+      "en": "Satellite left the scanning area",
+      "tr": "Uydu tarama alanından ayrıldı"
+    },
+    "satellite_guide_azimuth_leave_floating": {
+      "en": "Getting further away",
+      "tr": "Daha da uzaklaşıyor"
+    },
+    "satellite_guide_down": {
+      "en": "Tilt your device down\n      to put the ball in the blue area",
+      "tr": "Topu mavi alana yerleştirmek için\n      cihazınızı aşağı eğin"
+    },
+    "satellite_guide_elevation": {
+      "en": "Tilt your device to move the blue circle on to the satellite, then stay still",
+      "tr": "Mavi daireyi uyduya taşımak için cihazınızı eğin, ardından sabit kalın"
+    },
+    "satellite_guide_elevation_floating": {
+      "en": "Put the circle on the satellite",
+      "tr": "Çemberi uyduya yerleştirin"
+    },
+    "satellite_guide_found": {
+      "en": "Found satellite",
+      "tr": "Uydu bulundu"
+    },
+    "satellite_guide_left": {
+      "en": "Tilt your device left\n      to put the satellite icon in the blue area",
+      "tr": "Uydu simgesini mavi alana yerleştirmek için\n      cihazınızı sola eğin"
+    },
+    "satellite_guide_right": {
+      "en": "Tilt your device right\n      to put the satellite icon in the blue area",
+      "tr": "Uydu simgesini mavi alana yerleştirmek için\n      cihazınızı sağa eğin"
+    },
+    "satellite_guide_searching": {
+      "en": "Searching for satellite…",
+      "tr": "Uydu aranıyor…"
+    },
+    "satellite_guide_searching_floating": {
+      "en": "Searching…",
+      "tr": "Aranıyor…"
+    },
+    "satellite_guide_searching_fold": {
+      "en": "Searching for satellite… Don't unfold device.",
+      "tr": "Uydu aranıyor… Cihazı açmayın."
+    },
+    "satellite_guide_searching_unfold": {
+      "en": "Searching for satellite… Don't fold device.",
+      "tr": "Uydu aranıyor… Cihazı katlamayın."
+    },
+    "satellite_guide_signal": {
+      "en": "For a better signal, move your device up and down slightly",
+      "tr": "Daha iyi bir sinyal için cihazınızı yavaşça aşağı yukarı hareket ettirin"
+    },
+    "satellite_guide_up": {
+      "en": "Tilt your device up\n      to put the ball in the blue area",
+      "tr": "Topu mavi alana yerleştirmek için\n      cihazınızı yukarı eğin"
+    },
+    "satellite_incall_tip": {
+      "en": "Can't use earpiece when using satellite communications",
+      "tr": "Uydu iletişimini kullanırken kulaklık kullanılamıyor"
+    },
+    "satellite_knew": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "satellite_latitude_longitude": {
+      "en": "Current location: ",
+      "tr": "Mevcut konum: "
+    },
+    "satellite_location_deny_permission_msg": {
+      "en": "Allow location access to turn on Tiantong Satellite communications",
+      "tr": "Tiantong Uydu iletişimlerini açmak için konum erişimine izin verin"
+    },
+    "satellite_network_assistant": {
+      "en": "Search network assist",
+      "tr": "Arama ağı yardımı"
+    },
+    "satellite_network_switch_summary": {
+      "en": "When using Tiantong satellite network search, it automatically selects the best network according to the current location to improve the network connection speed",
+      "tr": "Tiantong uydu ağ aramayı kullanırken ağ bağlantı hızını iyileştirmek için mevcut konuma göre en iyi ağı otomatik olarak seçer"
+    },
+    "satellite_network_switch_title": {
+      "en": "Network Selection",
+      "tr": "Ağ Seçimi"
+    },
+    "satellite_network_title": {
+      "en": "Satellite call features",
+      "tr": "Uydu arama özellikleri"
+    },
+    "satellite_ok": {
+      "en": "Use",
+      "tr": "Kullan"
+    },
+    "satellite_satellite_accessory": {
+      "en": "I'm using a satellite signal amplifier",
+      "tr": "Bir uydu sinyal yükselticisi kullanıyorum"
+    },
+    "satellite_satellite_service_redirection": {
+      "en": "Activate",
+      "tr": "Etkinleştir"
+    },
+    "satellite_satellite_service_tip": {
+      "en": "Looks like you haven't activated satellite direct connection service. Try searching for satellites after activation.",
+      "tr": "Görünüşe göre doğrudan uydu bağlantı hizmetini etkinleştirmediniz. Etkinleştirdikten sonra uygulamaları aramayı deneyin."
+    },
+    "satellite_satellite_service_tip_not_ct": {
+      "en": "You haven't activated satellite direct connection service. Contact your carrier to activate the service and try again.",
+      "tr": "Uydu direkt bağlantı hizmetini etkinleştirmediniz. Hizmeti etkinleştirmek için operatörünüzle iletişime geçin ve tekrar deneyin."
+    },
+    "satellite_satellite_service_title": {
+      "en": "Activate Tiantong Satellite services",
+      "tr": "Tiantong Uydu hizmetlerini etkinleştir"
+    },
+    "satellite_service_provider": {
+      "en": "Service provided by China Telecom",
+      "tr": "China Telecom tarafından sağlanan hizmet"
+    },
+    "satellite_service_provider_tiantong": {
+      "en": "Provided by Tiantong",
+      "tr": "Tiantong tarafından sağlanmaktadır"
+    },
+    "satellite_service_reject_cause_imei": {
+      "en": "Device IMEI isn't registered",
+      "tr": "Cihaz IMEI kayıtlı değil"
+    },
+    "satellite_service_reject_cause_not_enable_International_roaming": {
+      "en": "Turn on international roaming",
+      "tr": "Uluslararası dolaşımı aç"
+    },
+    "satellite_service_reject_cause_not_order_tiantong": {
+      "en": "Turn on Tiantong Satellite services",
+      "tr": "Tiantong Uydu hizmetlerini aç"
+    },
+    "satellite_service_reject_cause_not_use_ctc": {
+      "en": "Insert a China Telecom SIM card",
+      "tr": "Bir China Telecom SIM kartı takın"
+    },
+    "satellite_signal_boost_setting_dialog": {
+      "en": "Select \"Use\" if you've already purchased and installed the signal amplifier. Using the amplifier correctly can improve signal strength and ensure stable satellite communications, even in cloudy weather. To avoid any potential interference with the satellite signal, don't select this option if the amplifier hasn't been installed yet.",
+      "tr": "Zaten sinyal amplifikatörünü satın aldıysanız ve yüklediyseniz ''Kullan'' seçeneğini seçin. Amplifikatörü doğru bir şekilde kullanmak sinyal gücünü arttırabilir ve bulutlu havalarda dahi kararlı uydu iletişimleri sağlayabilir. Uydu sinyaliyle herhangi bir olası girişimi önlemek için amplifikatör henüz kurulmamışsa bu seçeneği seçmeyin."
+    },
+    "satellite_signal_boost_setting_dialog_title": {
+      "en": "Use Tiantong signal amplifier",
+      "tr": "Tiantong sinyal amplifikatörünü kullan"
+    },
+    "satellite_state": {
+      "en": "Don't move your device",
+      "tr": "Cihazınızı hareket ettirmeyin"
+    },
+    "satellite_state_auto_exit": {
+      "en": "Exit (%ds)",
+      "tr": "Çıkış yap (%dsn.)"
+    },
+    "satellite_state_connected": {
+      "en": "Connected to satellite\n      Keep the device in this position",
+      "tr": "Uyduya bağlanıldı\n      Cihazı bu pozisyonda tutun"
+    },
+    "satellite_state_connected_exp": {
+      "en": "Located satellite successfully",
+      "tr": "Uydu başarıyla konumlandı"
+    },
+    "satellite_state_connected_exp_floating": {
+      "en": "Located satellite successfully",
+      "tr": "Uydu başarıyla konumlandı"
+    },
+    "satellite_state_connected_floating": {
+      "en": "Don't move your device",
+      "tr": "Cihazınızı hareket ettirmeyin"
+    },
+    "satellite_state_connecting": {
+      "en": "Connecting to satellite (%ds)",
+      "tr": "Uyduya bağlanılıyor (%ds)"
+    },
+    "satellite_state_connecting_floating": {
+      "en": "Connecting (%ds)",
+      "tr": "Bağlanılıyor (%d sn.)"
+    },
+    "satellite_state_gps_noti_content": {
+      "en": "Using your location info…",
+      "tr": "Konum bilgileri kullanılıyor…"
+    },
+    "satellite_state_gps_noti_title": {
+      "en": "Satellite communications",
+      "tr": "Uydu iletişimleri"
+    },
+    "satellite_state_occlusion_prompt": {
+      "en": "Avoid buildings or trees that might block the signal",
+      "tr": "Sinyali engelleyebilecek binalardan veya ağaçlardan kaçının"
+    },
+    "satellite_state_retry": {
+      "en": "Keep trying",
+      "tr": "Denemeye devam et"
+    },
+    "satellite_state_voice_reg_fail_exit": {
+      "en": "Exit",
+      "tr": "Çıkış"
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "sim_fiveg_network_title": {
+      "en": "SIM %1$s (%2$s)",
+      "tr": "SIM %1$s (%2$s)"
+    },
+    "sim_nrca_title": {
+      "en": "SIM %1$s (%2$s)",
+      "tr": "SIM %1$s (%2$s)"
+    },
+    "sim_vonr_title": {
+      "en": "SIM %1$s (%2$s)",
+      "tr": "SIM %1$s (%2$s)"
+    },
+    "smart_dual_sim_prompt": {
+      "en": "Your device will connect to a mobile data network using the secondary SIM if current connectivity is poor. This may generate additional data fees. Set a data usage limit to avoid additional fees.",
+      "tr": "Cihazınız mevcut bağlantı zayıf olduğunda ikinci SIM kartı kullanarak bir mobil veri ağına bağlanacaktır. Bu özellik ek veri ücretlerine neden olabilir. Ek ücretlendirmelerden kaçınmak için bir veri kullanım limiti ayarlayın."
+    },
+    "smart_dual_sim_prompt_ok": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "smart_dual_sim_prompt_title": {
+      "en": "Data usage warning (SIM %s)",
+      "tr": "Veri kullanımı uyarısı (SIM %s)"
+    },
+    "smart_dual_sim_summary": {
+      "en": "Switch to the secondary SIM card and use its mobile data automatically when current connectivity is poor. When connectivity improves, switch back to the original SIM card.",
+      "tr": "Mevcut bağlantı zayıf olduğunda ikincil SIM karta geçin ve otomatik olarak mobil veriyi kullanın. Bağlantı iyileştiğinde, orijinal SIM karta dönün."
+    },
+    "smart_dual_sim_title": {
+      "en": "Smart dual SIM",
+      "tr": "Akıllı çift SIM"
+    },
+    "smart_switch_dual_sim_diag_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "smart_switch_dual_sim_diag_message": {
+      "en": "Looks like your current data SIM doesn't provide a stable network connection. Switching between data SIM cards automatically might improve connection quality. You can turn this feature on in Settings.",
+      "tr": "Mevcut veri SIM kartınız sabit bir ağ bağlantısı sağlamıyor gibi görünüyor. Veri SIM kartları arasında otomatik geçiş yapmak bağlantı kalitesini iyileştirebilir. Bu özelliği Ayarlar'da açabilirsiniz."
+    },
+    "smart_switch_dual_sim_diag_ok": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "smart_switch_dual_sim_diag_title": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "smart_switch_dual_sim_prompt": {
+      "en": "Connecting to mobile data network using SIM %1$s may generate additional data fees. Set a data usage limit to avoid additional fees.",
+      "tr": "SIM %1$s kullanarak mobil veri ağına bağlanmak, ek veri ücretlendirmeleri oluşturabilir. Ek ücretlendirmelerden kaçınmak için bir günlük veri limiti belirleyin."
+    },
+    "smart_switch_dual_sim_summary": {
+      "en": "Switch between data SIM cards automatically based on network connection quality and device status",
+      "tr": "Ağ bağlantı kalitesine ve cihaz durumuna dayalı veri SIM kartları arasında otomatik geçiş yapın"
+    },
+    "smart_switch_dual_sim_title": {
+      "en": "Switch between data SIM cards",
+      "tr": "Veri SIM kartları arasında geçiş yap"
+    },
+    "sms_messages_title": {
+      "en": "SMS",
+      "tr": "SMS"
+    },
+    "sos_add_area_code_switch_summary": {
+      "en": "Automatically add the area code to a phone number when making an emergency call with Tiantong Satellite communications",
+      "tr": "Tiantong Uydu iletişimleri ile acil bir durum araması yaptığınızda telefon numarasına alan kodunu otomatik olarak ekleyin"
+    },
+    "sos_add_area_code_switch_title": {
+      "en": "Add area code automatically",
+      "tr": "Alan kodu otomatik olarak ekle"
+    },
+    "sos_area_code_settings_hint": {
+      "en": "Enter area code",
+      "tr": "Alan kodunu girin"
+    },
+    "sos_area_code_settings_summary": {
+      "en": "Manually set the area code of your emergency contact's phone number",
+      "tr": "Acil durum kişinizin telefon numarasının alan kodunu manuel olarak ayarlayın"
+    },
+    "sos_area_code_settings_title": {
+      "en": "Set area code",
+      "tr": "Alan kodunu ayarla"
+    },
+    "speed_enhancement_category_title": {
+      "en": "Speed enhancement",
+      "tr": "Hız geliştirme"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "sul_dialog_title": {
+      "en": "Supplementary uplink",
+      "tr": "Tamamlayıcı yukarı bağlantı"
+    },
+    "sul_switch_summary": {
+      "en": "Improve weak signal coverage for debugging. Actual effect depends on your carrier network.",
+      "tr": "Hata ayıklama için zayıf sinyal kapsamını iyileştirin. Gerçek etki operatör ağına bağlıdır."
+    },
+    "sul_switch_title": {
+      "en": "Supplementary uplink",
+      "tr": "Tamamlayıcı yukarı bağlantı"
+    },
+    "summary_collapsed_preference_list": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "swul_switch_summary": {
+      "en": "Use for debugging; only available when your protocol version is set to R16 or R17. Actual effect depends on your carrier network.",
+      "tr": "Hata ayıklama için kullanın: yalnızca protokol sürümü R16'ya veya R17'ye ayarlandığında geçerlidir. Gerçek etki operatör ağına bağlıdır."
+    },
+    "swul_switch_title": {
+      "en": "SwUL",
+      "tr": "SwUL"
+    },
+    "the_anniversary_of_lifting_martial_law": {
+      "en": "Anniversary of Lifting Martial Law",
+      "tr": "Sıkıyönetim Kanunun Yıldönümü"
+    },
+    "the_anti_aggression_day": {
+      "en": "Anti-Aggression Day",
+      "tr": "Saldırganlık Karşıtı Günü"
+    },
+    "the_arbor_day": {
+      "en": "Arbor Day",
+      "tr": "Ağaç Dikme Günü"
+    },
+    "the_armed_forces_day": {
+      "en": "Armed Forces Day",
+      "tr": "Silahlı Kuvvetler Günü"
+    },
+    "the_armys_day": {
+      "en": "PLA Day",
+      "tr": "PLA Günü"
+    },
+    "the_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_chinese_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_christmas_day": {
+      "en": "Christmas",
+      "tr": "Noel"
+    },
+    "the_double_ninth_festival": {
+      "en": "Double Ninth Festival",
+      "tr": "Çift Dokuzuncu Festivali"
+    },
+    "the_dragon_boat_festival": {
+      "en": "Dragon Boat Festival",
+      "tr": "Ejderha Botu Festivali"
+    },
+    "the_easter_day": {
+      "en": "Easter",
+      "tr": "Paskalya"
+    },
+    "the_eve_of_the_spring_festival": {
+      "en": "Eve of Chinese New Year",
+      "tr": "Çin Yeni Yılı Arifesi"
+    },
+    "the_fifth_day": {
+      "en": "Fifth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Beşinci Günü"
+    },
+    "the_fools_day": {
+      "en": "April Fool's Day",
+      "tr": "1 Nisan Şaka Günü"
+    },
+    "the_forth_day": {
+      "en": "Fourth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Dördüncü Günü"
+    },
+    "the_hksar_establishment_day": {
+      "en": "Hong Kong SAR Establishment Day",
+      "tr": "Hong Kong SAR Kuruluş Günü"
+    },
+    "the_international_womens_day": {
+      "en": "Women's Day",
+      "tr": "Kadınlar Günü"
+    },
+    "the_laba_festival": {
+      "en": "Laba Festival",
+      "tr": "Laba Festivali"
+    },
+    "the_labour_day": {
+      "en": "Labor Day",
+      "tr": "İşçi Bayramı"
+    },
+    "the_lantern_festival": {
+      "en": "Lantern Festival",
+      "tr": "Fener Festivali"
+    },
+    "the_mid_autumn_festival": {
+      "en": "Mid-Autumn Festival",
+      "tr": "Ay Festivali"
+    },
+    "the_national_day": {
+      "en": "National Day",
+      "tr": "Ulusal Gün"
+    },
+    "the_national_father_day": {
+      "en": "Sun Yat-sen's Birthday",
+      "tr": "Sun Yat-sen'in Doğum Günü"
+    },
+    "the_new_years_day": {
+      "en": "New Year",
+      "tr": "Yeni Yıl"
+    },
+    "the_night_of_sevens": {
+      "en": "Qixi Festival",
+      "tr": "Qixi Festivali"
+    },
+    "the_partys_day": {
+      "en": "CPC Day",
+      "tr": "TBM Günü"
+    },
+    "the_peace_day": {
+      "en": "Remembrance Day",
+      "tr": "Anma Günü"
+    },
+    "the_retrocession_day": {
+      "en": "Retrocession Day",
+      "tr": "Gerileme Günü"
+    },
+    "the_second_day": {
+      "en": "Second day of Chinese New Year",
+      "tr": "Çin Yeni Yılının İkinci Günü"
+    },
+    "the_seventh_day": {
+      "en": "Seventh day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Yedinci Günü"
+    },
+    "the_sixth_day": {
+      "en": "Sixth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Altıncı Günü"
+    },
+    "the_spirit_festival": {
+      "en": "Ghost Festival",
+      "tr": "Hayalet Festivali"
+    },
+    "the_spring_festival": {
+      "en": "Chinese New Year",
+      "tr": "Çin Yeni Yılı"
+    },
+    "the_teachers_day": {
+      "en": "Teachers' Day",
+      "tr": "Öğretmenler Günü"
+    },
+    "the_third_day": {
+      "en": "Third day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Üçüncü Günü"
+    },
+    "the_tw_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_tw_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_united_nations_day": {
+      "en": "United Nations Day",
+      "tr": "Birleşmiş Milletler günü"
+    },
+    "the_valentines_day": {
+      "en": "Valentine's Day",
+      "tr": "Sevgililer Günü"
+    },
+    "the_water_lantern_festival": {
+      "en": "Water Lantern Festival",
+      "tr": "Su Feneri Festivali"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": "Zamanı ayarla"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "turn_off_dual_4g_failed": {
+      "en": "Couldn't turn off Dual 4G.",
+      "tr": "Çift 4G kapatılamadı."
+    },
+    "turn_on_dual_4g_failed": {
+      "en": "Couldn't turn on Dual 4G.",
+      "tr": "Çift 4G açılamadı."
+    },
+    "uplmn_list_setting_add_plmn": {
+      "en": "New PLMN",
+      "tr": "Yeni PLMN"
+    },
+    "uplmn_list_setting_title": {
+      "en": "Preferred networks",
+      "tr": "Tercih edilen ağlar"
+    },
+    "uplmn_numeric_is_empty": {
+      "en": "Enter a network ID",
+      "tr": "Bir ağ kimliği girin"
+    },
+    "v7_preference_off": {
+      "en": "OFF",
+      "tr": "KAPALI"
+    },
+    "v7_preference_on": {
+      "en": "ON",
+      "tr": "AÇIK"
+    },
+    "vice_slot_volte_data_dialog_message": {
+      "en": "Looks like your current network connection is unstable. You can try switching between data SIM cards automatically. <font color=#ff0000><b>Using this feature may generate additional carrier fees</b></font>.\" Data:0,205\n      (ca) (styled string) \"Sembla que la vostra connexió de xarxa actual és inestable. Podeu provar de canviar automàticament entre les targetes SIM de dades. <font color=#ff0000><b>L'ús d'aquesta funció pot generar tarifes addicionals de l'operador</b></font>.\" Data:0,233\n      (da) (styled string) \"Det ser ud til, at din nuværende netværksforbindelse er ustabil. Du kan prøve at skifte automatisk mellem data-SIM-kort. <font color=#ff0000><b>Brug af denne funktion kan generere yderligere gebyrer fra mobilselskabet</b></font>.\" Data:0,228\n      (ja) (styled string) \"現在のネットワーク接続は不安定なようです。データSIMカードの自動切り替えを試してみてください。<font color=#ff0000><b>この機能を使用すると、別途通信料が発生する場合があります</b></font>。\" Data:0,110\n      (nb) (styled string) \"Det ser ut til at den aktuelle nettverksforbindelsen er ustabil. Du kan prøve å veksle automatisk mellom data-SIM-kort. <font color=#ff0000><b>Når du bruker denne funksjonen, kan det påløpe gebyr fra telefonoperatøren</b></font>.\" Data:0,228\n      (be) (styled string) \"Бягучае сеткавае злучэнне нестабільна. Вы можаце ўключыць аўтаматычнае пераключэнне паміж SIM-картамі для мабільнага інтэрнэту. <font color=#ff0000><b>Выкарыстанне гэтай функцыі можа прывесці да налічэння дадатковых збораў аператарам сувязі.</b></font>.\" Data:0,252\n      (de) (styled string) \"Es scheint, als wäre deine aktuelle Netzwerkverbindung instabil. Du kannst versuchen, automatisch zwischen SIM-Karten zu wechseln.<font color=#ff0000><b>Die Nutzung dieser Funktion könnte zusätzliche Gebühren beim Netzwerkbetreiber verursachen</b></font>.\" Data:0,254\n      (bg) (styled string) \"Изглежда, че текущата Ви мрежова връзка е нестабилна. Можете да опитате автоматично да превключвате между SIM карти за данни. <font color=#ff0000><b>Използването на тази функция може да генерира допълнителни такси от оператора</b></font>.\" Data:0,237\n      (th) (styled string) \"ดูเหมือนว่าการเชื่อมต่อเครือข่ายปัจจุบันของคุณไม่เสถียร คุณสามารถลองสลับระหว่างซิมการ์ดข้อมูลโดยอัตโนมัติ <font color=#ff0000><b>การใช้คุณลักษณะนี้อาจมีค่าธรรมเนียมผู้ให้บริการเพิ่มเติม</b></font>\" Data:0,195\n      (fi) (styled string) \"Näyttää siltä, että nykyinen verkkoyhteytesi on epävakaa. Voit yrittää vaihtaa data-SIM-korttien välillä automaattisesti. <font color=#ff0000><b>Tämän ominaisuuden käyttäminen voi aiheuttaa ylimääräisiä operaattorimaksuja</b></font>.\" Data:0,232\n      (hi) (styled string) \"ऐसा लगता है कि आपका वर्तमान नेटवर्क कनेक्शन अस्थिर है. आप सिम कार्ड्स के बीच डेटा को अपने-आप स्विच करने की कोशिश कर सकते हैं. <font color=#ff0000><b>इस फ़ीचर का इस्तेमाल करने से मोबाइल ऑपरेटर अतिरिक्त शुल्क ले सकते हैं</b></font>.\" Data:0,228\n      (vi) (styled string) \"Dường như kết nối mạng hiện tại của bạn không ổn định. Bạn có thể thử tự động chuyển đổi giữa các thẻ SIM dữ liệu. <font color=#ff0000><b>Sử dụng tính năng này có thể phát sinh thêm phí</b></font>.\" Data:0,197\n      (sk) (styled string) \"Zdá sa, že vaše aktuálne sieťové pripojenie je nestabilné. Môžete skúsiť automatické prepínanie medzi dátovými SIM kartami. <font color=#ff0000><b>Používanie tejto funkcie môže generovať dodatočné poplatky operátora</b></font>.\" Data:0,226\n      (uk) (styled string) \"Схоже, що підключення до вашої поточної мережі нестабільне. Ви можете спробувати автоматично перемикатися між мобільним інтернетом SIM-карток.<font color=#ff0000>Ця функція може викликати додаткові витрати</b></font>.\" Data:0,216\n      (el) (styled string) \"Φαίνεται ότι η τρέχουσα σύνδεση δικτύου σας είναι ασταθής. Μπορείτε να δοκιμάσετε να κάνετε αυτόματη εναλλαγή μεταξύ καρτών SIM δεδομένων. <font color=#ff0000><b>Η χρήση αυτής της λειτουργίας ενδέχεται να δημιουργήσει πρόσθετες χρεώσεις από τον πάροχο</b></font>.\" Data:0,262\n      (nl) (styled string) \"Het lijkt erop dat uw huidige netwerkverbinding onstabiel is. U kunt proberen automatisch tussen data-SIM kaarten te schakelen. <font color=#ff0000><b>Het gebruik van deze functie kan extra kosten voor uw provider opleveren</b></font>.\" Data:0,234\n      (pl) (styled string) \"Wygląda na to, że aktualne połączenie sieciowe jest niestabilne. Możesz spróbować automatycznie przełączać się między kartami SIM do transmisji danych. <font color=#ff0000><b>Korzystanie z tej funkcji może wiązać się z dodatkowymi opłatami operatora</b></font>.\" Data:0,260\n      (sl) (styled string) \"Videti je, da je vaša trenutna omrežna povezava nestabilna. Poskusite nastaviti samodejni preklop med podatkovnimi SIM karticami. <font color=#ff0000><b>Uporaba te funkcije lahko povzroči dodatne stroške</b></font>.\" Data:0,214\n      (in) (styled string) \"Sepertinya koneksi jaringan saat ini tidak stabil. Anda dapat mencoba beralih antar data kartu SIM secara otomatis. <font color=#ff0000><b>Menggunakan fitur ini dapat menyebabkan biaya operator tambahan</b></font>.\" Data:0,213\n      (ko) (styled string) \"현재 네트워크 연결이 불안정한 것으로 보입니다. 데이터 SIM 카드 간에 자동으로 전환을 시도하실 수 있습니다. <font color=#ff0000><b>이 기능을 사용하시면 추가적인 통신사 요금이 부과될 수 있습니다</b></font>.\" Data:0,132\n      (ro) (styled string) \"Se pare că conexiunea dvs. actuală la rețea este instabilă. Puteți încerca să comutați automat între cartelele SIM de date. <font color=#ff0000><b>Folosirea acestei funcții poate genera taxe suplimentare ale operatorului</b></font>.\" Data:0,231\n      (ar) (styled string) \"يبدو أن اتصالك الحالي غير مستقر. حاول التبديل التلقائي بين بطاقات SIM للبيانات. <font color=#ff0000><b>قد يؤدي استخدام هذه الخدمة إلى زيادة رسوم البيانات </b></font>.\" Data:0,165\n      (fr) (styled string) \"Il semble que votre connexion réseau actuelle est instable. Vous pouvez essayer de basculer automatiquement entre les cartes SIM de données. <font color=#ff0000><b>L'utilisation de cette fonctionnalité peut générer des frais supplémentaires pour l'opérateur</b></font>. \" Data:0,269\n      (hr) (styled string) \"Izgleda da je vaša trenutna mrežna veza nestabilna. Možete se pokušati automatski prebacivati ​​između podatkovnih SIM kartica. <font color=#ff0000><b>Korištenje ove značajke može stvoriti dodatne naknade operatera</b></font>.\" Data:0,225\n      (sr) (styled string) \"Изгледа да је ваша тренутна мрежна веза нестабилна. Можете покушати да се аутоматски пребаците са једне SIM картице на другу. <font color=#ff0000><b>Коришћење ове функције може да генерише додатне накнаде оператора</b></font>.\" Data:0,225\n      (tr) (styled string) \"Mevcut ağ bağlantınız kararsız görünüyor. Veri SIM kartları arasında otomatik geçiş yapmayı deneyebilirsiniz. <font color=#ff0000><b>Bu özelliği kullanmak ek operatör ücretlendirmeleri oluşturabilir</b></font>.\" Data:0,209\n      (bs) (styled string) \"Čini se da je vaša trenutna konekcija nestabilna. Možete probati automatski mijenjati između SIM kartica. <font color=#ff0000><b>Korištenje ove opcije može generirati dodatne troškove operatera</b></font>.\" Data:0,204\n      (cs) (styled string) \"Zdá se, že vaše aktuální připojení není stabilní. Vyzkoušejte automatické přepínání mezi datovými SIM kartami. <font color=#ff0000><b>Využití této služby může navýšit poplatky za datové služby</b></font>.\" Data:0,203\n      (es) (styled string) \"Parece que tu conexión de red actual es inestable. Puedes intentar cambiar de tarjeta SIM de datos automáticamente. <font color=#ff0000><b>Usar esta función podría generar cargos adicionales del operador</b></font>.\" Data:0,214\n      (it) (styled string) \"Sembra che la tua connessione di rete attuale sia instabile. Puoi provare a passare automaticamente da una SIM dati all'altra. <font color=#ff0000><b>L'utilizzo di questa funzionalità può generare costi aggiuntivi da parte dell'operatore</b></font>.\" Data:0,248\n      (lt) (styled string) \"Panašu, kad dabartinis tinklo ryšys yra nestabilus. Galite pabandyti automatiškai perjungti duomenų SIM korteles. <font color=#ff0000><b>Naudojant šią funkciją gali būti taikomi papildomi operatoriaus mokesčiai</b></font>.\" Data:0,221\n      (hu) (styled string) \"Úgy tűnik, a jelenlegi hálózati kapcsolat nem stabil. Megpróbálkozhat az adat SIM-kártyák közötti automatikus váltással. <font color=#ff0000><b>Ez a funkció további mobiladatforgalmat generálhat</b></font>.\" Data:0,205\n      (ru) (styled string) \"Текущее сетевое соединение нестабильно. Вы можете включить автоматическое переключение между SIM-картами для мобильного интернета. <font color=#ff0000><b>Использование этой функции может привести к дополнительным сборам оператора связи.</b></font>.\" Data:0,247\n      (lv) (styled string) \"Šķiet, ka jūsu pašreizējais tīkla savienojums ir nestabils. Varat mēģināt automātiski pārslēgties starp datu SIM kartēm. <font color=#ff0000><b>Šīs funkcijas izmantošana var radīt papildu operatora maksas</b></font>.\" Data:0,215\n      (sv) (styled string) \"Det verkar som om din aktuella nätverksanslutning är instabil. DU kan testa att växla mellan data-SIM-kort automatiskt. <font color=#ff0000><b>Den här funktionen kan generera ytterligare operatörsavgifter vid användning</b></font>.\" Data:0,230\n      (sw) (styled string) \"Inaonekana muunganisho wako wa sasa wa mtandao si dhabiti. Unaweza kujaribu kubadilisha kati ya SIM kadi za data kiotomatiki. <font color=#ff0000><b>Kutumia kipengele hiki kunaweza kuzalisha ada za ziada za mtoa huduma</b></font>.\" Data:0,229\n      (lo-rLA) (styled string) \"ການເຊື່ອມຕໍ່ເຄືອຂ່າຍປັດຈຸບັນຂອງທ່ານບໍ່ສະຖຽນ. ນອກນັ້ນທ່ານຍັງສາມາດລອງສັບປ່ຽນອັດຕະໂນມັດລະຫວ່າງແຜ່ນ SIM ຂໍ້ມູນ. <font color=#ff0000><b>ການໃຊ້ຄຸນສົມບັດນີ້ອາດຕ້ອງເສຍຄ່າບໍລິການເພີ່ມເຕີມ.</b></font>.\" Data:0,190\n      (en-rGB) (styled string) \"Looks like your current network connection is unstable. You can try switching between data SIM cards automatically. <font color=#ff0000><b>Using this feature may generate additional carrier fees</b></font>.\" Data:0,205\n      (bn-rBD) (styled string) \"দেখে মনে হচ্ছে আপনার নেটওয়ার্ক কানেকশন স্টেবেল নয়। আপনি অটোমেটিক সিম কার্ডের ডেটাতে যেতে পারেন। <font color=#ff0000><b>এই ফিচার ব্যবহার করলে অতিরিক্ত চার্জ লাগতে পারে।</b></font>\" Data:0,177\n      (et-rEE) (styled string) \"Tundub, et teie praegune võrguühendus on ebastabiilne. Võite proovida andmeside-SIM-kaarte automaatselt vahetada. <font color=#ff0000><b>Selle funktsiooni kasutamine võib tekitada täiendavaid operaatoritasusid</b></font>.\" Data:0,220\n      (ka-rGE) (styled string) \"როგორც ჩანს, თქვენი მიმდინარე ქსელის კავშირი არასტაბილურია. შეგიძლიათ სცადოთ მონაცემთა SIM ბარათებს შორის გადართვა ავტომატურად. <font color=#ff0000><b>ამ ფუნქციის გამოყენებამ შეიძლება გამოიწვიოს ოპერატორის დამატებითი საკომისიო გადასახადი</b></font>.\" Data:0,248\n      (ha-rNG) (styled string) \"Ga alama haɗin hanyar sadarwar ku na yanzu ba shi daidai. Kuna iya gwada sauyawa tsakanin katunan SIM na data ta atomatik. <font color=#ff0000><b>Yin amfani da wannan fasalin na iya haifar da ƙarin kudi na kamgani sadarwa</b></font>.\" Data:0,232\n      (km-rKH) (styled string) \"ការតភ្ជាប់បច្ចុប្បន្នរបស់អ្នកហាក់ដូចជាមិនមានស្ថិរភាព។ អ្នកអាចសាកល្បងមុខងារប្ដូររវាងទិន្នន័យស៊ីមកាតដោយស្វ័យប្រវត្តិ។ <font color=#ff0000><b>ការប្រើមុខងារនេះអាចបង្កើតថ្លៃសេវាក្រុមហ៊ុនចល័តបន្ថែម</b></font>។\" Data:0,202\n      (zh-rHK) (styled string) \"當前網絡狀態不佳，推薦開啟智能切換上網卡功能，<font color=#ff0000><b>開啟後可能產生資料資費</b></font>。\" Data:0,68\n      (mk-rMK) (styled string) \"Се чини дека вашата моментална мрежна конекција е нестабилна. Можете да пробате автоматски да менувате SIM картички со податоци. <font color=#ff0000><b>Со користење на оваа функција можеби ќе се генерираат дополнителни наплати од операторот</b></font>.\" Data:0,251\n      (ur-rPK) (styled string) \"لگتا ہے آپ کا موجودہ نیٹ ورک کنکشن غیر مستحکم ہے۔ آپ خودکار طور پر ڈیٹا سم کارڈ کے درمیان سوئچ کرنے کی کوشش کر سکتے ہیں۔ <font color=#ff0000><b>اس فیچر کا استعمال کرنے سے اضافی کیریئر فیس لگ سکتی ہے</b></font>۔\" Data:0,209\n      (sq-rAL) (styled string) \"Me sa duket lidhja juaj aktuale e rrjetit është e paqëndrueshme. Mund të provoni të kaloni automatikisht midis kartave SIM të të dhënave. <font color=#ff0000><b>Përdorimi i kësaj veçorie mund të gjenerojë tarifa shtesë të operatorit celular</b></font>.\" Data:0,251\n      (iw-rIL) (styled string) \"נראה שחיבור הרשת הנוכחי שלך אינו יציב. באפשרותך לנסות לעבור בין כרטיסי SIM נתונים באופן אוטומטי. <font color=#ff0000><b>שימוש בתכונה זו עשוי ליצור עמלות ספק נוספות</b></font>.\" Data:0,174\n      (hy-rAM) (styled string) \"Կարծես թե ձեր ընթացիկ ցանցային կապն անկայուն է: Կարող եք փորձել ավտոմատ կերպով անցնել տվյալների SIM քարտերի միջև: <font color=#ff0000><b>Այս հատկության օգտագործումը կարող է առաջացնել լրացուցիչ օպերատորի վճարներ</b></font>:\" Data:0,221\n      (my-rMM) (styled string) \"လက်ရှိကွန်ရက်လိုင်း တည်ငြိမ်ပုံမရပါ။ ဒေတာ SIM ကတ်များကို အလိုအလျောက် ပြောင်းကြည့်နိုင်သည်။ <font color=#ff0000><b>ဤအင်္ဂါရပ်ကို သုံးခြင်းသည် ဖုန်းခပိုကုန်နိုင်သည်။</b></font>.\" Data:0,174\n      (pa-rIN) (styled string) \"ਇੰਝ ਲੱਗਦਾ ਹੈ ਮੌਜੂਦਾ ਨੈੱਟਵਰਕ ਕਨੈਕਸ਼ਨ ਅਸਥਿਰ ਹੈ। ਤੁਸੀਂ ਡਾਟਾ ਸਿਮ ਕਾਰਡਾਂ ਵਿਚਕਾਰ ਆਪਣੇ ਆਪ ਹੀ ਸਵੀਚਿੰਗ ਅਜ਼ਮਾ ਸਕਦੇ ਹੋ। <font color=#ff0000><b>ਇਸ ਵਿਸ਼ੇਸ਼ਤਾ ਨੂੰ ਵਰਤਣ ਨਾਲ ਵਾਧੂ ਮੋਬਾਈਲ ਓਪਰੇਟਰ ਖਰਚੇ ਪੈ ਸਕਦੇ ਹਨ</b></font>।\" Data:0,200\n      (ta-rIN) (styled string) \"உங்கள் தற்போதைய நெட்வொர்க் இணைப்பு நிலையற்றது போல் தெரிகிறது. டேட்டா சிம் கார்டுகளுக்கு இடையே தானாக மாற முயற்சி செய்யலாம்.<font color=#ff0000><b>இந்த அம்சத்தைப் பயன்படுத்துவது கூடுதல் கேரியர் கட்டணங்களை உருவாக்கலாம்</b></font>.\" Data:0,226\n      (ne-rIN) (styled string) \"तपाईंको हालको नेटवर्क कनेक्टअस्थिर छ जस्तो देखिन्छ। तपाईं डेटा सिम कार्डहरू बीच स्वचालित रूपमा स्विच गर्ने प्रयास गर्न सक्नुहुन्छ।<font color=#ff0000><b>यो फिचर प्रयोग गर्दा अतिरिक्त क्यारियर शुल्कहरू उत्पन्न हुन सक्छ</b></font>.\" Data:0,228\n      (te-rIN) (styled string) \"మీ ప్రస్తుత నెట్‌వర్క్ కనెక్షన్ అస్థిరంగా ఉన్నట్లు కనిపిస్తుంది. మీరు డేటా సిమ్ కార్డ్‌లను ఆటోమేటిక్‌గా మార్చడానికి ప్రయత్నించవచ్చు. <font color=#ff0000><b>ఈ ఫీచర్ ఉపయోగించడం వలన అదనపు క్యారియర్ రుసుములు విధించబడవచ్చు</b></font>.\" Data:0,228\n      (ml-rIN) (styled string) \"നിങ്ങളുടെ നിലവിലെ നെറ്റ്‌വർക്ക് കണക്ഷൻ അസ്ഥിരമാണെന്ന് തോന്നുന്നു. നിങ്ങൾക്ക് ഡാറ്റ സിം കാർഡുകൾക്കിടയിൽ സ്വയമേവ മാറാൻ ശ്രമിക്കാം.<font color=#ff0000><b>ഈ ഫീച്ചർ ഉപയോഗിക്കുന്നത് അധിക കാരിയർ നിരക്ക് ഉണ്ടാക്കിയേക്കാം</b></font>.\" Data:0,223\n      (bn-rIN) (styled string) \"দেখে মনে হচ্ছে আপনার নেটওয়ার্ক কানেকশন স্টেবেল নয়। আপনি অটোমেটিক সিম কার্ডের ডেটাতে যেতে পারেন। <font color=#ff0000><b>এই ফিচার ব্যবহার করলে অতিরিক্ত চার্জ লাগতে পারে।</b></font>\" Data:0,177\n      (en-rIN) (styled string) \"Looks like your current network connection is unstable. You can try switching between data SIM cards automatically. <font color=#ff0000><b>Using this feature may generate additional carrier fees</b></font>.\" Data:0,205\n      (kn-rIN) (styled string) \"ನಿಮ್ಮ ಪ್ರಸ್ತುತ ನೆಟ್‌ವರ್ಕ್‌ ಕನೆಕ್ಷನ್‌ ಅಸ್ಥಿರವಾದಂತಿದೆ. ನೀವೀಗ ಡೇಟಾ ಸಿಮ್‌ ಕಾರ್ಡ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಬದಲಾಯಿಸಬಹುದು. <font color=#ff0000><b>ಈ ಫೀಚರ್‌ ಬಳಸುವುದು ಹೆಚ್ಚುವರಿ ಕ್ಯಾರಿಯರ್‌ ಶುಲ್ಕಗಳಿಗೆ ಕಾರಣವಾಗಬಹುದು</b></font>.\" Data:0,209\n      (mr-rIN) (styled string) \"तुमचे वर्तमान नेटवर्क कनेक्शन अस्थिर आहे असे दिसते. तुम्ही डेटा सिम कार्ड्स दरम्यान ऑटोमॅटिकली स्विच करण्याचा प्रयत्न करू शकता. <font color=#ff0000><b>हे फीचर वापरल्याने अतिरिक्त कॅरियर शुल्क व्युत्पन्न होऊ शकते</b></font>.\" Data:0,222\n      (or-rIN) (styled string) \"ଜଣାପଡ଼ୁଛି ଆପଣଙ୍କ ବର୍ତ୍ତମାନର ନେଟୱାର୍କ ଅସ୍ଥିର ଅଛି। ଆପଣ ଡାଟା SIM କାର୍ଡ ମଧ୍ୟରେ ସ୍ୱତଃ ସୁଇଚ୍ କରିବାକୁ ଚେଷ୍ଟା କରିପାରିବେ।<font color=#ff0000><b>ଏହି ଫିଚର ବ୍ୟବହାର କଲେ ଅତିରିକ୍ତ କ୍ୟାରିଅର ଫି ଲାଗିପାରେ</b></font>।\" Data:0,196\n      (ur-rIN) (styled string) \"لگتا ہے آپ کا موجودہ نیٹ ورک کنکشن غیر مستحکم ہے۔ آپ خودکار طور پر ڈیٹا سم کارڈ کے درمیان سوئچ کرنے کی کوشش کر سکتے ہیں۔ <font color=#ff0000><b>اس فیچر کا استعمال کرنے سے اضافی کیریئر فیس لگ سکتی ہے</b></font>۔\" Data:0,209\n      (as-rIN) (styled string) \"আপোনাৰ বৰ্তমানৰ সংযোগ অস্থিৰ যেন লাগিছে। আপুনি ডাটা ছিম কাৰ্ডসমূহৰ মাজত স্বয়ংক্ৰিয়ভাৱে সলনি কৰি চেষ্টা কৰিব পাৰে। <font color=#ff0000><b>এই বৈশিষ্ট্যৰ ব্যৱহাৰে অতিৰিক্ত কেৰিয়াৰ মাছুল সৃষ্টি কৰিব পাৰে।</b></font>.\" Data:0,211\n      (gu-rIN) (styled string) \"એવું લાગે છે કે તમારું વર્તમાન નેટવર્ક કનેક્શન અસ્થિર છે. તમે ડેટા સિમ કાર્ડ્સ વચ્ચે આપમેળે સ્વિચ કરવાનો પ્રયાસ કરી શકો છો. <font color=#ff0000><b>આ સુવિધાનો ઉપયોગ કરવાથી વધારાની કેરિયર ફી જનરેટ થઈ શકે છે</b></font>.\" Data:0,215\n      (ne-rNP) (styled string) \"तपाईंको हालको नेटवर्क कनेक्टअस्थिर छ जस्तो देखिन्छ। तपाईं डेटा सिम कार्डहरू बीच स्वचालित रूपमा स्विच गर्ने प्रयास गर्न सक्नुहुन्छ।<font color=#ff0000><b>यो फिचर प्रयोग गर्दा अतिरिक्त क्यारियर शुल्कहरू उत्पन्न हुन सक्छ</b></font>.\" Data:0,228\n      (pt-rBR) (styled string) \"Parece que a sua conexão de rede atual é instável. Você pode tentar alternar entre cartões SIM de dados automaticamente.<font color=#ff0000><b>Utilizar este recurso pode gerar tarifas adicionais com a operadora</b></font>.\" Data:0,221\n      (fa-rIR) (styled string) \"به نظر می‌رسد اتصال کنونی شما ناپایدار است. می‌توانید میان سیم‌کارت‌های اینترنت همراه تعویض خودکار را بیازمایید. <font color=#ff0000><b>استفاده از این ویژگی ممکن است هزینه‌های اضافی کارور را در بر داشته باشد</b></font>.\" Data:0,218\n      (gl-rES) (styled string) \"Semella que a túa conexión de rede actual é inestable. Podes tentar cambiar automáticamente entre as tarxetas SIM de datos. <font color=#ff0000><b>Usar esta función pode xerar tarifas adicionais do operador</b></font>.\" Data:0,217\n      (eu-rES) (styled string) \"Zure uneko sare konexioa egonkorra ez dela dirudi. Datu SIM txartelen artean automatikoki aldatzen saia zaitezke. <font color=#ff0000><b>Funtzio hau erabiltzeak operadorearen kostu gehigarriak sor ditzake</b></font>.\" Data:0,215\n      (es-rUS) (styled string) \"Parece que su conexión de red actual es inestable. Puede intentar cambiar de datos de Tarjetas SIM automáticamente. <font color=#ff0000><b>Usar esta función puede generar cargos adicionales del operador</b></font>.\" Data:0,213\n      (mt-rMT) (styled string) \"Milli jidher il-konnessjoni tan-netwerk li qed tuża bħalissa mhix stabbli. Tista' tipprova taqleb bejn SIM kard tad-dejta jew oħra awtomatikament. <font color=#ff0000><b>Meta tuża dil-faċilità, jaf teħel xi spejjeż żejda mill-operatur tiegħek</b></font>.\" Data:0,253\n      (pt-rPT) (styled string) \"Parece que a sua ligação de rede atual é instável. Pode tentar alternar entre cartões SIM de dados automaticamente.<font color=#ff0000><b>Utilizar este recurso pode gerar tarifas adicionais com o operador</b></font>.\" Data:0,215\n      (en-rAU) (styled string) \"Looks like your current network connection is unstable. You can try switching between data SIM cards automatically. <font color=#ff0000><b>Using this feature may generate additional carrier fees</b></font>.\" Data:0,205\n      (zh-rTW) (styled string) \"目前網路狀態不佳，推薦開啟智慧切換上網卡功能，<font color=#ff0000><b>開啟後可能產生資料資費</b></font>。\" Data:0,68\n      (ms-rMY) (styled string) \"Nampaknya sambungan rangkaian semasa anda tidak stabil. Anda boleh cuba bertukar antara kad SIM data secara automatik. <font color=#ff0000><b>Menggunakan ciri ini boleh menjana caj operator tambahan</b></font>.\" Data:0,209\n      (az-rAZ) (styled string) \"Mövcud şəbəkə bağlantınız qeyri-sabitdir. Siz trafik SIM kartları arasında avtomatik keçid etməyə cəhd edə bilərsiniz. <font color=#ff0000><b>Bu funksiyadan istifadə əlavə operator ödənişləri yarada bilər</b></font>.\" Data:0,215\n      (kk-rKZ) (styled string) \"Ағымдағы желі қосылымыңыз тұрақсыз сияқты. Деректер SIM карталары арасында автоматты түрде ауысуға болады. <font color=#ff0000><b>Бұл функцияны пайдалану қосымша шығындарға алып келуі мүмкін</b></font>.\" Data:0,201\n      (uz-rUZ) (styled string) \"Joriy tarmoq ulanishingiz barqaror emas. Maʼlumotlar SIM kartalari o'rtasida avtomatik almashishga urinib ko'rishingiz mumkin. <font color=#ff0000><b>Ushbu funksiyadan foydalanish qo'shimcha operator to'lovlarini keltirib chiqarishi mumkin</b></font>.\" Data:0,250\n    resource 0x7f10035d string/vice_slot_volte_data_dialog_message_ext\n      () (styled string) \"Looks like your current network connection is unstable. You can try switching between data SIM cards automatically. <font color=#ff0000><b>Using this feature may generate additional carrier fees</b></font>.\" Data:0,205\n      (ca) (styled string) \"Sembla que la vostra connexió de xarxa actual és inestable. Podeu provar de canviar automàticament entre les targetes SIM de dades. <font color=#ff0000><b>L'ús d'aquesta funció pot generar tarifes addicionals de l'operador</b></font>.\" Data:0,233\n      (da) (styled string) \"Det ser ud til, at din nuværende netværksforbindelse er ustabil. Du kan prøve at skifte automatisk mellem data-SIM-kort. <font color=#ff0000><b>Brug af denne funktion kan generere yderligere gebyrer fra mobilselskabet</b></font>.\" Data:0,228\n      (ja) (styled string) \"現在のネットワーク接続は不安定なようです。データSIMカードの自動切り替えを試してみてください。<font color=#ff0000><b>この機能を使用すると、別途通信料が発生する場合があります</b></font>。\" Data:0,110\n      (nb) (styled string) \"Det ser ut til at den aktuelle nettverksforbindelsen er ustabil. Du kan prøve å veksle automatisk mellom data-SIM-kort. <font color=#ff0000><b>Når du bruker denne funksjonen, kan det påløpe gebyr fra telefonoperatøren</b></font>.\" Data:0,228\n      (be) (styled string) \"Бягучае сеткавае злучэнне нестабільна. Вы можаце ўключыць аўтаматычнае пераключэнне паміж SIM-картамі для мабільнага інтэрнэту. <font color=#ff0000><b>Выкарыстанне гэтай функцыі можа прывесці да налічэння дадатковых збораў аператарам сувязі.</b></font>.\" Data:0,252\n      (de) (styled string) \"Es scheint, als wäre deine aktuelle Netzwerkverbindung instabil. Du kannst versuchen, automatisch zwischen SIM-Karten zu wechseln.<font color=#ff0000><b>Die Nutzung dieser Funktion könnte zusätzliche Gebühren beim Netzwerkbetreiber verursachen</b></font>.\" Data:0,254\n      (bg) (styled string) \"Изглежда, че текущата Ви мрежова връзка е нестабилна. Можете да опитате автоматично да превключвате между SIM карти за данни. <font color=#ff0000><b>Използването на тази функция може да генерира допълнителни такси от оператора</b></font>.\" Data:0,237\n      (th) (styled string) \"ดูเหมือนว่าการเชื่อมต่อเครือข่ายปัจจุบันของคุณไม่เสถียร คุณสามารถลองสลับระหว่างซิมการ์ดข้อมูลโดยอัตโนมัติ <font color=#ff0000><b>การใช้คุณลักษณะนี้อาจมีค่าธรรมเนียมผู้ให้บริการเพิ่มเติม</b></font>\" Data:0,195\n      (fi) (styled string) \"Näyttää siltä, että nykyinen verkkoyhteytesi on epävakaa. Voit yrittää vaihtaa data-SIM-korttien välillä automaattisesti. <font color=#ff0000><b>Tämän ominaisuuden käyttäminen voi aiheuttaa ylimääräisiä operaattorimaksuja</b></font>.\" Data:0,232\n      (hi) (styled string) \"ऐसा लगता है कि आपका वर्तमान नेटवर्क कनेक्शन अस्थिर है. आप सिम कार्ड्स के बीच डेटा को अपने-आप स्विच करने की कोशिश कर सकते हैं. <font color=#ff0000><b>इस फ़ीचर का इस्तेमाल करने से मोबाइल ऑपरेटर अतिरिक्त शुल्क ले सकते हैं</b></font>.\" Data:0,228\n      (vi) (styled string) \"Dường như kết nối mạng hiện tại của bạn không ổn định. Bạn có thể thử tự động chuyển đổi giữa các thẻ SIM dữ liệu. <font color=#ff0000><b>Sử dụng tính năng này có thể phát sinh thêm phí</b></font>.\" Data:0,197\n      (sk) (styled string) \"Zdá sa, že vaše aktuálne sieťové pripojenie je nestabilné. Môžete skúsiť automatické prepínanie medzi dátovými SIM kartami. <font color=#ff0000><b>Používanie tejto funkcie môže generovať dodatočné poplatky operátora</b></font>.\" Data:0,226\n      (uk) (styled string) \"Схоже, що підключення до вашої поточної мережі нестабільне. Ви можете спробувати автоматично перемикатися між SIM-картками.<font color=#ff0000>Ця функція може викликати додаткові витрати</b></font>.\" Data:0,197\n      (el) (styled string) \"Φαίνεται ότι η τρέχουσα σύνδεση δικτύου σας είναι ασταθής. Μπορείτε να δοκιμάσετε να κάνετε αυτόματη εναλλαγή μεταξύ καρτών SIM δεδομένων. <font color=#ff0000><b>Η χρήση αυτής της λειτουργίας ενδέχεται να δημιουργήσει πρόσθετες χρεώσεις από τον πάροχο</b></font>.\" Data:0,262\n      (nl) (styled string) \"Het lijkt erop dat uw huidige netwerkverbinding onstabiel is. U kunt proberen automatisch tussen data-SIM kaarten te schakelen. <font color=#ff0000><b>Het gebruik van deze functie kan extra kosten voor uw provider opleveren</b></font>.\" Data:0,234\n      (pl) (styled string) \"Wygląda na to, że aktualne połączenie sieciowe jest niestabilne. Możesz spróbować automatycznie przełączać się między kartami SIM do transmisji danych. <font color=#ff0000><b>Korzystanie z tej funkcji może wiązać się z dodatkowymi opłatami operatora</b></font>.\" Data:0,260\n      (sl) (styled string) \"Videti je, da je vaša trenutna omrežna povezava nestabilna. Poskusite nastaviti samodejni preklop med podatkovnimi SIM karticami. <font color=#ff0000><b>Uporaba te funkcije lahko povzroči dodatne stroške</b></font>.\" Data:0,214\n      (in) (styled string) \"Sepertinya koneksi jaringan saat ini tidak stabil. Anda dapat mencoba beralih antar data kartu SIM secara otomatis. <font color=#ff0000><b>Menggunakan fitur ini dapat menyebabkan biaya operator tambahan</b></font>.\" Data:0,213\n      (ko) (styled string) \"현재 네트워크 연결이 불안정한 것으로 보입니다. 데이터 SIM 카드 간에 자동으로 전환을 시도하실 수 있습니다. <font color=#ff0000><b>이 기능을 사용하시면 추가적인 통신사 요금이 부과될 수 있습니다</b></font>.\" Data:0,132\n      (ro) (styled string) \"Se pare că conexiunea dvs. actuală la rețea este instabilă. Puteți încerca să comutați automat între cartelele SIM de date. <font color=#ff0000><b>Folosirea acestei funcții poate genera taxe suplimentare ale operatorului</b></font>.\" Data:0,231\n      (ar) (styled string) \"يبدو أن اتصالك الحالي غير مستقر. حاول التبديل التلقائي بين بطاقات SIM للبيانات. <font color=#ff0000><b>قد يؤدي استخدام هذه الخدمة إلى زيادة رسوم البيانات </b></font>.\" Data:0,165\n      (fr) (styled string) \"Il semble que votre connexion réseau actuelle est instable. Vous pouvez essayer de basculer automatiquement entre les cartes SIM de données. <font color=#ff0000><b>L'utilisation de cette fonctionnalité peut générer des frais supplémentaires pour l'opérateur</b></font>. \" Data:0,269\n      (hr) (styled string) \"Izgleda da je vaša trenutna mrežna veza nestabilna. Možete se pokušati automatski prebacivati ​​između podatkovnih SIM kartica. <font color=#ff0000><b>Korištenje ove značajke može stvoriti dodatne naknade operatera</b></font>.\" Data:0,225\n      (sr) (styled string) \"Изгледа да је ваша тренутна мрежна веза нестабилна. Можете покушати да се аутоматски пребаците са једне SIM картице на другу. <font color=#ff0000><b>Коришћење ове функције може да генерише додатне накнаде оператора</b></font>.\" Data:0,225\n      (tr) (styled string) \"Mevcut ağ bağlantınız kararsız görünüyor. Veri SIM kartları arasında otomatik geçiş yapmayı deneyebilirsiniz. <font color=#ff0000><b>Bu özelliği kullanmak ek operatör ücretlendirmeleri oluşturabilir</b></font>.\" Data:0,209\n      (bs) (styled string) \"Čini se da je vaša trenutna konekcija nestabilna. Možete probati automatski mijenjati između SIM kartica. <font color=#ff0000><b>Korištenje ove opcije može generirati dodatne troškove operatera</b></font>.\" Data:0,204\n      (cs) (styled string) \"Zdá se, že vaše aktuální připojení není stabilní. Vyzkoušejte automatické přepínání mezi datovými SIM kartami. <font color=#ff0000><b>Využití této služby může navýšit poplatky za datové služby</b></font>.\" Data:0,203\n      (es) (styled string) \"Parece que tu conexión de red actual es inestable. Puedes intentar cambiar de tarjeta SIM de datos automáticamente. <font color=#ff0000><b>Usar esta función podría generar cargos adicionales del operador</b></font>.\" Data:0,214\n      (it) (styled string) \"Sembra che la tua connessione di rete attuale sia instabile. Puoi provare a passare automaticamente da una SIM dati all'altra. <font color=#ff0000><b>L'utilizzo di questa funzionalità può generare costi aggiuntivi da parte dell'operatore</b></font>.\" Data:0,248\n      (lt) (styled string) \"Panašu, kad dabartinis tinklo ryšys yra nestabilus. Galite pabandyti automatiškai perjungti duomenų SIM korteles. <font color=#ff0000><b>Naudojant šią funkciją gali būti taikomi papildomi operatoriaus mokesčiai</b></font>.\" Data:0,221\n      (hu) (styled string) \"Úgy tűnik, a jelenlegi hálózati kapcsolat nem stabil. Megpróbálkozhat az adat SIM-kártyák közötti automatikus váltással. <font color=#ff0000><b>Ez a funkció további mobiladatforgalmat generálhat</b></font>.\" Data:0,205\n      (ru) (styled string) \"Текущее сетевое соединение нестабильно. Вы можете включить автоматическое переключение между SIM-картами для мобильного интернета. <font color=#ff0000><b>Использование этой функции может привести к дополнительным сборам оператора связи.</b></font>.\" Data:0,247\n      (lv) (styled string) \"Šķiet, ka jūsu pašreizējais tīkla savienojums ir nestabils. Varat mēģināt automātiski pārslēgties starp datu SIM kartēm. <font color=#ff0000><b>Šīs funkcijas izmantošana var radīt papildu operatora maksas</b></font>.\" Data:0,215\n      (sv) (styled string) \"Det verkar som om din aktuella nätverksanslutning är instabil. DU kan testa att växla mellan data-SIM-kort automatiskt. <font color=#ff0000><b>Den här funktionen kan generera ytterligare operatörsavgifter vid användning</b></font>.\" Data:0,230\n      (sw) (styled string) \"Inaonekana muunganisho wako wa sasa wa mtandao si dhabiti. Unaweza kujaribu kubadilisha kati ya SIM kadi za data kiotomatiki. <font color=#ff0000><b>Kutumia kipengele hiki kunaweza kuzalisha ada za ziada za mtoa huduma</b></font>.\" Data:0,229\n      (lo-rLA) (styled string) \"ການເຊື່ອມຕໍ່ເຄືອຂ່າຍປັດຈຸບັນຂອງທ່ານບໍ່ສະຖຽນ. ນອກນັ້ນທ່ານຍັງສາມາດລອງສັບປ່ຽນອັດຕະໂນມັດລະຫວ່າງແຜ່ນ SIM ຂໍ້ມູນ. <font color=#ff0000><b>ການໃຊ້ຄຸນສົມບັດນີ້ອາດຕ້ອງເສຍຄ່າບໍລິການເພີ່ມເຕີມ.</b></font>.\" Data:0,190\n      (en-rGB) (styled string) \"Looks like your current network connection is unstable. You can try switching between data SIM cards automatically. <font color=#ff0000><b>Using this feature may generate additional carrier fees</b></font>.\" Data:0,205\n      (bn-rBD) (styled string) \"দেখে মনে হচ্ছে আপনার নেটওয়ার্ক কানেকশন স্টেবেল নয়। আপনি অটোমেটিক সিম কার্ডের ডেটাতে যেতে পারেন। <font color=#ff0000><b>এই ফিচার ব্যবহার করলে অতিরিক্ত চার্জ লাগতে পারে।</b></font>\" Data:0,177\n      (et-rEE) (styled string) \"Tundub, et teie praegune võrguühendus on ebastabiilne. Võite proovida andmeside-SIM-kaarte automaatselt vahetada. <font color=#ff0000><b>Selle funktsiooni kasutamine võib tekitada täiendavaid operaatoritasusid</b></font>.\" Data:0,220\n      (ka-rGE) (styled string) \"როგორც ჩანს, თქვენი მიმდინარე ქსელის კავშირი არასტაბილურია. შეგიძლიათ სცადოთ მონაცემთა SIM ბარათებს შორის გადართვა ავტომატურად. <font color=#ff0000><b>ამ ფუნქციის გამოყენებამ შეიძლება გამოიწვიოს ოპერატორის დამატებითი საკომისიო გადასახადი</b></font>.\" Data:0,248\n      (ha-rNG) (styled string) \"Ga alama haɗin hanyar sadarwar ku na yanzu ba shi daidai. Kuna iya gwada sauyawa tsakanin katunan SIM na data ta atomatik. <font color=#ff0000><b>Yin amfani da wannan fasalin na iya haifar da ƙarin kudi na kamgani sadarwa</b></font>.\" Data:0,232\n      (km-rKH) (styled string) \"ការតភ្ជាប់បច្ចុប្បន្នរបស់អ្នកហាក់ដូចជាមិនមានស្ថិរភាព។ អ្នកអាចសាកល្បងមុខងារប្ដូររវាងទិន្នន័យស៊ីមកាតដោយស្វ័យប្រវត្តិ។ <font color=#ff0000><b>ការប្រើមុខងារនេះអាចបង្កើតថ្លៃសេវាក្រុមហ៊ុនចល័តបន្ថែម</b></font>។\" Data:0,202\n      (zh-rHK) (styled string) \"當前網絡狀態不佳，推薦開啟智能雙卡功能，<font color=#ff0000><b>開啟後可能產生流動網絡資費</b></font>。\" Data:0,67\n      (mk-rMK) (styled string) \"Се чини дека вашата моментална мрежна конекција е нестабилна. Може автоматски да менувате помеѓу SIM картичките. <font color=#ff0000><b>Користењето на оваа функција може да генерира дополнителни трошоци на оператор</b></font>.\" Data:0,225\n      (ur-rPK) (styled string) \"لگتا ہے آپ کا موجودہ نیٹ ورک کنکشن غیر مستحکم ہے۔ آپ خودکار طور پر ڈیٹا سم کارڈ کے درمیان سوئچ کرنے کی کوشش کر سکتے ہیں۔ <font color=#ff0000><b>اس فیچر کا استعمال کرنے سے اضافی کیریئر فیس لگ سکتی ہے</b></font>۔\" Data:0,209\n      (sq-rAL) (styled string) \"Me sa duket lidhja juaj aktuale e rrjetit është e paqëndrueshme. Mund të provoni të kaloni automatikisht midis kartave SIM të të dhënave. <font color=#ff0000><b>Përdorimi i kësaj veçorie mund të gjenerojë tarifa shtesë të operatorit celular</b></font>.\" Data:0,251\n      (iw-rIL) (styled string) \"נראה שחיבור הרשת הנוכחי שלך אינו יציב. באפשרותך לנסות לעבור בין כרטיסי SIM נתונים באופן אוטומטי. <font color=#ff0000><b>שימוש בתכונה זו עשוי ליצור עמלות ספק נוספות</b></font>.\" Data:0,174\n      (hy-rAM) (styled string) \"Կարծես թե ձեր ընթացիկ ցանցային կապն անկայուն է: Կարող եք փորձել ավտոմատ կերպով անցնել տվյալների SIM քարտերի միջև: <font color=#ff0000><b>Այս հատկության օգտագործումը կարող է առաջացնել լրացուցիչ օպերատորի վճարներ</b></font>:\" Data:0,221\n      (my-rMM) (styled string) \"လက်ရှိကွန်ရက်လိုင်း တည်ငြိမ်ပုံမရပါ။ ဒေတာ SIM ကတ်များကို အလိုအလျောက် ပြောင်းကြည့်နိုင်သည်။ <font color=#ff0000><b>ဤအင်္ဂါရပ်ကို သုံးခြင်းသည် ဖုန်းခပိုကုန်နိုင်သည်။</b></font>.\" Data:0,174\n      (pa-rIN) (styled string) \"ਇੰਝ ਲੱਗਦਾ ਹੈ ਮੌਜੂਦਾ ਨੈੱਟਵਰਕ ਕਨੈਕਸ਼ਨ ਅਸਥਿਰ ਹੈ। ਤੁਸੀਂ ਡਾਟਾ ਸਿਮ ਕਾਰਡਾਂ ਵਿਚਕਾਰ ਆਪਣੇ ਆਪ ਹੀ ਸਵੀਚਿੰਗ ਅਜ਼ਮਾ ਸਕਦੇ ਹੋ। <font color=#ff0000><b>ਇਸ ਵਿਸ਼ੇਸ਼ਤਾ ਨੂੰ ਵਰਤਣ ਨਾਲ ਵਾਧੂ ਮੋਬਾਈਲ ਓਪਰੇਟਰ ਖਰਚੇ ਪੈ ਸਕਦੇ ਹਨ</b></font>।\" Data:0,200\n      (ta-rIN) (styled string) \"உங்கள் தற்போதைய நெட்வொர்க் இணைப்பு நிலையற்றது போல் தெரிகிறது. டேட்டா சிம் கார்டுகளுக்கு இடையே தானாக மாற முயற்சி செய்யலாம்.<font color=#ff0000><b>இந்த அம்சத்தைப் பயன்படுத்துவது கூடுதல் கேரியர் கட்டணங்களை உருவாக்கலாம்</b></font>.\" Data:0,226\n      (ne-rIN) (styled string) \"तपाईंको हालको नेटवर्क कनेक्टअस्थिर छ जस्तो देखिन्छ। तपाईं डेटा सिम कार्डहरू बीच स्वचालित रूपमा स्विच गर्ने प्रयास गर्न सक्नुहुन्छ।<font color=#ff0000><b>यो फिचर प्रयोग गर्दा अतिरिक्त क्यारियर शुल्कहरू उत्पन्न हुन सक्छ</b></font>.\" Data:0,228\n      (te-rIN) (styled string) \"మీ ప్రస్తుత నెట్‌వర్క్ కనెక్షన్ అస్థిరంగా ఉన్నట్లు కనిపిస్తుంది. మీరు డేటా సిమ్ కార్డ్‌లను ఆటోమేటిక్‌గా మార్చడానికి ప్రయత్నించవచ్చు. <font color=#ff0000><b>ఈ ఫీచర్ ఉపయోగించడం వలన అదనపు క్యారియర్ రుసుములు విధించబడవచ్చు</b></font>.\" Data:0,228\n      (ml-rIN) (styled string) \"നിങ്ങളുടെ നിലവിലെ നെറ്റ്‌വർക്ക് കണക്ഷൻ അസ്ഥിരമാണെന്ന് തോന്നുന്നു. നിങ്ങൾക്ക് ഡാറ്റ സിം കാർഡുകൾക്കിടയിൽ സ്വയമേവ മാറാൻ ശ്രമിക്കാം.<font color=#ff0000><b>ഈ ഫീച്ചർ ഉപയോഗിക്കുന്നത് അധിക കാരിയർ നിരക്ക് ഉണ്ടാക്കിയേക്കാം</b></font>.\" Data:0,223\n      (bn-rIN) (styled string) \"দেখে মনে হচ্ছে আপনার নেটওয়ার্ক কানেকশন স্টেবেল নয়। আপনি অটোমেটিক সিম কার্ডের ডেটাতে যেতে পারেন। <font color=#ff0000><b>এই ফিচার ব্যবহার করলে অতিরিক্ত চার্জ লাগতে পারে।</b></font>\" Data:0,177\n      (en-rIN) (styled string) \"Looks like your current network connection is unstable. You can try switching between data SIM cards automatically. <font color=#ff0000><b>Using this feature may generate additional carrier fees</b></font>.\" Data:0,205\n      (kn-rIN) (styled string) \"ನಿಮ್ಮ ಪ್ರಸ್ತುತ ನೆಟ್‌ವರ್ಕ್‌ ಕನೆಕ್ಷನ್‌ ಅಸ್ಥಿರವಾದಂತಿದೆ. ನೀವೀಗ ಡೇಟಾ ಸಿಮ್‌ ಕಾರ್ಡ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಬದಲಾಯಿಸಬಹುದು. <font color=#ff0000><b>ಈ ಫೀಚರ್‌ ಬಳಸುವುದು ಹೆಚ್ಚುವರಿ ಕ್ಯಾರಿಯರ್‌ ಶುಲ್ಕಗಳಿಗೆ ಕಾರಣವಾಗಬಹುದು</b></font>.\" Data:0,209\n      (mr-rIN) (styled string) \"तुमचे वर्तमान नेटवर्क कनेक्शन अस्थिर आहे असे दिसते. तुम्ही डेटा सिम कार्ड्स दरम्यान ऑटोमॅटिकली स्विच करण्याचा प्रयत्न करू शकता. <font color=#ff0000><b>हे फीचर वापरल्याने अतिरिक्त कॅरियर शुल्क व्युत्पन्न होऊ शकते</b></font>.\" Data:0,222\n      (or-rIN) (styled string) \"ଜଣାପଡ଼ୁଛି ଆପଣଙ୍କ ବର୍ତ୍ତମାନର ନେଟୱାର୍କ ସଂଯୋଗ ଅସ୍ଥିର ଅଛି। ଆପଣ ଡାଟା SIM କାର୍ଡ ମଧ୍ୟରେ ସ୍ୱତଃ ସୁଇଚ୍ କରିବାକୁ ଚେଷ୍ଟା କରିପାରିବେ।<font color=#ff0000><b>ଏହି ଫିଚର ବ୍ୟବହାର କଲେ ଅତିରିକ୍ତ କ୍ୟାରିଅର ଫି ଲାଗିପାରେ</b></font>।\" Data:0,202\n      (ur-rIN) (styled string) \"لگتا ہے آپ کا موجودہ نیٹ ورک کنکشن غیر مستحکم ہے۔ آپ خودکار طور پر ڈیٹا سم کارڈ کے درمیان سوئچ کرنے کی کوشش کر سکتے ہیں۔ <font color=#ff0000><b>اس فیچر کا استعمال کرنے سے اضافی کیریئر فیس لگ سکتی ہے</b></font>۔\" Data:0,209\n      (as-rIN) (styled string) \"আপোনাৰ বৰ্তমানৰ সংযোগ অস্থিৰ যেন লাগিছে। আপুনি ডাটা ছিম কাৰ্ডসমূহৰ মাজত স্বয়ংক্ৰিয়ভাৱে সলনি কৰি চেষ্টা কৰিব পাৰে। <font color=#ff0000><b>এই বৈশিষ্ট্যৰ ব্যৱহাৰে অতিৰিক্ত কেৰিয়াৰ মাছুল সৃষ্টি কৰিব পাৰে।</b></font>.\" Data:0,211\n      (gu-rIN) (styled string) \"એવું લાગે છે કે તમારું વર્તમાન નેટવર્ક કનેક્શન અસ્થિર છે. તમે ડેટા SIM કાર્ડ્સ વચ્ચે આપમેળે સ્વિચ કરવાનો પ્રયાસ કરી શકો છો. <font color=#ff0000><b>આ સુવિધાનો ઉપયોગ કરવાથી વધારાની કેરિયર ફી જનરેટ થઈ શકે છે</b></font>.\" Data:0,215\n      (ne-rNP) (styled string) \"तपाईंको हालको नेटवर्क कनेक्टअस्थिर छ जस्तो देखिन्छ। तपाईं डेटा सिम कार्डहरू बीच स्वचालित रूपमा स्विच गर्ने प्रयास गर्न सक्नुहुन्छ।<font color=#ff0000><b>यो फिचर प्रयोग गर्दा अतिरिक्त क्यारियर शुल्कहरू उत्पन्न हुन सक्छ</b></font>.\" Data:0,228\n      (pt-rBR) (styled string) \"Parece que a sua conexão de rede atual é instável. Você pode tentar alternar entre cartões SIM de dados automaticamente.<font color=#ff0000><b>Utilizar este recurso pode gerar tarifas adicionais com a operadora</b></font>.\" Data:0,221\n      (fa-rIR) (styled string) \"به نظر می‌رسد اتصال کنونی شما ناپایدار است. می‌توانید میان سیم‌کارت‌های اینترنت همراه تعویض خودکار را بیازمایید. <font color=#ff0000><b>استفاده از این ویژگی ممکن است هزینه‌های اضافی کارور را در بر داشته باشد</b></font>.\" Data:0,218\n      (gl-rES) (styled string) \"Semella que a túa conexión de rede actual é inestable. Podes tentar cambiar automáticamente entre as tarxetas SIM de datos. <font color=#ff0000><b>Usar esta función pode xerar tarifas adicionais do operador</b></font>.\" Data:0,217\n      (eu-rES) (styled string) \"Zure uneko sare konexioa egonkorra ez dela dirudi. Datu SIM txartelen artean automatikoki aldatzen saia zaitezke. <font color=#ff0000><b>Funtzio hau erabiltzeak operadorearen kostu gehigarriak sor ditzake</b></font>.\" Data:0,215\n      (es-rUS) (styled string) \"Parece que su conexión de red actual es inestable. Puede intentar cambiar de datos de Tarjetas SIM automáticamente. <font color=#ff0000><b>Usar esta función puede generar cargos adicionales del operador</b></font>.\" Data:0,213\n      (mt-rMT) (styled string) \"Milli jidher il-konnessjoni tan-netwerk li qed tuża bħalissa mhix stabbli. Tista' tipprova taqleb bejn SIM kard tad-dejta jew oħra awtomatikament. <font color=#ff0000><b>Meta tuża dil-faċilità, jaf teħel xi spejjeż żejda mill-operatur tiegħek</b></font>.\" Data:0,253\n      (pt-rPT) (styled string) \"Parece que a sua ligação de rede atual é instável. Pode tentar alternar entre cartões SIM de dados automaticamente.<font color=#ff0000><b>Utilizar este recurso pode gerar tarifas adicionais com o operador</b></font>.\" Data:0,215\n      (en-rAU) (styled string) \"Looks like your current network connection is unstable. You can try switching between data SIM cards automatically. <font color=#ff0000><b>Using this feature may generate additional carrier fees</b></font>.\" Data:0,205\n      (zh-rTW) (styled string) \"目前網路狀態不佳，推薦開啟智慧雙卡功能，<font color=#ff0000><b>開啟後可能產生行動網路資費</b></font>。\" Data:0,67\n      (ms-rMY) (styled string) \"Nampaknya sambungan rangkaian semasa anda tidak stabil. Anda boleh cuba bertukar antara kad SIM data secara automatik. <font color=#ff0000><b>Menggunakan ciri ini boleh menjana caj operator tambahan</b></font>.\" Data:0,209\n      (az-rAZ) (styled string) \"Mövcud şəbəkə bağlantınız qeyri-sabitdir. Siz trafik SIM kartları arasında avtomatik keçid etməyə cəhd edə bilərsiniz. <font color=#ff0000><b>Bu funksiyadan istifadə əlavə operator ödənişləri yarada bilər</b></font>.\" Data:0,215\n      (kk-rKZ) (styled string) \"Ағымдағы желі қосылымыңыз тұрақсыз сияқты. Деректер SIM карталары арасында автоматты түрде ауысуға болады. <font color=#ff0000><b>Бұл функцияны пайдалану қосымша шығындарға алып келуі мүмкін</b></font>.\" Data:0,201\n      (uz-rUZ) (styled string) \"Joriy tarmoq ulanishingiz barqaror emas. Ma'lumotlar SIM kartalari o'rtasida avtomatik almashishga urinib ko'rishingiz mumkin. <font color=#ff0000><b>Ushbu funksiyadan foydalanish qo'shimcha operator to'lovlarini keltirib chiqarishi mumkin</b></font>.\" Data:0,250\n    resource 0x7f10035e string/vice_slot_volte_data_dialog_open\n      () \"Turn on",
+      "tr": "Aç"
+    },
+    "vice_slot_volte_data_switch_prompt": {
+      "en": "Your device will connect to a mobile data network using the secondary SIM during ongoing VoLTE calls. This may generate additional data fees. Contact your local carrier for details about your data plan.",
+      "tr": "Cihazınız VoLTE aramaları sırasında ikinci SIM kartı kullanarak bir mobil veri ağına bağlanacaktır. Bu özellik ek veri ücretlerine neden olabilir. Tarife detaylarınız için yerel operatörünüzle iletişime geçin."
+    },
+    "vice_slot_volte_data_switch_summary": {
+      "en": "During VoLTE calls, device will connect to a mobile data network using the secondary SIM",
+      "tr": "VoLTE aramaları sırasında, cihaz ikinci SIM kartı kullanarak bir mobil veri ağına bağlanır"
+    },
+    "vice_slot_volte_data_switch_title": {
+      "en": "Use mobile data during VoLTE calls on the secondary SIM",
+      "tr": "İkinci SIM kartta VoLTE aramaları yapılırken mobil veri kullan"
+    },
+    "voice_link_switch_summary": {
+      "en": "Use data SIM to assist in connecting calls when not connected to the internet",
+      "tr": "İnternete bağlı değilken aramaları bağlamaya yardımcı olması için veri SIM'ini kullanın"
+    },
+    "voice_link_switch_title": {
+      "en": "Data-assisted calling",
+      "tr": "Veri destekli arama"
+    },
+    "volte_switch_globalization_prompt": {
+      "en": "This cellular network has not been verified for VoLTE on this device. Turning this feature on might affect battery life, calls, messages, voicemail, and mobile data usage.",
+      "tr": "Bu hücresel ağ bu cihazda VoLTE için doğrulanmadı. Bu özelliği açmak pil ömrünü, aramaları, mesajları, sesli mesajı ve mobil veri kullanımını etkileyebilir."
+    },
+    "volte_switch_globalization_prompt_title": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "volte_switch_not_support_summary": {
+      "en": "VoLTE calls aren't supported for the mobile data SIM card.",
+      "tr": "Mobil veri SIM kartlarında VoLTE desteklenmemektedir."
+    },
+    "volte_switch_not_support_summary2": {
+      "en": "VoLTE calls aren't supported by the carrier.",
+      "tr": "VoLTE aramaları operatör tarafından desteklenmiyor."
+    },
+    "volte_switch_summary": {
+      "en": "Use VoLTE to improve the quality of voice calls",
+      "tr": "Sesli aramaların kalitesini artırmak için VoLTE kullan"
+    },
+    "volte_switch_summary2": {
+      "en": "Confirm that your carrier supports this feature before turning on. Otherwise, regular calls might be affected.",
+      "tr": "Etkinleştirmeden önce operatörünüzün bu özelliği desteklediğinden emin olun. Aksi taktirde, normal aramalar etkilenebilir."
+    },
+    "volte_switch_title": {
+      "en": "Use VoLTE",
+      "tr": "VoLTE kullan"
+    },
+    "volte_switch_title_ct": {
+      "en": "VoLTE",
+      "tr": "VoLTE"
+    },
+    "vonr_switch_title": {
+      "en": "Use VoNR",
+      "tr": "VoNR kullan"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wfcmode_ims_preferred": {
+      "en": "Prefer IMS",
+      "tr": "IMS öncelikli"
+    },
+    "wfcmode_mobile_preferred": {
+      "en": "Prefer mobile networks",
+      "tr": "Mobil ağları tercih et"
+    },
+    "wfcmode_wifi_only": {
+      "en": "Wi-Fi only",
+      "tr": "Yalnızca Wi-Fi"
+    },
+    "wfcmode_wifi_preferred": {
+      "en": "Prefer Wi-Fi",
+      "tr": "Wi-Fi tercih et"
+    },
+    "wifi_call_notification_message": {
+      "en": "This service is provided by Orange. It might take several hours to activate this service. You'll receive a confirmation SMS as soon as it's available.",
+      "tr": "Bu hizmet Orange tarafından sağlanmaktadır. Bu hizmetin etkinleştirilmesi birkaç saat sürebilir. En kısa zamanda bir doğrulama SMS mesajı alacaksınız."
+    },
+    "wifi_call_setting": {
+      "en": "Wi-Fi calls",
+      "tr": "Wi-Fi aramaları"
+    },
+    "wificall_switch_summary": {
+      "en": "Use Wi-Fi for calls when allowed by the carrier (only for testing)",
+      "tr": "Operatör tarafından izin verildiğinde aramalar için Wi-Fi'yı kullanın (yalnızca test için)"
+    },
+    "wificall_switch_title": {
+      "en": "Make calls using Wi-Fi",
+      "tr": "Wi-Fi kullanarak arama yapın"
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": "Dün"
+    }
+  },
+  "plurals": {
+    "a_hour_ago": {
+      "en": {
+        "other": "1 hour ago"
+      },
+      "tr": {
+        "one": "1 saat önce",
+        "other": "1 saat önce"
+      }
+    },
+    "abbrev_a_hour_ago": {
+      "en": {
+        "other": "%d hour ago"
+      },
+      "tr": {
+        "one": "%d saat önce",
+        "other": "%d saat önce"
+      }
+    },
+    "abbrev_half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "abbrev_in_a_hour": {
+      "en": {
+        "other": "In %d hour"
+      },
+      "tr": {
+        "one": "%d saat içinde",
+        "other": "%d saat içinde"
+      }
+    },
+    "abbrev_in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "abbrev_in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "abbrev_in_num_minutes": {
+      "en": {
+        "one": "In %d min",
+        "other": "In %d mins"
+      },
+      "tr": {
+        "one": "%d dk. içerisinde",
+        "other": "%d dk. içerisinde"
+      }
+    },
+    "abbrev_less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "abbrev_num_minutes_ago": {
+      "en": {
+        "one": "%d min ago",
+        "other": "%d mins ago"
+      },
+      "tr": {
+        "one": "%d dk. önce",
+        "other": "%d dk. önce"
+      }
+    },
+    "ai_call_minute_unit": {
+      "en": {
+        "one": "%d min",
+        "other": "%d mins"
+      },
+      "tr": {
+        "one": "%d dk.",
+        "other": "%d dk."
+      }
+    },
+    "ai_call_second_unit": {
+      "en": {
+        "one": "%d sec",
+        "other": "%d secs"
+      },
+      "tr": {
+        "one": "%d sn.",
+        "other": "%d sn"
+      }
+    },
+    "ai_call_time_format": {
+      "en": {
+        "one": "%d sec",
+        "other": "%d secs"
+      },
+      "tr": {
+        "one": "%d sn.",
+        "other": "%d sn"
+      }
+    },
+    "fivega_info": {
+      "en": {
+        "one": "Wait for %d sec and try again",
+        "other": "Wait for %d secs and try again"
+      },
+      "tr": {
+        "one": "%d sn. bekleyin ve tekrar deneyin",
+        "other": "%d sn. bekleyin ve tekrar deneyin"
+      }
+    },
+    "half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {
+        "one": "1 dakika içerisinde",
+        "other": "%d dakika içerisinde"
+      }
+    },
+    "less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "miuix_appcompat_items_selected": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "nrca_info": {
+      "en": {
+        "one": "Changes will be applied in %d sec",
+        "other": "Changes will be applied in %d secs"
+      },
+      "tr": {
+        "one": "Değişiklikler %d sn. içerisinde uygulanacak",
+        "other": "Değişiklikler %d sn. içerisinde uygulanacak"
+      }
+    },
+    "num_minutes_ago": {
+      "en": {
+        "one": "1 minute ago",
+        "other": "%d minutes ago"
+      },
+      "tr": {
+        "one": "1 dakika önce",
+        "other": "%d dakika önce"
+      }
+    }
+  },
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "hyper_phone",
+    "phase": "phase2_settings_modules",
+    "label": "HyperOS Arama Arayüzü (HyperPhone)",
+    "target_package": "com.xiaomi.phone",
+    "apk_path": "work/hyperos4_apks/hyper_phone.apk"
+  }
+}

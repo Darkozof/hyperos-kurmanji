@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="active_classify">Li gorî rewşa çalakiyê rêz bike</string>
+    <string name="app_name">Pîl û performans</string>
+    <string name="base_info">Agahiyên bingehîn</string>
+    <string name="cloud_addr_info">Agahiyên ewrê</string>
+    <string name="confirm">Temam</string>
+    <string name="enable_sleep_mode">Ji bo optîmîzekirina bikaranîna pîlê bi şev, moda Xewê vekin</string>
+    <string name="failure">Çewtî</string>
+    <string name="high_temp_benchmark_state">Zêde germ dibe</string>
+    <string name="high_temp_benchmark_state_message">Wisa dixuye ku ev cîhaz niha pir germ e. Piştî ku cîhaz sar bû vê sepanê bi kar bînin:</string>
+    <string name="high_temp_state">Zêde germ dibe</string>
+    <string name="high_temp_state_message">Cîhaza we zêde germ dibe. Daneyên mobîl, xalên girêdanê yên Wi-Fi, GPS û kamera dê bên sînordarkirin.</string>
+    <string name="high_temp_state_message_orange_es">Ji bo baştirkirina performansa cîhazê, hin sepan demkî hatin neçalakkirin.</string>
+    <string name="kill_all_back_pro_toast_message">Cîhaza we zêde germ bûye. Hemû sepanên ku di paşperdeyê de dixebitin ji bo niha hatin girtin.</string>
+    <string name="kill_pkg_toast_message">Ji ber zêde germbûna cîhazê sepan nayên bikaranîn</string>
+    <string name="kill_some_back_pro_toast_message">Cîhaza we zêde germ bûye. Hin sepanên ku di paşperdeyê de dixebitin ji bo niha hatin girtin.</string>
+    <string name="lasttime_applist_cloud">Sepanên rojanekirî:</string>
+    <string name="lasttime_feature_cloud">Taybetmendiyên rojanekirî:</string>
+    <string name="power_consume_abnormal_night">Pîl bi şev hat xerckirin</string>
+    <string name="privacy">Siyaseta Nepeniyê</string>
+    <string name="search_input_txt_na">&lt;font color=\'#ff0000\'&gt;%s&lt;/font&gt;</string>
+    <string name="search_result_text">Tu sepan nehat dîtin</string>
+    <string name="softbank_high_temp_toast_time_10min">Ji bo pêşîgirtina li zêde germbûnê çira hat girtin</string>
+    <string name="softbank_high_temp_toast_time_4min">Ji bo pêşîgirtina li zêde germbûnê flaş hat girtin</string>
+    <string name="stricter_high_temp_state_message">Wisa dixuye ku ev cîhaz zêde germ bûye. Hûn ê ji bo niha tenê karibin Telefon û Kesan bi kar bînin.</string>
+    <string name="sucess">Qediya</string>
+</resources>

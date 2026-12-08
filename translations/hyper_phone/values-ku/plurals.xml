@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="one">1 saet berê</item>
+        <item quantity="other">1 saet berê</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Nîv saet berê</item>
+        <item quantity="other">Nîv saet berê</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Di nîv saetê de</item>
+        <item quantity="other">Di nîv saetê de</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Yekser</item>
+        <item quantity="other">Yekser</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="other">di %d dq. de</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Hema niha</item>
+        <item quantity="other">Hema niha</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="other">%d dq. berê</item>
+    </plurals>
+    <plurals name="ai_call_minute_unit">
+        <item quantity="one">%d xulek</item>
+        <item quantity="other">%d xulek</item>
+    </plurals>
+    <plurals name="ai_call_second_unit">
+        <item quantity="one">%d çirke</item>
+        <item quantity="other">%d çirke</item>
+    </plurals>
+    <plurals name="ai_call_time_format">
+        <item quantity="one">%d çirke</item>
+        <item quantity="other">%d çirke</item>
+    </plurals>
+    <plurals name="fivega_info">
+        <item quantity="one">%d sn. li bendê bimîne û dîsa biceribîne</item>
+        <item quantity="other">%d sn. li bendê bimîne û dîsa biceribîne</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">Nîv saet berê</item>
+        <item quantity="other">Nîv saet berê</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Di 1 saetê de</item>
+        <item quantity="other">Di 1 saetê de</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Di nîv saetê de</item>
+        <item quantity="other">Di nîv saetê de</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Yekser</item>
+        <item quantity="other">Yekser</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">di %d deqeyan de</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Hema niha</item>
+        <item quantity="other">Hema niha</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d hêman hat hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="nrca_info">
+        <item quantity="one">Guhertin dê di nav %d çrk. de werin sepandin</item>
+        <item quantity="other">Guhertin dê di nav %d çrk. de werin sepandin</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">%d deqe berê</item>
+    </plurals>
+</resources>

@@ -1,0 +1,218 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_menu_overflow_description": {
+      "en": "More options",
+      "tr": "Diğer seçenekler"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_activity_chooser_view_see_all": {
+      "en": "See all",
+      "tr": "Tümünü göster"
+    },
+    "abc_activitychooserview_choose_application": {
+      "en": "Choose an app",
+      "tr": "Bir uygulama seçin"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_query": {
+      "en": "Search query",
+      "tr": "Arama sorgusu"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_shareactionprovider_share_with": {
+      "en": "Share with",
+      "tr": "Şununla paylaş:"
+    },
+    "abc_shareactionprovider_share_with_application": {
+      "en": "Share with %s",
+      "tr": "%s ile paylaş"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "accessibility_settings": {
+      "en": "Accessibility",
+      "tr": "Erişilebilirlik"
+    },
+    "accessibility_settings_classname": {
+      "en": "com.android.settings.accessibility.AccessibilitySettings",
+      "tr": "com.android.settings.accessibility.AccessibilitySettings"
+    },
+    "add_virtual_keyboard": {
+      "en": "Manage keyboards",
+      "tr": "Klavyeleri yönet"
+    },
+    "app_name_settings_intelligence": {
+      "en": "Settings Suggestions",
+      "tr": "Ayar Önerileri"
+    },
+    "applications_settings": {
+      "en": "App info",
+      "tr": "Uygulama bilgileri"
+    },
+    "call_notification_answer_action": {
+      "en": "Answer",
+      "tr": "Yanıtla"
+    },
+    "call_notification_answer_video_action": {
+      "en": "Video",
+      "tr": "Video"
+    },
+    "call_notification_decline_action": {
+      "en": "Decline",
+      "tr": "Reddet"
+    },
+    "call_notification_hang_up_action": {
+      "en": "Hang Up",
+      "tr": "Kapat"
+    },
+    "call_notification_incoming_text": {
+      "en": "Incoming call",
+      "tr": "Gelen arama"
+    },
+    "call_notification_ongoing_text": {
+      "en": "Ongoing call",
+      "tr": "Devam eden arama"
+    },
+    "call_notification_screening_text": {
+      "en": "Screening an incoming call",
+      "tr": "Gelen arama süzülüyor"
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "expand_button_title": {
+      "en": "Advanced",
+      "tr": "Gelişmiş"
+    },
+    "not_set": {
+      "en": "Not set",
+      "tr": "Ayarlanmadı"
+    },
+    "physical_keyboard_title": {
+      "en": "Physical keyboard",
+      "tr": "Fiziksel klavye"
+    },
+    "preference_copied": {
+      "en": "\"%1$s\" copied to clipboard.",
+      "tr": "\"%1$s\" panoya kopyalandı."
+    },
+    "search_clear_history": {
+      "en": "Clear history",
+      "tr": "Geçmişi temizle"
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "search_no_results": {
+      "en": "No results",
+      "tr": "Sonuç yok"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "summary_collapsed_preference_list": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "v7_preference_off": {
+      "en": "OFF",
+      "tr": "KAPALI"
+    },
+    "v7_preference_on": {
+      "en": "ON",
+      "tr": "AÇIK"
+    }
+  },
+  "plurals": {},
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "settings_intelligence",
+    "phase": "phase2_settings_modules",
+    "label": "Ayarlar Arama (SettingsIntelligence)",
+    "target_package": "com.android.settings.intelligence",
+    "apk_path": "work/hyperos4_apks/settings_intelligence.apk"
+  }
+}

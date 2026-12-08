@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Berî %d saetê</item>
+        <item quantity="other">Berî %d saetan</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Berî nîv saetê</item>
+        <item quantity="other">Berî nîv saetê</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Di %d saetê de</item>
+        <item quantity="other">Di %d saetan de</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Di nîv saetê de</item>
+        <item quantity="other">Di nîv saetê de</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Tavilê</item>
+        <item quantity="other">Tavilê</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Di %d deq. de</item>
+        <item quantity="other">Di %d deq. de</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Hema niha</item>
+        <item quantity="other">Hema niha</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">Berî %d deq.</item>
+        <item quantity="other">Berî %d deq.</item>
+    </plurals>
+    <plurals name="batch_delete_confirm_dialog_message">
+        <item quantity="one">%1$s peyam bê jêbirin?</item>
+        <item quantity="other">%1$s peyam bên jêbirin?</item>
+    </plurals>
+    <plurals name="beidou_receive_remain_time">
+        <item quantity="one">Tu dikarî di %d çirkeyê de peyameke din wergirî</item>
+        <item quantity="other">Tu dikarî di %d çirkeyan de peyameke din wergirî</item>
+    </plurals>
+    <plurals name="beidou_remain_times">
+        <item quantity="one">(%d peyam ma)</item>
+        <item quantity="other">(%d peyam man)</item>
+    </plurals>
+    <plurals name="beidou_send_remain_time">
+        <item quantity="one">Tu dikarî di %d çirkeyê de peyameke din bişînî</item>
+        <item quantity="other">Tu dikarî di %d çirkeyan de peyameke din bişînî</item>
+    </plurals>
+    <plurals name="cloud_sms_count">
+        <item quantity="one">%d peyam</item>
+        <item quantity="other">%d peyam</item>
+    </plurals>
+    <plurals name="cloud_state_unsynced_count">
+        <item quantity="one">%d peyam nehatiye hevdemkirin</item>
+        <item quantity="other">%d peyam nehatine hevdemkirin</item>
+    </plurals>
+    <plurals name="confirm_delete_conversation">
+        <item quantity="one">%1$s axaftina hilbijartî bê jêbirin?</item>
+        <item quantity="other">%1$s axaftinên hilbijartî bên jêbirin?</item>
+    </plurals>
+    <plurals name="custom_select_title_items_selected">
+        <item quantity="one">%d hat hilbijartin</item>
+        <item quantity="other">%d hatin hilbijartin</item>
+    </plurals>
+    <plurals name="delivery_toast_body_more_plurals">
+        <item quantity="one">Peyam ji aliyê %1$s û %2$d kesê din ve hat wergirtin</item>
+        <item quantity="other">Peyam ji aliyê %1$s û %2$d kesên din ve hat wergirtin</item>
+    </plurals>
+    <plurals name="group_message_failed_title">
+        <item quantity="one">Ji %d kesî re nehat şandin</item>
+        <item quantity="other">Ji %d kesan re nehat şandin</item>
+    </plurals>
+    <plurals name="hint_search_sms">
+        <item quantity="one">%d peyam</item>
+        <item quantity="other">%d peyam</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Di 1 saetê de</item>
+        <item quantity="other">Di 1 saetê de</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Di nîv saetê de</item>
+        <item quantity="other">Di nîv saetê de</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Tavilê</item>
+        <item quantity="other">Tavilê</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">di %d deqîqeyan de</item>
+    </plurals>
+    <plurals name="mark_number_dialog_subtitle">
+        <item quantity="one">Ji aliyê %1$d kesî ve wek %2$s hat nîşankirin</item>
+        <item quantity="other">Ji aliyê %1$d kesan ve wek %2$s hat nîşankirin</item>
+    </plurals>
+    <plurals name="max_audio_length">
+        <item quantity="one">Peyamên dengî dikarin herî zêde %1$4d çirke bin</item>
+        <item quantity="other">Peyamên dengî dikarin herî zêde %1$4d çirke bin</item>
+    </plurals>
+    <plurals name="max_file_size">
+        <item quantity="one">Pelên heta %1$4d MB bişîne</item>
+        <item quantity="other">Pelên heta %1$4d MB bişîne</item>
+    </plurals>
+    <plurals name="max_recipients_size">
+        <item quantity="one">Peyamê ji herî zêde %1$4d kesî re bişîne</item>
+        <item quantity="other">Peyamê ji herî zêde %1$4d kesan re bişîne</item>
+    </plurals>
+    <plurals name="max_text_size">
+        <item quantity="one">Peyam dikarin herî zêde %1$4d karakter bihewînin</item>
+        <item quantity="other">Peyam dikarin herî zêde %1$4d karakteran bihewînin</item>
+    </plurals>
+    <plurals name="max_video_length">
+        <item quantity="one">Vîdyo dikarin herî zêde %1$4d çirke bin</item>
+        <item quantity="other">Vîdyo dikarin herî zêde %1$4d çirke bin</item>
+    </plurals>
+    <plurals name="message_count">
+        <item quantity="one">%1$s peyam</item>
+        <item quantity="other">%1$s peyam</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d hêman hat hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d agahdariya nû</item>
+        <item quantity="other">%d agahdariyên nû</item>
+    </plurals>
+    <plurals name="notification_multiple">
+        <item quantity="one">%s peyam |</item>
+        <item quantity="other">%s peyam |</item>
+    </plurals>
+    <plurals name="notification_multiple_num">
+        <item quantity="one">%s</item>
+        <item quantity="other">%s</item>
+    </plurals>
+    <plurals name="notification_multiple_satellite">
+        <item quantity="one">%s peyama peykê</item>
+        <item quantity="other">%s peyamên peykê</item>
+    </plurals>
+    <plurals name="privacy_state_revoked_revoked_1">
+        <item quantity="one">Paşve bikişîne (%d ç.)</item>
+        <item quantity="other">Paşve bikişîne (%d ç.)</item>
+    </plurals>
+    <plurals name="rcs_group_notification_invitation_receive">
+        <item quantity="one">Te %d vexwendina axaftina komê wergirt</item>
+        <item quantity="other">Te %d vexwendinên axaftina komê wergirtin</item>
+    </plurals>
+    <plurals name="search_results_title">
+        <item quantity="one">Ji bo \"%2$s\" %1$s encam</item>
+        <item quantity="other">Ji bo \"%2$s\" %1$s encam</item>
+    </plurals>
+    <plurals name="select_dialog_item">
+        <item quantity="one">%s ç.</item>
+        <item quantity="other">%s ç.</item>
+    </plurals>
+    <plurals name="send_to_count">
+        <item quantity="one">%1$s peyam hat şandin</item>
+        <item quantity="other">%1$s peyam hatin şandin</item>
+    </plurals>
+    <plurals name="silent_notification_confirm_exit">
+        <item quantity="one">Heke tu bidomînî, tuyê ji bo hemû kodên piştrastkirinê yên tên agahdariyan wergirî. Ev agahdarî dê %1$d deqîqeyê neyên bêdengkirin. Bêdengkirin niha bê rawestandin?</item>
+        <item quantity="other">Heke tu bidomînî, tuyê ji bo hemû kodên piştrastkirinê yên tên agahdariyan wergirî. Ev agahdarî dê %1$d deqîqeyan neyên bêdengkirin. Bêdengkirin niha bê rawestandin?</item>
+    </plurals>
+    <plurals name="slide_audio_duration">
+        <item quantity="one">%d ç.</item>
+        <item quantity="other">%d ç.</item>
+    </plurals>
+    <plurals name="slide_duration">
+        <item quantity="one">%d ç.</item>
+        <item quantity="other">%d ç.</item>
+    </plurals>
+    <plurals name="timed_message_expired_title">
+        <item quantity="one">%d peyama dem-eyarkirî nehatiye şandin</item>
+        <item quantity="other">%d peyamên dem-eyarkirî nehatine şandin</item>
+    </plurals>
+    <plurals name="timed_message_in_total">
+        <item quantity="one">(%d peyam)</item>
+        <item quantity="other">(%d peyam)</item>
+    </plurals>
+    <plurals name="to_count">
+        <item quantity="one">%d wergir</item>
+        <item quantity="other">%d wergir</item>
+    </plurals>
+    <plurals name="vital_signs_data_bpm">
+        <item quantity="one">Lêdana dil: %1$d BPM (%2$s)</item>
+        <item quantity="other">Lêdana dil: %1$d BPM (%2$s)</item>
+    </plurals>
+    <plurals name="vital_signs_data_spo2">
+        <item quantity="one">SpO₂: %1$d%% (%2$s)</item>
+        <item quantity="other">SpO₂: %1$d%% (%2$s)</item>
+    </plurals>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="gb_adv_touch_custom_level">
+        <item>Herî nizm</item>
+        <item>Nizm</item>
+        <item>Asayî</item>
+        <item>Bilind</item>
+        <item>Herî bilind</item>
+    </string-array>
+    <string-array name="gb_gpu_custom_cut_texture">
+        <item>Hevseng</item>
+        <item>Kalîteya bilind</item>
+    </string-array>
+    <string-array name="gb_gpu_custom_frame_rate_gear">
+        <item>Nizm</item>
+        <item>Standard</item>
+        <item>Bilind</item>
+        <item>Herî bilind</item>
+        <item>Berdest</item>
+    </string-array>
+    <string-array name="gb_gpu_custom_texture">
+        <item>Leza bilind</item>
+        <item>Hevseng</item>
+        <item>Kalîteya bilind</item>
+    </string-array>
+</resources>

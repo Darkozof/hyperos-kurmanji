@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screenrecorder_settings_orientation">
+        <item>Xweser</item>
+        <item>Tîk</item>
+        <item>Asoyî</item>
+    </string-array>
+    <string-array name="screenrecorder_settings_sound">
+        <item>Bêdeng</item>
+        <item>Mîkrofon</item>
+        <item>Dengên sîstemê</item>
+    </string-array>
+    <string-array name="screenrecorder_settings_sound_native">
+        <item>Tune</item>
+        <item>Mîkrofon</item>
+        <item>Sîstem</item>
+        <item>Her du</item>
+    </string-array>
+    <string-array name="screenrecorder_settings_storage_location">
+        <item>Depoya navxweyî</item>
+        <item>Depoya derveyî</item>
+    </string-array>
+</resources>

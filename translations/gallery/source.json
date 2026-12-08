@@ -1,0 +1,318 @@
+{
+  "strings": {
+    "ai_llm_service_desc": {
+      "en": "Rediscover your photos, create memories, and enhance images with AI",
+      "tr": "Fotoğrafları yeniden keşfedin, anılar oluşturun ve AI ile görüntüleri geliştirin"
+    },
+    "album_already_exists_msg": {
+      "en": "Album \"%s\" already exists",
+      "tr": "\"%s\" albümü zaten mevcut"
+    },
+    "album_camera_name": {
+      "en": "Camera",
+      "tr": "Kamera"
+    },
+    "album_favorites_name": {
+      "en": "Favorites",
+      "tr": "Favoriler"
+    },
+    "album_name_all_photos": {
+      "en": "All photos",
+      "tr": "Tüm ögeler"
+    },
+    "album_page_label": {
+      "en": "Gallery",
+      "tr": "Galeri"
+    },
+    "album_screenshot_and_screen_recorder_name": {
+      "en": "Screenshots and screen recordings",
+      "tr": "Ekran görüntüsü ve ekran kaydı"
+    },
+    "album_screenshot_name": {
+      "en": "Screenshots",
+      "tr": "Ekran görüntüleri"
+    },
+    "album_videos_name": {
+      "en": "Videos",
+      "tr": "Video"
+    },
+    "all_story_title": {
+      "en": "Memories",
+      "tr": "Tüm anılar"
+    },
+    "app_name": {
+      "en": "Gallery",
+      "tr": "Galeri"
+    },
+    "app_name_view_picture": {
+      "en": "View photos",
+      "tr": "Fotoğrafları görüntüle"
+    },
+    "auto_download_media_title": {
+      "en": "Download automatically",
+      "tr": "Otomatik indir"
+    },
+    "baby_lock_wallpaper": {
+      "en": "Lock screen wallpaper",
+      "tr": "Kilit ekranı duvar kağıdı"
+    },
+    "backup_automatically_key_words_backup": {
+      "en": "Back up photos",
+      "tr": "Fotoğrafları yedekle"
+    },
+    "backup_automatically_key_words_cloud": {
+      "en": "Sync photos with the cloud",
+      "tr": "Fotoğrafları cloud ile senkronize et"
+    },
+    "backup_automatically_title": {
+      "en": "Sync automatically",
+      "tr": "Otomatik senkronizasyon"
+    },
+    "backup_settings": {
+      "en": "Sync with the cloud",
+      "tr": "Fotoğrafları cloud ile senkronize et"
+    },
+    "card_license_album": {
+      "en": "My cards and documents",
+      "tr": "Kartlarım ve belgelerim"
+    },
+    "card_license_bank_card": {
+      "en": "Bank card",
+      "tr": "Banka kartı"
+    },
+    "card_license_id_card": {
+      "en": "ID card",
+      "tr": "Kimlik kartı"
+    },
+    "cleaner_title": {
+      "en": "Cleaner",
+      "tr": "Temizleyici"
+    },
+    "create_new_album_failed": {
+      "en": "Couldn't create",
+      "tr": "Oluşturulamadı"
+    },
+    "crop_label": {
+      "en": "Cropped photos",
+      "tr": "Kesilen fotoğraflar"
+    },
+    "document": {
+      "en": "Documents",
+      "tr": "Belgeler"
+    },
+    "download_type_origin": {
+      "en": "Original files",
+      "tr": "Orijinal"
+    },
+    "download_type_thumbnail": {
+      "en": "High quality",
+      "tr": "Yüksek kalite"
+    },
+    "download_type_title": {
+      "en": "Download quality",
+      "tr": "İndirme kalitesi"
+    },
+    "featured_page_label": {
+      "en": "Albums",
+      "tr": "Albümler"
+    },
+    "gallery_common": {
+      "en": "Pinned",
+      "tr": "Genel"
+    },
+    "gallery_uninstall_description_content": {
+      "en": "Gallery is a system app that allows you to view, manage, and sync photos and videos across all connected devices. If you uninstall Gallery, you'll lose the items you made private and other features related to viewing and selecting Gallery items will also be no longer available to you. Uninstall anyway?",
+      "tr": "Galeri, fotoğrafları ve videoları görüntülemenizi, yönetmenizi ve tüm bağlı cihazlarda senkronize etmenizi sağlayan bir sistem uygulamasıdır. Galeri'yi kaldırırsanız, özel hale getirdiğiniz ögeleri kaybedeceksiniz ve Galeri ögelerini görüntüleme ve seçme ile ilgili diğer özellikler de artık sizin için kullanılamayacaktır. Yine de kaldırılsın mı?"
+    },
+    "gallery_uninstall_description_title": {
+      "en": "Uninstall Gallery?",
+      "tr": "Galeri kaldırılsın mı?"
+    },
+    "image_selection_title": {
+      "en": "Select best photo",
+      "tr": "En iyi çekimi seç"
+    },
+    "journey": {
+      "en": "Journeys",
+      "tr": "Seyahatler"
+    },
+    "keyboard_shortcut_copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "keyboard_shortcut_cut": {
+      "en": "Move",
+      "tr": "Taşı"
+    },
+    "keyboard_shortcut_day": {
+      "en": "Day",
+      "tr": "Gün"
+    },
+    "keyboard_shortcut_delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "keyboard_shortcut_mixed": {
+      "en": "Switch to all items",
+      "tr": "Tüm ögelere geç"
+    },
+    "keyboard_shortcut_month": {
+      "en": "Month view",
+      "tr": "Ay görünümü"
+    },
+    "keyboard_shortcut_paste": {
+      "en": "Paste",
+      "tr": "Yapıştır"
+    },
+    "keyboard_shortcut_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "keyboard_shortcut_year": {
+      "en": "Year view",
+      "tr": "Yıl görünümü"
+    },
+    "media_type_burst_photo": {
+      "en": "Burst",
+      "tr": "Seri çekim"
+    },
+    "media_type_cinematic": {
+      "en": "Movie mode",
+      "tr": "Film modu"
+    },
+    "media_type_clone_photo": {
+      "en": "Clones",
+      "tr": "Klonlar"
+    },
+    "media_type_fast_motion_video": {
+      "en": "Time-lapse",
+      "tr": "Hızlandırılmış çekim"
+    },
+    "media_type_front_photo": {
+      "en": "Selfies",
+      "tr": "Özçekimler"
+    },
+    "media_type_gif": {
+      "en": "GIF",
+      "tr": "GIF"
+    },
+    "media_type_hd": {
+      "en": "High definition",
+      "tr": "Yüksek çözünürlük"
+    },
+    "media_type_live_vv": {
+      "en": "Vlog",
+      "tr": "Vlog"
+    },
+    "media_type_motion_photo": {
+      "en": "Dynamic",
+      "tr": "Dinamik"
+    },
+    "media_type_pano_photo": {
+      "en": "Panoramas",
+      "tr": "Panoramalar"
+    },
+    "media_type_portrait_photo": {
+      "en": "Portrait",
+      "tr": "Portre"
+    },
+    "media_type_raw": {
+      "en": "RAW",
+      "tr": "RAW"
+    },
+    "media_type_slow_motion_video": {
+      "en": "Slo-mo",
+      "tr": "Ağır çekim"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "new_album_invalid_byte": {
+      "en": "This name is too long",
+      "tr": "Bu isim çok uzun"
+    },
+    "new_album_invalid_char": {
+      "en": "Names can't contain \"%s\", enter a letter or a number.",
+      "tr": "İsimler \"%s\" karakterini içeremez, bir harf veya rakam girin."
+    },
+    "new_album_invalid_name": {
+      "en": "\"%s\" is system album. You can rename it.",
+      "tr": "\"%s\" sistem albümüdür. Yeniden adlandırabilirsiniz."
+    },
+    "new_album_invalid_prefix": {
+      "en": "Don't use \".\" or \"_\" in the beginning of the album's name.",
+      "tr": "Albüm adı başlangıcında \".\" veya \"_\" karakterlerini kullanmayın."
+    },
+    "other_album": {
+      "en": "Other albums",
+      "tr": "Diğer albümler"
+    },
+    "people_and_pets": {
+      "en": "People and pets",
+      "tr": "İnsanlar ve evcil hayvanlar"
+    },
+    "people_page_label": {
+      "en": "People",
+      "tr": "Kişiler"
+    },
+    "privacy_entrance": {
+      "en": "Privacy",
+      "tr": "Gizlilik ayarları"
+    },
+    "rename_album_failed": {
+      "en": "Couldn't rename",
+      "tr": "Yeniden adlandırılamadı"
+    },
+    "search_sub_pet": {
+      "en": "Pets",
+      "tr": "Evcil hayvanlar"
+    },
+    "show_hidden_album_title": {
+      "en": "View hidden albums",
+      "tr": "Gizli albümleri göster"
+    },
+    "story_delete_failed": {
+      "en": "Couldn't delete",
+      "tr": "Silinemedi"
+    },
+    "trash_bin": {
+      "en": "Recently deleted items",
+      "tr": "Son silinenler"
+    },
+    "trash_bin_key_word": {
+      "en": "Deleted photos",
+      "tr": "Silinen fotoğraflar"
+    },
+    "user_agreement4": {
+      "en": "Privacy Policy",
+      "tr": "Gizlilik Politikası"
+    },
+    "widget_label_custom": {
+      "en": "Selected images",
+      "tr": "Seçili görüntüler"
+    },
+    "widget_label_recommend": {
+      "en": "Memories",
+      "tr": "Anılar"
+    },
+    "widget_recommend_default_description_no_story": {
+      "en": "No memories here yet",
+      "tr": "Burada henüz anı yok"
+    },
+    "widget_recommend_default_title_on_story": {
+      "en": "Memories",
+      "tr": "Anılar"
+    }
+  },
+  "plurals": {},
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "gallery",
+    "phase": "phase3_apps",
+    "label": "Galeri (MiuiGallery)",
+    "target_package": "com.miui.gallery",
+    "apk_path": "work/hyperos4_apks/gallery.apk"
+  }
+}

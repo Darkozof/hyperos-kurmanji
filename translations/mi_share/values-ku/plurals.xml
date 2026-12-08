@@ -1,0 +1,474 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="file_received_successfully">
+        <item quantity="one">%2$d pel ji %1$s bi serkeftî hat wergirtin</item>
+        <item quantity="other">%2$d pel ji %1$s bi serkeftî hatin wergirtin</item>
+    </plurals>
+    <plurals name="file_type_detail_count">
+        <item quantity="one">%1$d pel</item>
+        <item quantity="other">%1$d pel</item>
+    </plurals>
+    <plurals name="image_received_successfully">
+        <item quantity="one">%2$d wêne ji %1$s bi serkeftî hat wergirtin</item>
+        <item quantity="other">%2$d wêne ji %1$s bi serkeftî hatin wergirtin</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Di nav 1 saetê de</item>
+        <item quantity="other">Di nav 1 saetê de</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Di nav nîv saetê de</item>
+        <item quantity="other">Di nav nîv saetê de</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Demildest</item>
+        <item quantity="other">Demildest</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">di nav %d xulekan de</item>
+    </plurals>
+    <plurals name="onehop_receive_describe_file">
+        <item quantity="one">%1$d pel wergire</item>
+        <item quantity="other">%1$d pelan wergire</item>
+    </plurals>
+    <plurals name="onehop_receive_describe_image">
+        <item quantity="one">%1$d wêne wergire</item>
+        <item quantity="other">%1$d wêneyan wergire</item>
+    </plurals>
+    <plurals name="onehop_receive_describe_live_image">
+        <item quantity="one">%1$d dîmena zindî wergire</item>
+        <item quantity="other">%1$d dîmenên zindî wergire</item>
+    </plurals>
+    <plurals name="onehop_receive_describe_video">
+        <item quantity="one">%1$d vîdyo wergire</item>
+        <item quantity="other">%1$d vîdyoyan wergire</item>
+    </plurals>
+    <plurals name="onehop_receiving_describe_file">
+        <item quantity="one">%1$d pel tê wergirtin</item>
+        <item quantity="other">%1$d pel tên wergirtin</item>
+    </plurals>
+    <plurals name="onehop_receiving_describe_image">
+        <item quantity="one">%1$d wêne tê wergirtin</item>
+        <item quantity="other">%1$d wêne tên wergirtin</item>
+    </plurals>
+    <plurals name="onehop_receiving_describe_live_image">
+        <item quantity="one">%1$d dîmena zindî tê wergirtin…</item>
+        <item quantity="other">%1$d dîmenên zindî tên wergirtin…</item>
+    </plurals>
+    <plurals name="onehop_receiving_describe_video">
+        <item quantity="one">%1$d vîdyo tê wergirtin</item>
+        <item quantity="other">%1$d vîdyo tên wergirtin</item>
+    </plurals>
+    <plurals name="onehop_send_describe_file">
+        <item quantity="one">Bi tevahî %1$d pel</item>
+        <item quantity="other">Bi tevahî %1$d pel</item>
+    </plurals>
+    <plurals name="onehop_send_describe_image">
+        <item quantity="one">Bi tevahî %1$d wêne</item>
+        <item quantity="other">Bi tevahî %1$d wêne</item>
+    </plurals>
+    <plurals name="onehop_send_describe_live_image">
+        <item quantity="one">%1$d dîmena zindî</item>
+        <item quantity="other">%1$d dîmenên zindî</item>
+    </plurals>
+    <plurals name="onehop_send_describe_video">
+        <item quantity="one">Bi tevahî %1$d vîdyo</item>
+        <item quantity="other">Bi tevahî %1$d vîdyo</item>
+    </plurals>
+    <plurals name="onehop_sending_describe_file">
+        <item quantity="one">%1$d pel tê şandin…</item>
+        <item quantity="other">%1$d pel tên şandin…</item>
+    </plurals>
+    <plurals name="onehop_sending_describe_image">
+        <item quantity="one">%1$d wêne tê şandin…</item>
+        <item quantity="other">%1$d wêne tên şandin…</item>
+    </plurals>
+    <plurals name="onehop_sending_describe_live_image">
+        <item quantity="one">%1$d dîmena zindî tê şandin…</item>
+        <item quantity="other">%1$d dîmenên zindî tên şandin…</item>
+    </plurals>
+    <plurals name="onehop_sending_describe_video">
+        <item quantity="one">%1$d vîdyo tê şandin…</item>
+        <item quantity="other">%1$d vîdyo tên şandin…</item>
+    </plurals>
+    <plurals name="send_apk_dialog_desc">
+        <item quantity="one">%2$d pakêta sazkirinê (%3$s) ji %1$s</item>
+        <item quantity="other">%2$d pakêtên sazkirinê (%3$s) ji %1$s</item>
+    </plurals>
+    <plurals name="send_apk_dialog_desc_received">
+        <item quantity="one">%2$d pakêta sazkirinê (%3$s) ji %1$s hat wergirtin</item>
+        <item quantity="other">%2$d pakêtên sazkirinê (%3$s) ji %1$s hatin wergirtin</item>
+    </plurals>
+    <plurals name="send_apk_dialog_desc_receiving">
+        <item quantity="one">%2$d pakêta sazkirinê (%3$s) ji %1$s tê wergirtin…</item>
+        <item quantity="other">%2$d pakêtên sazkirinê (%3$s) ji %1$s tên wergirtin…</item>
+    </plurals>
+    <plurals name="send_audio_dialog_desc">
+        <item quantity="one">%2$d pela deng (%3$s) ji %1$s</item>
+        <item quantity="other">%2$d pelên deng (%3$s) ji %1$s</item>
+    </plurals>
+    <plurals name="send_audio_dialog_desc_received">
+        <item quantity="one">%2$d pela deng (%3$s) ji %1$s hat wergirtin</item>
+        <item quantity="other">%2$d pelên deng (%3$s) ji %1$s hatin wergirtin</item>
+    </plurals>
+    <plurals name="send_audio_dialog_desc_receiving">
+        <item quantity="one">%2$d pela deng (%3$s) ji %1$s tê wergirtin…</item>
+        <item quantity="other">%2$d pelên deng (%3$s) ji %1$s tên wergirtin…</item>
+    </plurals>
+    <plurals name="send_file_dialog_desc">
+        <item quantity="one">%2$d pela %3$s (%4$s) ji %1$s</item>
+        <item quantity="other">%2$d pelên %3$s (%4$s) ji %1$s</item>
+    </plurals>
+    <plurals name="send_file_dialog_desc_received">
+        <item quantity="one">%2$d pela %3$s (%4$s) ji %1$s hat wergirtin</item>
+        <item quantity="other">%2$d pelên %3$s (%4$s) ji %1$s hatin wergirtin</item>
+    </plurals>
+    <plurals name="send_file_dialog_desc_receiving">
+        <item quantity="one">%2$d pela %3$s (%4$s) ji %1$s tê wergirtin…</item>
+        <item quantity="other">%2$d pelên %3$s (%4$s) ji %1$s tên wergirtin…</item>
+    </plurals>
+    <plurals name="send_file_success_detail_files">
+        <item quantity="one">%1$s pel bi serkeftî hat şandin</item>
+        <item quantity="other">%1$s pel bi serkeftî hatin şandin</item>
+    </plurals>
+    <plurals name="send_file_success_detail_files_content">
+        <item quantity="one">%1$d pel ji bo %2$s hat veguhastin</item>
+        <item quantity="other">%1$d pel ji bo %2$s hatin veguhastin</item>
+    </plurals>
+    <plurals name="send_file_success_detail_images">
+        <item quantity="one">%1$s wêne bi serkeftî hat şandin</item>
+        <item quantity="other">%1$s wêne bi serkeftî hatin şandin</item>
+    </plurals>
+    <plurals name="send_file_success_detail_images_content">
+        <item quantity="one">%1$d wêne ji bo %2$s hat veguhastin</item>
+        <item quantity="other">%1$d wêne ji bo %2$s hatin veguhastin</item>
+    </plurals>
+    <plurals name="send_file_success_detail_live_photos_content">
+        <item quantity="one">%1$d Wêneyê zindî ji %2$s re hat şandin</item>
+        <item quantity="other">%1$d Wêneyên zindî ji %2$s re hatin şandin</item>
+    </plurals>
+    <plurals name="send_files_to_device_files">
+        <item quantity="one">Amadekariya şandina %2$d pelî bo %1$s tê kirin…</item>
+        <item quantity="other">Amadekariya şandina %2$d pelan bo %1$s tê kirin…</item>
+    </plurals>
+    <plurals name="send_files_to_device_images">
+        <item quantity="one">Amadekariya şandina %2$d wêneyî bo %1$s tê kirin…</item>
+        <item quantity="other">Amadekariya şandina %2$d wêneyan bo %1$s tê kirin…</item>
+    </plurals>
+    <plurals name="send_files_to_device_live_photos">
+        <item quantity="one">Amadekariya şandina %2$d Wêneyê zindî bo %1$s tê kirin…</item>
+        <item quantity="other">Amadekariya şandina %2$d Wêneyên zindî bo %1$s tê kirin…</item>
+    </plurals>
+    <plurals name="send_image_dialog_desc">
+        <item quantity="one">%2$d wêne ji %1$s</item>
+        <item quantity="other">%2$d wêne ji %1$s</item>
+    </plurals>
+    <plurals name="send_image_dialog_desc_received">
+        <item quantity="one">%2$d wêne ji %1$s hat wergirtin</item>
+        <item quantity="other">%2$d wêne ji %1$s hatin wergirtin</item>
+    </plurals>
+    <plurals name="send_image_dialog_desc_receiving">
+        <item quantity="one">%2$d wêne ji %1$s tê wergirtin…</item>
+        <item quantity="other">%2$d wêne ji %1$s tên wergirtin…</item>
+    </plurals>
+    <plurals name="send_image_video_dialog_desc">
+        <item quantity="one">%2$d wêne an vîdyo ji %1$s</item>
+        <item quantity="other">%2$d wêne û vîdyo ji %1$s</item>
+    </plurals>
+    <plurals name="send_image_video_dialog_desc_received">
+        <item quantity="one">%2$d wêne an vîdyo ji %1$s hat wergirtin</item>
+        <item quantity="other">%2$d wêne û vîdyo ji %1$s hatin wergirtin</item>
+    </plurals>
+    <plurals name="send_image_video_dialog_desc_receiving">
+        <item quantity="one">%2$d wêne an vîdyo ji %1$s tê wergirtin…</item>
+        <item quantity="other">%2$d wêne û vîdyo ji %1$s tên wergirtin…</item>
+    </plurals>
+    <plurals name="send_live_photo_dialog_desc">
+        <item quantity="one">%1$s %2$d Wêneyê zindî ji te re şand</item>
+        <item quantity="other">%1$s %2$d Wêneyên zindî ji te re şandin</item>
+    </plurals>
+    <plurals name="send_live_photo_dialog_desc_received">
+        <item quantity="one">%2$d Wêneyê zindî ji %1$s hat wergirtin</item>
+        <item quantity="other">%2$d Wêneyên zindî ji %1$s hatin wergirtin</item>
+    </plurals>
+    <plurals name="send_live_photo_dialog_desc_receiving">
+        <item quantity="one">%2$d Wêneyê zindî ji %1$s tê wergirtin</item>
+        <item quantity="other">%2$d Wêneyên zindî ji %1$s tên wergirtin</item>
+    </plurals>
+    <plurals name="send_more_type_file_dialog_desc">
+        <item quantity="one">%2$d pel ji %1$s</item>
+        <item quantity="other">%2$d pel ji %1$s</item>
+    </plurals>
+    <plurals name="send_more_type_file_dialog_desc_received">
+        <item quantity="one">%2$d pel ji %1$s hat wergirtin</item>
+        <item quantity="other">%2$d pel ji %1$s hatin wergirtin</item>
+    </plurals>
+    <plurals name="send_more_type_file_dialog_desc_receiving">
+        <item quantity="one">%2$d pel ji %1$s tê wergirtin…</item>
+        <item quantity="other">%2$d pel ji %1$s tên wergirtin…</item>
+    </plurals>
+    <plurals name="send_video_dialog_desc">
+        <item quantity="one">%2$d vîdyo ji %1$s</item>
+        <item quantity="other">%2$d vîdyo ji %1$s</item>
+    </plurals>
+    <plurals name="send_video_dialog_desc_received">
+        <item quantity="one">%2$d vîdyo ji %1$s hat wergirtin</item>
+        <item quantity="other">%2$d vîdyo ji %1$s hatin wergirtin</item>
+    </plurals>
+    <plurals name="send_video_dialog_desc_receiving">
+        <item quantity="one">%2$d vîdyo ji %1$s tê wergirtin…</item>
+        <item quantity="other">%2$d vîdyo ji %1$s tên wergirtin…</item>
+    </plurals>
+    <plurals name="send_zip_dialog_desc">
+        <item quantity="one">%2$d arşîv (%3$s) ji %1$s</item>
+        <item quantity="other">%2$d arşîv (%3$s) ji %1$s</item>
+    </plurals>
+    <plurals name="send_zip_dialog_desc_received">
+        <item quantity="one">%2$d arşîv (%3$s) ji %1$s hat wergirtin</item>
+        <item quantity="other">%2$d arşîv (%3$s) ji %1$s hatin wergirtin</item>
+    </plurals>
+    <plurals name="send_zip_dialog_desc_receiving">
+        <item quantity="one">%2$d arşîv (%3$s) ji %1$s tê wergirtin…</item>
+        <item quantity="other">%2$d arşîv (%3$s) ji %1$s tên wergirtin…</item>
+    </plurals>
+    <plurals name="share_notification_receive_confirm_title_file">
+        <item quantity="one">%1$d pel hat wergirtin</item>
+        <item quantity="other">%1$d pel hatin wergirtin</item>
+    </plurals>
+    <plurals name="share_notification_receive_confirm_title_image">
+        <item quantity="one">%1$d wêne hat wergirtin</item>
+        <item quantity="other">%1$d wêne hatin wergirtin</item>
+    </plurals>
+    <plurals name="share_notification_receive_confirm_title_live_photo">
+        <item quantity="one">%1$d Wêneyê zindî werbigire</item>
+        <item quantity="other">%1$d Wêneyên zindî werbigire</item>
+    </plurals>
+    <plurals name="share_notification_receive_confirm_title_video">
+        <item quantity="one">%1$d vîdyo hat wergirtin</item>
+        <item quantity="other">%1$d vîdyo hatin wergirtin</item>
+    </plurals>
+    <plurals name="share_notification_receiving_title_file">
+        <item quantity="one">%1$d pel tê wergirtin</item>
+        <item quantity="other">%1$d pel tên wergirtin</item>
+    </plurals>
+    <plurals name="share_notification_receiving_title_image">
+        <item quantity="one">%1$d wêne tê wergirtin</item>
+        <item quantity="other">%1$d wêne tên wergirtin</item>
+    </plurals>
+    <plurals name="share_notification_receiving_title_live_photo">
+        <item quantity="one">%1$d Wêneyê zindî tê wergirtin</item>
+        <item quantity="other">%1$d Wêneyên zindî tên wergirtin</item>
+    </plurals>
+    <plurals name="share_notification_receiving_title_video">
+        <item quantity="one">%1$d vîdyo tê wergirtin</item>
+        <item quantity="other">%1$d vîdyo tên wergirtin</item>
+    </plurals>
+    <plurals name="share_notification_sending_title_file">
+        <item quantity="one">%1$d pel tê şandin</item>
+        <item quantity="other">%1$d pel tên şandin</item>
+    </plurals>
+    <plurals name="share_notification_sending_title_image">
+        <item quantity="one">%1$d wêne tê şandin</item>
+        <item quantity="other">%1$d wêne tên şandin</item>
+    </plurals>
+    <plurals name="share_notification_sending_title_live_photo">
+        <item quantity="one">%1$d Wêneyê zindî tê şandin</item>
+        <item quantity="other">%1$d Wêneyên zindî tên şandin</item>
+    </plurals>
+    <plurals name="share_notification_sending_title_video">
+        <item quantity="one">%1$d vîdyo tê şandin</item>
+        <item quantity="other">%1$d vîdyo tên şandin</item>
+    </plurals>
+    <plurals name="share_received_describe_for_aod_status_bar_file">
+        <item quantity="one">%1$d pel hat wergirtin</item>
+        <item quantity="other">%1$d pel hatin wergirtin</item>
+    </plurals>
+    <plurals name="share_received_describe_for_aod_status_bar_image">
+        <item quantity="one">%1$d wêne hat wergirtin</item>
+        <item quantity="other">%1$d wêne hatin wergirtin</item>
+    </plurals>
+    <plurals name="share_received_describe_for_aod_status_bar_live_photo">
+        <item quantity="one">%1$d Wêneyê zindî hat wergirtin</item>
+        <item quantity="other">%1$d Wêneyên zindî hatin wergirtin</item>
+    </plurals>
+    <plurals name="share_received_describe_for_aod_status_bar_video">
+        <item quantity="one">%1$d vîdyo hat wergirtin</item>
+        <item quantity="other">%1$d vîdyo hatin wergirtin</item>
+    </plurals>
+    <plurals name="share_receiving_describe_file">
+        <item quantity="one">%1$d pel</item>
+        <item quantity="other">%1$d pel</item>
+    </plurals>
+    <plurals name="share_receiving_describe_image">
+        <item quantity="one">%1$d wêne</item>
+        <item quantity="other">%1$d wêne</item>
+    </plurals>
+    <plurals name="share_receiving_describe_live_photo">
+        <item quantity="one">%1$d Wêneyê zindî</item>
+        <item quantity="other">%1$d Wêneyên zindî</item>
+    </plurals>
+    <plurals name="share_receiving_describe_video">
+        <item quantity="one">%1$d vîdyo</item>
+        <item quantity="other">%1$d vîdyo</item>
+    </plurals>
+    <plurals name="someone_send_file_to_you_files">
+        <item quantity="one">%1$s %2$d pelî ji te re dişîne…</item>
+        <item quantity="other">%1$s %2$d pelan ji te re dişîne…</item>
+    </plurals>
+    <plurals name="someone_send_file_to_you_images">
+        <item quantity="one">%1$s %2$d wêneyî ji te re dişîne…</item>
+        <item quantity="other">%1$s %2$d wêneyan ji te re dişîne…</item>
+    </plurals>
+    <plurals name="someone_send_somefile_files">
+        <item quantity="one">%1$s %2$d pelî ji te re dişîne…</item>
+        <item quantity="other">%1$s %2$d pelan ji te re dişîne…</item>
+    </plurals>
+    <plurals name="someone_send_somefile_images">
+        <item quantity="one">%1$s %2$d wêneyî ji te re dişîne…</item>
+        <item quantity="other">%1$s %2$d wêneyan ji te re dişîne…</item>
+    </plurals>
+    <plurals name="start_receive_files_files">
+        <item quantity="one">%2$d pel ji %1$s tê wergirtin…</item>
+        <item quantity="other">%2$d pel ji %1$s tên wergirtin…</item>
+    </plurals>
+    <plurals name="start_receive_files_images">
+        <item quantity="one">%2$d wêne ji %1$s tê wergirtin…</item>
+        <item quantity="other">%2$d wêne ji %1$s tên wergirtin…</item>
+    </plurals>
+    <plurals name="start_send_files_to_device_files">
+        <item quantity="one">%2$d pel bo %1$s tê şandin…</item>
+        <item quantity="other">%2$d pel bo %1$s tên şandin…</item>
+    </plurals>
+    <plurals name="start_send_files_to_device_images">
+        <item quantity="one">%2$d wêne bo %1$s tê şandin…</item>
+        <item quantity="other">%2$d wêne bo %1$s tên şandin…</item>
+    </plurals>
+    <plurals name="start_send_files_to_device_live_photos">
+        <item quantity="one">%2$d Wêneyê zindî bo %1$s tê şandin…</item>
+        <item quantity="other">%2$d Wêneyên zindî bo %1$s tên şandin…</item>
+    </plurals>
+    <plurals name="success_receive_file_files">
+        <item quantity="one">Ji %1$s %2$d pel hat wergirtin. Ji bo dîtinê bitikîne.</item>
+        <item quantity="other">Ji %1$s %2$d pel hatin wergirtin. Ji bo dîtinê bitikîne.</item>
+    </plurals>
+    <plurals name="success_receive_file_images">
+        <item quantity="one">Ji %1$s %2$d wêne hat wergirtin. Ji bo dîtinê bitikîne.</item>
+        <item quantity="other">Ji %1$s %2$d wêne hatin wergirtin. Ji bo dîtinê bitikîne.</item>
+    </plurals>
+    <plurals name="successfully_sent_files">
+        <item quantity="one">%2$d pel bi serkeftî ji %1$s re hat şandin</item>
+        <item quantity="other">%2$d pel bi serkeftî ji %1$s re hatin şandin</item>
+    </plurals>
+    <plurals name="successfully_sent_images">
+        <item quantity="one">%2$d wêne bi serkeftî ji %1$s re hat şandin</item>
+        <item quantity="other">%2$d wêne bi serkeftî ji %1$s re hatin şandin</item>
+    </plurals>
+    <plurals name="tapshare_activity_send_describe_contact">
+        <item quantity="one">%1$d kes</item>
+        <item quantity="other">%1$d kes</item>
+    </plurals>
+    <plurals name="tapshare_activity_send_describe_note">
+        <item quantity="one">%1$d nîşe</item>
+        <item quantity="other">%1$d nîşe</item>
+    </plurals>
+    <plurals name="tapshare_activity_send_describe_soundrecord">
+        <item quantity="one">%1$d tomar</item>
+        <item quantity="other">%1$d tomar</item>
+    </plurals>
+    <plurals name="tapshare_describe_contact">
+        <item quantity="one">%1$d kes</item>
+        <item quantity="other">%1$d kes</item>
+    </plurals>
+    <plurals name="tapshare_describe_link">
+        <item quantity="one">%1$d girêdan</item>
+        <item quantity="other">%1$d girêdan</item>
+    </plurals>
+    <plurals name="tapshare_describe_note">
+        <item quantity="one">%1$d nîşe</item>
+        <item quantity="other">%1$d nîşe</item>
+    </plurals>
+    <plurals name="tapshare_describe_soundrecord">
+        <item quantity="one">%1$d tomar</item>
+        <item quantity="other">%1$d tomar</item>
+    </plurals>
+    <plurals name="tapshare_receive_describe_contact">
+        <item quantity="one">%1$d kes wergire</item>
+        <item quantity="other">%1$d kes wergire</item>
+    </plurals>
+    <plurals name="tapshare_receive_describe_link">
+        <item quantity="one">%1$d girêdan wergire</item>
+        <item quantity="other">%1$d girêdan wergire</item>
+    </plurals>
+    <plurals name="tapshare_receive_describe_note">
+        <item quantity="one">%1$d nîşe wergire</item>
+        <item quantity="other">%1$d nîşe wergire</item>
+    </plurals>
+    <plurals name="tapshare_receive_describe_soundrecord">
+        <item quantity="one">%1$d tomar wergire</item>
+        <item quantity="other">%1$d tomar wergire</item>
+    </plurals>
+    <plurals name="tapshare_receiving_describe_contact">
+        <item quantity="one">%1$d kes tê wergirtin</item>
+        <item quantity="other">%1$d kes tên wergirtin</item>
+    </plurals>
+    <plurals name="tapshare_receiving_describe_link">
+        <item quantity="one">%1$d girêdan tê wergirtin</item>
+        <item quantity="other">%1$d girêdan tên wergirtin</item>
+    </plurals>
+    <plurals name="tapshare_receiving_describe_note">
+        <item quantity="one">%1$d nîşe tê wergirtin…</item>
+        <item quantity="other">%1$d nîşe tên wergirtin…</item>
+    </plurals>
+    <plurals name="tapshare_receiving_describe_soundrecord">
+        <item quantity="one">%1$d tomar tê wergirtin…</item>
+        <item quantity="other">%1$d tomar tên wergirtin…</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_contact">
+        <item quantity="one">%1$d kes bişîne</item>
+        <item quantity="other">%1$d kes bişîne</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_file">
+        <item quantity="one">%1$d pel bişîne</item>
+        <item quantity="other">%1$d pel bişîne</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_image">
+        <item quantity="one">%1$d wêne bişîne</item>
+        <item quantity="other">%1$d wêne bişîne</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_link">
+        <item quantity="one">%1$d girêdan bişîne</item>
+        <item quantity="other">%1$d girêdan bişîne</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_live_image">
+        <item quantity="one">%1$d kêliya zindî bişîne</item>
+        <item quantity="other">%1$d kêliyên zindî bişîne</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_note">
+        <item quantity="one">%1$d nîşe bişîne</item>
+        <item quantity="other">%1$d nîşe bişîne</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_soundrecord">
+        <item quantity="one">%1$d tomar bişîne</item>
+        <item quantity="other">%1$d tomar bişîne</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_video">
+        <item quantity="one">%1$d vîdyo bişîne</item>
+        <item quantity="other">%1$d vîdyo bişîne</item>
+    </plurals>
+    <plurals name="tapshare_sending_describe_contact">
+        <item quantity="one">%1$d kes tê şandin</item>
+        <item quantity="other">%1$d kes tên şandin</item>
+    </plurals>
+    <plurals name="tapshare_sending_describe_link">
+        <item quantity="one">%1$d girêdan tê şandin</item>
+        <item quantity="other">%1$d girêdan tên şandin</item>
+    </plurals>
+    <plurals name="tapshare_sending_describe_note">
+        <item quantity="one">%1$d nîşe tê şandin…</item>
+        <item quantity="other">%1$d nîşe tên şandin…</item>
+    </plurals>
+    <plurals name="tapshare_sending_describe_soundrecord">
+        <item quantity="one">%1$d tomar tê şandin…</item>
+        <item quantity="other">%1$d tomar tên şandin…</item>
+    </plurals>
+</resources>

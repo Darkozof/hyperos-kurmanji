@@ -1,0 +1,3069 @@
+{
+  "strings": {
+    "B": {
+      "en": "B",
+      "tr": "B"
+    },
+    "B_percent": {
+      "en": "%.1f B",
+      "tr": "%.1f B"
+    },
+    "GB": {
+      "en": "GB",
+      "tr": "GB"
+    },
+    "GB_percent": {
+      "en": "%.1f GB",
+      "tr": "%.1f GB"
+    },
+    "KB": {
+      "en": "KB",
+      "tr": "KB"
+    },
+    "KB_percent": {
+      "en": "%.1f KB",
+      "tr": "%.1f KB"
+    },
+    "MB": {
+      "en": "MB",
+      "tr": "MB"
+    },
+    "MB_percent": {
+      "en": "%d MB",
+      "tr": "%d MB"
+    },
+    "VideoView_error_button": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "VideoView_error_text_invalid_progressive_playback": {
+      "en": "Can't stream this video on this device.",
+      "tr": "Video bu cihazda oynatılamıyor."
+    },
+    "VideoView_error_text_unknown": {
+      "en": "Can't play this video.",
+      "tr": "Bu video oynatılamıyor."
+    },
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_menu_overflow_description": {
+      "en": "More options",
+      "tr": "Diğer seçenekler"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_activity_chooser_view_see_all": {
+      "en": "See all",
+      "tr": "Tümünü göster"
+    },
+    "abc_activitychooserview_choose_application": {
+      "en": "Choose an app",
+      "tr": "Bir uygulama seçin"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_query": {
+      "en": "Search query",
+      "tr": "Arama sorgusu"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_shareactionprovider_share_with": {
+      "en": "Share with",
+      "tr": "Şununla paylaş:"
+    },
+    "abc_shareactionprovider_share_with_application": {
+      "en": "Share with %s",
+      "tr": "%s ile paylaş"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "accessibility_image": {
+      "en": "Image",
+      "tr": "Resim"
+    },
+    "accessibility_play": {
+      "en": "Play",
+      "tr": "Oynat"
+    },
+    "accessibility_sliding_button_state_description_off": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "accessibility_sliding_button_state_description_on": {
+      "en": "Turned on",
+      "tr": "Açıldı"
+    },
+    "accessibility_tab_state_description_unselect": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "accessibility_video": {
+      "en": "Video",
+      "tr": "Video"
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "alpha_cancel": {
+      "en": "Unenroll from Beta testing program",
+      "tr": "Beta test programından ayrıl"
+    },
+    "alpha_cancel_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "alpha_cancel_ok": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "alpha_no_network": {
+      "en": "Connect to the network to enroll",
+      "tr": "Katılmak için bir ağa bağlanın"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "androids_version_prefix": {
+      "en": "Android %s",
+      "tr": "Android %s"
+    },
+    "apex_has_new_version_body": {
+      "en": "Tap to update",
+      "tr": "Güncellemek için dokunun"
+    },
+    "apex_has_new_version_body_filesize": {
+      "en": "Incremental system update (%s)",
+      "tr": "Artımlı sistem güncellemesi (%s)"
+    },
+    "apex_has_new_version_title": {
+      "en": "An update is available",
+      "tr": "Bir güncelleme mevcut"
+    },
+    "apex_icon_show_title": {
+      "en": "Carrier update",
+      "tr": "Operatör güncellemesi"
+    },
+    "apex_install_failed": {
+      "en": "Couldn't update",
+      "tr": "Güncellenemedi"
+    },
+    "apex_install_failed_summary": {
+      "en": "Couldn't update. Try again.",
+      "tr": "Güncellenemedi. Tekrar deneyin."
+    },
+    "apex_summary": {
+      "en": "Updated carrier apps and services",
+      "tr": "Güncellenen operatör uygulamaları ve hizmetleri"
+    },
+    "apex_test_summary_after": {
+      "en": "Selected patch",
+      "tr": "Yama seçildi"
+    },
+    "apex_title": {
+      "en": "Carrier update",
+      "tr": "Operatör güncellemesi"
+    },
+    "apex_update_failed_title": {
+      "en": "Couldn't update",
+      "tr": "Güncellenemedi"
+    },
+    "apex_update_success_title": {
+      "en": "Updated successfully",
+      "tr": "Başarıyla güncellendi"
+    },
+    "apex_view_full_log": {
+      "en": "Details",
+      "tr": "Ayrıntılar"
+    },
+    "apex_welcome_title": {
+      "en": "An update is available",
+      "tr": "Bir güncelleme mevcut"
+    },
+    "app_name": {
+      "en": "Updater",
+      "tr": "Güncelleyici"
+    },
+    "apply_title": {
+      "en": "Extracting %s",
+      "tr": "Çıkarılıyor %s"
+    },
+    "apply_title_no_percent": {
+      "en": "Updating ",
+      "tr": "Güncelleniyor "
+    },
+    "auto_agree_clause": {
+      "en": "Privacy Policy updated",
+      "tr": "Gizlilik Politikası güncellendi"
+    },
+    "auto_button_examine": {
+      "en": "View",
+      "tr": "Görüntüle"
+    },
+    "auto_button_examine_immediately": {
+      "en": "View",
+      "tr": "Görüntüle"
+    },
+    "auto_button_sure_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "auto_check_clause_button": {
+      "en": "View",
+      "tr": "Görüntüle"
+    },
+    "auto_dialog_msg": {
+      "en": "We've updated our Privacy Policy. Please read it carefully before updating your system. ",
+      "tr": "Gizlilik Politikamızı güncelledik. Lütfen sisteminizi güncellemeden önce dikkatlice okuyun. "
+    },
+    "auto_dialog_msg_check_again": {
+      "en": "You must agree to our updated Privacy Policy before you can update your system. ",
+      "tr": "Sisteminizi güncellemeden önce Güncellenen Gizlilik Politikası'nı kabul etmelisiniz. "
+    },
+    "auto_dialog_title_check_again": {
+      "en": "Cancel update?",
+      "tr": "Güncellemeyi iptal edilsin mi?"
+    },
+    "auto_download": {
+      "en": "Automatic updates",
+      "tr": "Otomatik güncellemeler"
+    },
+    "auto_download_sum": {
+      "en": "Install the newest version automatically when the device is connected to Wi-Fi and not being used",
+      "tr": "Cihaz Wi-Fi'ye bağlıyken ve kullanılmıyorken en yeni sürümü otomatik olarak yükle"
+    },
+    "auto_download_sum_china": {
+      "en": "Install the newest version automatically when the device is connected to WLAN and not being used",
+      "tr": "Cihaz WLAN'a bağlıyken ve kullanılmıyorken en yeni sürümü otomatik olarak yükle"
+    },
+    "auto_update": {
+      "en": "Update automatically",
+      "tr": "Otomatik olarak güncelle"
+    },
+    "auto_update_global": {
+      "en": "Reboot device automatically",
+      "tr": "Cihazı otomatik olarak yeniden başlat"
+    },
+    "auto_update_sum": {
+      "en": "Update the system automatically at night when you aren't using the device",
+      "tr": "Cihazı gece kullanmadığınızda sistemi otomatik olarak güncelleyin"
+    },
+    "autosetmode": {
+      "en": "Update settings",
+      "tr": "Güncelleme ayarları"
+    },
+    "backup_data": {
+      "en": "Back up items",
+      "tr": "Ögeleri yedekle"
+    },
+    "backup_data_content": {
+      "en": "Switching to a different system version will permanently erase all data on this device. Back up all the important items before you continue. You can skip this step if you've already backed them up.",
+      "tr": "Farklı bir sistem sürümüne geçmek bu cihazdaki tüm verileri kalıcı olarak silecektir. Devam etmeden önce tüm önemli ögeleri yedekleyin. Zaten yedeklediyseniz bu adımı atlayabilirsiniz."
+    },
+    "beta_build": {
+      "en": "Beta",
+      "tr": "Beta"
+    },
+    "beta_icon_show_title": {
+      "en": "About the Beta version",
+      "tr": "Beta sürümü hakkında"
+    },
+    "boot_recovery": {
+      "en": "Reboot in Recovery mode now?",
+      "tr": "Kurtarma modunda yeniden başlatılsın mı?"
+    },
+    "button_delay_update_reboot": {
+      "en": "Reboot & update",
+      "tr": "Yeniden başlat & güncelle"
+    },
+    "button_text_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "button_text_check": {
+      "en": "Check for updates",
+      "tr": "Güncellemeleri kontrol et"
+    },
+    "button_text_install": {
+      "en": "Install",
+      "tr": "Yükle"
+    },
+    "button_text_next_step": {
+      "en": "Next",
+      "tr": "İleri"
+    },
+    "button_text_next_step_timer": {
+      "en": "Next (%d)",
+      "tr": "Sonraki (%d)"
+    },
+    "button_text_ok": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "button_text_ok_timer": {
+      "en": "OK (%d)",
+      "tr": "Tamam (%d)"
+    },
+    "button_text_pick": {
+      "en": "Select patch",
+      "tr": "Yama seçin"
+    },
+    "button_text_reboot": {
+      "en": "Reboot now",
+      "tr": "Şimdi yeniden başlat"
+    },
+    "button_text_reboot_hm": {
+      "en": "Reboot now",
+      "tr": "Yeniden başlat"
+    },
+    "button_text_show": {
+      "en": "Installed patches",
+      "tr": "Yüklenen yamalar"
+    },
+    "button_text_update": {
+      "en": "Download update",
+      "tr": "Güncellemeyi indir"
+    },
+    "calendar_date_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "calendar_date_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "call_notification_answer_action": {
+      "en": "Answer",
+      "tr": "Yanıtla"
+    },
+    "call_notification_answer_video_action": {
+      "en": "Video",
+      "tr": "Video"
+    },
+    "call_notification_decline_action": {
+      "en": "Decline",
+      "tr": "Reddet"
+    },
+    "call_notification_hang_up_action": {
+      "en": "Hang Up",
+      "tr": "Kapat"
+    },
+    "call_notification_incoming_text": {
+      "en": "Incoming call",
+      "tr": "Gelen arama"
+    },
+    "call_notification_ongoing_text": {
+      "en": "Ongoing call",
+      "tr": "Devam eden arama"
+    },
+    "call_notification_screening_text": {
+      "en": "Screening an incoming call",
+      "tr": "Gelen arama süzülüyor"
+    },
+    "cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "cancel_download": {
+      "en": "Stop downloading update?",
+      "tr": "Güncellemeyi indirme işlemi durdurulsun mu?"
+    },
+    "check_local_package_nonsupport_exfat_msg": {
+      "en": "Android devices can't install ROM from exFAT SD cards. Copy the ROM package to internal storage and try again.",
+      "tr": "Android cihazlar, exFAT SD kartlardan ROM kuramazlar. ROM paketini dahili depolama alanına kopyalayın ve tekrar deneyin."
+    },
+    "check_local_package_nonsupport_exfat_title": {
+      "en": "Can't install ROM from this SD card",
+      "tr": "Bu SD kart üzerinden ROM kurulamıyor"
+    },
+    "check_local_package_suggest_wipe_checkbox": {
+      "en": "Erase data",
+      "tr": "Verileri sil"
+    },
+    "check_local_package_suggest_wipe_msg": {
+      "en": "The update package you selected (%s) is older than the current version. Using this package directly may lead to errors. It's best to wipe data before proceeding to the next step.",
+      "tr": "Seçtiğiniz güncelleme paketi (%s) mevcut sürümden daha eski. Bu paketi doğrudan kullanmak hatalara sebep olabilir. Bir sonraki adıma geçmeden önce verileri temizlemelisiniz."
+    },
+    "check_local_package_suggest_wipe_title": {
+      "en": "Erase data to update",
+      "tr": "Güncellemek için verileri sil"
+    },
+    "check_local_package_update_btn": {
+      "en": "Reboot and update",
+      "tr": "Yeniden başlat ve güncelle"
+    },
+    "check_local_package_update_btn_ab": {
+      "en": "Update",
+      "tr": "Güncelle"
+    },
+    "check_local_package_update_msg": {
+      "en": "Your device will reboot automatically to update to the system version %s.",
+      "tr": "Cihazınız sistem sürümü %s güncelleme işlemini tamamlamak için yeniden başlatılacaktır."
+    },
+    "check_local_package_update_msg_ab": {
+      "en": "Your device will update to the system version %s.",
+      "tr": "Cihazınız sistem sürümü %s için güncellenecek."
+    },
+    "check_local_package_update_msg_pad": {
+      "en": "Your device will reboot automatically to update to the system version %s.",
+      "tr": "Cihazınız sistem sürümü %s güncelleme işlemini tamamlamak için yeniden başlatılacaktır."
+    },
+    "check_local_package_update_title": {
+      "en": "Update",
+      "tr": "Güncelle"
+    },
+    "check_local_package_validate_error_button": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "check_local_package_validate_error_msg": {
+      "en": "Couldn't verify update package.",
+      "tr": "Güncelleme paketi doğrulanamadı."
+    },
+    "check_local_package_wipe_btn": {
+      "en": "Erase and update",
+      "tr": "Sil ve güncelle"
+    },
+    "check_local_package_wipe_msg": {
+      "en": "You're going to revert to the system version %s. Your personal data will be erased. Make sure to back up anything you want to keep before you start the process.",
+      "tr": "Sistem sürümü %s sürümüne geri döneceksiniz. Kişisel verileriniz silinecektir. İşleme başlamadan önce, kullanmaya ve saklamaya devam etmek isteğiniz her şeyin yedeğini almış olduğunuzdan emin olun."
+    },
+    "check_local_package_wipe_msg_pad": {
+      "en": "You're going to revert to the system version %s. Your personal data will be erased. Make sure to back up anything you want to keep before you start the process.",
+      "tr": "Sistem sürümü %s sürümüne geri döneceksiniz. Kişisel verileriniz silinecektir. İşleme başlamadan önce, kullanmaya ve saklamaya devam etmek isteğiniz her şeyin yedeğini almış olduğunuzdan emin olun."
+    },
+    "check_local_package_wipe_title": {
+      "en": "Erase data",
+      "tr": "Verileri sil"
+    },
+    "check_network": {
+      "en": "Can't connect to the network",
+      "tr": "Ağa bağlanılamıyor"
+    },
+    "clean_up_button": {
+      "en": "Clean up",
+      "tr": "Temizle"
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": "Temizle"
+    },
+    "close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "common_google_play_services_enable_button": {
+      "en": "Enable",
+      "tr": "Etkinleştir"
+    },
+    "common_google_play_services_enable_text": {
+      "en": "%1$s won't work unless you enable Google Play services.",
+      "tr": "Google Play hizmetlerini etkinleştirmezseniz %1$s çalışmaz."
+    },
+    "common_google_play_services_enable_title": {
+      "en": "Enable Google Play services",
+      "tr": "Google Play hizmetlerini etkinleştirin"
+    },
+    "common_google_play_services_install_button": {
+      "en": "Install",
+      "tr": "Yükle"
+    },
+    "common_google_play_services_install_text": {
+      "en": "%1$s won't run without Google Play services, which are missing from your device.",
+      "tr": "%1$s, şu anda cihazınızda bulunmayan Google Play hizmetleri olmadan çalışmaz."
+    },
+    "common_google_play_services_install_title": {
+      "en": "Get Google Play services",
+      "tr": "Google Play hizmetlerini edinin"
+    },
+    "common_google_play_services_notification_channel_name": {
+      "en": "Google Play services availability",
+      "tr": "Google Play hizmetlerinin kullanılabilirliği"
+    },
+    "common_google_play_services_notification_ticker": {
+      "en": "Google Play services error",
+      "tr": "Google Play Hizmetleri hatası"
+    },
+    "common_google_play_services_unknown_issue": {
+      "en": "%1$s is having trouble with Google Play services. Please try again.",
+      "tr": "%1$s, Google Play hizmetleriyle ilgili sorun yaşıyor. Lütfen tekrar deneyin."
+    },
+    "common_google_play_services_unsupported_text": {
+      "en": "%1$s won't run without Google Play services, which are not supported by your device.",
+      "tr": "%1$s, Google Play hizmetleri olmadan çalışmaz ve bu hizmetler cihazınız tarafından desteklenmiyor."
+    },
+    "common_google_play_services_update_button": {
+      "en": "Update",
+      "tr": "Güncelle"
+    },
+    "common_google_play_services_update_text": {
+      "en": "%1$s won't run unless you update Google Play services.",
+      "tr": "Google Play hizmetlerini güncellemezseniz %1$s çalışmayacak."
+    },
+    "common_google_play_services_update_title": {
+      "en": "Update Google Play services",
+      "tr": "Google Play hizmetlerini güncelleyin"
+    },
+    "common_google_play_services_updating_text": {
+      "en": "%1$s won't run without Google Play services, which are currently updating.",
+      "tr": "%1$s, şu anda güncellenmekte olan Google Play hizmetleri olmadan çalışmaz."
+    },
+    "common_google_play_services_wear_update_text": {
+      "en": "New version of Google Play services needed. It will update itself shortly.",
+      "tr": "Google Play hizmetlerinin yeni sürümü gerekiyor. Kendisini kısa süre içinde güncelleyecektir."
+    },
+    "common_open_on_phone": {
+      "en": "Open on phone",
+      "tr": "Telefonda aç"
+    },
+    "common_signin_button_text": {
+      "en": "Sign in",
+      "tr": "Oturum aç"
+    },
+    "common_signin_button_text_long": {
+      "en": "Sign in with Google",
+      "tr": "Google'da oturum aç"
+    },
+    "community_error_tip": {
+      "en": "Install Xiaomi Community first",
+      "tr": "Önce Xiaomi Community'i yükleyin"
+    },
+    "confirm_local_package_wipe_btn": {
+      "en": "Erase and update",
+      "tr": "Sil ve güncelle"
+    },
+    "confirm_local_package_wipe_msg": {
+      "en": "Your personal data will be erased. Make sure to back up anything you want to keep before proceeding.",
+      "tr": "Kişisel verileriniz silinecektir. İşleme başlamadan önce ihtiyacınız olan her şeyi yedeklediğinizden emin olun."
+    },
+    "confirm_local_package_wipe_msg_pad": {
+      "en": "Your personal data will be erased. Make sure to back up anything you want to keep before proceeding.",
+      "tr": "Kişisel verileriniz silinecektir. İşleme başlamadan önce ihtiyacınız olan her şeyi yedeklediğinizden emin olun."
+    },
+    "confirm_local_package_wipe_title": {
+      "en": "Erase data?",
+      "tr": "Verileri sil?"
+    },
+    "continue_update_negative_btn": {
+      "en": "Continue",
+      "tr": "Devam et"
+    },
+    "continue_update_positive_btn": {
+      "en": "Stop",
+      "tr": "Durdur"
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "create_shortcut_sum": {
+      "en": "Show Updater on the Home screen",
+      "tr": "Güncelleyici'yi Ana ekranda göster"
+    },
+    "create_shortcut_title": {
+      "en": "Add Home screen shortcut",
+      "tr": "Ana ekran kısayolu ekle"
+    },
+    "current_version": {
+      "en": "Current version",
+      "tr": "Mevcut sürüm"
+    },
+    "daily_build": {
+      "en": "Nightly",
+      "tr": "Gecelik"
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": "Çin Geleneksel Takvimi"
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": "Tarih ve saati ayarla"
+    },
+    "delay_update_text": {
+      "en": "Update tonight",
+      "tr": "Bu gece güncelle"
+    },
+    "demo_reboot_button": {
+      "en": "Reboot",
+      "tr": "Yeniden başlat"
+    },
+    "demo_reboot_has_new_version": {
+      "en": "An update is available",
+      "tr": "Bir güncelleme mevcut"
+    },
+    "demo_reboot_text": {
+      "en": "Reboot your device to install this update",
+      "tr": "Bu güncellemeyi yüklemek için cihazınızı yeniden başlatın"
+    },
+    "dialog_btn_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "dialog_btn_later": {
+      "en": "Not now",
+      "tr": "Şimdi değil"
+    },
+    "dialog_btn_reboot_now": {
+      "en": "Reboot",
+      "tr": "Yeniden başlat"
+    },
+    "dialog_btn_sure": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "dialog_btn_update_now": {
+      "en": "Update",
+      "tr": "Güncelle"
+    },
+    "dialog_delay_update_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "dialog_delay_update_msg": {
+      "en": "Updates will be installed between %1$s and %2$s AM if the battery is at least %3$s full.",
+      "tr": "Eğer şarj en az %3$s ise güncellemeler %1$s ila %2$s arasında yüklenecek."
+    },
+    "dialog_delay_update_msg_ab": {
+      "en": "Updates will be installed between %1$s and %2$s AM.",
+      "tr": "Güncellemeler %1$s ila %2$s arasında yüklenecek."
+    },
+    "dialog_delay_update_msg_pad": {
+      "en": "Updates will be installed between %1$s and %2$s AM if the battery is at least %3$s full.",
+      "tr": "Eğer şarj en az %3$s ise güncellemeler %1$s ila %2$s arasında yüklenecek."
+    },
+    "dialog_delay_update_title": {
+      "en": "Update is available",
+      "tr": "Güncelleme mevcut"
+    },
+    "dialog_delay_update_tonight": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "dialog_download_under_wlan_message": {
+      "en": "Download updates automatically when connected to Wi-Fi?",
+      "tr": "Wi-Fi ağına bağlanıldığında güncellemeler otomatik indirilsin mi?"
+    },
+    "dialog_download_under_wlan_message_cn": {
+      "en": "Download updates automatically when connected to WLAN?",
+      "tr": "WLAN ağına bağlanıldığında güncellemeler otomatik indirilsin mi?"
+    },
+    "dialog_download_under_wlan_title": {
+      "en": "Download updates automatically",
+      "tr": "Güncellemeleri otomatik olarak indir"
+    },
+    "dialog_need_lock_btn": {
+      "en": "Continue",
+      "tr": "Devam et"
+    },
+    "dialog_need_lock_msg": {
+      "en": "Bootloader is unlocked on this device. To be able to update and keep your device secure, lock Bootloader first.",
+      "tr": "Önyükleyicinin bu cihazda kilidi açıldı. Cihazınızı güncelleyebilmek ve güvende tutmak için önce önyükleyiciyi kilitleyin."
+    },
+    "dialog_need_lock_nega_btn": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "dialog_need_lock_title": {
+      "en": "Lock Bootloader",
+      "tr": "Önyükleyiciyi kilitle"
+    },
+    "dialog_new_update_message": {
+      "en": "An update is available (Version %s). Tap \"Update\" to install it now.",
+      "tr": "Bir güncelleme mevcut (Sürüm %s). Şimdi yüklemek için ''Güncelle'' seçeneğine dokunun."
+    },
+    "dialog_new_update_title": {
+      "en": "System updates",
+      "tr": "Sistem güncellemeleri"
+    },
+    "dialog_new_version_details": {
+      "en": "Details",
+      "tr": "Ayrıntılar"
+    },
+    "dialog_open_auto_update_message": {
+      "en": "Update the system automatically at night when you aren't using the device?",
+      "tr": "Cihazı gece kullanmadığınızda sistemi otomatik olarak güncellensin mi?"
+    },
+    "dialog_open_auto_update_title": {
+      "en": "Install updates automatically",
+      "tr": "Güncellemeleri otomatik yükle"
+    },
+    "dialog_reboot_now_message": {
+      "en": "The update is complete. Tap to finish the installation.",
+      "tr": "Güncelleme tamamlandı. Yüklemeyi bitirmek için dokunun."
+    },
+    "dialog_reboot_now_title": {
+      "en": "System updates",
+      "tr": "Sistem güncellemeleri"
+    },
+    "disable": {
+      "en": "Don't turn on",
+      "tr": "Açma"
+    },
+    "discuss_in_mi_community": {
+      "en": "Discuss new features in Xiaomi Community",
+      "tr": "Yeni özellikleri Xiaomi Community'de tartışın"
+    },
+    "download_again": {
+      "en": "Try again",
+      "tr": "Yeniden deneyin"
+    },
+    "download_current_rom": {
+      "en": "Reboot to apply update",
+      "tr": "Güncellemeyi uygulamak için yeniden başlatın"
+    },
+    "download_error": {
+      "en": "Something went wrong. Wait a minute or two and try again.",
+      "tr": "Bir şeyler ters gitti. Bir veya iki dakika bekleyin ve tekrar deneyin."
+    },
+    "download_failed": {
+      "en": "Download failed",
+      "tr": "İndirme işlemi başarısız oldu"
+    },
+    "download_in_wlan": {
+      "en": "Wait for Wi-Fi",
+      "tr": "Wi-Fi bağlantısı bekle"
+    },
+    "download_in_wlan_cn": {
+      "en": "Wait for WLAN",
+      "tr": "WLAN bağlantısını bekle"
+    },
+    "download_setting": {
+      "en": "Downloads",
+      "tr": "İndirilenler"
+    },
+    "download_success_reboot_immediately": {
+      "en": "Reboot to apply update",
+      "tr": "Güncellemeyi tamamlamak için yeniden başlatın"
+    },
+    "download_title": {
+      "en": "Downloading %s",
+      "tr": "%s indiriliyor"
+    },
+    "download_title_first": {
+      "en": "Getting info…",
+      "tr": "Bilgi toplanıyor…"
+    },
+    "download_title_full_download": {
+      "en": "Getting info…",
+      "tr": "Bilgi toplanıyor…"
+    },
+    "download_title_no_percent": {
+      "en": "Downloading ",
+      "tr": "İndiriliyor "
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "edit_text_default": {
+      "en": "Write a comment",
+      "tr": "Bir yorum yazın"
+    },
+    "emegency_build": {
+      "en": "Build ",
+      "tr": "Yapı "
+    },
+    "enable": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "exo_controls_fastforward_description": {
+      "en": "Fast forward",
+      "tr": "İleri sar"
+    },
+    "exo_controls_fullscreen_description": {
+      "en": "Fullscreen mode",
+      "tr": "Tam ekran modu"
+    },
+    "exo_controls_next_description": {
+      "en": "Next track",
+      "tr": "Sonraki parça"
+    },
+    "exo_controls_pause_description": {
+      "en": "Pause",
+      "tr": "Duraklat"
+    },
+    "exo_controls_play_description": {
+      "en": "Play",
+      "tr": "Çal"
+    },
+    "exo_controls_previous_description": {
+      "en": "Previous track",
+      "tr": "Önceki parça"
+    },
+    "exo_controls_repeat_all_description": {
+      "en": "Repeat all",
+      "tr": "Tümünü tekrarla"
+    },
+    "exo_controls_repeat_off_description": {
+      "en": "Repeat none",
+      "tr": "Hiçbirini tekrarlama"
+    },
+    "exo_controls_repeat_one_description": {
+      "en": "Repeat one",
+      "tr": "Birini tekrarla"
+    },
+    "exo_controls_rewind_description": {
+      "en": "Rewind",
+      "tr": "Geri sar"
+    },
+    "exo_controls_shuffle_description": {
+      "en": "Shuffle",
+      "tr": "Karıştır"
+    },
+    "exo_controls_stop_description": {
+      "en": "Stop",
+      "tr": "Durdur"
+    },
+    "exo_download_completed": {
+      "en": "Download completed",
+      "tr": "İndirme işlemi tamamlandı"
+    },
+    "exo_download_description": {
+      "en": "Download",
+      "tr": "İndir"
+    },
+    "exo_download_downloading": {
+      "en": "Downloading",
+      "tr": "İndiriliyor"
+    },
+    "exo_download_failed": {
+      "en": "Download failed",
+      "tr": "İndirilemedi"
+    },
+    "exo_download_notification_channel_name": {
+      "en": "Downloads",
+      "tr": "İndirilenler"
+    },
+    "exo_download_removing": {
+      "en": "Removing downloads",
+      "tr": "İndirilenler kaldırılıyor"
+    },
+    "exo_item_list": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "exo_track_bitrate": {
+      "en": "%1$.2f Mbps",
+      "tr": "%1$.2f Mbps"
+    },
+    "exo_track_mono": {
+      "en": "Mono",
+      "tr": "Mono"
+    },
+    "exo_track_resolution": {
+      "en": "%1$d × %2$d",
+      "tr": "%1$d × %2$d"
+    },
+    "exo_track_selection_auto": {
+      "en": "Auto",
+      "tr": "Otomatik"
+    },
+    "exo_track_selection_none": {
+      "en": "None",
+      "tr": "Yok"
+    },
+    "exo_track_selection_title_audio": {
+      "en": "Audio",
+      "tr": "Ses"
+    },
+    "exo_track_selection_title_text": {
+      "en": "Text",
+      "tr": "Metin"
+    },
+    "exo_track_selection_title_video": {
+      "en": "Video",
+      "tr": "Video"
+    },
+    "exo_track_stereo": {
+      "en": "Stereo",
+      "tr": "Stereo"
+    },
+    "exo_track_surround": {
+      "en": "Surround sound",
+      "tr": "Surround ses"
+    },
+    "exo_track_surround_5_point_1": {
+      "en": "5.1 surround sound",
+      "tr": "5.1 surround ses"
+    },
+    "exo_track_surround_7_point_1": {
+      "en": "7.1 surround sound",
+      "tr": "7.1 surround ses"
+    },
+    "exo_track_unknown": {
+      "en": "Unknown",
+      "tr": "Bilinmiyor"
+    },
+    "expand_button_title": {
+      "en": "Advanced",
+      "tr": "Gelişmiş"
+    },
+    "experimental_build": {
+      "en": "Alpha",
+      "tr": "Alfa"
+    },
+    "express_entry_none": {
+      "en": "None",
+      "tr": "Yok"
+    },
+    "express_entry_not_reserve": {
+      "en": "Haven't applied",
+      "tr": "Başvurulmadı"
+    },
+    "express_entry_note": {
+      "en": "Note:",
+      "tr": "Not:"
+    },
+    "express_entry_reserve": {
+      "en": "Applied",
+      "tr": "Başvuruldu"
+    },
+    "express_rom_start_install": {
+      "en": "Update using Recovery ROM",
+      "tr": "Kurtarma ROM'u kullanarak güncelle"
+    },
+    "express_update_reserve_check_text": {
+      "en": "I understand the difference between ROM versions",
+      "tr": "ROM sürümleri arasındaki farkı anlıyorum"
+    },
+    "express_update_reserve_content": {
+      "en": "You can't update to this version directly now. Apply for an update (%1$s)? We'll notify you when %1$s is available for your device. Until then, you'll keep receiving regular updates.",
+      "tr": "Doğrudan bu sürüme güncelleme yapamazsınız. Güncelleme (%1$s) için başvuruda bulunulsun mu? %1$s sürümü cihazınız için kullanılabilir durumda olduğunda sizi bilgilendireceğiz. O zamana kadar, normal güncellemeleri almaya devam edeceksiniz."
+    },
+    "express_update_reserve_negative": {
+      "en": "Don't apply",
+      "tr": "Başvurma"
+    },
+    "express_update_reserve_positive": {
+      "en": "Apply for an update (%s)",
+      "tr": "Güncelleme için başvur (%s)"
+    },
+    "express_update_switch_negative": {
+      "en": "No thanks",
+      "tr": "Hayır, teşekkürler"
+    },
+    "express_update_switch_positive": {
+      "en": "Update to %s",
+      "tr": "%s sürümüne güncelle"
+    },
+    "file_path_download_error_msg": {
+      "en": "Can't select update packages which are among your downloads. Move the file to the root directory and try again.",
+      "tr": "İndirilenleriniz arasındaki güncelleme paketleri seçilemiyor. Dosyayı kök dizine taşıyın ve tekrar deneyin."
+    },
+    "file_path_error_btn": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "file_path_error_msg": {
+      "en": "Make sure the path to the update package contains only letters and numbers.",
+      "tr": "Güncelleme paketini içeren dosya yolunun yalnızca harf ve rakam içeriyor olduğundan emin olun."
+    },
+    "file_path_error_title": {
+      "en": "Incorrect path",
+      "tr": "Yanlış dosya yolu"
+    },
+    "finalize_title": {
+      "en": "Finalizing %s",
+      "tr": "%s sonlandırılıyor"
+    },
+    "finalize_title_no_percent": {
+      "en": "Finalizing ",
+      "tr": "Tamamlanıyor "
+    },
+    "finish": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "focus_notification_content": {
+      "en": "Tap to learn about new features",
+      "tr": "Yeni özellikleri öğrenmek için dokunun"
+    },
+    "format_cache_msg": {
+      "en": "There isn't enough free space for an update in the cache partition of your device's storage. Tap \"Reboot\" to clear the cache partition and reboot your device. Your data won't be affected by this action.",
+      "tr": "Cihazınızın depolama alanındaki önbellek bölüşümünde güncelleme için yeterli boş alan yok. Önbellek bölümünü temizlemek ve cihazınızı tekrar başlatmak için \"Tekrar başlat\" seçeneğine dokunun. Verileriniz, bu işlemden etkilenmeyecektir."
+    },
+    "format_cache_msg_pad": {
+      "en": "There isn't enough free space for an update in the cache partition of your device's storage. Tap \"Reboot\" to clear the cache partition and reboot your device. Your data won't be affected by this action.",
+      "tr": "Cihazınızın depolama alanındaki önbellek bölümünde güncelleme için yeterli boş alan yok. Önbellek bölümünü temizlemek ve cihazınızı tekrar başlatmak için \"Tekrar başlat\" seçeneğine dokunun. Verileriniz, bu işlemden etkilenmeyecektir."
+    },
+    "format_cache_positive_button": {
+      "en": "Reboot",
+      "tr": "Tekrar başlat"
+    },
+    "format_cache_title": {
+      "en": "Clear cache partition",
+      "tr": "Önbelleği temizle"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "go_on_download": {
+      "en": "Download",
+      "tr": "İndir"
+    },
+    "guide_bar_pop_message": {
+      "en": "Submit your feedback if you encounter any issues",
+      "tr": "Bir sorunla karşılaşırsanız geri bildirim gönderin"
+    },
+    "home_delay_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "home_delay_msg": {
+      "en": "Updates will be installed between %1$s and %2$s AM if the battery is at least %3$s full.",
+      "tr": "Eğer şarj en az %3$s ise güncellemeler %1$s ila %2$s ÖÖ arasında yüklenecek."
+    },
+    "home_delay_msg_ab": {
+      "en": "Updates will be installed between %1$s and %2$s AM.",
+      "tr": "Güncellemeler %1$s ila %2$s ÖÖ arasında yüklenecek."
+    },
+    "home_delay_msg_pad": {
+      "en": "Updates will be installed between %1$s and %2$s AM if the battery is at least %3$s full.",
+      "tr": "Eğer şarj en az %3$s ise güncellemeler %1$s ila %2$s ÖÖ arasında yüklenecek."
+    },
+    "home_delay_ok": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "home_delay_title": {
+      "en": "Update is available",
+      "tr": "Güncelleme mevcut"
+    },
+    "home_dialog_more_button": {
+      "en": "View details >",
+      "tr": "Ayrıntıları görüntüle >"
+    },
+    "home_dialog_msg": {
+      "en": "Updates are ready to install. Tap \"Reboot\" to finish.",
+      "tr": "Güncellemeler yüklemeye hazır. Tamamlamak için \"Yeniden başlat\" seçeneğine dokunun."
+    },
+    "home_dialog_negative_button": {
+      "en": "Not now",
+      "tr": "Şimdi değil"
+    },
+    "home_dialog_positive_button": {
+      "en": "Reboot",
+      "tr": "Yeniden başlat"
+    },
+    "home_dialog_title": {
+      "en": "MIUI 9. Lightning fast.",
+      "tr": "MIUI 9. Şimşek hızında."
+    },
+    "icon_show_title": {
+      "en": "Updated apps",
+      "tr": "Güncellenen uygulamalar"
+    },
+    "important_suggestion": {
+      "en": "Privacy Policy has changed",
+      "tr": "Gizlilik Politikası değişti"
+    },
+    "install_failed": {
+      "en": "Couldn't update system",
+      "tr": "Sistem güncellenemedi"
+    },
+    "install_failed_space_not_enough_msg": {
+      "en": "Couldn't update due to insufficient storage. Free up storage space and try again.",
+      "tr": "Yetersiz depolama alanından dolayı güncellenemedi. Depolama alanını boşaltın ve tekrar deneyin."
+    },
+    "install_failed_timestamp_msg": {
+      "en": "Couldn't verify timestamp.",
+      "tr": "Zaman damgası doğrulanamadı."
+    },
+    "install_file_explorer": {
+      "en": "Install File Manager first",
+      "tr": "Öncelikle Dosya Yöneticisini yükleyin"
+    },
+    "install_title": {
+      "en": "Installing… %s",
+      "tr": "Yükleniyor… %s"
+    },
+    "internal_build": {
+      "en": "Internal",
+      "tr": "Dahili"
+    },
+    "jump_over": {
+      "en": "Skip",
+      "tr": "Atla"
+    },
+    "keywords_auto_setting": {
+      "en": "Auto updates;Download automatically;Update automatically;Upgrade automatically",
+      "tr": "Otomatik güncellemeler;Otomatik indir;Otomatik güncelle;Otomatik yükselt"
+    },
+    "keywords_updater": {
+      "en": "System update;System version;New version;System upgrade;System;System update;Update;Auto updates;New version;What's new;Changelog;Release notes;Check for updates;Download automatically;Update automatically;Beta;Installation package",
+      "tr": "Sistem güncelleme;Sistem sürümü;Yeni sürüm;Sistem yükseltme;Sistem;Sistem güncelleme;Güncelle;Otomatik güncellemeler;Yeni sürüm;Yenilikler;Değişiklik günlüğü;Notları yayınla;Güncellemeleri kontrol et;Otomatik indir;Otomatik güncelle;Beta;Kurulum paketi"
+    },
+    "keywords_updater_settings": {
+      "en": "System update;System version;New version;System upgrade;System;System update;Update;Auto updates;New version;What's new;Changelog;Release notes;Check for updates;Download automatically;Update automatically;Beta;Installation package",
+      "tr": "Sistem güncelleme;Sistem sürümü;Yeni sürüm;Sistem yükseltme;Sistem;Sistem güncelleme;Güncelle;Otomatik güncellemeler;Yeni sürüm;Yenilikler;Değişiklik günlüğü;Notları yayınla;Güncellemeleri kontrol et;Otomatik indir;Otomatik güncelle;Beta;Kurulum paketi"
+    },
+    "later": {
+      "en": "Later",
+      "tr": "Daha sonra"
+    },
+    "later_download": {
+      "en": "Download later",
+      "tr": "Daha sonra indir"
+    },
+    "loading": {
+      "en": "Requesting…",
+      "tr": "İsteniyor…"
+    },
+    "log_share": {
+      "en": "Share",
+      "tr": "Paylaş"
+    },
+    "log_status_disable_info": {
+      "en": "The system can't be updated while the device is using a %1$d KB page size. Turn off Developer options, or turn off \"Boot with 16 KB page size\" in Developer options, then try updating again.",
+      "tr": "Cihaz %1$d KB sayfa boyutunu kullanıyorken sistem güncellenemiyor. Geliştirici seçeneklerini kapatın veya Geliştirici seçeneklerinde ''16 KB sayfa boyutuyla başlat'' özelliğini kapatıp tekrar güncellemeyi deneyin."
+    },
+    "log_status_locked_info": {
+      "en": "This version hasn't been officially released yet. Make sure you're signed in with an authorized Xiaomi Account.",
+      "tr": "Bu sürüm henüz resmî olarak yayınlanmadı. Yetkili bir Xiaomi Hesabı ile oturum açtığınızdan emin olun."
+    },
+    "master_clear_apply_title": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "menu_back_button": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "menu_more_button": {
+      "en": "Menu",
+      "tr": "Menü"
+    },
+    "menu_title_apply_for_alpha": {
+      "en": "Enroll in Beta testing program",
+      "tr": "Beta test programına katıl"
+    },
+    "menu_title_current_version_log": {
+      "en": "What's new",
+      "tr": "Yenilikler"
+    },
+    "menu_title_download_current_rom": {
+      "en": "Download latest package",
+      "tr": "En son paketi indir"
+    },
+    "menu_title_express_update": {
+      "en": "Request stable ROM update​",
+      "tr": "Stabil ROM güncellemesi iste"
+    },
+    "menu_title_feedback": {
+      "en": "Feedback",
+      "tr": "Geri bildirim"
+    },
+    "menu_title_more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "menu_title_pick_rom_file": {
+      "en": "Choose update package",
+      "tr": "Güncelleme paketini seçin"
+    },
+    "menu_title_privacy": {
+      "en": "Privacy Policy",
+      "tr": "Gizlilik Politikası"
+    },
+    "menu_title_recovery": {
+      "en": "Reboot in Recovery mode",
+      "tr": "Kurtarma modunda yeniden başlat"
+    },
+    "menu_title_report": {
+      "en": "Provide feedback",
+      "tr": "Geribildirim gönder"
+    },
+    "menu_title_switch_dev": {
+      "en": "Switch to Beta",
+      "tr": "Betaya geç"
+    },
+    "menu_title_switch_stable": {
+      "en": "Switch to official ROM",
+      "tr": "Resmî ROM'a geç"
+    },
+    "mi_community_report_content": {
+      "en": "Let's make the system better together!",
+      "tr": "Sistemi beraber daha iyi hale getirelim!"
+    },
+    "mi_community_report_title": {
+      "en": "Tell us what you think about the new version",
+      "tr": "Yeni sürüm hakkında ne düşündüğünüzü söyleyin"
+    },
+    "mi_community_share_btn": {
+      "en": "Join",
+      "tr": "Katıl"
+    },
+    "mi_community_share_content1": {
+      "en": "Tap to learn what's new in this version",
+      "tr": "Bu sürümde ne yenilik olduğunu öğrenmek için dokunun"
+    },
+    "mi_community_share_content2": {
+      "en": "You can explore new features now",
+      "tr": "Şimdi yeni özellikleri keşfedebilirsiniz"
+    },
+    "mi_community_share_content3": {
+      "en": "Tap to learn about new features",
+      "tr": "Yeni özellikleri öğrenmek için dokunun"
+    },
+    "mi_community_share_content4": {
+      "en": "Share your thoughts with Mi Fans",
+      "tr": "Düşüncelerinizi Mi Hayranlar ile paylaşın"
+    },
+    "mi_community_share_content5": {
+      "en": "Updated successfully! Tap to learn more.",
+      "tr": "Başarıyla güncellendi! Daha fazla bilgi almak için dokunun."
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "miui_has_new_version": {
+      "en": "An update is available",
+      "tr": "Bir güncelleme mevcut"
+    },
+    "miui_summary_has_new_version": {
+      "en": "  Update available  ",
+      "tr": "  Güncelleme mevcut  "
+    },
+    "miui_summary_no_new_version": {
+      "en": "No updates available",
+      "tr": "Mevcut güncelleme yok"
+    },
+    "miui_summary_now_version": {
+      "en": "Can't connect to the network",
+      "tr": "Ağa bağlanılamıyor"
+    },
+    "miui_summary_slogan": {
+      "en": "  Simplify your life  ",
+      "tr": "  Hayatınızı kolaylaştırır  "
+    },
+    "miui_summary_updating": {
+      "en": "  Updating…  ",
+      "tr": "  Güncelleniyor…  "
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "miuix_accessibility_title": {
+      "en": "Title",
+      "tr": "Başlık"
+    },
+    "miuix_appcompat_accessibility_collapse_state": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_appcompat_accessibility_expand_state": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "miuix_appcompat_accessibility_finish_edit_action_mode": {
+      "en": "Exit editing mode",
+      "tr": "Düzenleme modundan çık"
+    },
+    "miuix_appcompat_accessibility_new_message": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "miuix_appcompat_accessibility_start_edit_action_mode": {
+      "en": "Enter editing mode",
+      "tr": "Düzenleme moduna gir"
+    },
+    "miuix_appcompat_action_mode_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_action_mode_title_empty": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_action_sheet_default_message": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_confirm_description": {
+      "en": "Confirm",
+      "tr": "Onayla"
+    },
+    "miuix_appcompat_delete_description": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "miuix_appcompat_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_deselect_all_description": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "miuix_appcompat_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_search_input_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "miuix_appcompat_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_all_description": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_item": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_show_dialog_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_popup_show_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_progressbar_loading": {
+      "en": "Just a sec…",
+      "tr": "Yükleniyor"
+    },
+    "miuix_sbl_tracking_progress_labe_pull_to_refresh": {
+      "en": "Pull down to refresh",
+      "tr": "Yenilemek için aşağı çekin"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshed": {
+      "en": "Refreshed successfully",
+      "tr": "Başarıyla yenilendi"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshing": {
+      "en": "Refreshing…",
+      "tr": "Yenileniyor…"
+    },
+    "miuix_sbl_tracking_progress_labe_release_to_refresh": {
+      "en": "Release to refresh",
+      "tr": "Yenilemek için bırakın"
+    },
+    "miuix_sbl_tracking_progress_labe_up_nodata": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_none": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh_fail": {
+      "en": "Couldn't load items",
+      "tr": "Ögeler yüklenemedi"
+    },
+    "miuix_show_password": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "miuix_stretchablewidget_collapsed": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_stretchablewidget_expanded": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "mobile_download": {
+      "en": "Download using mobile data",
+      "tr": "Mobil veri kullanarak indir"
+    },
+    "mobile_download_end_time": {
+      "en": "Turn off automatic downloads",
+      "tr": "Otomatik indirmeleri kapat"
+    },
+    "mobile_download_msg": {
+      "en": "If you have a plan with unlimited data, you can download updates automatically using mobile data. After you turn this feature on, updates will be downloaded during the set period of time.",
+      "tr": "Sınırsız mobil veriye sahip bir tarifeniz varsa, güncellemeleri mobil veri kullanarak otomatik olarak indirme seçeceğini etkinleştirebilirsiniz. Bu özelliği etkinleştirdikten sonra, güncellemeler belirlenen zaman aralığında indirilecektir."
+    },
+    "mobile_download_start_time": {
+      "en": "Turn on automatic downloads",
+      "tr": "Otomatik indirmeleri aç"
+    },
+    "mobile_download_sum": {
+      "en": "Download updates automatically during set period of time using mobile data",
+      "tr": "Güncellemeleri belirlenen zaman aralığında mobil veri kullanarak otomatik olarak indir"
+    },
+    "mobile_download_title": {
+      "en": "Update using mobile data?",
+      "tr": "Mobil veri kullanarak güncellensin mi?"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "monthly_build": {
+      "en": "Monthly",
+      "tr": "Aylık"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "new_version_remind": {
+      "en": "Check for updates",
+      "tr": "Güncellemeleri kontrol et"
+    },
+    "next": {
+      "en": "Next",
+      "tr": "Sonraki"
+    },
+    "night": {
+      "en": "Evening",
+      "tr": "Akşam"
+    },
+    "no_log": {
+      "en": "No summary available",
+      "tr": "Özet bulunamadı"
+    },
+    "no_wifi_msg": {
+      "en": "You're using mobile network now. Downloading updates may generate additional data fees. You can download updates now or wait until your device connects to Wi-Fi.",
+      "tr": "Şu anda mobil ağı kullanıyorsunuz. İndirme işlemi, ek veri ücretlerine sebep olabilir. Güncellemeleri şimdi indirebilirsiniz veya cihazınız Wi-Fi ağına bağlanana kadar bekleyebilirsiniz."
+    },
+    "no_wifi_msg_china": {
+      "en": "Your device isn't connected to WLAN. Using mobile data may generate additional fees.",
+      "tr": "Cihazınız WLAN'a bağlı değil. Mobil veri kullanmanız ek veri kullanım ücretlerine neden olabilir."
+    },
+    "no_wifi_msg_kr": {
+      "en": "Looks like you're using mobile data now. To download updates, connect to Wi-Fi and try again.",
+      "tr": "Şu an mobil veri kullanıyorsunu gibi görünüyor. Güncellemeleri indirmek için Wi-Fi ağına bağlanın ve tekrar deneyin."
+    },
+    "no_wifi_no_auto_msg": {
+      "en": "You're using mobile network now. Downloading updates may generate additional data fees. You can download updates now or wait until your device connects to Wi-Fi and installs updates automatically.",
+      "tr": "Şu anda mobil ağı kullanıyorsunuz. İndirme işlemi, ek veri ücretlerine sebep olabilir. Güncellemeleri şimdi indirebilirsiniz veya cihazınız Wi-Fi ağına bağlanıp güncellemeleri otomatik olarak indirene kadar bekleyebilirsiniz."
+    },
+    "no_wifi_no_auto_msg_china": {
+      "en": "You're using mobile network now. Downloading updates may generate additional data fees. You can download updates now or wait until your device connects to WLAN and installs updates automatically.",
+      "tr": "Şu anda mobil ağı kullanıyorsunuz. İndirme işlemi ek veri ücretlerine sebep olabilir. Güncellemeleri şimdi indirebilirsiniz veya cihazınız WLAN ağına bağlanıp güncellemeleri otomatik olarak indirene kadar bekleyebilirsiniz."
+    },
+    "no_wifi_no_auto_msg_kr": {
+      "en": "Looks like you're using mobile data now. To download updates, connect to Wi-Fi and try again, or wait until the updates are installed automatically.",
+      "tr": "Şu an mobil veri kullanıyorsunu gibi görünüyor. Güncellemeleri indirmek için Wi-Fi ağına bağlanın ve tekrar deneyin veya güncellemeler otomatik olarak yüklenene kadar bekleyin."
+    },
+    "no_wifi_title": {
+      "en": "Connect to Wi-Fi",
+      "tr": "Wi-Fi ağına bağlan"
+    },
+    "no_wifi_title_china": {
+      "en": "Connect to WLAN",
+      "tr": "WLAN'a bağlan"
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "not_open": {
+      "en": "No",
+      "tr": "Hayır"
+    },
+    "not_set": {
+      "en": "Not set",
+      "tr": "Ayarlanmadı"
+    },
+    "notification_auto_reboot_seccess_title": {
+      "en": "Device updated automatically",
+      "tr": "Cihaz otomatik olarak güncellendi"
+    },
+    "notification_delay_update_low_power": {
+      "en": "Looks like the battery was low at night",
+      "tr": "Görünüşe göre dün gece pil seviyesi düşüktü"
+    },
+    "notification_delay_update_no_update": {
+      "en": "Updates haven't been applied",
+      "tr": "Güncellemeler uygulanmadı"
+    },
+    "notification_delay_update_shutdown": {
+      "en": "Looks like the device was off at night",
+      "tr": "Görünüşe göre cihazınız dün gece kapalıydı"
+    },
+    "notification_downloading": {
+      "en": "Downloading update…",
+      "tr": "Güncelleme indiriliyor…"
+    },
+    "notification_downloading_process_title": {
+      "en": "Download progress",
+      "tr": "İndirme ilerlemesi"
+    },
+    "notification_express_available": {
+      "en": "Your update (%1$s) is ready to download",
+      "tr": "Güncellemeniz (%1$s) indirilmeye hazır"
+    },
+    "notification_express_ready": {
+      "en": "Your update (%1$s) is ready to install",
+      "tr": "Güncellemeniz (%1$s) yüklemeye hazır"
+    },
+    "notification_fail_msg": {
+      "en": "Download ROM and try updating again",
+      "tr": " ROM 'u indirin ve yeniden güncellemeyi deneyin"
+    },
+    "notification_finalizing": {
+      "en": "Finalizing update…",
+      "tr": "Güncelleme tamamlanıyor…"
+    },
+    "notification_has_express": {
+      "en": "You can apply for an update (%s)",
+      "tr": "Güncelleme için başvurabilirsiniz (%s)"
+    },
+    "notification_has_express_more": {
+      "en": "You can apply for an update",
+      "tr": "Güncelleme için başvurabilirsiniz"
+    },
+    "notification_load_body_alpha": {
+      "en": "Get the latest updates for your device.",
+      "tr": "Cihazınız için en yeni güncellemeleri alın."
+    },
+    "notification_load_body_dev": {
+      "en": "Get the latest updates for your device.",
+      "tr": "Cihazınız için en yeni güncellemeleri alın."
+    },
+    "notification_load_title_alpha": {
+      "en": "Sign in to your Mi Account",
+      "tr": "Mi Hesabınızda oturum açın"
+    },
+    "notification_load_title_dev": {
+      "en": "Sign in to your Mi Account",
+      "tr": "Mi Hesabınızda oturum açın"
+    },
+    "notification_optimizing": {
+      "en": "Optimizing system",
+      "tr": "Sistem optimize ediliyor"
+    },
+    "notification_reboot_btn": {
+      "en": "Reboot",
+      "tr": "Yeniden başlat"
+    },
+    "notification_reboot_on_summary_hm": {
+      "en": "If you don't reboot now, your device will automatically reboot tonight.",
+      "tr": "Şimdi yeniden başlatmazsınız, cihazınız bu gece otomatik olarak yeniden başlatılacaktır."
+    },
+    "notification_reboot_seccess_des": {
+      "en": "Tap to view update info.",
+      "tr": "Güncelleme bilgilerini görüntülemek için dokunun."
+    },
+    "notification_reboot_seccess_title": {
+      "en": "Updated system successfully",
+      "tr": "Sistem başarıyla güncellendi"
+    },
+    "notification_reboot_summary_hm": {
+      "en": "Tap to reboot your device.",
+      "tr": "Cihazınızı yeniden başlatmak için dokunun."
+    },
+    "notification_reboot_summary_hm_xms": {
+      "en": "Some features will take effect after a reboot. Tap to reboot your device.",
+      "tr": "Bazı özellikler yeniden başlatıldıktan sonra etkili olacak. Cihazınızı yeniden başlatmak için dokunun."
+    },
+    "notification_reboot_title": {
+      "en": "Reboot to apply update",
+      "tr": "Güncellemeyi uygulamak için yeniden başlatın"
+    },
+    "notification_reboot_title_hm": {
+      "en": "Updates are ready to install",
+      "tr": "Güncellemeler yüklemeye hazır"
+    },
+    "notification_restart": {
+      "en": "Update again",
+      "tr": "Yeniden güncelle"
+    },
+    "notification_share": {
+      "en": "Share",
+      "tr": "Paylaş"
+    },
+    "notification_tab_to_view": {
+      "en": "Tap to view",
+      "tr": "Görüntülemek için dokunun"
+    },
+    "notification_uncrypt_summary_hm": {
+      "en": "Tap to reboot your device",
+      "tr": "Cihazınızı yeniden başlatmak için dokunun"
+    },
+    "notification_uncrypt_title_hm": {
+      "en": "Reboot to apply update",
+      "tr": "Güncellemeyi uygulamak için yeniden başlatın"
+    },
+    "notification_uncrypting": {
+      "en": "Decrypting update…",
+      "tr": "Güncelleme şifresi çözülüyor…"
+    },
+    "notification_update_new_version": {
+      "en": "Updates are available",
+      "tr": "Güncellemeler mevcut"
+    },
+    "notification_update_now": {
+      "en": "Update now",
+      "tr": "Şimdi güncelle"
+    },
+    "notification_updating": {
+      "en": "Extracting update…",
+      "tr": "Güncelleme çıkarılıyor…"
+    },
+    "notification_verifying": {
+      "en": "Syncing…",
+      "tr": "Senkronize ediliyor…"
+    },
+    "on_checking": {
+      "en": "Checking…",
+      "tr": "Kontrol ediliyor…"
+    },
+    "open_addition_toast": {
+      "en": "Additional update features are on",
+      "tr": "Ek güncelleme özellikleri açık"
+    },
+    "open_auto_download": {
+      "en": "Download automatically",
+      "tr": "Otomatik olarak indir"
+    },
+    "open_now": {
+      "en": "Yes",
+      "tr": "Evet"
+    },
+    "optimize_title": {
+      "en": "Optimizing system %s",
+      "tr": "Sistem optimize ediliyor %s"
+    },
+    "other_setting": {
+      "en": "Other",
+      "tr": "Diğer"
+    },
+    "participate_in_discussion": {
+      "en": "Share your thoughts",
+      "tr": "Düşüncelerinizi paylaşın"
+    },
+    "particular_build": {
+      "en": "Special",
+      "tr": "Özel"
+    },
+    "path_updater_settings": {
+      "en": "Settings/My device/System version",
+      "tr": "Ayarlar/Cihazım/Sistem sürümü"
+    },
+    "pause": {
+      "en": "Pause",
+      "tr": "Duraklat"
+    },
+    "pioneer_build": {
+      "en": "Early release",
+      "tr": "Erken çıkış tarihi"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "pm_root_acquired_button": {
+      "en": "Root access",
+      "tr": "Root erişimi"
+    },
+    "pm_root_acquired_notification_title": {
+      "en": "Getting root access",
+      "tr": "Root erişimi alınıyor"
+    },
+    "pm_root_acquired_rooting": {
+      "en": "Getting root access %s",
+      "tr": "%s için root erişimi alınıyor"
+    },
+    "pm_root_fail_button_retry": {
+      "en": "Retry",
+      "tr": "Yeniden dene"
+    },
+    "pm_root_fail_msg": {
+      "en": "This app couldn't get root access. Try again.",
+      "tr": "Bu uygulamaya root erişimi verilemedi. Yeniden deneyin."
+    },
+    "pm_root_fail_service_busy": {
+      "en": "Wait until your device has finished updating and try again.",
+      "tr": "Güncelleme işleminin bitmesini bekleyin ve ardından tekrar deneyin."
+    },
+    "pm_root_fail_title": {
+      "en": "Couldn't get root access",
+      "tr": "Root erişimi alınamadı"
+    },
+    "pm_root_notification_download_title": {
+      "en": "Downloading",
+      "tr": "İndiriliyor"
+    },
+    "post_sina": {
+      "en": "Post on Sina Weibo",
+      "tr": "Sina Weibo'ya gönder"
+    },
+    "preference_copied": {
+      "en": "\"%1$s\" copied to clipboard.",
+      "tr": "\"%1$s\" panoya kopyalandı."
+    },
+    "previous": {
+      "en": "Previous",
+      "tr": "Önceki"
+    },
+    "privacy_revoke_msg": {
+      "en": "Updater allows you to keep the system and its features up to date. After you revoke authorization, the app will stop collecting data, and all the related data (including the data about devices which require updates) will be deleted from this device and the servers. Refusing to update your device might bring security risks. Revoke authorization anyway?",
+      "tr": "Güncelleyici, sistem ve özelliklerini güncel tutmanıza izin verir. Yetkiyi kaldırdıktan sonra uygulama veri toplamayı durduracak ve tüm ilgili veriler (güncelleme gerektiren cihazlarla ilgili veriler de dahil) bu cihazdan ve sunuculardan silinecektir. Cihazınızı güncellemeyi reddetmek güvenlik risklerini de beraberinde getirir. Yetki yine de kaldırılsın mı?"
+    },
+    "ready_switch_version": {
+      "en": "Switch",
+      "tr": "Değiştir"
+    },
+    "recovery_failed_button": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "recovery_failed_msg": {
+      "en": "Your device doesn't have enough memory to enter Recovery mode and update your system. Try using Mi PC Suite instead:\n      http://zhushou.xiaomi.com",
+      "tr": "Cihazınızda kurtarma moduna girme ve sisteminizi güncelleme işlemleri için yeterli kadar bellek yok. Bunun yerine, Mi Pc Suite'yi kullanmayı deneyin:\n      http://zhushou.xiaomi.com"
+    },
+    "recovery_failed_notification_msg": {
+      "en": "Can't enter Recovery mode",
+      "tr": "Kurtarma moduna girilemiyor"
+    },
+    "recovery_failed_title": {
+      "en": "Use Mi PC Suite to update your system",
+      "tr": "Sisteminizi güncellemek için Mi PC Suite'yi kullanın"
+    },
+    "recovery_power_need_plugged": {
+      "en": "Connect charger to update",
+      "tr": "Güncellemek için şarj cihazını bağlayın"
+    },
+    "recovery_power_need_plugged_pad": {
+      "en": "Connect charger to update",
+      "tr": "Güncellemek için şarj cihazını bağlayın"
+    },
+    "recovery_power_not_enough_msg": {
+      "en": "Charge your device to at least %s to update.",
+      "tr": "Güncellemek için cihazınızı en az %s seviyesinde şarj edin."
+    },
+    "recovery_power_not_enough_msg_pad": {
+      "en": "Charge your device to at least %s to update.",
+      "tr": "Güncellemek için cihazınızı en az %s seviyesinde şarj edin."
+    },
+    "recovery_power_not_enough_title": {
+      "en": "Low battery",
+      "tr": "Düşük pil"
+    },
+    "recovery_power_plugged_warning": {
+      "en": "Make sure the charger is connected to your device throughout the update.",
+      "tr": "Şarj cihazınızın güncelleme işlemi süresinde cihazınıza bağlı olduğundan emin olun."
+    },
+    "recovery_power_plugged_warning_pad": {
+      "en": "Make sure the charger is connected to your device throughout the update.",
+      "tr": "Şarj cihazınızın güncelleme işlemi süresinde cihazınıza bağlı olduğundan emin olun."
+    },
+    "repeat": {
+      "en": "Retry",
+      "tr": "Yeniden dene"
+    },
+    "resource_auto_setting": {
+      "en": "Auto updates",
+      "tr": "Otomatik güncellemeler"
+    },
+    "resource_updater": {
+      "en": "System update",
+      "tr": "Sistem güncelleme"
+    },
+    "resource_updater_settings": {
+      "en": "System update",
+      "tr": "Sistem güncelleme"
+    },
+    "root_acquired": {
+      "en": "Allow root access",
+      "tr": "Root erişimine izin ver"
+    },
+    "root_agree_check_box_title": {
+      "en": "I understand the risks of root access",
+      "tr": "Root erişimi'nin tehlikelerinin farkındayım"
+    },
+    "root_dangerous_msg": {
+      "en": "Allowing root access is extremely risky and may expose your device and personal data to attacks from malicious apps. You agree that you are solely responsible for any damage to your device or loss of data that may result from allowing root access.",
+      "tr": "Root erişimine izin vermek son derece riskli olmakla birlikte cihaz ve kişisel verilerinizi kötü niyetli yazılımlardan gelen saldırılara karşı savunmasız bırakabilir. Root erişimine izin vererek, root erişimine izin vermeniz sonucunda oluşabilecek her türlü hasar ve veri kayıplarından yalnızca kendinizin sorumlu olduğunu kabul etmiş sayılıyorsunuz."
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "score_current_version": {
+      "en": "Rate the system",
+      "tr": "Sistemi derecelendirin"
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "set_auto_download_msg": {
+      "en": "Updates will be downloaded automatically when your device is connected to Wi-Fi.",
+      "tr": "Cihazınız bir Wi-Fi ağına bağlı olduğunda güncellemeler otomatik olarak indirilecektir."
+    },
+    "set_auto_download_title": {
+      "en": "Download automatically?",
+      "tr": "Otomatik olarak indirilsin mi?"
+    },
+    "set_auto_download_update_title": {
+      "en": "Install automatically?",
+      "tr": "Otomatik olarak yüklensin mi?"
+    },
+    "set_auto_msg": {
+      "en": "Download updates when connected to Wi-Fi and install at night?",
+      "tr": "Güncellemeler bir Wi-Fi ağına bağlı olduğunuzda indirilsin ve gece yüklensin mi?"
+    },
+    "set_auto_update_msg": {
+      "en": "Updates will be installed when you aren't using your device.",
+      "tr": "Cihazınızı kullanmadığınızda güncellemeler yüklenecektir."
+    },
+    "set_auto_update_title": {
+      "en": "Install automatically?",
+      "tr": "Otomatik olarak yüklensin mi?"
+    },
+    "set_connect_error_msg": {
+      "en": "Check your network settings and try again. If you still can't download updates after that, report this issue using the \"Feedback\" app.",
+      "tr": "Ağ ayarlarınızı kontrol edin ve tekrar deneyin. Bu işlemden sonra halen güncellemeleri indiremiyorsanız, \"Geri bildirim\" uygulamasını kullanarak bu sorunu bildirin."
+    },
+    "set_connect_error_title": {
+      "en": "Couldn't connect to the server",
+      "tr": "Sunucuya bağlanılamadı"
+    },
+    "set_installfail_full_msg": {
+      "en": "Something went wrong. Tap OK to report this error.",
+      "tr": "Bir hata oluştu. Hatayı rapor etmek için Tamam seçeneğine dokunun."
+    },
+    "set_installfail_msg": {
+      "en": "You aren't connected to a Wi-Fi network. Using your mobile data connection to download the update will increase your data usage. If you go over your plan's data limit, your carrier could charge you additional fees.",
+      "tr": "Bir Wi-Fi ağına bağlı değilsiniz. Güncellemeyi indirmek için mobil veri bağlantınızı kullanmanız, veri kullanımınızı arttıracaktır. Tarifenizin veri kullanım limitini aşarsanız, operatörünüz tarafından ek ücretlendirmelere maruz kalabilirsiniz."
+    },
+    "set_installfail_msg_china": {
+      "en": "You aren't connected to a WLAN network. Using your mobile data connection to download the update will increase your data usage. If you go over your plan's data limit, your carrier could charge you additional fees.",
+      "tr": "Bir WLAN ağına bağlı değilsiniz. Güncellemeyi indirmek için mobil veri bağlantınızı kullanmanız, veri kullanımınızı arttıracaktır. Tarifenizin veri kullanım limitini aşarsanız, operatörünüz tarafından ek ücretlendirmelere maruz kalabilirsiniz."
+    },
+    "set_installfail_title": {
+      "en": "Try to download update again?",
+      "tr": "Güncelleme indirmeyi yeniden dene?"
+    },
+    "set_installfail_title_full": {
+      "en": "Can't update",
+      "tr": "Güncellenemiyor"
+    },
+    "set_network_msg": {
+      "en": "To download this update, connect to a Wi-Fi network.",
+      "tr": "Bu güncelleştirmeyi indirmek için bir ağa bağlanın."
+    },
+    "set_network_root_msg": {
+      "en": "To get root access, connect to a Wi-Fi network.",
+      "tr": "Root erişimi edinmek için bir Wi-Fi ağına bağlanın."
+    },
+    "set_network_title": {
+      "en": "Connect to Wi-Fi",
+      "tr": "Wi-Fi'ye bağlan"
+    },
+    "space_not_enough_msg": {
+      "en": "Your device is too full to download this update. Clean up your device's storage and try again.",
+      "tr": "Cihazınızın hafızası bu güncelleştirmeyi indiremeyecek kadar dolu. Cihazınızın depolama alanını temizleyin ve tekrar deneyin."
+    },
+    "space_not_enough_title": {
+      "en": "Not enough storage space",
+      "tr": "Yetersiz depolama alanı"
+    },
+    "stable_build": {
+      "en": "Official",
+      "tr": "Resmî"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "store_auto_summary": {
+      "en": "Update selected system apps automatically after the system is updated",
+      "tr": "Sistemi güncellendikten sonra seçilen sistem uygulamalarını otomatik olarak güncelleyin"
+    },
+    "store_auto_update": {
+      "en": "Update automatically",
+      "tr": "Otomatik olarak güncelle"
+    },
+    "store_log_detail": {
+      "en": "You can update the following system apps automatically",
+      "tr": "Aşağıdaki sistem uygulamarını otomatik olarak güncelleyebilirsiniz"
+    },
+    "store_log_title": {
+      "en": "Selected system apps",
+      "tr": "Seçilen sistem uygulamaları"
+    },
+    "store_setting_summary": {
+      "en": "Update selected system apps automatically when your device is locked and connected to Wi-Fi after the system is updated",
+      "tr": "Sistem güncellendikten sonra cihazınız kilitlendiğinde ve Wi-Fi ağına bağlandığında seçili sistem uygulamalarını otomatik olarak güncelleyin"
+    },
+    "summary_collapsed_preference_list": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "switch_system_version": {
+      "en": "Switch to different version",
+      "tr": "Farklı bir sürüme geçin"
+    },
+    "switch_system_version_content": {
+      "en": "You'll have to restore backed up items manually after you switch to a different system version.",
+      "tr": "Farklı bir sistem sürümüne geçtikten sonra yedeklenen ögeleri manuel olarak geri yüklemelisiniz."
+    },
+    "switch_version_cancel": {
+      "en": "Cancel switching",
+      "tr": "Değiştirme işlemini iptal et"
+    },
+    "switch_version_know": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "switch_version_low_battery": {
+      "en": "Less than %s of battery remaining. Connect charger to continue.",
+      "tr": "Kalan pil %s oranından az. Devam etmek için şarja takın."
+    },
+    "switch_version_network_msg": {
+      "en": "Couldn't connect to the network. Check your network settings and try again.",
+      "tr": "Ağa bağlanılamadı. Ağ bağlantılarınızı kontrol edin ve tekrar deneyin."
+    },
+    "switch_version_warning": {
+      "en": "Switching to a different ROM requires erasing data on your device. Erased items include photos, songs, notes, and other items. The items will be erased after you tap \"Reboot now\" when the new version is downloaded. Back up all important items to be able to restore them in the future.",
+      "tr": "ROM değiştirme işlemi sonucunda cihazınızdaki veriler silinecektir. Silinen ögeler, fotoğrafları, şarkıları, notları ve diğer ögeleri içerir. Ögeler, yeni sürüm indirildiğinde \"Şimdi yeniden başlat\" seçeneğine dokunduktan sonra silinecektir. Önemli ögeleri daha sonra yeniden yükleyebilmek için yedekleyin."
+    },
+    "switch_version_warning_pad": {
+      "en": "Switching to a different ROM requires erasing data on your device. Erased items include photos, songs, notes, and other items. The items will be erased after you tap \"Reboot now\" when the new version is downloaded. Back up all important items to be able to restore them in the future.",
+      "tr": "ROM değiştirme işlemi sonucunda cihazınızdaki veriler silinecektir. Silinen ögeler, fotoğrafları, şarkıları, notları ve diğer ögeleri içerir. Ögeler, yeni sürüm indirildiğinde \"Şimdi yeniden başlat\" seçeneğine dokunduktan sonra silinecektir. Önemli ögeleri daha sonra yeniden yükleyebilmek için yedekleyin."
+    },
+    "system_update_policy": {
+      "en": "You don't have permissions to perform a system update",
+      "tr": "Sistem güncellemesi gerçekleştirmek için izniniz yok"
+    },
+    "test_build": {
+      "en": "Test build",
+      "tr": "Test yapısı"
+    },
+    "the_anniversary_of_lifting_martial_law": {
+      "en": "Anniversary of Lifting Martial Law",
+      "tr": "Sıkıyönetim Kanunun Yıldönümü"
+    },
+    "the_anti_aggression_day": {
+      "en": "Anti-Aggression Day",
+      "tr": "Saldırganlık Karşıtı Günü"
+    },
+    "the_arbor_day": {
+      "en": "Arbor Day",
+      "tr": "Ağaç Dikme Günü"
+    },
+    "the_armed_forces_day": {
+      "en": "Armed Forces Day",
+      "tr": "Silahlı Kuvvetler Günü"
+    },
+    "the_armys_day": {
+      "en": "PLA Day",
+      "tr": "PLA Günü"
+    },
+    "the_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_chinese_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_christmas_day": {
+      "en": "Christmas",
+      "tr": "Noel"
+    },
+    "the_double_ninth_festival": {
+      "en": "Double Ninth Festival",
+      "tr": "Çift Dokuzuncu Festivali"
+    },
+    "the_dragon_boat_festival": {
+      "en": "Dragon Boat Festival",
+      "tr": "Ejderha Botu Festivali"
+    },
+    "the_easter_day": {
+      "en": "Easter",
+      "tr": "Paskalya"
+    },
+    "the_eve_of_the_spring_festival": {
+      "en": "Eve of Chinese New Year",
+      "tr": "Çin Yeni Yılı Arifesi"
+    },
+    "the_fifth_day": {
+      "en": "Fifth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Beşinci Günü"
+    },
+    "the_fools_day": {
+      "en": "April Fool's Day",
+      "tr": "1 Nisan Şaka Günü"
+    },
+    "the_forth_day": {
+      "en": "Fourth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Dördüncü Günü"
+    },
+    "the_hksar_establishment_day": {
+      "en": "Hong Kong SAR Establishment Day",
+      "tr": "Hong Kong SAR Kuruluş Günü"
+    },
+    "the_international_womens_day": {
+      "en": "Women's Day",
+      "tr": "Kadınlar Günü"
+    },
+    "the_laba_festival": {
+      "en": "Laba Festival",
+      "tr": "Laba Festivali"
+    },
+    "the_labour_day": {
+      "en": "Labor Day",
+      "tr": "İşçi Bayramı"
+    },
+    "the_lantern_festival": {
+      "en": "Lantern Festival",
+      "tr": "Fener Festivali"
+    },
+    "the_mid_autumn_festival": {
+      "en": "Mid-Autumn Festival",
+      "tr": "Ay Festivali"
+    },
+    "the_national_day": {
+      "en": "National Day",
+      "tr": "Ulusal Gün"
+    },
+    "the_national_father_day": {
+      "en": "Sun Yat-sen's Birthday",
+      "tr": "Sun Yat-sen'in Doğum Günü"
+    },
+    "the_new_years_day": {
+      "en": "New Year",
+      "tr": "Yeni Yıl"
+    },
+    "the_night_of_sevens": {
+      "en": "Qixi Festival",
+      "tr": "Qixi Festivali"
+    },
+    "the_partys_day": {
+      "en": "CPC Day",
+      "tr": "TBM Günü"
+    },
+    "the_peace_day": {
+      "en": "Remembrance Day",
+      "tr": "Anma Günü"
+    },
+    "the_retrocession_day": {
+      "en": "Retrocession Day",
+      "tr": "Gerileme Günü"
+    },
+    "the_second_day": {
+      "en": "Second day of Chinese New Year",
+      "tr": "Çin Yeni Yılının İkinci Günü"
+    },
+    "the_seventh_day": {
+      "en": "Seventh day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Yedinci Günü"
+    },
+    "the_sixth_day": {
+      "en": "Sixth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Altıncı Günü"
+    },
+    "the_spirit_festival": {
+      "en": "Ghost Festival",
+      "tr": "Hayalet Festivali"
+    },
+    "the_spring_festival": {
+      "en": "Chinese New Year",
+      "tr": "Çin Yeni Yılı"
+    },
+    "the_teachers_day": {
+      "en": "Teachers' Day",
+      "tr": "Öğretmenler Günü"
+    },
+    "the_third_day": {
+      "en": "Third day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Üçüncü Günü"
+    },
+    "the_tw_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_tw_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_united_nations_day": {
+      "en": "United Nations Day",
+      "tr": "Birleşmiş Milletler günü"
+    },
+    "the_valentines_day": {
+      "en": "Valentine's Day",
+      "tr": "Sevgililer Günü"
+    },
+    "the_water_lantern_festival": {
+      "en": "Water Lantern Festival",
+      "tr": "Su Feneri Festivali"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": "Zamanı ayarla"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "tip_drag_last_toast": {
+      "en": "Check out what's new in MIUI 10",
+      "tr": "MIUI 10'daki yeniliklere göz atın"
+    },
+    "title_can_download_update": {
+      "en": "Available options",
+      "tr": "Mevcut seçenekler"
+    },
+    "title_tip": {
+      "en": "New features",
+      "tr": "Yeni özellikler"
+    },
+    "title_toast_auto": {
+      "en": "Updates will be installed automatically",
+      "tr": "Güncellemeler otomatik olarak yüklenecektir"
+    },
+    "title_toast_auto_download": {
+      "en": "Updates will be downloaded automatically",
+      "tr": "Güncellemeler otomatik olarak indirilecektir"
+    },
+    "title_toast_auto_update": {
+      "en": "Updates will be installed automatically",
+      "tr": "Güncellemeler otomatik olarak yüklenecektir"
+    },
+    "to_backup_data": {
+      "en": "Back up",
+      "tr": "Yedekle"
+    },
+    "toast_delay_update_tonight": {
+      "en": "Your device will update between %1$s AM and %2$s AM",
+      "tr": "Cihazınız gece %1$s ila %2$s arasında güncellenecek"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "top_secret_build": {
+      "en": "Top-secret",
+      "tr": "Çok gizli"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "uncrypt_title": {
+      "en": "Decrypting %s",
+      "tr": "Şifre çözülüyor %s"
+    },
+    "uncrypt_title_no_percent": {
+      "en": "Decrypting ",
+      "tr": "Şifre çözülüyor "
+    },
+    "unkown_error_title": {
+      "en": "Can't download",
+      "tr": "İndirilemiyor"
+    },
+    "unstable_build": {
+      "en": "Unstable",
+      "tr": "Kararsız"
+    },
+    "update_downfull_no_info_sum": {
+      "en": "Wait a minute or two and try again.",
+      "tr": "Bir veya iki dakika bekleyin ve ardından tekrar deneyin."
+    },
+    "update_downfull_no_info_sum_os2": {
+      "en": "Couldn't get complete update package. Try again later.",
+      "tr": "Güncelleme paketinin tamamı alınamadı. Daha sonra tekrar deneyin."
+    },
+    "update_downfull_no_info_title": {
+      "en": "Can't download update",
+      "tr": "Güncelleme indirilemiyor"
+    },
+    "update_downfull_no_info_title_os2": {
+      "en": "Couldn't update",
+      "tr": "Güncellenemedi"
+    },
+    "update_setting": {
+      "en": "Updates",
+      "tr": "Güncellemeler"
+    },
+    "update_success": {
+      "en": "Device updated",
+      "tr": "Cihaz güncellendi"
+    },
+    "update_success_reboot_immediately": {
+      "en": "Update downloaded",
+      "tr": "Güncelleme dosyası indirildi"
+    },
+    "updater_nonetwork": {
+      "en": "Can't connect to the network",
+      "tr": "Ağa bağlanılamıyor"
+    },
+    "updater_nonetwork_clause": {
+      "en": "Can't connect to the network",
+      "tr": "Ağa bağlanılamıyor"
+    },
+    "updater_service_busy_msg": {
+      "en": "This app uses the Updater Service to obtain root access to the required source files.",
+      "tr": "Bu uygulama gerekli kaynak dosyalarını edinmek amacıyla güncelleme servisini kullanır."
+    },
+    "updater_service_busy_title": {
+      "en": "Updater service is busy",
+      "tr": "Güncelleme servisi meşgul"
+    },
+    "updater_wait_for_unzip": {
+      "en": "Unpacking update…",
+      "tr": "Güncelleme paketi açılıyor…"
+    },
+    "user_begin": {
+      "en": "Download",
+      "tr": "İndir"
+    },
+    "user_intertup_download_msg": {
+      "en": "Downloads have been paused. You can resume them any time in the Updater app.",
+      "tr": "İndirmeler duraklatıldı. Güncelleyici uygulamasını kullanarak indirme işlemine kaldığınız yerden devam edebilirsiniz."
+    },
+    "user_intertup_download_title": {
+      "en": "Download paused",
+      "tr": "İndirme duraklatıldı"
+    },
+    "userdata_alert_content": {
+      "en": "Using your mobile data connection to watch videos will increase your data usage. If you go over your plan’s data usage limit, your carrier could charge you fees.",
+      "tr": "Video izlemek için mobil veri bağlantınızı kullanmanız, veri kullanımınızı arttıracaktır. Eğer veri kullanım sınırınızı aşarsanız, operatörünüz ekstra ücret talep edebilir."
+    },
+    "userdata_alert_ok": {
+      "en": "Play",
+      "tr": "Oynat"
+    },
+    "userdata_alert_title": {
+      "en": "Data usage warning",
+      "tr": "Veri kullanımı uyarısı"
+    },
+    "v7_preference_off": {
+      "en": "OFF",
+      "tr": "KAPALI"
+    },
+    "v7_preference_on": {
+      "en": "ON",
+      "tr": "AÇIK"
+    },
+    "validate_pkg_failed_msg": {
+      "en": "Couldn't verify the source of this update. Try downloading it again.",
+      "tr": "Bu güncelleştirmenin kaynağı doğrulanamadı. Tekrar indirmeyi deneyin."
+    },
+    "validate_pkg_failed_title": {
+      "en": "Can't verify update",
+      "tr": "Güncelleme doğrulanamıyor"
+    },
+    "verify_title": {
+      "en": "Syncing %s",
+      "tr": "Senkronize ediliyor %s"
+    },
+    "verify_title_no_percent": {
+      "en": "Synced",
+      "tr": "Senkronize edildi"
+    },
+    "view_full_log": {
+      "en": "Learn what's new",
+      "tr": "Yenilikleri görün"
+    },
+    "vote_error_nonetwork": {
+      "en": "Can't connect to the network",
+      "tr": "Ağa bağlanılamıyor"
+    },
+    "warning_dialog_checkbox": {
+      "en": "I understand the risks",
+      "tr": "Riskleri anlıyorum"
+    },
+    "warning_dialog_content": {
+      "en": "You're updating to Android %s. The following third party apps aren't yet compatible and might not work as expected after the update.",
+      "tr": "Güncelliyorsunuz: Android %s. Aşağıdaki üçüncü taraf uygulamalar henüz uyumlu değil ve güncellemeden sonra umulduğu gibi çalışmayabilir."
+    },
+    "warning_dialog_content_upgrade": {
+      "en": "You're updating to a new Android version. The following apps aren't compatible yet. To keep them working properly and avoid potential issues, update these apps first.",
+      "tr": "Yeni bir Android sürüme güncelliyorsunuz. Aşağıdaki uygulamalar henüz uyumlu değil. Bunların düzgün çalışmasını sağlamak ve olası sorunları önlemek için öncelikle bu uygulamaları güncelleyin."
+    },
+    "warning_dialog_error_tag1": {
+      "en": "Won't launch",
+      "tr": "Başlatılamıyor"
+    },
+    "warning_dialog_error_tag2": {
+      "en": "Will force close",
+      "tr": "Kapanmaya zorlanacak"
+    },
+    "warning_dialog_error_tag3": {
+      "en": "Can't be installed or uninstalled",
+      "tr": "Yüklenemiyor veya kaldırıldı"
+    },
+    "warning_dialog_error_tag4": {
+      "en": "Won't respond",
+      "tr": "Cevap vermiyor"
+    },
+    "warning_dialog_error_tag5": {
+      "en": "Incompatible UI",
+      "tr": "Uyumsuz Arayüz"
+    },
+    "warning_dialog_error_tag99": {
+      "en": "Other issues",
+      "tr": "Diğer sorunlar"
+    },
+    "warning_dialog_item_tag": {
+      "en": "Risk: ",
+      "tr": "Risk: "
+    },
+    "warning_dialog_neg": {
+      "en": "Update",
+      "tr": "Güncelle"
+    },
+    "warning_dialog_neu": {
+      "en": "Update apps",
+      "tr": "Uygulamaları güncelle"
+    },
+    "warning_dialog_pos": {
+      "en": "Don't update",
+      "tr": "Güncelleme"
+    },
+    "warning_dialog_title": {
+      "en": "Risks detected",
+      "tr": "Riskler tespit edildi"
+    },
+    "warning_dialog_toast": {
+      "en": "Tick the box \"I understand the risks\" first",
+      "tr": "Önce ''Riskleri anlıyorum'' kutucuğunu işaretleyin"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "weekly_build": {
+      "en": "Weekly",
+      "tr": "Haftalık"
+    },
+    "xms_app_updated_title": {
+      "en": "The following apps are up to date",
+      "tr": "Aşağıdaki uygulamalar güncel"
+    },
+    "xms_install_failed_summary": {
+      "en": "Some items couldn't be updated. Reboot your device for completed updates to take effect. Reboot now?",
+      "tr": "Bazı ögeler güncellenemedi. Tamamlanan güncellemelerin geçerli olması için cihazınızı yeniden başlatın. Şimdi yeniden başlatılsın mı?"
+    },
+    "xms_part_update_fail_content": {
+      "en": "Couldn't update some items. Try again.",
+      "tr": "Bazı ögeler güncellenemedi. Tekrar deneyin."
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": "Dün"
+    }
+  },
+  "plurals": {
+    "a_hour_ago": {
+      "en": {
+        "other": "1 hour ago"
+      },
+      "tr": {
+        "one": "1 saat önce",
+        "other": "1 saat önce"
+      }
+    },
+    "abbrev_a_hour_ago": {
+      "en": {
+        "other": "%d hour ago"
+      },
+      "tr": {
+        "one": "%d saat önce",
+        "other": "%d saat önce"
+      }
+    },
+    "abbrev_half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "abbrev_in_a_hour": {
+      "en": {
+        "other": "In %d hour"
+      },
+      "tr": {
+        "one": "%d saat içinde",
+        "other": "%d saat içinde"
+      }
+    },
+    "abbrev_in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "abbrev_in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "abbrev_in_num_minutes": {
+      "en": {
+        "one": "In %d min",
+        "other": "In %d mins"
+      },
+      "tr": {
+        "one": "%d dk. içerisinde",
+        "other": "%d dk. içerisinde"
+      }
+    },
+    "abbrev_less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "abbrev_num_minutes_ago": {
+      "en": {
+        "one": "%d min ago",
+        "other": "%d mins ago"
+      },
+      "tr": {
+        "one": "%d dk. önce",
+        "other": "%d dk. önce"
+      }
+    },
+    "half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {
+        "one": "1 dakika içerisinde",
+        "other": "%d dakika içerisinde"
+      }
+    },
+    "less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "miuix_appcompat_items_selected": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "num_minutes_ago": {
+      "en": {
+        "one": "1 minute ago",
+        "other": "%d minutes ago"
+      },
+      "tr": {
+        "one": "1 dakika önce",
+        "other": " %d dakika önce"
+      }
+    }
+  },
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "updater",
+    "phase": "phase2_settings_modules",
+    "label": "Sistem Güncelleyici (Updater)",
+    "target_package": "com.android.updater",
+    "apk_path": "work/hyperos4_apks/updater.apk"
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "strings": {
+    "all_app_category_all": {
+      "en": "All",
+      "tr": ""
+    },
+    "all_app_category_communication": {
+      "en": "Communication",
+      "tr": ""
+    },
+    "all_app_category_default": {
+      "en": "Category",
+      "tr": ""
+    },
+    "all_app_category_entertainment": {
+      "en": "Entertainment",
+      "tr": ""
+    },
+    "all_app_category_finance_business": {
+      "en": "Finance & Business",
+      "tr": ""
+    },
+    "all_app_category_games": {
+      "en": "Games",
+      "tr": ""
+    },
+    "all_app_category_knowledge_education": {
+      "en": "Knowledge & Education",
+      "tr": ""
+    },
+    "all_app_category_lifestyle": {
+      "en": "Lifestyle",
+      "tr": ""
+    },
+    "all_app_category_news_reading": {
+      "en": "News & Reading",
+      "tr": ""
+    },
+    "all_app_category_personal": {
+      "en": "Personal",
+      "tr": ""
+    },
+    "all_app_category_personalization": {
+      "en": "Personalization",
+      "tr": ""
+    },
+    "all_app_category_photography": {
+      "en": "Photography",
+      "tr": ""
+    },
+    "all_app_category_shopping": {
+      "en": "Shopping",
+      "tr": ""
+    },
+    "all_app_category_tools": {
+      "en": "Tools",
+      "tr": ""
+    },
+    "all_app_category_work": {
+      "en": "Work",
+      "tr": ""
+    },
+    "all_apps_setting_classic_title": {
+      "en": "Classic",
+      "tr": ""
+    },
+    "all_apps_setting_drawer_title": {
+      "en": "With App drawer",
+      "tr": ""
+    },
+    "all_apps_setting_jeejen_title": {
+      "en": "Lite mode",
+      "tr": ""
+    },
+    "all_apps_setting_letter_scrollbar": {
+      "en": "A-Z",
+      "tr": ""
+    },
+    "all_apps_setting_original_scrollbar": {
+      "en": "Original layout",
+      "tr": ""
+    },
+    "all_apps_setting_scroll_bar": {
+      "en": "Scroll bar",
+      "tr": ""
+    },
+    "all_apps_setting_title": {
+      "en": "Home screen",
+      "tr": ""
+    },
+    "animation_rate_title": {
+      "en": "Animation speed",
+      "tr": ""
+    },
+    "app_category_books": {
+      "en": "Reading",
+      "tr": ""
+    },
+    "app_category_education": {
+      "en": "Education",
+      "tr": ""
+    },
+    "app_category_entertainment": {
+      "en": "Entertainment",
+      "tr": ""
+    },
+    "app_category_finance": {
+      "en": "Finance",
+      "tr": ""
+    },
+    "app_category_games": {
+      "en": "Games",
+      "tr": ""
+    },
+    "app_category_health": {
+      "en": "Health",
+      "tr": ""
+    },
+    "app_category_lifestyle": {
+      "en": "Lifestyle",
+      "tr": ""
+    },
+    "app_category_music_movie": {
+      "en": "TV & Music",
+      "tr": ""
+    },
+    "app_category_news": {
+      "en": "News",
+      "tr": ""
+    },
+    "app_category_photos": {
+      "en": "Photography",
+      "tr": ""
+    },
+    "app_category_productivity": {
+      "en": "Productivity",
+      "tr": ""
+    },
+    "app_category_shopping": {
+      "en": "Shopping",
+      "tr": ""
+    },
+    "app_category_social": {
+      "en": "Social",
+      "tr": ""
+    },
+    "app_category_sport": {
+      "en": "Sports",
+      "tr": ""
+    },
+    "app_category_tools": {
+      "en": "Tools",
+      "tr": ""
+    },
+    "app_category_travel": {
+      "en": "Travel",
+      "tr": ""
+    },
+    "app_category_vr": {
+      "en": "VR",
+      "tr": ""
+    },
+    "application_name": {
+      "en": "System launcher",
+      "tr": "Sistem başlatıcı"
+    },
+    "application_name_poco": {
+      "en": "POCO Launcher",
+      "tr": ""
+    },
+    "auto_add_app_shortcut": {
+      "en": "Place new apps on the Home screen",
+      "tr": ""
+    },
+    "auto_disable_screenbuttons_title": {
+      "en": "Automatically disable navigation buttons",
+      "tr": ""
+    },
+    "color_group": {
+      "en": "Group icons by color",
+      "tr": ""
+    },
+    "color_group_anim": {
+      "en": "Animations in color categories",
+      "tr": ""
+    },
+    "default_folder_title_hot": {
+      "en": "Popular apps",
+      "tr": ""
+    },
+    "default_folder_title_other_apps": {
+      "en": "Other apps",
+      "tr": ""
+    },
+    "default_folder_title_recommend": {
+      "en": "More apps",
+      "tr": ""
+    },
+    "default_folder_title_tools": {
+      "en": "Tools",
+      "tr": ""
+    },
+    "drawer_background": {
+      "en": "Backgrounds",
+      "tr": ""
+    },
+    "drawer_settings": {
+      "en": "App drawer",
+      "tr": ""
+    },
+    "folder_jp_sb_name": {
+      "en": "SoftBank",
+      "tr": ""
+    },
+    "folder_name": {
+      "en": "Folder",
+      "tr": ""
+    },
+    "fsg_assist_enable_title": {
+      "en": "Google Assistant",
+      "tr": ""
+    },
+    "fsg_mistake_touch_title": {
+      "en": "Gesture confirmation",
+      "tr": ""
+    },
+    "gesture_tap_lock": {
+      "en": "Double tap to lock screen",
+      "tr": ""
+    },
+    "global_app_bar_title": {
+      "en": "Global app bar",
+      "tr": ""
+    },
+    "home_gesture_content_center_settings": {
+      "en": "Content Center settings",
+      "tr": ""
+    },
+    "home_screen": {
+      "en": "Home screen",
+      "tr": ""
+    },
+    "home_switch_personal_assistant": {
+      "en": "-1 screen",
+      "tr": ""
+    },
+    "key_shortcut_settings_title": {
+      "en": "Button shortcuts",
+      "tr": ""
+    },
+    "launcher_pull_down_title": {
+      "en": "Swipe down on the Home screen",
+      "tr": ""
+    },
+    "launcher_search": {
+      "en": "Home screen search",
+      "tr": ""
+    },
+    "launcher_slide_up_title": {
+      "en": "Swipe up on the Home screen",
+      "tr": ""
+    },
+    "launcher_sliding_up_gesture": {
+      "en": "Swipe up on the Home screen to open search",
+      "tr": ""
+    },
+    "launcher_xiaoai": {
+      "en": "Xiaomi Hyper XiaoAi",
+      "tr": ""
+    },
+    "lock_screen_cells_title": {
+      "en": "Lock Home screen layout",
+      "tr": ""
+    },
+    "manager_group_settings": {
+      "en": "Manage app categories",
+      "tr": ""
+    },
+    "memory_clear_nothing_result": {
+      "en": "Nothing to clear in cache",
+      "tr": ""
+    },
+    "memory_clear_result_giga": {
+      "en": "%1$sGB cleared",
+      "tr": ""
+    },
+    "memory_clear_result_mega": {
+      "en": "%1$sMB cleared",
+      "tr": ""
+    },
+    "menu_auto_fill_of_uninstall": {
+      "en": "Fill cells of uninstalled apps",
+      "tr": ""
+    },
+    "menu_no_word": {
+      "en": "Don't show text",
+      "tr": ""
+    },
+    "navigation_guide_hide_gesture_line_title": {
+      "en": "Hide full screen indicator",
+      "tr": ""
+    },
+    "navigation_position_title": {
+      "en": "Navigation buttons position",
+      "tr": ""
+    },
+    "navigation_type_full_screen": {
+      "en": "Gestures",
+      "tr": ""
+    },
+    "navigation_type_title": {
+      "en": "System navigation",
+      "tr": ""
+    },
+    "navigation_type_virtual_key": {
+      "en": "Buttons",
+      "tr": ""
+    },
+    "new_default_folder_title_tools": {
+      "en": "System apps",
+      "tr": ""
+    },
+    "new_open_personal_assistant_settings_simplified": {
+      "en": "App vault",
+      "tr": ""
+    },
+    "new_privacy_thumbnail_blur_dim_mode_title": {
+      "en": "Preview masking in Recents",
+      "tr": ""
+    },
+    "new_privacy_thumbnail_blur_title": {
+      "en": "Blur preview for Recents",
+      "tr": ""
+    },
+    "open_pad_personal_assistant_settings": {
+      "en": "Home screen widgets",
+      "tr": ""
+    },
+    "open_personal_assistant_title": {
+      "en": "App vault",
+      "tr": ""
+    },
+    "privacy_thumbnail_blur_title": {
+      "en": "Blur app previews",
+      "tr": ""
+    },
+    "recents_layout_style": {
+      "en": "Arrange items in Recents",
+      "tr": ""
+    },
+    "recents_layout_style_horizontal": {
+      "en": "Horizontally",
+      "tr": ""
+    },
+    "recents_layout_style_stack": {
+      "en": "Stack",
+      "tr": ""
+    },
+    "recents_layout_style_vertical": {
+      "en": "Vertically",
+      "tr": ""
+    },
+    "recommend_app": {
+      "en": "App suggestions",
+      "tr": ""
+    },
+    "screen_cells_config_title": {
+      "en": "Home screen layout",
+      "tr": ""
+    },
+    "show_mem_info_title": {
+      "en": "Show memory status",
+      "tr": ""
+    },
+    "switch_personal_assistant_google": {
+      "en": "Google Discover",
+      "tr": ""
+    },
+    "switch_screen_button_order": {
+      "en": "Mirror buttons",
+      "tr": ""
+    },
+    "wallpaper": {
+      "en": "Wallpaper",
+      "tr": ""
+    }
+  },
+  "plurals": {},
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "miui_home",
+    "phase": "phase1_core",
+    "label": "Ana Ekran / Başlatıcı (MiuiHome)",
+    "target_package": "com.mi.android.globallauncher",
+    "apk_path": "work/hyperos4_apks/miui_home.apk"
+  }
+}

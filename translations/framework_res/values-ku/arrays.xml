@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="emailAddressTypes">
+        <item>Mal</item>
+        <item>Kar</item>
+        <item>Din</item>
+        <item>Taybet</item>
+    </string-array>
+    <string-array name="organizationTypes">
+        <item>Kar</item>
+        <item>Din</item>
+        <item>Taybet</item>
+    </string-array>
+    <string-array name="phoneTypes">
+        <item>Mal</item>
+        <item>Mobîl</item>
+        <item>Kar</item>
+        <item>Faksa Kar</item>
+        <item>Faksa Malê</item>
+        <item>Cîhazê bangê</item>
+        <item>Din</item>
+        <item>Taybet</item>
+    </string-array>
+    <string-array name="postalAddressTypes">
+        <item>Mal</item>
+        <item>Kar</item>
+        <item>Din</item>
+        <item>Taybet</item>
+    </string-array>
+    <string-array name="fingerprint_acquired_vendor">
+        <item>Dîsa biceribîne</item>
+        <item></item>
+        <item></item>
+        <item>Skenera şopa tiliyê bi temamî vegire û pêlê bike</item>
+        <item></item>
+        <item>Skenera şopa tiliyê bi temamî vegire û pêlê bike</item>
+        <item>Skenera şopa tiliyê bi temamî vegire û pêlê bike</item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item>Skenera şopa tiliyê bi temamî vegire û pêlê bike</item>
+        <item>Skenera şopa tiliyê bi temamî vegire û pêlê bike</item>
+        <item>Pir bilez bû! Şopa tiliyê nehat naskirin</item>
+        <item>Tiliya xwe hinekî bilivîne û dîsa biceribîne</item>
+        <item>Tiliya xwe rake û dîsa deyne ser skenerê</item>
+        <item>Tiliya xwe hinekî dirêjtir li ser skenerê bihêle</item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item>Tiliya xwe hinekî bilivîne</item>
+        <item>Ev şopa tiliyê hatiye lêzêdekirin, tiliyeke din bi kar bîne</item>
+    </string-array>
+    <string-array name="imAddressTypes">
+        <item>Mal</item>
+        <item>Kar</item>
+        <item>Din</item>
+        <item>Taybet</item>
+    </string-array>
+    <string-array name="network_switch_type_name">
+        <item>daneyên mobîl</item>
+        <item>Wi-Fi</item>
+        <item>Bluetooth</item>
+        <item>Ethernet</item>
+        <item>VPN</item>
+    </string-array>
+    <string-array name="wfcOperatorErrorAlertMessages">
+        <item>Ji bo ku bi rêya Wi-Fi bang bikî û peyaman bişînî, pêşî ji operatorê xwe bixwaze ku vê xizmetê saz bike. Paşê bangkirina bi Wi-Fi ji Mîhengan dîsa veke. (Koda çewtiyê: %1$s)</item>
+    </string-array>
+    <string-array name="wfcOperatorErrorNotificationMessages">
+        <item>Di tomarkirina bangkirina bi Wi-Fi li cem operatorê te de pirsgirêk çêbû: %1$s</item>
+    </string-array>
+</resources>

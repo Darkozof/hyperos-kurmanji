@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="one">Berî 1 saetê</item>
+        <item quantity="other">Berî 1 saetê</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Berî %d saetê</item>
+        <item quantity="other">Berî %d saetan</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Berî nîv saetê</item>
+        <item quantity="other">Berî nîv saetê</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Di nav %d saetê de</item>
+        <item quantity="other">Di nav %d saetan de</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Di nav nîv saetê de</item>
+        <item quantity="other">Di nav nîv saetê de</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Tavilê</item>
+        <item quantity="other">Tavilê</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Di nav %d dq. de</item>
+        <item quantity="other">Di nav %d dq. de</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Niha</item>
+        <item quantity="other">Niha</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">Berî %d dq.</item>
+        <item quantity="other">Berî %d dq.</item>
+    </plurals>
+    <plurals name="delete_msg">
+        <item quantity="one">Niha %d hêman were jêbirin?</item>
+        <item quantity="other">Niha %d hêman werin jêbirin?</item>
+    </plurals>
+    <plurals name="entries">
+        <item quantity="one">%d hêman</item>
+        <item quantity="other">%d hêman</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">Berî nîv saetê</item>
+        <item quantity="other">Berî nîv saetê</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Di nav 1 saetê de</item>
+        <item quantity="other">Di nav 1 saetê de</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Di nav nîv saetê de</item>
+        <item quantity="other">Di nav nîv saetê de</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Tavilê</item>
+        <item quantity="other">Tavilê</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">di nav %d deqîqeyan de</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Niha</item>
+        <item quantity="other">Niha</item>
+    </plurals>
+    <plurals name="loan_repayment_detail_unit">
+        <item quantity="one">Paşdayîna bi hûrgulî (%d sal), CNY</item>
+        <item quantity="other">Paşdayîna bi hûrgulî (%d sal), CNY</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d hêman hat hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="mortgage_summary_years">
+        <item quantity="one">%1$d sal (%2$d meh)</item>
+        <item quantity="other">%1$d sal (%2$d meh)</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">Berî %d deqîqeyan</item>
+    </plurals>
+    <plurals name="select_items">
+        <item quantity="one">%d hêman hat hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="tenure_months">
+        <item quantity="one">%d meh</item>
+        <item quantity="other">%d meh</item>
+    </plurals>
+    <plurals name="tenure_years">
+        <item quantity="one">%d sal</item>
+        <item quantity="other">%d sal</item>
+    </plurals>
+    <plurals name="unit_data_display_data_b">
+        <item quantity="one">Bayt</item>
+        <item quantity="other">Bayt</item>
+    </plurals>
+    <plurals name="unit_data_display_data_gb">
+        <item quantity="one">Gîgabayt</item>
+        <item quantity="other">Gîgabayt</item>
+    </plurals>
+    <plurals name="unit_data_display_data_kb">
+        <item quantity="one">Kîlobayt</item>
+        <item quantity="other">Kîlobayt</item>
+    </plurals>
+    <plurals name="unit_data_display_data_mb">
+        <item quantity="one">Megabayt</item>
+        <item quantity="other">Megabayt</item>
+    </plurals>
+    <plurals name="unit_data_display_data_pb">
+        <item quantity="one">Petabayt</item>
+        <item quantity="other">Petabayt</item>
+    </plurals>
+    <plurals name="unit_data_display_data_tb">
+        <item quantity="one">Terabayt</item>
+        <item quantity="other">Terabayt</item>
+    </plurals>
+</resources>

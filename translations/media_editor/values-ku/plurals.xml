@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="filter_images_ratio_unsupport_v2">
+        <item quantity="one">%d hêmana ku nayê piştgirîkirin hat parzûnkirin</item>
+        <item quantity="other">%d hêmanên ku nayên piştgirîkirin hatin parzûnkirin</item>
+    </plurals>
+    <plurals name="filter_images_unsupport_v2">
+        <item quantity="one">%d hêmana ku nayê piştgirîkirin hat parzûnkirin</item>
+        <item quantity="other">%d hêmanên ku nayên piştgirîkirin hatin parzûnkirin</item>
+    </plurals>
+    <plurals name="live_photo_remover_over_limit_2">
+        <item quantity="one">Tu dikarî di heman demê de herî zêde %d karî bi rê ve bibî. Berî ku zêdetir lê zêde bikî, li benda temambûna wî bisekine.</item>
+        <item quantity="other">Tu dikarî di heman demê de herî zêde %d karan bi rê ve bibî. Berî ku zêdetir lê zêde bikî, li benda temambûna wan bisekine.</item>
+    </plurals>
+    <plurals name="live_photo_remover_over_limit_3">
+        <item quantity="one">Tenê kêliyên zindî yên di nav %d çirkeyê de tên piştgirîkirin. Wêneyekî din hilbijêre û dîsa biceribîne.</item>
+        <item quantity="other">Tenê kêliyên zindî yên di nav %d çirkeyan de tên piştgirîkirin. Wêneyekî din hilbijêre û dîsa biceribîne.</item>
+    </plurals>
+    <plurals name="mark_doodle_max_node">
+        <item quantity="one">Tu dikarî herî zêde %d stîker lê zêde bikî</item>
+        <item quantity="other">Tu dikarî herî zêde %d stîker lê zêde bikî</item>
+    </plurals>
+    <plurals name="mark_shape_max_node">
+        <item quantity="one">Herî zêde %d şikil lê zêde bike</item>
+        <item quantity="other">Herî zêde %d şikil lê zêde bike</item>
+    </plurals>
+    <plurals name="mark_signature_max_node">
+        <item quantity="one">Hûn dikarin herî zêde %d îmzeyê lê zêde bikin</item>
+        <item quantity="other">Hûn dikarin herî zêde %d îmzeyan lê zêde bikin</item>
+    </plurals>
+    <plurals name="mark_text_max_node">
+        <item quantity="one">Hûn dikarin herî zêde %d qutiya nivîsê lê zêde bikin</item>
+        <item quantity="other">Hûn dikarin herî zêde %d qutiyên nivîsê lê zêde bikin</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_cancel_dialog_notice">
+        <item quantity="one">Te %d car belaş bi kar anî. Dîsa jî rawestîne?</item>
+        <item quantity="other">Te %d caran belaş bi kar anî. Dîsa jî rawestîne?</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_cancel_dialog_notice_2">
+        <item quantity="one">Te %d xal bi kar anî. Dîsa jî rawestîne?</item>
+        <item quantity="other">Te %d xal bi kar anîn. Dîsa jî rawestîne?</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_point_cost_hint">
+        <item quantity="one">Ji bo vê %d xal pêwîst e</item>
+        <item quantity="other">Ji bo vê %d xal pêwîst in</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_remaining_count">
+        <item quantity="one">%d car</item>
+        <item quantity="other">%d caran</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_total_count">
+        <item quantity="one">%d car</item>
+        <item quantity="other">%d caran</item>
+    </plurals>
+    <plurals name="photo_crop_talkback_px">
+        <item quantity="one">%d pîksel</item>
+        <item quantity="other">%d pîksel</item>
+    </plurals>
+    <plurals name="photo_editor_livephoto_enhance_notification_complete_msg">
+        <item quantity="one">%d peywir qediya. Ji bo dîtinê bitikîne.</item>
+        <item quantity="other">%d peywir qediyan. Ji bo dîtinê bitikîne.</item>
+    </plurals>
+    <plurals name="photo_editor_talkback_crop_distortion_value">
+        <item quantity="one">Şêwandin: %d</item>
+        <item quantity="other">Şêwandin: %d</item>
+    </plurals>
+    <plurals name="photo_editor_talkback_crop_horizontal_value">
+        <item quantity="one">Asoyî: %d pile</item>
+        <item quantity="other">Asoyî: %d pile</item>
+    </plurals>
+    <plurals name="photo_editor_talkback_crop_scale_value">
+        <item quantity="one">Zivirandin: %d pile</item>
+        <item quantity="other">Zivirandin: %d pile</item>
+    </plurals>
+    <plurals name="photo_editor_talkback_crop_vertical_value">
+        <item quantity="one">Stûnî: %d pile</item>
+        <item quantity="other">Stûnî: %d pile</item>
+    </plurals>
+    <plurals name="photo_editor_video_generation_loading_page_msg">
+        <item quantity="one">Çêkirina efektê dibe ku %d çirkeyê bigire. Derketina ji sepanê dê bandorê li pêşveçûnê neke. Dema amade bû hûn ê agahdariyekê bistînin.</item>
+        <item quantity="other">Çêkirina efektê dibe ku %d çirkeyan bigire. Derketina ji sepanê dê bandorê li pêşveçûnê neke. Dema amade bû hûn ê agahdariyekê bistînin.</item>
+    </plurals>
+    <plurals name="photo_editor_video_generation_loading_page_msg_v2">
+        <item quantity="one">Ev nêzîkî %d çirkeyê didome. Ji bo domandina di paşperdeyê de li \"Bisekine\"yê bitikîne. Dema ev peywir biqede tu yê agahdariyekê bistînî.</item>
+        <item quantity="other">Ev nêzîkî %d çirkeyan didome. Ji bo domandina di paşperdeyê de li \"Bisekine\"yê bitikîne. Dema ev peywir biqede tu yê agahdariyekê bistînî.</item>
+    </plurals>
+    <plurals name="video_ai_auto_limit1">
+        <item quantity="one">Di carekê de ji %d klîpê zêdetir nayê pêvajokirin</item>
+        <item quantity="other">Di carekê de ji %d klîpan zêdetir nayê pêvajokirin</item>
+    </plurals>
+    <plurals name="video_ai_auto_limit2">
+        <item quantity="one">Klîpên ji %d xulekê dirêjtir nayên pêvajokirin</item>
+        <item quantity="other">Klîpên ji %d xulekan dirêjtir nayên pêvajokirin</item>
+    </plurals>
+    <plurals name="video_editor_tip_track_limit">
+        <item quantity="one">Hûn dikarin herî zêde %d perçeyê lê zêde bikin</item>
+        <item quantity="other">Hûn dikarin herî zêde %d perçeyan lê zêde bikin</item>
+    </plurals>
+    <plurals name="video_tuning_audio_limit">
+        <item quantity="one">Hûn dikarin di carekê de herî zêde %1$d xulekê bişixulînin, an jî vîdyoyê bibirin û dîsa biceribînin</item>
+        <item quantity="other">Hûn dikarin di carekê de herî zêde %1$d xulekan bişixulînin, an jî vîdyoyê bibirin û dîsa biceribînin</item>
+    </plurals>
+    <plurals name="vlog_audio_origin_sound">
+        <item quantity="one">Dengê resen %1$d</item>
+        <item quantity="other">Dengê resen %1$d</item>
+    </plurals>
+    <plurals name="vlog_clip_cut_fail_min_time">
+        <item quantity="one">Klîp divê herî kêm %1$s çirke be</item>
+        <item quantity="other">Klîp divê herî kêm %1$s çirke bin</item>
+    </plurals>
+    <plurals name="vlog_filter_audio_unsupport_audio_file">
+        <item quantity="one">%d pelê dengî yê nepiştgirî hat parzûnkirin</item>
+        <item quantity="other">%d pelên dengî yên nepiştgirî hatin parzûnkirin</item>
+    </plurals>
+    <plurals name="vlog_filter_diy_lut_import_success_toast">
+        <item quantity="one">%1$d parzûn bi serkeftî hat anîn</item>
+        <item quantity="other">%1$d parzûn bi serkeftî hatin anîn</item>
+    </plurals>
+    <plurals name="vlog_filter_no_support_nums">
+        <item quantity="one">%d hêmana nepiştgirîkirî hat parzûnkirin</item>
+        <item quantity="other">%d hêmanên nepiştgirîkirî hatin parzûnkirin</item>
+    </plurals>
+    <plurals name="vlog_generate_loading_notice2">
+        <item quantity="one">Nêzîkî %s xlk. ma. Di vê navberê de hûn dikarin bikaranîna taybetmendiyên din bidomînin.</item>
+        <item quantity="other">Nêzîkî %s xlk. man. Di vê navberê de hûn dikarin bikaranîna taybetmendiyên din bidomînin.</item>
+    </plurals>
+    <plurals name="vlog_import_minutes_limit">
+        <item quantity="one">Mawe niha ji %d xulekê derbas dibe.</item>
+        <item quantity="other">Mawe niha ji %d xulekan derbas dibe.</item>
+    </plurals>
+    <plurals name="vlog_import_minutes_no_support_nums">
+        <item quantity="one">%d vîdyo hat derbaskirin.</item>
+        <item quantity="other">%d vîdyo hatin derbaskirin.</item>
+    </plurals>
+    <plurals name="vlog_no_support_duration">
+        <item quantity="one">Nehat anîn. Mawe ji %d xulekê derbas dibe.</item>
+        <item quantity="other">Nehat anîn. Mawe ji %d xulekan derbas dibe.</item>
+    </plurals>
+    <plurals name="vlog_talkback_crop_scale_value">
+        <item quantity="one">%d pile bizivirîne</item>
+        <item quantity="other">%d pile bizivirîne</item>
+    </plurals>
+    <plurals name="vlog_template_support_count_desc">
+        <item quantity="one">%d klîp</item>
+        <item quantity="other">%d klîp</item>
+    </plurals>
+</resources>

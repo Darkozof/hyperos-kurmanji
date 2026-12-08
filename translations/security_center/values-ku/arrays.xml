@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="alarm_repeat_type">
+        <item>Carekê</item>
+        <item>Her roj</item>
+        <item>Rojên kar ên fermî</item>
+        <item>Nava hefteyê</item>
+        <item>Taybet</item>
+    </string-array>
+    <string-array name="alarm_repeat_type_no_workdays">
+        <item>Carekê</item>
+        <item>Her roj</item>
+        <item>Nava hefteyê</item>
+        <item>Taybet</item>
+    </string-array>
+    <string-array name="anti_peeping_apps_spinner_notify_type">
+        <item>Xiaomi HyperIsland</item>
+        <item>Lerzîn</item>
+    </string-array>
+    <string-array name="app_behavior_type_menu">
+        <item>Hemû tomar</item>
+        <item>Destpêkirina xweser</item>
+        <item>Destpêkirina zincîreyî</item>
+        <item>Bikaranîna destûran</item>
+        <item>Çalakiyên hesas</item>
+    </string-array>
+    <string-array name="applock_password_types">
+        <item>Şêwe</item>
+        <item>PIN</item>
+        <item>Şîfre</item>
+    </string-array>
+    <string-array name="biometric_face_retry">
+        <item>Bi daneyên rû dîsa biceribîne</item>
+        <item>Şopa tiliyê an şîfreyê bi kar bîne</item>
+    </string-array>
+    <string-array name="cache_sort_type">
+        <item>Mezinahî</item>
+        <item>Nav</item>
+    </string-array>
+    <string-array name="cellular_package_type">
+        <item>Pakêta mehane</item>
+        <item>Bêsînor</item>
+        <item>Pakêta rojane</item>
+    </string-array>
+    <string-array name="daily_brand">
+        <item>Taybet</item>
+        <item>Karta Xiaomi Fan</item>
+        <item>Karta Xiao Tiansheng</item>
+        <item>Karta Tencent King</item>
+    </string-array>
+    <string-array name="daily_rent_card_brands">
+        <item>Taybet</item>
+        <item>Mi Mobîl</item>
+        <item>Karta Xiaomi Fan</item>
+        <item>Karta Tianshen</item>
+        <item>Karta Tencent</item>
+    </string-array>
+    <string-array name="date_of_app_all">
+        <item>Doh (daneyên mobîl)</item>
+        <item>Îro (daneyên mobîl)</item>
+        <item>Meha borî (daneyên mobîl)</item>
+        <item>Vê mehê (daneyên mobîl)</item>
+        <item>Doh (Wi-Fi)</item>
+        <item>Îro (Wi-Fi)</item>
+        <item>Meha borî (Wi-Fi)</item>
+        <item>Vê mehê (Wi-Fi)</item>
+    </string-array>
+    <string-array name="date_of_traffic">
+        <item>Doh</item>
+        <item>Îro</item>
+        <item>Meha borî</item>
+        <item>Vê mehê</item>
+    </string-array>
+    <string-array name="date_of_traffic_cmcc">
+        <item>Vê hefteyê</item>
+        <item>Îro</item>
+        <item>Vê mehê</item>
+    </string-array>
+    <string-array name="date_of_traffic_prefix">
+        <item>Doh:</item>
+        <item>Îro:</item>
+        <item>Meha borî:</item>
+        <item>Vê mehê:</item>
+    </string-array>
+    <string-array name="date_of_traffic_prefix_cmcc">
+        <item>Vê hefteyê:</item>
+        <item>Îro:</item>
+        <item>Vê mehê:</item>
+    </string-array>
+    <string-array name="debug_open_intercept">
+        <item>Bi bikaranîna kompîturekê dê gihîştina pelên li ser cîhaza te û serrastkirina wan pêkan be.</item>
+        <item>Dê destûr bê dayîn ku sepan bêyî destûra te ya eşkere li ser cîhaza te bên sazkirin.</item>
+        <item>Tu yê bikaribî naveroka dîmendera xwe ji dûr ve bişopînî û tomar bikî.</item>
+        <item>Dê gihîştina agahiyên hûrgulî yên derbarê cîhaza te de pêkan be.</item>
+    </string-array>
+    <string-array name="ew_alert_feel_title_list">
+        <item>Hejîna bihêz</item>
+        <item>Hejîna berbiçav</item>
+        <item>Hejîna sivik</item>
+        <item>Hejîn tune</item>
+    </string-array>
+    <string-array name="ew_alert_help_safe_title_list">
+        <item>Xwe veşêre!</item>
+        <item>Hişyar bimîne!</item>
+        <item>Ewle bimîne!</item>
+        <item>Panîk neke!</item>
+    </string-array>
+    <string-array name="ew_alert_intensity_list">
+        <item>Hejîna sivik</item>
+        <item>Hejîna berbiçav</item>
+        <item>Hejîna bihêz</item>
+        <item>Hejîna bihêz</item>
+    </string-array>
+    <string-array name="ew_emergency_blood_type_new_arrays">
+        <item>Nehatiye sazkirin</item>
+        <item>A</item>
+        <item>B</item>
+        <item>AB</item>
+        <item>O</item>
+    </string-array>
+    <string-array name="ew_emergency_gender_arrays">
+        <item>Nehatiye sazkirin</item>
+        <item>Nêr</item>
+        <item>Mê</item>
+    </string-array>
+    <string-array name="ew_emergency_organ_donation_arrays">
+        <item>Erê</item>
+        <item>Na</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="gb_adv_touch_custom_level">
+        <item>Herî nizm</item>
+        <item>Nizm</item>
+        <item>Normal</item>
+        <item>Bilind</item>
+        <item>Herî bilind</item>
+    </string-array>
+    <string-array name="lock_mode">
+        <item>Dema cîhaz tê kilîtkirin</item>
+        <item>Dema cîhaz tê kilîtkirin an piştî derketina ji sepanê</item>
+        <item>Dema cîhaz tê kilîtkirin an piştî derketina ji sepanê bi 1 deqîqeyê</item>
+    </string-array>
+    <string-array name="luckymoney_sound">
+        <item>Bêdeng</item>
+        <item>Sîke</item>
+        <item>Bextewar</item>
+    </string-array>
+    <string-array name="mi_service_traffic_type">
+        <item>Bikaranîna mobîl</item>
+        <item>Bikaranîna Wi-Fi</item>
+    </string-array>
+    <string-array name="mition_sickness_remind_time_items_text">
+        <item>Dema di tevgerê de be</item>
+        <item>Her tim</item>
+    </string-array>
+    <string-array name="miui_optimization_close_intercept">
+        <item>Girîng: Dibe ku gelek sepanên sîstemê bi rêkûpêk nexebitin.</item>
+        <item>Dibe ku rêzkirina nivîsê, hesab û naverok bi awayekî rast neyên nîşandan.</item>
+    </string-array>
+    <string-array name="over_limit_traffic_waring_style">
+        <item>Hişyariyê nîşan bide</item>
+        <item>Hişyar bike û daneyên mobîl bigire</item>
+    </string-array>
+    <string-array name="pc_settings_thermal_entries">
+        <item>Berdest</item>
+        <item>Pêşîniyê bide performansê</item>
+    </string-array>
+    <string-array name="pc_settings_thermal_summaries">
+        <item>Moda kontrola germahiyê ya berdest tê bikaranîn</item>
+        <item>Pêşînî ji performansê re tê dayîn</item>
+    </string-array>
+    <string-array name="peep_protection_v2_notify_types">
+        <item>Xiaomi HyperIsland</item>
+        <item>Lerzîn</item>
+        <item>Girtî</item>
+    </string-array>
+    <string-array name="peep_protection_v2_notify_types_v2">
+        <item>Xiaomi HyperIsland</item>
+        <item>Bilerizîne</item>
+        <item>Girtî</item>
+    </string-array>
+    <string-array name="perm_intercept_notification">
+        <item>Hemû agahdariyên te bixwîne, tevî naveroka kurtepeyamên te û hêmanên din ên ku dibe ku agahiyên kesane tê de hebin</item>
+        <item>Destûrên agahdariyan ji bo hin sepanan sînordar bike</item>
+        <item>Destdana li agahdariyan û vekirina sepanan teqlîd bike</item>
+        <item>Moda aciz neke veke û bigire</item>
+    </string-array>
+    <string-array name="perm_intercept_statitics">
+        <item>Bi hînbûna ka tu kîjan sepanan bi kar tînî û çend caran wan bi kar tînî, daneyên derbarê eleqe û tevgerên te de berhev bike</item>
+        <item>Bigihîje mîhengên xwe yên girêdayî operatorê û ziman, û her weha hûrguliyên din</item>
+    </string-array>
+    <string-array name="perm_intercept_unknown_source">
+        <item>Sepanên aliyên sêyem ên ku nehatine piştrastkirin dibe ku bibin sedema gelek pirsgirêkan û aramiya sîstemê kêm bikin.</item>
+        <item>Di hin sepanên aliyên sêyem de dibe ku nermalava xerab hebe ku daneyên te yên kesane dixe xetereyê.</item>
+    </string-array>
+    <string-array name="priority_storage_entries">
+        <item>Depoya navxweyî</item>
+        <item>Depoya derveyî</item>
+    </string-array>
+    <string-array name="roaming_network_type">
+        <item>Her tim</item>
+        <item>Tenê ji bo awarteyan</item>
+        <item>Qet</item>
+    </string-array>
+    <string-array name="sms_report_type">
+        <item>Bikaranîna daneyê</item>
+        <item>Bakiyeya telefonê</item>
+    </string-array>
+    <string-array name="sort_title_new">
+        <item>Li gorî navê sepanê tê rêzkirin</item>
+        <item>Li gorî bikaranîna herî dawî tê rêzkirin</item>
+        <item>Li gorî depoya bikarhatî tê rêzkirin</item>
+        <item>Li gorî dema sazkirinê tê rêzkirin</item>
+    </string-array>
+    <string-array name="sort_type_new">
+        <item>Navê sepanê</item>
+        <item>Bikaranîna dawî</item>
+        <item>Depoya bikarhatî</item>
+        <item>Dema sazkirinê</item>
+    </string-array>
+    <string-array name="spinner_password_type">
+        <item>Şîfreya parastina nepeniyê</item>
+        <item>Kilîta dîmenderê</item>
+    </string-array>
+    <string-array name="tether_limit_warn_type">
+        <item>Bigire û agahdar bike</item>
+        <item>Tenê agahdar bike</item>
+    </string-array>
+    <string-array name="title_app_info">
+        <item>Çavkaniya sazkirinê</item>
+        <item>Dema sazkirinê</item>
+        <item>Çavkaniya rojanekirina dawî</item>
+        <item>Dema rojanekirina dawî</item>
+    </string-array>
+    <string-array name="traffic_package_type">
+        <item>Pakêta daneyê ya mehane</item>
+        <item>Pakêta daneyê ya rojane</item>
+        <item>Pakêta daneyê ya bêsînor</item>
+    </string-array>
+    <string-array name="traffic_type">
+        <item>Bikaranîna daneyên mobîl</item>
+        <item>Bikaranîna Wi-Fi</item>
+    </string-array>
+</resources>

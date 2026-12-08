@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="permissions_desc_china">
+        <item>Ji bo gihîştin û tomarkirina wêne, sepan û pelên din, û her wiha ji bo veguhastina wan</item>
+        <item>Ji bo veguhastina pelan bi karanîna Bluetooth û Wi-Fi</item>
+    </string-array>
+    <string-array name="permissions_desc_v12_china">
+        <item>Ji bo şandin û wergirtina pelan</item>
+        <item>Ji bo veguhastina pelan bi karanîna Bluetooth û Wi-Fi</item>
+        <item>Ji bo dîtina cîhazên berdest ên nêzîk bi karanîna Bluetooth</item>
+        <item>Ji bo dîtina cîhazên berdest ên nêzîk û veguhastina pelan bi karanîna Wi-Fi</item>
+        <item>Ji bo kontrolkirina ku sepan sazkirî ne da ku piştî wergirtina daneyan werin vekirin</item>
+    </string-array>
+</resources>

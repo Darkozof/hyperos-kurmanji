@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="big_time_clock_title_array">
+        <item>Curenivîsa sîstemê</item>
+        <item>Çargoşeya fireh</item>
+        <item>Reşê sade</item>
+        <item>Du qatî</item>
+    </string-array>
+    <string-array name="kg_glass_filters">
+        <item>Orîjînal</item>
+        <item>Şêlû</item>
+        <item>Qamîşî</item>
+        <item>Parsûdar</item>
+        <item>Prîzma</item>
+        <item>Cok</item>
+        <item>Pêl</item>
+        <item>Çargoşe</item>
+    </string-array>
+</resources>

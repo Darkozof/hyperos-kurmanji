@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Berî %d saetê</item>
+        <item quantity="other">Berî %d saetan</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Berî nîv saetê</item>
+        <item quantity="other">Berî nîv saetê</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Piştî %d saetê</item>
+        <item quantity="other">Piştî %d saetan</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Piştî nîv saetê</item>
+        <item quantity="other">Piştî nîv saetê</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Yekser</item>
+        <item quantity="other">Yekser</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Piştî %d dq.</item>
+        <item quantity="other">Piştî %d dq.</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Hema niha</item>
+        <item quantity="other">Hema niha</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">Berî %d dq.</item>
+        <item quantity="other">Berî %d dq.</item>
+    </plurals>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">Berî %d rojê</item>
+        <item quantity="other">Berî %d rojan</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">Berî %d dq.</item>
+        <item quantity="other">Berî %d dq.</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">Berî %d salê</item>
+        <item quantity="other">Berî %d salan</item>
+    </plurals>
+    <plurals name="accessibility_descriptions_signal_strength">
+        <item quantity="one">Hêza sînyalê: %1$d ji %2$d xêzan</item>
+        <item quantity="other">Hêza sînyalê: %1$d ji %2$d xêzan</item>
+    </plurals>
+    <plurals name="atmospheric_pressure_desc">
+        <item quantity="one">Pestoya atmosferê: %s hektopaskal</item>
+        <item quantity="other">Pestoya atmosferê: %s hektopaskal</item>
+    </plurals>
+    <plurals name="health_chart_calories_burned_schedule_format_desc">
+        <item quantity="one">%1$s kalorî hat şewitandin</item>
+        <item quantity="other">%1$s kalorî hatin şewitandin</item>
+    </plurals>
+    <plurals name="health_chart_calories_goal_schedule_format_desc">
+        <item quantity="one">Armanca kaloriyê: %1$s kalorî</item>
+        <item quantity="other">Armanca kaloriyê: %1$s kalorî</item>
+    </plurals>
+    <plurals name="health_chart_calories_schedule_format">
+        <item quantity="one">%1$s/%2$s kcal</item>
+        <item quantity="other">%1$s/%2$s kcal</item>
+    </plurals>
+    <plurals name="health_chart_sport_time_current_schedule_format_desc">
+        <item quantity="one">Dema çalakiyê: %1$s xulek</item>
+        <item quantity="other">Dema çalakiyê: %1$s xulek</item>
+    </plurals>
+    <plurals name="health_chart_sport_time_goal_schedule_format_desc">
+        <item quantity="one">Armanca çalakiyê: %1$s xulek</item>
+        <item quantity="other">Armanca çalakiyê: %1$s xulek</item>
+    </plurals>
+    <plurals name="health_chart_sport_time_schedule_format">
+        <item quantity="one">%1$s/%2$s xl</item>
+        <item quantity="other">%1$s/%2$s xl</item>
+    </plurals>
+    <plurals name="health_chart_stand_count_schedule_format_desc">
+        <item quantity="one">Di nav %1$s saetê de rabû ser piyan</item>
+        <item quantity="other">Di nav %1$s saetan de rabû ser piyan</item>
+    </plurals>
+    <plurals name="health_chart_stand_goal_schedule_format_desc">
+        <item quantity="one">Armanca rawestana li ser piyan: %1$s saet</item>
+        <item quantity="other">Armanca rawestana li ser piyan: %1$s saet</item>
+    </plurals>
+    <plurals name="health_chart_stand_schedule_format">
+        <item quantity="one">%1$s/%2$s st</item>
+        <item quantity="other">%1$s/%2$s st</item>
+    </plurals>
+    <plurals name="health_chart_step_count_current_schedule_format_desc">
+        <item quantity="one">Hejmara gavên niha: %1$s gav</item>
+        <item quantity="other">Hejmara gavên niha: %1$s gav</item>
+    </plurals>
+    <plurals name="health_chart_step_count_goal_schedule_format_desc">
+        <item quantity="one">Armanca gavan: %1$s gav</item>
+        <item quantity="other">Armanca gavan: %1$s gav</item>
+    </plurals>
+    <plurals name="health_chart_step_count_schedule_format">
+        <item quantity="one">%1$s/%2$s gav</item>
+        <item quantity="other">%1$s/%2$s gav</item>
+    </plurals>
+    <plurals name="input_pattern_after_timeout_msg">
+        <item quantity="one">Da ku her tim bi bîr bînî, herî kêm her %d saetê carekê şîfreya xwe binivîse</item>
+        <item quantity="other">Da ku her tim bi bîr bînî, herî kêm her %d saetan carekê şîfreya xwe binivîse</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d agahdariya nû</item>
+        <item quantity="other">%d agahdariyên nû</item>
+    </plurals>
+    <plurals name="notification_number">
+        <item quantity="one">%d agahdarî</item>
+        <item quantity="other">%d agahdarî</item>
+    </plurals>
+    <plurals name="phone_locked_timeout_minutes_string">
+        <item quantity="one">Di nav %d xulekê de dîsa biceribîne</item>
+        <item quantity="other">Di nav %d xulekan de dîsa biceribîne</item>
+    </plurals>
+    <plurals name="phone_locked_timeout_seconds_string">
+        <item quantity="one">Di nav %d çirkeyê de dîsa biceribîne</item>
+        <item quantity="other">Di nav %d çirkeyan de dîsa biceribîne</item>
+    </plurals>
+    <plurals name="tiny_accessibility_battery_level">
+        <item quantity="one">Asta pîlê niha ji sedî %s e</item>
+        <item quantity="other">Asta pîlê niha ji sedî %s e</item>
+    </plurals>
+    <plurals name="tiny_accessibility_battery_level_charging">
+        <item quantity="one">Tê şarjkirin. Asta pîlê niha ji sedî %d e.</item>
+        <item quantity="other">Tê şarjkirin. Asta pîlê niha ji sedî %d e.</item>
+    </plurals>
+    <plurals name="weather_temperature_desc">
+        <item quantity="one">Germahî: %1$s pile, %2$s</item>
+        <item quantity="other">Germahî: %1$s pile, %2$s</item>
+    </plurals>
+</resources>

@@ -1,0 +1,36 @@
+{
+  "strings": {
+    "active_classify": "Li gorî rewşa çalakiyê rêz bike",
+    "app_name": "Pîl û performans",
+    "base_info": "Agahiyên bingehîn",
+    "cloud_addr_info": "Agahiyên ewrê",
+    "confirm": "Temam",
+    "enable_sleep_mode": "Ji bo optîmîzekirina bikaranîna pîlê bi şev, moda Xewê vekin",
+    "failure": "Çewtî",
+    "high_temp_benchmark_state": "Zêde germ dibe",
+    "high_temp_benchmark_state_message": "Wisa dixuye ku ev cîhaz niha pir germ e. Piştî ku cîhaz sar bû vê sepanê bi kar bînin:",
+    "high_temp_state": "Zêde germ dibe",
+    "high_temp_state_message": "Cîhaza we zêde germ dibe. Daneyên mobîl, xalên girêdanê yên Wi-Fi, GPS û kamera dê bên sînordarkirin.",
+    "high_temp_state_message_orange_es": "Ji bo baştirkirina performansa cîhazê, hin sepan demkî hatin neçalakkirin.",
+    "kill_all_back_pro_toast_message": "Cîhaza we zêde germ bûye. Hemû sepanên ku di paşperdeyê de dixebitin ji bo niha hatin girtin.",
+    "kill_pkg_toast_message": "Ji ber zêde germbûna cîhazê sepan nayên bikaranîn",
+    "kill_some_back_pro_toast_message": "Cîhaza we zêde germ bûye. Hin sepanên ku di paşperdeyê de dixebitin ji bo niha hatin girtin.",
+    "lasttime_applist_cloud": "Sepanên rojanekirî:",
+    "lasttime_feature_cloud": "Taybetmendiyên rojanekirî:",
+    "power_consume_abnormal_night": "Pîl bi şev hat xerckirin",
+    "privacy": "Siyaseta Nepeniyê",
+    "search_input_txt_na": "<font color='#ff0000'>%s</font>",
+    "search_result_text": "Tu sepan nehat dîtin",
+    "softbank_high_temp_toast_time_10min": "Ji bo pêşîgirtina li zêde germbûnê çira hat girtin",
+    "softbank_high_temp_toast_time_4min": "Ji bo pêşîgirtina li zêde germbûnê flaş hat girtin",
+    "stricter_high_temp_state_message": "Wisa dixuye ku ev cîhaz zêde germ bûye. Hûn ê ji bo niha tenê karibin Telefon û Kesan bi kar bînin.",
+    "sucess": "Qediya"
+  },
+  "plurals": {
+    "search_app_count_txt_na": {
+      "other": "Li %d sepanan bigere",
+      "one": "Li %d sepanê bigere"
+    }
+  },
+  "arrays": {}
+}

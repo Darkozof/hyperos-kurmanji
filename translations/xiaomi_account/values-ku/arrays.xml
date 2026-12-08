@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="account_user_gender_name">
+        <item>Mêr</item>
+        <item>Jin</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Mêr</item>
+        <item>Jin</item>
+    </string-array>
+    <string-array name="passport_privacy_dialog_optional_perm_desc">
+        <item>Kamera</item>
+    </string-array>
+    <string-array name="passport_privacy_dialog_runtime_perm_desc">
+        <item>Ji bo gihîştina hejmara telefona cîhazê da ku têketina bi yek tikandinê piştgirî bike, û dema ku moda Windabûyî di Cîhazê bibîne de tê bikaranîn da ku li hejmara ku hûn didin were gerandin</item>
+        <item>Ji bo gerandina hejmara telefona ku hûn didin dema ku moda Windabûyî di Cîhazê bibîne de tê bikaranîn</item>
+        <item>Ji bo dîtina cîhê cîhaza xwe bi rêya Cîhazê bibîne</item>
+        <item>Ji bo dîtina cîhê cîhaza xwe bi rêya SMS\'ê dema ku girêdana torê ne berdest be</item>
+        <item>Ji bo gihîştin an hilanîna daneyên têkildarî Cîhazê bibîne</item>
+        <item>Ji bo xwestina ku cîhaz di Cîhazê bibîne de deng lê bixe</item>
+    </string-array>
+    <string-array name="settings_search_account_and_authority_global">
+        <item>Hesab</item>
+        <item>Hesabên aliyê sêyem lê zêde bike û rêve bibe</item>
+        <item>Hesab;SNS;Facebook;Google;Hesabê Mi;Hesab;Hesabê Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_account_and_authority_non_global">
+        <item>Hesab</item>
+        <item>Hesabên xwe yên girêdayî yên WeChat û SNS yên din bibîne</item>
+        <item>destûr;SNS;WeChat;Hesabê Xiaomi;hesab</item>
+    </string-array>
+    <string-array name="settings_search_change_password">
+        <item>Şîfreyê biguherîne</item>
+        <item>Şîfreya Hesabê Xiaomi biguherîne</item>
+        <item>Şîfreyê biguherîne;Şîfreyê rojane bike;Hesabê Mi;Hesab;Hesabê Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_cloud_space_share">
+        <item>Qada depokirina malbatê</item>
+        <item>Qada depokirina malbatê bibîne/veke</item>
+        <item>Qada depokirina malbatê;Parvekirina depoyê</item>
+    </string-array>
+    <string-array name="settings_search_family_service">
+        <item>Xizmetên malbatê</item>
+        <item>Xizmetên malbatê bibîne/veke</item>
+        <item>Malbat;Xizmetên malbatê;Parvekirina malbatê</item>
+    </string-array>
+    <string-array name="settings_search_help_center">
+        <item>Alîkarî</item>
+        <item>Alîkarî û piştgiriya Hesabê Xiaomi bistîne</item>
+        <item>Hesabê Mi;Hesab;Hesabê Xiaomi;Alîkariya hesabê;Navenda alîkariyê</item>
+    </string-array>
+    <string-array name="settings_search_login_and_security">
+        <item>Ewlehiya hesabê</item>
+        <item>Telefon û e-nameya rizgarkirinê, rêvebirina şîfreyê</item>
+        <item>Ewlehiya hesabê;Têketin;Telefona rizgarkirinê;E-nameya rizgarkirinê;Parastina hesabê;Hejmara telefonê;E-name;Şîfreyê biguherîne;Hejmara telefonê lê zêde bike;E-nameyê lê zêde bike;Hesabê Mi;Hesab;Hesabê Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_manage_device">
+        <item>Cîhaz</item>
+        <item>Cîhazên bi Hesabê te yê Xiaomi ve girêdayî rêve bibe</item>
+        <item>Cîhazan rêve bibe;Cîhazên min;Cîhaz;Lîsteya cîhazan;Hesabê Mi;Hesab;Hesabê Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_privacy_policy">
+        <item>Siyaseta Nepeniyê</item>
+        <item>Siyaseta Nepeniyê ya Hesabê Xiaomi bibîne</item>
+        <item>Hesabê Mi;Hesab;Hesabê Xiaomi;Siyaseta Nepeniyê</item>
+    </string-array>
+    <string-array name="settings_search_security_email_address">
+        <item>E-nameya rizgarkirinê</item>
+        <item>E-nameya rizgarkirinê lê zêde bike</item>
+        <item>E-nameya rizgarkirinê;E-name;E-nameyê lê zêde bike;Hesabê Mi;Hesab;Hesabê Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_security_phone_number">
+        <item>Telefona rizgarkirinê</item>
+        <item>Telefona rizgarkirinê lê zêde bike</item>
+        <item>Telefona rizgarkirinê;Telefonê lê zêde bike;Hesabê Mi;Hesab;Hesabê Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_system_ad">
+        <item>Reklam</item>
+        <item>Reklamên sîstemê rêve bibe</item>
+        <item>Reklam;Hesabê Mi;Hesab;Hesabê Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_user_information">
+        <item>Agahiyên hesabê</item>
+        <item>Wêneyê xwe yê profîlê bibîne û agahiyên hesabê rêve bibe</item>
+        <item>Agahiyên kesane;wêneyê profîlê;bernîşan;agahiya hesabê;Nasnameya Mi;Nasname;Hesabê Mi;Hesab;Hesabê Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_user_protocol">
+        <item>Peymana Bikarhêner</item>
+        <item>Peymana Bikarhêner</item>
+        <item>Hesabê Mi;Hesab;Hesabê Xiaomi;Peymana Bikarhêner;EULA</item>
+    </string-array>
+</resources>

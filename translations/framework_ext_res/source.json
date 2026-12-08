@@ -1,0 +1,2773 @@
+{
+  "strings": {
+    "acousticguitar": {
+      "en": "Acoustic guitar",
+      "tr": "Akustik gitar"
+    },
+    "activity_package_delete_confirm_title": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "add_frequent_phrases": {
+      "en": "Add frequent phrases",
+      "tr": "Sık kullanılan ifade ekle"
+    },
+    "africaanimals_preview": {
+      "en": "Savanna",
+      "tr": "Savana"
+    },
+    "alarmclock": {
+      "en": "Alarm clock",
+      "tr": "Alarm"
+    },
+    "all_call_livetalk_enable": {
+      "en": "Using top-up package for domestic and international calls",
+      "tr": "Yurtiçi ve yurtdışı aramalar için bakiye paketi kullanılıyor"
+    },
+    "all_call_livetalk_remain_mins": {
+      "en": "Minutes remaining: %1$s domestic or %2$s international",
+      "tr": "Kalan dakikalar: %1$s yurtiçi veya %2$s uluslararası"
+    },
+    "always": {
+      "en": "Always",
+      "tr": "Her zaman"
+    },
+    "alwaysUsePrompt": {
+      "en": "Remember my choice",
+      "tr": "Seçimimi hatırla"
+    },
+    "amazonanimals_preview": {
+      "en": "Rainforest",
+      "tr": "Yağmur ormanı"
+    },
+    "android_ringtone_default_with_actual": {
+      "en": "Default ringtone (%1$s)",
+      "tr": "Varsayılan zil sesi (%1$s)"
+    },
+    "android_ringtone_silent": {
+      "en": "None",
+      "tr": "Hiçbiri"
+    },
+    "android_ringtone_unknown": {
+      "en": "Unknown ringtone",
+      "tr": "Bilinmeyen zil sesi"
+    },
+    "app_continuity_channel_name": {
+      "en": "App layout adjustments",
+      "tr": "Uygulama düzeni ayarları"
+    },
+    "application_cannot_open_alipay_health_code": {
+      "en": "Couldn't open Alipay health code",
+      "tr": "Couldn't open Alipay health code"
+    },
+    "application_cannot_open_alipay_payment_code": {
+      "en": "Couldn't open Alipay payment code",
+      "tr": "Alipay ödeme kodu açılamadı"
+    },
+    "application_cannot_open_alipay_scanner": {
+      "en": "Couldn't open Alipay scanner",
+      "tr": "Alipay tarayıcı açılmadı"
+    },
+    "application_cannot_open_au_pay": {
+      "en": "Install au PAY first",
+      "tr": "Önce au Pay'i yükleyin"
+    },
+    "application_cannot_open_weixin_health_code": {
+      "en": "Couldn't open WeChat health code",
+      "tr": "Couldn't open WeChat health code"
+    },
+    "application_cannot_open_weixin_payment_code": {
+      "en": "Couldn't open WeChat payment code",
+      "tr": "WeChat ödeme kodu açılamadı"
+    },
+    "application_cannot_open_weixin_scanner": {
+      "en": "Couldn't open WeChat scanner",
+      "tr": "WeChat tarayıcı açılamadı"
+    },
+    "application_not_install_content": {
+      "en": "Looks like the app that performs this action isn't installed on your device. You can install this app or assign a different action to this gesture.",
+      "tr": "Bu işlemi gerçekleştiren uygulama cihazınızda yüklü değil gibi görünüyor. Bu uygulamayı yükleyebilir veya bu harekete farklı bir işlem atayabilirsiniz."
+    },
+    "apply_password_action": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "apply_password_confirm_dlg_msg": {
+      "en": "Use your current lock screen password to access settings for %s.",
+      "tr": "%s ayarlarına erişmek için kilit ekranı şifrenizi kullanın."
+    },
+    "apply_password_confirm_dlg_title": {
+      "en": "%s password",
+      "tr": "%s şifresi"
+    },
+    "arcticanimals_preview": {
+      "en": "The Arctic",
+      "tr": "Arktik"
+    },
+    "asend": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "asus": {
+      "en": "Asus",
+      "tr": "Asus"
+    },
+    "asus_phone": {
+      "en": "Asus",
+      "tr": "Asus"
+    },
+    "atlantis": {
+      "en": "Atlantis (stereo)",
+      "tr": "Atlantis (stereo)"
+    },
+    "australiaanimals_preview": {
+      "en": "Australia",
+      "tr": "Avustralya"
+    },
+    "auto_disable_screenbuttons_disable_toast_text": {
+      "en": "Navigation buttons disabled, double tap any button to turn them back on",
+      "tr": "Navigasyon tuşları devre dışı bırakıldı, tekrar etkinleştirmek için herhangi bir tuşa çift dokunun"
+    },
+    "auto_disable_screenbuttons_enable_toast_text": {
+      "en": "Navigation buttons enabled",
+      "tr": "Navigasyon tuşları etkinleştirildi"
+    },
+    "auto_disable_screenbuttons_float_text": {
+      "en": "Touch to disable navigation buttons",
+      "tr": "Navigasyon tuşlarını devre dışı bırakmak için dokunun"
+    },
+    "auto_disable_screenbuttons_prompts_message": {
+      "en": "Double tap any button to turn navigations back on at any time.",
+      "tr": "Navigasyon tuşlarını etkinleştirmek için herhangi bir tuşa dilediğiniz zaman çift dokunun."
+    },
+    "auto_disable_screenbuttons_prompts_not_show_again": {
+      "en": "Don't show again",
+      "tr": "Tekrar gösterme"
+    },
+    "auto_disable_screenbuttons_prompts_ok": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "auto_disable_screenbuttons_prompts_title": {
+      "en": "Disable navigation buttons?",
+      "tr": "Navigasyon tuşları devre dışı bırakılsın mı?"
+    },
+    "auto_disable_screenbuttons_tap_again_exit_toast_text": {
+      "en": "Tap again to exit",
+      "tr": "Çıkış yapmak için tekrar dokunun"
+    },
+    "auto_start_warning_allow": {
+      "en": "Allow",
+      "tr": "İzin ver"
+    },
+    "auto_start_warning_deny": {
+      "en": "Deny",
+      "tr": "Reddet"
+    },
+    "auto_start_warning_title": {
+      "en": "Allow %s to start automatically?",
+      "tr": "Otomatik başlatma izni ver: %s?"
+    },
+    "autofill": {
+      "en": "Autofill",
+      "tr": "Otomatik doldurma"
+    },
+    "autofill_save_message": {
+      "en": "Allow Xiaomi to save your accounts and passwords?",
+      "tr": "Xiaomi'ye hesaplarınızı ve şifrelerinizi kaydetme izni verilsin mi?"
+    },
+    "autofill_save_ok": {
+      "en": "Allow",
+      "tr": "İzin ver"
+    },
+    "autofill_save_sub_message": {
+      "en": "You can view and manage your passwords in Settings > Fingerprints, face data, and screen lock > %s.",
+      "tr": "Ayarlar > Parmak izi, yüz verisi ve ekran kilidi > %s menüsünde şifrelerinizi görüntüleyebilir ve yönetebilirsiniz."
+    },
+    "autofill_save_title": {
+      "en": "Save passwords automatically",
+      "tr": "Şifreleri otomatik olarak kaydet"
+    },
+    "autofill_service_name": {
+      "en": "Manage passwords",
+      "tr": "Şifreleri yönet"
+    },
+    "battery_authentic_failed_button": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "battery_authentic_failed_title": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "beep": {
+      "en": "Beep",
+      "tr": "Bip"
+    },
+    "bells": {
+      "en": "Bells",
+      "tr": "Ziller"
+    },
+    "birdcicada_preview": {
+      "en": "Birds & fireflies",
+      "tr": "Kuşlar & ateş böcekleri"
+    },
+    "blackshark": {
+      "en": "Black Shark",
+      "tr": "Black Shark"
+    },
+    "blackshark_1": {
+      "en": "Black Shark",
+      "tr": "Black Shark"
+    },
+    "blackshark_2": {
+      "en": "Black Shark 2",
+      "tr": "Black Shark 2"
+    },
+    "blackshark_2_pro": {
+      "en": "Black Shark 2 Pro",
+      "tr": "Black Shark 2 Pro"
+    },
+    "blackshark_3": {
+      "en": "Black Shark 3",
+      "tr": "Black Shark 3"
+    },
+    "blackshark_3_pro": {
+      "en": "Black Shark 3 Pro",
+      "tr": "Black Shark 3 Pro"
+    },
+    "blackshark_helo": {
+      "en": "Black Shark Helo",
+      "tr": "Black Shark Helo"
+    },
+    "blackshark_phone": {
+      "en": "Black Shark",
+      "tr": "Black Shark"
+    },
+    "blues": {
+      "en": "Blues",
+      "tr": "Blues"
+    },
+    "bluetooth_close": {
+      "en": "This app turned off Bluetooth",
+      "tr": "Bu uygulama Bluetooth'u kapattı"
+    },
+    "bluetooth_disable_notification_content": {
+      "en": "%s turned off Bluetooth",
+      "tr": "%s Bluetooth'u kapattı"
+    },
+    "bluetooth_disable_notification_title": {
+      "en": "Bluetooth is off",
+      "tr": "Bluetooth kapalı"
+    },
+    "bluetooth_enable_notification_content": {
+      "en": "%s turned on Bluetooth",
+      "tr": "%s Bluetooth'u açtı"
+    },
+    "bluetooth_enable_notification_title": {
+      "en": "Bluetooth is on",
+      "tr": "Bluetooth açık"
+    },
+    "bluetooth_open": {
+      "en": "This app turned on Bluetooth",
+      "tr": "Bu uygulama Bluetooth'u açtı"
+    },
+    "bottle": {
+      "en": "Bottle",
+      "tr": "Şişe"
+    },
+    "bottom_bar_smallwindow_text": {
+      "en": "Release to pin",
+      "tr": "Sabitlemek için serbest bırakın"
+    },
+    "breeze": {
+      "en": "Breeze",
+      "tr": "Esinti"
+    },
+    "btn_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "btn_sure": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "bubble": {
+      "en": "Bubble",
+      "tr": "Balon"
+    },
+    "bullfrog": {
+      "en": "Bullfrog",
+      "tr": "Su kurbağası"
+    },
+    "burst": {
+      "en": "Burst",
+      "tr": "İnfilak"
+    },
+    "button_text_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "button_text_delete": {
+      "en": "Uninstall",
+      "tr": "Kaldır"
+    },
+    "button_text_delete_timer": {
+      "en": "Uninstall (%d)",
+      "tr": "Kaldır (%d)"
+    },
+    "button_text_next_step": {
+      "en": "Next",
+      "tr": "Sonraki"
+    },
+    "button_text_next_step_timer": {
+      "en": "Next (%d)",
+      "tr": "Sonraki (%d)"
+    },
+    "call_record_or": {
+      "en": " or ",
+      "tr": " veya "
+    },
+    "caller_info_name_delimiter": {
+      "en": " or ",
+      "tr": " veya "
+    },
+    "cancel_action": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "candy": {
+      "en": "Candy",
+      "tr": "Şeker"
+    },
+    "carousel": {
+      "en": "Carousel",
+      "tr": "Atlı karınca"
+    },
+    "celesta": {
+      "en": "Celesta",
+      "tr": "Celesta"
+    },
+    "child": {
+      "en": "Childhood",
+      "tr": "Çocukluk"
+    },
+    "childhood": {
+      "en": "Childhood",
+      "tr": "Çocukluk"
+    },
+    "chimes": {
+      "en": "Chimes",
+      "tr": "Ziller"
+    },
+    "chirp": {
+      "en": "Chirp",
+      "tr": "Cıvıltı"
+    },
+    "chord": {
+      "en": "Chord",
+      "tr": "Akort"
+    },
+    "citylight": {
+      "en": "City lights",
+      "tr": "Şehir ışıkları"
+    },
+    "clank": {
+      "en": "Clank",
+      "tr": "Şıkırtı"
+    },
+    "close": {
+      "en": "Off",
+      "tr": "Kapalı"
+    },
+    "configure_input_methods": {
+      "en": "Choose keyboards",
+      "tr": "Klavye seçin"
+    },
+    "confirm_cancel_task_files": {
+      "en": "Cancel sending files to %1$s?",
+      "tr": "%1$s kişisine dosya gönderimi iptal edilsin mi?"
+    },
+    "confirm_cancel_task_images": {
+      "en": "Cancel sending images to %1$s?",
+      "tr": "%1$s kişisine resim gönderimi iptal edilsin mi?"
+    },
+    "content_description_dial": {
+      "en": "Call",
+      "tr": "Ara"
+    },
+    "content_description_next": {
+      "en": "Next",
+      "tr": "İleri"
+    },
+    "content_description_previous": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "content_description_search": {
+      "en": "Search",
+      "tr": "Arama"
+    },
+    "content_description_share": {
+      "en": "Share",
+      "tr": "Paylaş"
+    },
+    "content_description_translate": {
+      "en": "Translate",
+      "tr": "Tercüme"
+    },
+    "content_description_web_url": {
+      "en": "Browse",
+      "tr": "Gözat"
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "country": {
+      "en": "Country",
+      "tr": "Yerel"
+    },
+    "countryside": {
+      "en": "Countryside",
+      "tr": "Kırsal"
+    },
+    "cowboy": {
+      "en": "Cowboy",
+      "tr": "Kovboy"
+    },
+    "crystal": {
+      "en": "Crystal",
+      "tr": "Kristal"
+    },
+    "cut": {
+      "en": "Cut",
+      "tr": "Kes"
+    },
+    "dance": {
+      "en": "Dance",
+      "tr": "Dans"
+    },
+    "dark_mode_enable": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "dark_mode_suggest_message": {
+      "en": "You can switch to Dark mode automatically at sunset to get a more comfortable viewing experience",
+      "tr": "Daha rahat bir görüntüleme deneyimi elde etmek için gün batımında otomatik olarak Karanlık mod'a geçebilirsiniz."
+    },
+    "dark_mode_suggest_title": {
+      "en": "It's getting dark",
+      "tr": "Karanlık oluyor"
+    },
+    "dark_mode_suggest_toast": {
+      "en": "Dark mode will be turned on automatically at sunset and turned off at sunrise from now on",
+      "tr": "Şu andan itibaren Karanlık mod otomatik olarak gün batımında açılacak ve gün doğumunda kapatılacaktır"
+    },
+    "data_usage_context": {
+      "en": "If Wi-Fi is not turned on, your device will connect to a mobile network, which may result in additional charges depending on your payment plan.Thank you!",
+      "tr": "If Wi-Fi is not turned on, your device will connect to a mobile network, which may result in additional charges depending on your payment plan.Thank you!"
+    },
+    "daydream": {
+      "en": "Daydream",
+      "tr": "Hayâl"
+    },
+    "default_device_name": {
+      "en": "Unknown device",
+      "tr": "Bilinmeyen cihaz"
+    },
+    "default_name": {
+      "en": "Default",
+      "tr": "Varsayılan"
+    },
+    "description_title": {
+      "en": "Silent mode",
+      "tr": "Sessiz mod"
+    },
+    "device_hongmi": {
+      "en": "Redmi",
+      "tr": "Redmi"
+    },
+    "device_name_with_ellipsize": {
+      "en": "%1$s…",
+      "tr": "%1$s…"
+    },
+    "device_pad": {
+      "en": "Mi Pad",
+      "tr": "Mi Pad"
+    },
+    "device_poco_global": {
+      "en": "POCOPHONE",
+      "tr": "POCOPHONE"
+    },
+    "device_poco_india": {
+      "en": "POCO PHONE",
+      "tr": "POCO PHONE"
+    },
+    "device_status_failed": {
+      "en": "Couldn't send",
+      "tr": "Gönderilemedi"
+    },
+    "device_status_sending": {
+      "en": "Sending…",
+      "tr": "Gönderiliyor…"
+    },
+    "device_status_success": {
+      "en": "Sent",
+      "tr": "Başarıyla gönderildi"
+    },
+    "device_status_waiting": {
+      "en": "Waiting…",
+      "tr": "Bekleniyor…"
+    },
+    "device_type_pc": {
+      "en": "Computer",
+      "tr": "Bilgisayar"
+    },
+    "device_xiaomi": {
+      "en": "Mi Phone",
+      "tr": "Mi Telefon"
+    },
+    "dewdrops": {
+      "en": "Morning dew",
+      "tr": "Sabah çiği"
+    },
+    "dialog_enable_mic_btn_negative": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "dialog_enable_mic_btn_positive": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "dialog_enable_mic_message": {
+      "en": "To be able to use this feature, turn on microphone first.",
+      "tr": "Bu özelliği kullanabilmek için önce mikrofonu açın."
+    },
+    "dialog_enable_mic_title": {
+      "en": "Turn on microphone",
+      "tr": "Mikrofonu aç"
+    },
+    "digitaluniverse": {
+      "en": "Digital universe (stereo)",
+      "tr": "Dijital evren (stereo)"
+    },
+    "disable_nfc": {
+      "en": "Turned off NFC for wireless charging",
+      "tr": "Kablosuz şarj için NFC özelliği kapatıldı"
+    },
+    "disable_nfc_haptic_reverse": {
+      "en": "Turned off NFC and vibration for reverse wireless charging",
+      "tr": "Ters kablosuz şarj için NFC ve titreşim özelliği kapatıldı"
+    },
+    "disable_nfc_reverse": {
+      "en": "Turned off NFC for reverse wireless charging",
+      "tr": "Ters kablosuz şarj için NFC özelliği kapatıldı"
+    },
+    "earpiece_callmode_tip": {
+      "en": "Flip to use earpiece",
+      "tr": "Kulaklığı kullanmak için çevirin"
+    },
+    "echo": {
+      "en": "Echo",
+      "tr": "Ekho"
+    },
+    "eighthours": {
+      "en": "8 hours",
+      "tr": "8 saat"
+    },
+    "enable_livetalk_summary": {
+      "en": "Save 70% on your calling charges",
+      "tr": "Arama ücretlerinde %70 oranında tasarruf sağlayın"
+    },
+    "enable_livetalk_title": {
+      "en": "Turn on Top-up package",
+      "tr": "Bakiye paketini aç"
+    },
+    "enable_midrop": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "enable_nfc": {
+      "en": "No longer charging. NFC is back on.",
+      "tr": "Artık şarj olmuyor. NFC özelliği tekrar açık."
+    },
+    "enable_nfc_haptic_reverse": {
+      "en": "Stopped reverse charging. NFC and vibration are back on.",
+      "tr": "Ters şarj durduruldu. NFC ve titreşim tekrar açık."
+    },
+    "enable_nfc_reverse": {
+      "en": "No longer reverse charging. NFC is back on.",
+      "tr": "Artık ters şarj olmuyor. NFC özelliği tekrar açık."
+    },
+    "expect": {
+      "en": "Excitement",
+      "tr": "Heyecan"
+    },
+    "fadein": {
+      "en": "Fade in",
+      "tr": "Artan"
+    },
+    "fadeout": {
+      "en": "Fade out",
+      "tr": "Azalan"
+    },
+    "fairyland": {
+      "en": "Fairyland",
+      "tr": "Periler ülkesi"
+    },
+    "fantasy": {
+      "en": "Fantasy",
+      "tr": "Fantezi"
+    },
+    "fc_dialog_body": {
+      "en": "Send bug report to Mi for analysis? This report may contain Personally Identifiable Information. Your report will be used to help fix this bug and will never be shared in any commercial context.",
+      "tr": "Mi'ye bir hata raporu analiz edilmek üzere gönderilsin mi? Bu rapor kişisel kimlik bilgilerinizi içerebilir. Raporunuz bu hatayı düzeltmeye yardımcı olmak amacıyla kullanılacak olup, herhangi bir reklam içeriğiyle hiçbir zaman paylaşılmayacaktır."
+    },
+    "fc_dialog_jump_to_preview": {
+      "en": "View summary",
+      "tr": "Özeti görüntüle"
+    },
+    "fieldtrip": {
+      "en": "Field trip",
+      "tr": "Okul gezisi"
+    },
+    "file_cannot_print": {
+      "en": "Can't print this item.",
+      "tr": "Bu öge yazdırılamıyor."
+    },
+    "file_cannot_screen_throw": {
+      "en": "Can't cast this item.",
+      "tr": "Bu öge yansıtılamıyor."
+    },
+    "file_sending": {
+      "en": "Transferring files…",
+      "tr": "Dosyalar aktarılıyor…"
+    },
+    "fireflies": {
+      "en": "Fireflies",
+      "tr": "Havai fişekler"
+    },
+    "first_back_long_press_message": {
+      "en": "To set custom press & hold actions for navigation buttons, go to Settings > Additional settings > Buttons",
+      "tr": "Navigasyon tuşlarına özel basma & basılı tutma eylemleri atamak için, Ayarlar > Ek ayarlar > Tuşlar menüsüne gidin"
+    },
+    "flip_screen_camera_tip": {
+      "en": "Turn device around to use camera",
+      "tr": "Kamerayı kullanmak için cihazı ters çevirin"
+    },
+    "flute": {
+      "en": "Flute",
+      "tr": "Flüt"
+    },
+    "fm_record_smaple_prefix_miui": {
+      "en": "FM recording",
+      "tr": "FM Radyo kayıtları"
+    },
+    "fold_small_not_split": {
+      "en": "Split screen isn't supported on outer screen",
+      "tr": "Ekran bölme özelliği dış ekranda desteklenmiyor"
+    },
+    "force_exit_message": {
+      "en": "Force closed %1$s",
+      "tr": "%1$s zorla kapatıldı"
+    },
+    "force_exit_skip_message": {
+      "en": "Can't close %1$s because it's required by the system.",
+      "tr": "%1$s uygulaması sistem tarafından gerekli olduğundan kapatılamıyor."
+    },
+    "fourhours": {
+      "en": "2 hours",
+      "tr": "2 saat"
+    },
+    "fp_nav_center_action_choose_dlg_msg": {
+      "en": "You can return to your Home screen by lightly tapping the Home button. You can turn this feature on and off in Settings > Additional settings > Buttons > Tap Home button to go back to Home screen.",
+      "tr": "Ana ekran tuşuna hafifçe dokunarak Ana ekranınıza dönebilirsiniz. Bu özelliği, Ayarlar > Ek ayarlar > Tuşlar > Ana ekrana geri dönmek için Ana ekran tuşuna dokun menüsünde açabilir veya kapatabilirsiniz."
+    },
+    "fp_nav_center_action_choose_dlg_negative_btn_text": {
+      "en": "Not now",
+      "tr": "Şimdi değil"
+    },
+    "fp_nav_center_action_choose_dlg_positive_btn_text": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "fp_nav_center_action_choose_dlg_title": {
+      "en": "Turn on Quick tap",
+      "tr": "Hızlı dokunma özelliğini aç"
+    },
+    "free_form_recommend_tip": {
+      "en": "Floating window",
+      "tr": "Kayan pencere"
+    },
+    "freeform_exchange_tip": {
+      "en": "Release to open app",
+      "tr": "Uygulamayı açmak için serbest bırakın"
+    },
+    "freeform_exchange_tip2": {
+      "en": "Drag to the corner to cancel",
+      "tr": "İptal etmek için köşeye sürükleyin"
+    },
+    "freeform_exchange_tip3": {
+      "en": "Open floating window in fullscreen mode",
+      "tr": "Kayan pencereyi tam ekran modunda açın"
+    },
+    "freeform_guide_tip_dock": {
+      "en": "Drag an app to the center of the screen to open it in a floating window",
+      "tr": "Bir uygulamayı kayan pencerede açmak için ekranın ortasına sürükleyin"
+    },
+    "freeform_guide_tip_dock_browser": {
+      "en": "Press and hold the icon to open a new window",
+      "tr": "Yeni bir pencere açmak için simgeye basılı tutun"
+    },
+    "freeform_guide_tip_dock_email": {
+      "en": "Press and hold the icon to open a new window",
+      "tr": "Yeni bir pencere açmak için simgeye basılı tutun"
+    },
+    "freeform_guide_tip_dock_note": {
+      "en": "Press and hold the icon to open a new window",
+      "tr": "Yeni bir pencere açmak için simgeye basılı tutun"
+    },
+    "freeform_guide_tip_dock_wps": {
+      "en": "Press and hold the icon to open a new window",
+      "tr": "Yeni bir pencere açmak için simgeye basılı tutun"
+    },
+    "freeform_guide_tip_down": {
+      "en": "To close a floating window, press and hold the action bar, and then quickly pull it up",
+      "tr": "Kayan pencereyi kapatmak için eylem çubuğuna basılı tutun, ardından hızlı bir şekilde yukarı çekin"
+    },
+    "freeform_guide_tip_drag": {
+      "en": "To resize the window, press and hold its corner and drag",
+      "tr": "Pencereyi yeniden boyutlandırmak için, köşesine basılı tutun ve sürükleyin"
+    },
+    "freeform_guide_tip_notification": {
+      "en": "To open a floating window, press and hold the action bar, and then pull it down",
+      "tr": "Kayan pencereyi açmak için eylem çubuğuna basılı tutun, ardından aşağı çekin"
+    },
+    "freeform_guide_tip_pin": {
+      "en": "To minimize the window, press and hold the action bar, and then quickly drag the window to the edge of the screen",
+      "tr": "Pencereyi küçültmek için eylem çubuğuna basılı tutun, ardından hızlı bir şekilde pencereyi ekranın kenarına sürükleyin"
+    },
+    "freeform_guide_tip_pin_up": {
+      "en": "Drag the minimized window to bring it back",
+      "tr": "Küçültülmüş pencereyi geri getirmek için sürükleyin"
+    },
+    "freeform_guide_tip_sidebar": {
+      "en": "Swipe outwards to open sidebar",
+      "tr": "Kenar çubuğunu açmak için dışarı doğru kaydırın"
+    },
+    "freeform_guide_tip_split": {
+      "en": "Drag an app to the side to switch to Split screen",
+      "tr": "Ekran bölmeye geçmek için bir uygulamayı kenara sürükleyin"
+    },
+    "freeform_guide_tip_top": {
+      "en": "To move the window around, press and hold the action bar, and then drag the window",
+      "tr": "Pencereyi hareket ettirmek için eylem çubuğuna basılı tutun, ardından pencereyi sürükleyin"
+    },
+    "frenchchic": {
+      "en": "Chic",
+      "tr": "Chic"
+    },
+    "frequent_email": {
+      "en": "Frequently used email",
+      "tr": "Sık kullanılan e-posta"
+    },
+    "frequent_phrases": {
+      "en": "Frequent phrases",
+      "tr": "Sık kullanılan ifadeler"
+    },
+    "fresh": {
+      "en": "Fresh",
+      "tr": "Taze"
+    },
+    "frog": {
+      "en": "Frog",
+      "tr": "Kurbağa"
+    },
+    "functions_are_being_developed": {
+      "en": "This feature will be available soon. Stay tuned!",
+      "tr": "Bu özellik yakında hizmete sunulacak. Takipte kalın!"
+    },
+    "game": {
+      "en": "Game",
+      "tr": "Oyun"
+    },
+    "glee": {
+      "en": "Glee",
+      "tr": "Neşe"
+    },
+    "global_actions_airplane_mode": {
+      "en": "Airplane mode",
+      "tr": "Uçak modu"
+    },
+    "global_actions_reboot": {
+      "en": "Reboot",
+      "tr": "Yeniden başlat"
+    },
+    "global_actions_shutdown": {
+      "en": "Power off",
+      "tr": "Kapat"
+    },
+    "global_actions_silent_mode": {
+      "en": "Silent mode",
+      "tr": "Sessiz mod"
+    },
+    "global_pad": {
+      "en": "My tablet",
+      "tr": "Tabletim"
+    },
+    "global_pc": {
+      "en": "My laptop",
+      "tr": "Laptopum"
+    },
+    "global_phone": {
+      "en": "My phone",
+      "tr": "Telefonum"
+    },
+    "glockenspiel": {
+      "en": "Glockenspiel",
+      "tr": "Çan"
+    },
+    "glorious": {
+      "en": "Glory",
+      "tr": "İhtişam"
+    },
+    "greenandblue": {
+      "en": "Rainbow",
+      "tr": "Gökkuşağı"
+    },
+    "guitar": {
+      "en": "Guitar",
+      "tr": "Gitar"
+    },
+    "hallofmemories": {
+      "en": "Memories",
+      "tr": "Anılar"
+    },
+    "handset_text_unsupported_handset_insert": {
+      "en": "Tap to view details",
+      "tr": "Detayları görüntülemek için dokunun"
+    },
+    "handset_text_usb_handset_insert": {
+      "en": "Tap to open additional settings",
+      "tr": "Ek ayarları açmak için dokunun"
+    },
+    "handset_title_unsupported_handset_insert": {
+      "en": "USB earphone adapters aren't supported",
+      "tr": "USB kulaklık adaptörleri desteklenmiyor"
+    },
+    "handset_title_usb_handset_insert": {
+      "en": "Playing sound over USB",
+      "tr": "USB üzerinden ses oynatılıyor"
+    },
+    "handy_mode_enter_dlg_msg": {
+      "en": "Enter One-handed mode?",
+      "tr": "Tek el moduna giriş yap?"
+    },
+    "handy_mode_enter_dlg_title": {
+      "en": "Enter One-handed mode",
+      "tr": "Tek el moduna giriş yap"
+    },
+    "handy_mode_summary": {
+      "en": "To close, tap the darkened area",
+      "tr": "Kapatmak için karanlık alana dokunun"
+    },
+    "handy_mode_title": {
+      "en": "One-handed mode",
+      "tr": "Tek el modu"
+    },
+    "harp": {
+      "en": "Harp",
+      "tr": "Harp"
+    },
+    "hawaii": {
+      "en": "Hawaii",
+      "tr": "Hawaii"
+    },
+    "help": {
+      "en": "Can't find devices?",
+      "tr": "Cihaz bulunamıyor?"
+    },
+    "help_content": {
+      "en": "If you can't find the device you need, ask the other person to turn on Mi Share.",
+      "tr": "İhtiyacınız olan cihazı bulamıyorsanız, diğer kişiden Mi Paylaşım'ı açmasını rica edin."
+    },
+    "hisense": {
+      "en": "Hisense",
+      "tr": "Hisense"
+    },
+    "hisense_phone": {
+      "en": "Hisense",
+      "tr": "Hisense"
+    },
+    "hovermode_text_confirm": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "hovermode_text_doubleclick": {
+      "en": "Double tap to pause/play",
+      "tr": "Duraklatmak/oynatmak için çift dokunun"
+    },
+    "hovermode_text_drag": {
+      "en": "Slide to zoom",
+      "tr": "Yakınlaştırmak için kaydırın"
+    },
+    "hovermode_text_help": {
+      "en": "Help",
+      "tr": "Yardım"
+    },
+    "hovermode_text_left": {
+      "en": "Adjust brightness",
+      "tr": "Parlaklığı ayarla"
+    },
+    "hovermode_text_prompt": {
+      "en": "When Hover mode is on, use gestures on the bottom half of the screen. There may be variation between apps.",
+      "tr": "Üzerine gelme modu açıkken ekranın alt yarısındaki hareketleri kullanın. Uygulamalar arasında farklılıklar olabilir."
+    },
+    "hovermode_text_right": {
+      "en": "Adjust volume",
+      "tr": "Ses seviyesini ayarla"
+    },
+    "icelatte": {
+      "en": "Ice latte",
+      "tr": "Buzlu latte"
+    },
+    "ignore_home_when_fingerprint_enrolling_msg": {
+      "en": "Place your finger on the Home button",
+      "tr": "Parmağınızı Ana ekran butonuna yerleştirin"
+    },
+    "incomingmessage": {
+      "en": "Incoming message",
+      "tr": "Gelen mesaj"
+    },
+    "internal_livetalk_enable": {
+      "en": "Using top-up package for domestic calls",
+      "tr": "Yurtiçi aramalar için bakiye paketi kullanılıyor"
+    },
+    "international_livetalk_enable": {
+      "en": "Using top-up package for international calls",
+      "tr": "Uluslararası aramalar için bakiye paketi kullanılıyor"
+    },
+    "key_btn_ok": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "key_btn_space": {
+      "en": "Space",
+      "tr": "Boşluk"
+    },
+    "keyboard_connect_failed": {
+      "en": "Couldn't connect keyboard. Attach again.",
+      "tr": "Klavyeye bağlanılamadı. Tekrar takın."
+    },
+    "keyboard_identity_reject_confirm": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "keyboard_identity_reject_message": {
+      "en": "Looks like your keyboard isn't compatible with this device.",
+      "tr": "Klavyeniz bu cihazla uyumlu değil gibi görünüyor"
+    },
+    "keyboard_identity_transfer_error_message": {
+      "en": "Couldn't connect keyboard. Try again.",
+      "tr": "Klavyeye bağlanılamadı. Tekrar deneyin."
+    },
+    "keyboard_upgrade_failed": {
+      "en": "Couldn't update keyboard",
+      "tr": "Klavye güncellenemedi"
+    },
+    "keyboard_upgrade_start": {
+      "en": "Updating keyboard…",
+      "tr": "Klavye güncelleniyor…"
+    },
+    "keyboard_upgrade_success": {
+      "en": "Updated keyboard successfully",
+      "tr": "Klavye başarıyla güncellendi"
+    },
+    "ks_back_home": {
+      "en": "Home screen",
+      "tr": "Ana ekran"
+    },
+    "ks_close_window": {
+      "en": "Close current window",
+      "tr": "Mevcut pencereyi kapat"
+    },
+    "ks_launch_app_full_window": {
+      "en": "Fullscreen",
+      "tr": "Tam ekran"
+    },
+    "ks_launch_app_small_window": {
+      "en": "Floating window",
+      "tr": "Kayan pencere"
+    },
+    "ks_launch_control_center": {
+      "en": "Control center",
+      "tr": "Kontrol merkezi"
+    },
+    "ks_launch_notification_center": {
+      "en": "Notification shade",
+      "tr": "Bildirim çubuğu"
+    },
+    "ks_launch_recents_tasks": {
+      "en": "Open Recents",
+      "tr": "Son kullanılanları aç"
+    },
+    "ks_launch_split_screen_to_left": {
+      "en": "Split screen/Drag divider to the left",
+      "tr": "Ekran bölme/Ayırıcıyı sola sürükle"
+    },
+    "ks_launch_split_screen_to_right": {
+      "en": "Split screen/Drag divider to the right",
+      "tr": "Ekran bölme/Ayırıcıyı sağa sürükle"
+    },
+    "ks_lock_screen": {
+      "en": "Lock screen",
+      "tr": "Kilit ekranı"
+    },
+    "ks_regional_screen_shot": {
+      "en": "Screenshot (partial)",
+      "tr": "Ekran görüntüsü (kısmi)"
+    },
+    "ks_screenshot": {
+      "en": "Screenshot (whole screen)",
+      "tr": "Ekran görüntüsü (tam ekran)"
+    },
+    "kungfu": {
+      "en": "Kung fu",
+      "tr": "Kung fu"
+    },
+    "leisure": {
+      "en": "Leisure",
+      "tr": "Rahat"
+    },
+    "livetalk_not_enable": {
+      "en": "Top-up package off",
+      "tr": "Bakiye paketi kapalı"
+    },
+    "location_usage_restricted_body": {
+      "en": "Tap to allow.",
+      "tr": "İzin vermek için dokunun."
+    },
+    "location_usage_restricted_title": {
+      "en": "Background location restricted",
+      "tr": "Arka plan konumu kısıtlandı"
+    },
+    "lockscreen_access_pattern_cell_added": {
+      "en": "Cell added",
+      "tr": "Hücre eklendi"
+    },
+    "lockscreen_access_pattern_cleared": {
+      "en": "Pattern cleared",
+      "tr": "Desen temizlendi"
+    },
+    "lockscreen_access_pattern_detected": {
+      "en": "Pattern completed",
+      "tr": "Desen tamamlandı"
+    },
+    "lockscreen_access_pattern_start": {
+      "en": "Pattern started",
+      "tr": "Desen başlatıldı"
+    },
+    "lockscreen_carrier_customized": {
+      "en": "Limited service",
+      "tr": "Sınırlı hizmet"
+    },
+    "lollipop": {
+      "en": "Lollipop",
+      "tr": "Lolipop"
+    },
+    "makewishes": {
+      "en": "Birthday wish",
+      "tr": "Doğum günü dileği"
+    },
+    "maml_component_customization_title": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "martix": {
+      "en": "Matrix",
+      "tr": "Matris"
+    },
+    "meizu": {
+      "en": "Meizu",
+      "tr": "Meizu"
+    },
+    "meizu_phone": {
+      "en": "Meizu",
+      "tr": "Meizu"
+    },
+    "memory_clear_nothing_result": {
+      "en": "Nothing to clear in cache",
+      "tr": "Önbellek tamamen temizlendi"
+    },
+    "memory_clear_result": {
+      "en": "%1$sB cleared",
+      "tr": "%1$sB temizlendi"
+    },
+    "memory_freeze_loading": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn.…"
+    },
+    "messagesent": {
+      "en": "Message sent",
+      "tr": "Giden mesaj"
+    },
+    "mi": {
+      "en": "Mi",
+      "tr": "Mi"
+    },
+    "mi_9t": {
+      "en": "Mi 9T",
+      "tr": "Mi 9T"
+    },
+    "mi_9t_pro": {
+      "en": "Mi 9T Pro",
+      "tr": "Mi 9T Pro"
+    },
+    "mi_a3": {
+      "en": "Mi A3",
+      "tr": "Mi A3"
+    },
+    "mi_drop": {
+      "en": "Mi Share",
+      "tr": "Mi Paylaşım"
+    },
+    "miaudiovisual_notification_summary": {
+      "en": "Turn on to show effects on the Lock screen",
+      "tr": "Kilit ekranında efektleri göstermek için açın"
+    },
+    "miaudiovisual_notification_title": {
+      "en": "Audio and visual effects",
+      "tr": "Ses ve görsel efektler"
+    },
+    "mihouse": {
+      "en": "Mi Electronic",
+      "tr": "Mi Elektronik"
+    },
+    "mijazz": {
+      "en": "Mi Jazz",
+      "tr": "Mi Jazz"
+    },
+    "miremix": {
+      "en": "Mi (Remix)",
+      "tr": "Mi (Remix)"
+    },
+    "miui_forbid_poweroff_when_device_locked": {
+      "en": "Can't power off, device is locked.",
+      "tr": "Kapatılamıyor, cihaz kilitli."
+    },
+    "miui_multiwindow_not_support_cvw": {
+      "en": "Can't adjust window size for this app",
+      "tr": "Bu uygulama için pencere boyutu ayarlanamıyor"
+    },
+    "miui_multiwindow_not_support_small_window": {
+      "en": "%1$s doesn't support floating windows",
+      "tr": "%1$s, kayan pencereleri desteklemiyor"
+    },
+    "miui_multiwindow_not_support_split": {
+      "en": "%1$s doesn't support Split screen",
+      "tr": "%1$s ekran bölme özelliğini desteklemiyor"
+    },
+    "miui_screen_ratio_hint": {
+      "en": "Screen ratio issues",
+      "tr": "En boy oranı sorunları"
+    },
+    "miui_screen_ratio_hint_dont_show_again": {
+      "en": "Don't show again",
+      "tr": "Tekrar gösterme"
+    },
+    "miui_screen_ratio_hint_go_to_settings": {
+      "en": "Go to Settings",
+      "tr": "Ayarlara git"
+    },
+    "miui_screen_ratio_hint_message": {
+      "en": "This app is allowed to run in the fullscreen mode, which may cause it to be displayed incorrectly. You can change this in Settings > Full screen display.",
+      "tr": "Bu uygulama, görüntülenme sorunlarına yol açabilecek olan, tam ekran modunda çalışma iznine sahip. Bu ayarı Ayarlar > Tam ekran görünüm menüsünde değiştirebilirsiniz."
+    },
+    "miui_screen_ratio_hint_ok": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "miui_upgrading_notification_title": {
+      "en": "Loading system, some features may not be available.",
+      "tr": "Sistem yükleniyor, bazı özellikler kullanılamayabilir."
+    },
+    "miui_warning_button_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miui_warning_button_ok": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "miui_warning_tip_info": {
+      "en": "An error occurred in %1$s. Close this app now?",
+      "tr": "%1$s uygulamasında bir hata oluştu. Bu uygulama şimdi kapatılsın mı?"
+    },
+    "mix": {
+      "en": "MIX",
+      "tr": "MIX"
+    },
+    "moment": {
+      "en": "Moment",
+      "tr": "An"
+    },
+    "monet": {
+      "en": "Lily pond",
+      "tr": "Zambak gölet"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "mountainspring": {
+      "en": "Mountain spring",
+      "tr": "Dağ baharı"
+    },
+    "multi_file_name": {
+      "en": "%1$s，%2$s",
+      "tr": "%1$s，%2$s"
+    },
+    "name_with_ellipsize": {
+      "en": "%1$s…%2$s",
+      "tr": "%1$s…%2$s"
+    },
+    "nearby_share": {
+      "en": "Nearby Share",
+      "tr": "Yakındakilerle Paylaş"
+    },
+    "no_avaliable_application": {
+      "en": "No apps available",
+      "tr": "Kullanılabilir uygulama yok"
+    },
+    "notice_audition": {
+      "en": "Nature sounds",
+      "tr": "Doğa sesleri"
+    },
+    "notification_channel_hotspot": {
+      "en": "Hotspot notification",
+      "tr": "Bağlantı noktası bildirimi"
+    },
+    "notificationxylophone": {
+      "en": "Notification (Xylophone)",
+      "tr": "Bildirim (Ksilofon)"
+    },
+    "nubia": {
+      "en": "Nubia",
+      "tr": "Nubia"
+    },
+    "nubia_phone": {
+      "en": "Nubia",
+      "tr": "Nubia"
+    },
+    "onehour": {
+      "en": "30 minutes",
+      "tr": "30 dakika"
+    },
+    "oneplus": {
+      "en": "OnePlus",
+      "tr": "OnePlus"
+    },
+    "oneplus_phone": {
+      "en": "OnePlus",
+      "tr": "OnePlus"
+    },
+    "open_close_tip_action": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "open_close_tip_content": {
+      "en": "To close the floating window, press and hold the action bar and then swipe up",
+      "tr": "Kayan pencereyi kapatmak için eylem çubuğuna basıp basılı tutun ve sonra yukarı kaydırın"
+    },
+    "open_system_optimization": {
+      "en": "Turn on system optimization first",
+      "tr": "Önce sistem optimizasyonunu açın"
+    },
+    "oppo": {
+      "en": "OPPO",
+      "tr": "OPPO"
+    },
+    "oppo_phone": {
+      "en": "OPPO",
+      "tr": "OPPO"
+    },
+    "orange": {
+      "en": "Orange",
+      "tr": "Turuncu"
+    },
+    "package_delete_confirm_step_1": {
+      "en": "Uninstall %s?",
+      "tr": "%s kaldırılsın mı?"
+    },
+    "package_delete_confirm_step_2": {
+      "en": "Uninstalling this app may cause your system to become unstable.",
+      "tr": "Bu uygulamayı kaldırmanız sistemin karasız çalışmasına neden olabilir."
+    },
+    "package_delete_confirm_step_3": {
+      "en": "You won't be able to open this app after you uninstall it.",
+      "tr": "Bu uygulamayı kaldırdıktan sonra uygulamayı açamayacaksınız."
+    },
+    "passionflower": {
+      "en": "Passion",
+      "tr": "Tutku"
+    },
+    "paste": {
+      "en": "Paste",
+      "tr": "Yapıştır"
+    },
+    "pc_device_model_name": {
+      "en": "Computer",
+      "tr": "Bilgisayar"
+    },
+    "pc_redmi_device_model_name": {
+      "en": "Redmi laptop",
+      "tr": "Redmi laptop"
+    },
+    "pc_xiaomi_device_model_name": {
+      "en": "Xiaomi laptop",
+      "tr": "Xiaomi laptop"
+    },
+    "perm_send_push_dspt": {
+      "en": "Allow Mi push messages",
+      "tr": "Mi Push mesajlarına izin ver"
+    },
+    "perm_send_push_lab": {
+      "en": "Send push message",
+      "tr": "Push mesajı gönder"
+    },
+    "permdesc_manageLocationPolicy": {
+      "en": "Allows the app to manage location policies and define app-specific rules.",
+      "tr": "Uygulamaya konum politikalarını yönetme ve uygulamaya özel kural belirleme izni verir."
+    },
+    "permlab_manageLocationPolicy": {
+      "en": "Location access",
+      "tr": "Konum erişimi"
+    },
+    "popup_camera_calibrate_failed": {
+      "en": "Couldn't calibrate",
+      "tr": "Kalibre edilemedi"
+    },
+    "popup_camera_calibrate_now": {
+      "en": "Calibrate",
+      "tr": "Kalibre et"
+    },
+    "popup_camera_calibrate_success": {
+      "en": "Calibrated successfully. You can open the front camera now.",
+      "tr": "Başarıyla kalibre edildi. Şimdi ön kamerayı açabilirsiniz."
+    },
+    "popup_camera_cancel_popup": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "popup_camera_continue_popup": {
+      "en": "Open Camera",
+      "tr": "Kamerayı aç"
+    },
+    "popup_camera_front_failed": {
+      "en": "Couldn't open front camera. Try again.",
+      "tr": "Ön kamera açılamadı. Tekrar deneyin."
+    },
+    "popup_camera_front_when_use": {
+      "en": "The Camera app needs to open the front camera again. Open now?",
+      "tr": "Kamera uygulaması ön kamerayı tekrar açmalıdır. Şimdi açılsın mı?"
+    },
+    "popup_camera_popup_falied_times_calibrate": {
+      "en": "Couldn't open front camera multiple times. Try calibrating the camera.",
+      "tr": "Ön kamera birkaç defa açılamadı. Kamerayı kalibre etmeyi deneyin."
+    },
+    "popup_camera_remove_hid_device": {
+      "en": "Looks like your device is connected to a game controller. You might not be able to open the front camera when a game controller is connected.",
+      "tr": "Görünüşe göre cihazınız bir oyun kumandasına bağlı. Oyun kumandası bağlıyken ön kameranızı açamayabilirsiniz."
+    },
+    "popup_camera_sure": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "popup_camera_sure_wait": {
+      "en": "Got it (%ds)",
+      "tr": "Anladım (%dsn)"
+    },
+    "popup_camera_takeback_falied_times_calibrate": {
+      "en": "Couldn't close front camera multiple times. Try calibrating the camera.",
+      "tr": "Ön kamera birkaç defa kapatılamadı. Kamerayı kalibre etmeyi deneyin."
+    },
+    "popup_camera_tip": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "popup_camera_using_camera_background": {
+      "en": "%s is using the front camera",
+      "tr": "%s ön kamerayı kullanıyor"
+    },
+    "potion": {
+      "en": "Potion",
+      "tr": "İksir"
+    },
+    "presentation_payphone": {
+      "en": "Payphone",
+      "tr": "Ankesörlü telefon"
+    },
+    "presentation_private": {
+      "en": "Private number",
+      "tr": "Özel numara"
+    },
+    "presentation_unknown": {
+      "en": "Unknown number",
+      "tr": "Bilinmeyen numara"
+    },
+    "propotional_freeform_tip": {
+      "en": "Looks like this app doesn't fully support floating windows",
+      "tr": "Görünüşe göre bu uygulama kayan pencereleri tamamen desteklemiyor"
+    },
+    "radar": {
+      "en": "Radar",
+      "tr": "Radar"
+    },
+    "raindrops": {
+      "en": "Raindrops",
+      "tr": "Yağmur damlaları"
+    },
+    "realme": {
+      "en": "realme",
+      "tr": "realme"
+    },
+    "realme_phone": {
+      "en": "realme",
+      "tr": "realme"
+    },
+    "reboot_confirm_title": {
+      "en": "Reboot device now?",
+      "tr": "Cihan yeniden başlatılsın mı?"
+    },
+    "reboot_info_auto_boot": {
+      "en": "Device is scheduled to power on at %s",
+      "tr": "Cihaz %s saatinde açılmaya programlandı"
+    },
+    "reboot_info_shutdown_alarm": {
+      "en": "Next alarm: %s",
+      "tr": "Sonraki alarm: %s"
+    },
+    "reboot_progress": {
+      "en": "Rebooting…",
+      "tr": "Yeniden başlatılıyor…"
+    },
+    "redmi_6": {
+      "en": "Redmi 6",
+      "tr": "Redmi 6"
+    },
+    "redmi_6_pro": {
+      "en": "Redmi 6 Pro",
+      "tr": "Redmi 6 Pro"
+    },
+    "redmi_6a": {
+      "en": "Redmi 6A",
+      "tr": "Redmi 6A"
+    },
+    "redmi_7a": {
+      "en": "Redmi 7A",
+      "tr": "Redmi 7A"
+    },
+    "redmi_k20": {
+      "en": "Redmi K20",
+      "tr": "Redmi K20"
+    },
+    "redmi_k20_pro": {
+      "en": "Redmi K20 Pro",
+      "tr": "Redmi K20 Pro"
+    },
+    "redmi_note_5": {
+      "en": "Redmi Note 5",
+      "tr": "Redmi Note 5"
+    },
+    "redmi_note_7": {
+      "en": "Redmi Note 7",
+      "tr": "Redmi Note 7"
+    },
+    "redmi_note_7_pro": {
+      "en": "Redmi Note 7 Pro",
+      "tr": "Redmi Note 7 Pro"
+    },
+    "relaunch_action": {
+      "en": "Restart",
+      "tr": "Yeniden başlat"
+    },
+    "relaunch_dialog_alwaysUsePrompt": {
+      "en": "Don't show again",
+      "tr": "Tekrar gösterme"
+    },
+    "relaunch_dialog_button_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "relaunch_dialog_button_confirm": {
+      "en": "Restart",
+      "tr": "Yeniden başlat"
+    },
+    "relaunch_dialog_message": {
+      "en": "This app can only be resized after a restart. All unsaved changes will be lost if you restart the app now. Restart anyway?",
+      "tr": "Bu uygulama yalnızca bir yeniden başlatmadan sonra tekrar boyutlandırılabilir. Uygulamayı şimdi yeniden başlatırsanız türm kaydedilmeyen değişiklikler kaybolacaktır. Yine de yeniden başlatılsın mı?"
+    },
+    "relaunch_dialog_title": {
+      "en": "Change the aspect ratio?",
+      "tr": "En boy oranı değiştirilsin mi?"
+    },
+    "relaunch_fold_notification_content": {
+      "en": "This app might not be displayed correctly on this screen. Restart the app to adjust layouts.",
+      "tr": "Bu uygulama bu ekranda düzgün bir şekilde görüntülenemeyebilir. Düzeni ayarlamak için uygulamayı yeniden başlatın."
+    },
+    "relaunch_notification_title": {
+      "en": "Restart \"%s\"",
+      "tr": "\"%s\" yeniden başlat"
+    },
+    "relaunch_unfold_notification_content": {
+      "en": "This app might not be displayed correctly on this screen. Restart the app to adjust layouts.",
+      "tr": "Bu uygulama bu ekranda düzgün bir şekilde görüntülenemeyebilir. Düzeni ayarlamak için uygulamayı yeniden başlatın."
+    },
+    "remain": {
+      "en": "Remaining: %s",
+      "tr": "Kalan: %s"
+    },
+    "replace": {
+      "en": "Replace",
+      "tr": "Değiştir"
+    },
+    "rescuepartyplus_config_reset_context": {
+      "en": "Some data may have been cleared. Tap to view details.",
+      "tr": "Bazı veriler silinmiş olabilir. Detayları görüntülemek için dokunun."
+    },
+    "rescuepartyplus_config_reset_title": {
+      "en": "System repair complete",
+      "tr": "Sistem onarımı tamamlandı"
+    },
+    "resolver_app_recommend_flag": {
+      "en": "Recommend",
+      "tr": "Tavsiye et"
+    },
+    "resolver_cast": {
+      "en": "Cast",
+      "tr": "Yansıt"
+    },
+    "resolver_checkbox_always": {
+      "en": "Always",
+      "tr": "Her zaman"
+    },
+    "resolver_checkbox_once": {
+      "en": "Once",
+      "tr": "Bir defa"
+    },
+    "resolver_mi_browser": {
+      "en": "Mi Browser",
+      "tr": "Mi Tarayıcı"
+    },
+    "resolver_offical_recommend": {
+      "en": "Official",
+      "tr": "Resmi"
+    },
+    "resolver_other_method": {
+      "en": "Other options",
+      "tr": "Diğer seçenekler"
+    },
+    "resolver_print": {
+      "en": "Print",
+      "tr": "Yazdır"
+    },
+    "resolver_recommend_options_tag": {
+      "en": "Recommended options",
+      "tr": "Tavsiye edilen seçenekler"
+    },
+    "resource_select": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "reveries": {
+      "en": "Reveries (stereo)",
+      "tr": "Hayaller (stereo)"
+    },
+    "robot": {
+      "en": "Robot",
+      "tr": "Robot"
+    },
+    "rog": {
+      "en": "ROG",
+      "tr": "ROG"
+    },
+    "rog_phone": {
+      "en": "ROG",
+      "tr": "ROG"
+    },
+    "samsung": {
+      "en": "Samsung",
+      "tr": "Samsung"
+    },
+    "samsung_phone": {
+      "en": "Samsung phone",
+      "tr": "Samsung telefon"
+    },
+    "sc_notification_warning_content": {
+      "en": "If the app isn't displayed correctly, you can restore its default view or change app display preferences in Settings.",
+      "tr": "Uygulama düzgün bir şekilde görüntülenmiyorsa, varsayılan görünüme geri yükleyebilir veya Ayarlar menüsünde uygulama ekranı tercihlerini değiştirebilirsiniz."
+    },
+    "sc_notification_warning_restore": {
+      "en": "Restore",
+      "tr": "Geri yükle"
+    },
+    "sc_notification_warning_settings": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "sc_notification_warning_title": {
+      "en": "App display preferences",
+      "tr": "Uygulama ekranı tercihleri"
+    },
+    "sc_relaunch_dialog_message": {
+      "en": "Changing the aspect ratio will restart the app. Save changes first.",
+      "tr": "En boy oranını değiştirmek uygulamayı yeniden başlatacaktır. Önce değişiklikleri kaydedin."
+    },
+    "scanning_device_tips": {
+      "en": "Searching for nearby devices. The other person needs to turn on Xiaomi Share in Control center. <a>Learn more</a>\" Data:0,112\n      (ca) \"Cerqueu dispositius propers… Assegureu-vos que l'altre dispositiu estigui en mode descobert.",
+      "tr": "Yakınlardaki cihazlar aranıyor… Diğer cihazların bulunabilir modda olduklarından emin olun."
+    },
+    "screen_button_notification_text": {
+      "en": "To turn them on, press the Home and Power buttons simultaneously.",
+      "tr": "Etkinleştirmek için ana ekran ve güç tuşlarına birlikte basın."
+    },
+    "screen_button_notification_title": {
+      "en": "Navigation buttons are turned off",
+      "tr": "Navigasyon tuşları devre dışı bırakıldı"
+    },
+    "screen_on_proximity_sensor_hint": {
+      "en": "To turn this feature off, press the Volume up and Back buttons simultaneously.",
+      "tr": "Bu özelliği kapatmak için, Ses açma ve Geri tuşlarına birlikte basın."
+    },
+    "screen_on_proximity_sensor_hint_has_navigation_bar": {
+      "en": "To turn this feature off, press the Volume up button.",
+      "tr": "Bu özelliği kapatmak için, Ses açma tuşuna basın."
+    },
+    "screen_on_proximity_sensor_hint_has_navigation_bar_for_kddi": {
+      "en": "To turn this feature off, press the Volume up button.",
+      "tr": "Bu özelliği kapatmak için, Sesi yükselt tuşuna basın."
+    },
+    "screen_on_proximity_sensor_summary": {
+      "en": "Don't cover the earphone area",
+      "tr": "Kulaklık alanını kapatmayın"
+    },
+    "screen_on_proximity_sensor_summary_for_kddi": {
+      "en": "Don't cover the ambient light sensor",
+      "tr": "Ortam ışığı sensörünü kapatmayın"
+    },
+    "screen_on_proximity_sensor_title": {
+      "en": "Pocket mode is active",
+      "tr": "Cep modu"
+    },
+    "screen_paper_mode_enter_toast": {
+      "en": "Reading mode is on. To turn this feature off, go to Settings > Display > Reading mode.",
+      "tr": "Okuma modu açık. Bu özelliği kapatmak için, Ayarlar > Ekran > Okuma modu menüsüne gidin."
+    },
+    "screen_rotation_freeze_message": {
+      "en": "Auto-rotate disabled.",
+      "tr": "Otomatik döndürme devre dışı bırakıldı."
+    },
+    "screenshot_gesture_detect_alert_button": {
+      "en": "Turn on in the Settings",
+      "tr": "Ayarlar menüsünde açın"
+    },
+    "screenshot_gesture_detect_alert_dont_again": {
+      "en": "Don't show again",
+      "tr": "Tekrar gösterme"
+    },
+    "screenshot_gesture_detect_alert_msg": {
+      "en": "Swipe down with three fingers to take a screenshot?",
+      "tr": "Ekran görüntüsü almak için üç parmak ile aşağı kaydırma özelliği açılsın mı?"
+    },
+    "screenshot_gesture_detect_alert_title": {
+      "en": "Three-finger screenshot",
+      "tr": "Üç parmak ekran görüntüsü"
+    },
+    "secretgarden": {
+      "en": "Secret garden",
+      "tr": "Gizli bahçe"
+    },
+    "security_permission_denied_text": {
+      "en": "Access denied",
+      "tr": "Erişim engellendi"
+    },
+    "security_permission_failed_text": {
+      "en": "An error occurred, try again later",
+      "tr": "Bir hata oluştu, daha sonra tekrar deneyin"
+    },
+    "security_permission_network_failed_text": {
+      "en": "Couldn't connect to the network. Check your network settings and try again.",
+      "tr": "Ağa bağlanılamadı. Ağ ayarlarını kontrol edin ve tekrar deneyin."
+    },
+    "security_permission_open_wifi_settings": {
+      "en": "Open Wi-Fi settings",
+      "tr": "Wi-Fi ayarlarını aç"
+    },
+    "security_permission_validate_warning": {
+      "en": "Thank you for helping make system better!",
+      "tr": "MIUI'nin daha iyi hale gelmesine yardımcı olduğunuz için teşekkür ederiz!"
+    },
+    "security_permission_wifi_and_data_opened_text": {
+      "en": "Wi-Fi and mobile data turned on",
+      "tr": "Wi-Fi ve mobil veri açıldı"
+    },
+    "security_permission_xiaomi_account_missed_text": {
+      "en": "Enter your Xiaomi Account ID",
+      "tr": "Mi Hesap Kimliğinizi girin"
+    },
+    "security_share_text": {
+      "en": "Privacy protection",
+      "tr": "Gizlilik koruması"
+    },
+    "select": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "send_files_by": {
+      "en": "Share files via",
+      "tr": "Dosyaları şununla paylaş"
+    },
+    "send_files_to": {
+      "en": "Send items to",
+      "tr": "Ögeleri şuraya gönder"
+    },
+    "service_not_subscribed": {
+      "en": "WITHOUT SUBSCRIPTION TO SERVICE -33-",
+      "tr": "HİZMETE ABONE OLMADAN -33-"
+    },
+    "set_password_action": {
+      "en": "Set password",
+      "tr": "Şifre oluşturun"
+    },
+    "set_password_message": {
+      "en": "Set a password to use this feature.",
+      "tr": "Bu özelliği kullanabilmek için bir şifre oluşturun."
+    },
+    "set_password_title": {
+      "en": "Set a password",
+      "tr": "Şifre oluşturun"
+    },
+    "shortcut_no_support_on_pc_mode": {
+      "en": "This gesture isn't supported in PC mode",
+      "tr": "Bu hareket PC modunda desteklenmiyor"
+    },
+    "shutdown_confirm_title": {
+      "en": "Power off device now?",
+      "tr": "Cihaz kapatılsın mı?"
+    },
+    "shutdown_progress": {
+      "en": "Powering off…",
+      "tr": "Kapatılıyor…"
+    },
+    "silence_mode": {
+      "en": "Silent mode",
+      "tr": "Sessiz mod"
+    },
+    "sim_added_reboot_confirm": {
+      "en": "Reboot",
+      "tr": "Yeniden başlat"
+    },
+    "sim_added_reboot_title": {
+      "en": "SIM card will activate after you reboot your device.",
+      "tr": "Cihazınız yeniden başlatıldığında SIM kartınız etkinleşecektir."
+    },
+    "sim_lock_non_ais_msg": {
+      "en": "Your SIM card isn't fully operational with this phone because it doesn't comply with the terms and conditions of your subscription. If you have any questions or need more information about this matter, please contact Xiaomi service centers or the store that sold products to you.",
+      "tr": "SIM kartınız bu telefonda tam olarak işlevsel değil çünkü aboneliğinizin şart ve koşullarıyla uyumlu değil. Bu konu hakkında daha fazla sorunuz veya daha fazla bilgiye ihtiyacınız varsa, lütfen Xiaomi hizmet merkezleri veya ürünü satın aldığınız mağaza ile iletişime geçin."
+    },
+    "sim_lock_now_ais_title": {
+      "en": "SIM%1$d",
+      "tr": "SIM%1$d"
+    },
+    "slatoast": {
+      "en": "Using mobile data to boost speed may generate additional carrier fees",
+      "tr": "Hızı arttırmak için mobil veri kullanmanız, ek veri ücretlerine neden olabilir"
+    },
+    "slavewifi": {
+      "en": "Dual band Wi-Fi",
+      "tr": "Çift bant Wi-Fi"
+    },
+    "slavewifi_disconnect": {
+      "en": "Disconnect",
+      "tr": "Bağlantıyı kes"
+    },
+    "slavewifi_notification_title": {
+      "en": "Using dual band Wi-Fi",
+      "tr": "Çift bant Wi-Fi kullanılıyor"
+    },
+    "slavewifi_settings": {
+      "en": "Tap to change settings",
+      "tr": "Ayarları değiştirmek için dokunun"
+    },
+    "small_freeform_check_memory_exception_message": {
+      "en": "%1$s caused a memory error. Close this app to avoid lag.",
+      "tr": "%1$s, bir bellek hatasına neden oldu. Gecikmeden kaçınmak için bu uygulamayı kapatın."
+    },
+    "small_freeform_check_memory_exception_negative_message": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "small_freeform_check_memory_exception_positive_message": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "small_freeform_enter_warning": {
+      "en": "Floating window",
+      "tr": "Kayan pencere"
+    },
+    "small_freeform_exit_tip": {
+      "en": "Close floating window",
+      "tr": "Kayan pencereyi kapat"
+    },
+    "small_freeform_memory_toast_app_type": {
+      "en": "Can't open now. This app requires too much memory to be able to work.",
+      "tr": "Şimdi açılamıyor. Bu uygulamanın normal çalışabilmesi için çok fazla hafızaya ihtiyacı var."
+    },
+    "small_freeform_memory_toast_game_type": {
+      "en": "Can't open now. This game requires too much memory to be able to work.",
+      "tr": "Şimdi açılamıyor. Bu oyunun normal çalışabilmesi için çok fazla hafızaya ihtiyacı var."
+    },
+    "smartisan": {
+      "en": "Smartisan",
+      "tr": "Smartisan"
+    },
+    "smartisan_phone": {
+      "en": "Smartisan",
+      "tr": "Smartisan"
+    },
+    "softap_notifif_summary": {
+      "en": "%d connected",
+      "tr": "%d bağlandı"
+    },
+    "softap_notifif_title": {
+      "en": "Hotspot \"%s\" is on",
+      "tr": "Bağlantı noktası \"%s\" açık"
+    },
+    "softap_stat_toast": {
+      "en": "Hotspot is on",
+      "tr": "Bağlantı noktası açık"
+    },
+    "southwestmountain_preview": {
+      "en": "Mountains",
+      "tr": "Dağlar"
+    },
+    "spaceage": {
+      "en": "Space age",
+      "tr": "Uzay çağı"
+    },
+    "split_screen_recommend_tip": {
+      "en": "Split screen",
+      "tr": "Ekran bölme"
+    },
+    "spring": {
+      "en": "Spring",
+      "tr": "Yaylı"
+    },
+    "standard": {
+      "en": "Silent",
+      "tr": "Sessiz"
+    },
+    "standard_description": {
+      "en": "Silence ringtones for incoming calls and notifications",
+      "tr": "Gelen arama ve bildirimler için zil seslerini sustur"
+    },
+    "standard_title": {
+      "en": "Silent",
+      "tr": "Sessiz"
+    },
+    "start_activity_tip": {
+      "en": "Continue on the inner screen",
+      "tr": "İç ekranda devam edin"
+    },
+    "start_dump_log": {
+      "en": "Start get issue-related logs",
+      "tr": "Sorunla alakalı kayıtları almayı başlatın"
+    },
+    "start_security_permission_verify_text": {
+      "en": "Verify permissions with your Xiaomi Account",
+      "tr": "İzinleri Mi Hesabınız ile doğrulayın"
+    },
+    "status_bar_toggle_auto_brightness": {
+      "en": "Brightness",
+      "tr": "Parlaklık"
+    },
+    "status_bar_toggle_battery_saver": {
+      "en": "Battery saver",
+      "tr": "Pil tasarrufu"
+    },
+    "status_bar_toggle_bluetooth": {
+      "en": "Bluetooth",
+      "tr": "Bluetooth"
+    },
+    "status_bar_toggle_cast": {
+      "en": "Cast",
+      "tr": "Yansıtma"
+    },
+    "status_bar_toggle_data": {
+      "en": "Mobile data",
+      "tr": "Mobil veri"
+    },
+    "status_bar_toggle_edit": {
+      "en": "Sort",
+      "tr": "Sırala"
+    },
+    "status_bar_toggle_flight_mode": {
+      "en": "Airplane",
+      "tr": "Uçak modu"
+    },
+    "status_bar_toggle_gps": {
+      "en": "GPS",
+      "tr": "GPS"
+    },
+    "status_bar_toggle_lock": {
+      "en": "Lock",
+      "tr": "Kilitle"
+    },
+    "status_bar_toggle_midrop": {
+      "en": "Mi Drop",
+      "tr": "Mi Drop"
+    },
+    "status_bar_toggle_mute": {
+      "en": "Silent",
+      "tr": "Sessiz"
+    },
+    "status_bar_toggle_nfc": {
+      "en": "NFC",
+      "tr": "NFC"
+    },
+    "status_bar_toggle_paper_mode": {
+      "en": "Read mode",
+      "tr": "Okuma modu"
+    },
+    "status_bar_toggle_power_mode": {
+      "en": "Performance",
+      "tr": "Performans"
+    },
+    "status_bar_toggle_quiet_mode": {
+      "en": "DND",
+      "tr": "Rahatsız et."
+    },
+    "status_bar_toggle_rotate": {
+      "en": "Rotate off",
+      "tr": "Dönd. kap."
+    },
+    "status_bar_toggle_screen_button": {
+      "en": "Buttons",
+      "tr": "Tuşlar"
+    },
+    "status_bar_toggle_screenshot": {
+      "en": "Screenshot",
+      "tr": "Ekran görüntüsü"
+    },
+    "status_bar_toggle_sync": {
+      "en": "Sync",
+      "tr": "Senk."
+    },
+    "status_bar_toggle_torch": {
+      "en": "Torch",
+      "tr": "El feneri"
+    },
+    "status_bar_toggle_vibrate": {
+      "en": "Vibrate",
+      "tr": "Titreşim"
+    },
+    "status_bar_toggle_wifi": {
+      "en": "Wi-Fi",
+      "tr": "Wi-Fi"
+    },
+    "status_bar_toggle_wifi_ap": {
+      "en": "Hotspot",
+      "tr": "Bağlantı noktası"
+    },
+    "stoneskimming_preview": {
+      "en": "Light steps",
+      "tr": "Hafif adımlar"
+    },
+    "stop_operate_camera_frequently": {
+      "en": "You're opening the front camera too frequently.",
+      "tr": "Ön kamerayı çok sık açıyorsunuz."
+    },
+    "stylus_pen_mask_screenshot": {
+      "en": "Tap the screen to take a screenshot",
+      "tr": "Ekran görüntüsü almak için ekrana dokunun"
+    },
+    "stylus_pen_mask_text": {
+      "en": "Tap the screen to start writing",
+      "tr": "Yazmaya başlamak için ekrana dokunun"
+    },
+    "subinfo_default_name": {
+      "en": "SIM %d",
+      "tr": "SIM %d"
+    },
+    "sunlight_notification_content": {
+      "en": "Adjust brightness to strong ambient light automatically",
+      "tr": "Parlaklığı otomatik olarak güçlü ortam ışığına ayarlayın"
+    },
+    "sunlight_notification_title": {
+      "en": "Turn on Sunlight mode",
+      "tr": "Güneş ışığı modunu aç"
+    },
+    "sunrise": {
+      "en": "Sunrise",
+      "tr": "Gündoğumu"
+    },
+    "super_resolution_maintain_tips": {
+      "en": "Super resolution isn't available yet.",
+      "tr": "Süper çözünürlük henüz kullanılabilir durumda değil."
+    },
+    "surprise": {
+      "en": "Surprise",
+      "tr": "Sürpriz"
+    },
+    "swipe_up_to_continue_using": {
+      "en": "Swipe up to continue",
+      "tr": "Devam etmek için yukarı kaydırın"
+    },
+    "switch_brand_desc_tv": {
+      "en": "Security services provided by Spaces Mobile",
+      "tr": "Güvenlik hizmetleri Spaces Mobile tarafından sağlanmaktadır"
+    },
+    "switch_desc_tv": {
+      "en": "Two spaces. One device.",
+      "tr": "İki alan. Tek cihaz."
+    },
+    "switching_tv": {
+      "en": "Switching…",
+      "tr": "Değiştiriliyor…"
+    },
+    "swoosh": {
+      "en": "Swoosh",
+      "tr": "Hava akımı"
+    },
+    "takeback_camera_front_failed": {
+      "en": "Couldn't close front camera. Try again.",
+      "tr": "Ön kamera kapatılamadı. Tekrar deneyin."
+    },
+    "talk_back_water_mark_string1": {
+      "en": "TalkBack is on",
+      "tr": "TalkBack açık"
+    },
+    "talk_back_water_mark_string2": {
+      "en": "Press and hold \"Volume+\" and \"Volume-\" for 3 seconds to turn off",
+      "tr": "Kapatmak için \"Ses+\" ve \"Ses-\" tuşlarına basın ve 3 saniye basılı tutun"
+    },
+    "throwing_print": {
+      "en": "Print",
+      "tr": "Yazdır"
+    },
+    "throwing_screen": {
+      "en": "Cast",
+      "tr": "Yansıtma"
+    },
+    "tips_prompt_enable_midrop": {
+      "en": "Xiaomi Share",
+      "tr": "Mi Paylaşım"
+    },
+    "toast_camera_satellite_mutually_exclusive": {
+      "en": "Can't use camera while using satellite communications",
+      "tr": "Uydu iletişimini kullanırken kamera kullanılamıyor"
+    },
+    "toast_mic_muted": {
+      "en": "Microphone is off",
+      "tr": "Mikrofon kapalı"
+    },
+    "toast_mic_unmuted": {
+      "en": "Microphone is on",
+      "tr": "Mikrofon açık"
+    },
+    "tof_music_support_scene_des": {
+      "en": "Supports music player controls",
+      "tr": "Müzik oynatıcı kontrollerini destekler"
+    },
+    "tof_office_support_scene_des": {
+      "en": "Supports Word documents and PowerPoint presentations",
+      "tr": "Word belgelerini ve PowerPoint sunumlarını destekler"
+    },
+    "tof_short_video_support_scene_des": {
+      "en": "Supports switching between videos",
+      "tr": "Videolar arasında geçiş yapmayı destekler"
+    },
+    "tof_video_support_scene_des": {
+      "en": "Supports fullscreen video player controls",
+      "tr": "Tam ekran video oynatıcı kontrollerini destekler"
+    },
+    "total": {
+      "en": "DND",
+      "tr": "Rahatsız etme"
+    },
+    "total_description": {
+      "en": "Silence sounds and turn off vibration for all items except the alarm clock",
+      "tr": "Alarm harici tüm ögeleri sustur ve titreşimi kapat"
+    },
+    "total_title": {
+      "en": "DND",
+      "tr": "Rahatsız etme"
+    },
+    "toyrobot": {
+      "en": "Toy robot",
+      "tr": "Oyuncak robot"
+    },
+    "translation_more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "translation_query_error": {
+      "en": "Couldn't find results",
+      "tr": "Sonuçlar bulunamadı"
+    },
+    "translation_query_error_network": {
+      "en": "Couldn't get info, check network connection and try again",
+      "tr": "Bilgi alınamadı, ağ bağlantısını kontrol edin ve tekrar deneyin"
+    },
+    "turn_off": {
+      "en": "Turn off",
+      "tr": "Kapat"
+    },
+    "twohours": {
+      "en": "1 hour",
+      "tr": "1 saat"
+    },
+    "unknown_caller": {
+      "en": "Unknown number",
+      "tr": "Bilinmeyen numara"
+    },
+    "unrecognized_manufacture": {
+      "en": "Unknown",
+      "tr": "Bilinmeyen"
+    },
+    "unrecognized_model": {
+      "en": "Unknown device",
+      "tr": "Bilinmeyen cihaz"
+    },
+    "unreplace_freeform_count_max": {
+      "en": "Can't open more floating windows",
+      "tr": "Daha fazla kayan pencere açılamıyor"
+    },
+    "user_authentication_failed": {
+      "en": "AUTHENTICATION FAILURE -29-",
+      "tr": "DOĞRULAMA HATASI -29-"
+    },
+    "user_switching_dialog_switch_into_kid_space": {
+      "en": "Switching to Kid space…",
+      "tr": "Çocuk alanına geçiliyor…"
+    },
+    "user_switching_dialog_switch_out_kid_space": {
+      "en": "Leaving Kid space…",
+      "tr": "Çocuk alanından çıkılıyor…"
+    },
+    "user_switching_dialog_text": {
+      "en": "Switching…",
+      "tr": "Değiştiriliyor…"
+    },
+    "vigor": {
+      "en": "Vigor",
+      "tr": "Zindelik"
+    },
+    "vivo": {
+      "en": "vivo",
+      "tr": "vivo"
+    },
+    "vivo_phone": {
+      "en": "vivo",
+      "tr": "vivo"
+    },
+    "wallpaper_group_ai_companion_title": {
+      "en": "Smart companion",
+      "tr": "AI Companion"
+    },
+    "wallpaper_floral_arrangement_title": {
+      "en": "Floral arrangement",
+      "tr": "Çiçek düzenleme"
+    },
+    "wallpaper_geometrically_irregular_title": {
+      "en": "Abstract geometry",
+      "tr": "Soyut geometri"
+    },
+    "wallpaper_gradient_title": {
+      "en": "Gradient",
+      "tr": "Gradyan"
+    },
+    "wallpaper_group_black_white_title": {
+      "en": "Black and white",
+      "tr": "Siyah ve beyaz"
+    },
+    "wallpaper_group_dynamic_nebula_subtitle": {
+      "en": "Teun van der Zalm",
+      "tr": "Teun van der Zalm"
+    },
+    "wallpaper_group_dynamic_nebula_title": {
+      "en": "Dynamic nebula",
+      "tr": "Dinamik nebula"
+    },
+    "wallpaper_group_geometric_subtitle": {
+      "en": "Rutger Paulusse",
+      "tr": "Rutger Paulusse"
+    },
+    "wallpaper_group_geometric_title": {
+      "en": "Geometry",
+      "tr": "Geometri"
+    },
+    "wallpaper_group_minimalist_scenery_title": {
+      "en": "Minimalism",
+      "tr": "Minimalizm"
+    },
+    "wallpaper_group_molten_glass_title": {
+      "en": "Molten glass",
+      "tr": "Erimiş cam"
+    },
+    "wallpaper_group_more_system_wallpaper_title": {
+      "en": "More system wallpapers",
+      "tr": "Daha fazla sistem duvar kağıtları"
+    },
+    "wallpaper_group_natural_texture_subtitle": {
+      "en": "Tom Hegen and others",
+      "tr": "Tom Hegen ve diğerleri"
+    },
+    "wallpaper_group_natural_texture_title": {
+      "en": "Nature patterns",
+      "tr": "Doğa desenleri"
+    },
+    "wallpaper_group_petros_koublis_title": {
+      "en": "Daydreams",
+      "tr": "Hayaller"
+    },
+    "wallpaper_group_red_mars_subtitle": {
+      "en": "NASA, JPL, the University of Arizona",
+      "tr": "NASA, JPL, Arizona Üniversitesi"
+    },
+    "wallpaper_group_red_mars_title": {
+      "en": "Mars",
+      "tr": "Mars"
+    },
+    "wallpaper_neon_title": {
+      "en": "Neon",
+      "tr": "Neon"
+    },
+    "wallpaper_overlapping_space_title": {
+      "en": "Shape and shadow",
+      "tr": "Şekil ve gölge"
+    },
+    "wallpaper_group_animation_effect_title": {
+      "en": "Dynamic effects",
+      "tr": "Dinamik efektler"
+    },
+    "wallpaper_group_butterfly_title": {
+      "en": "Butterfly",
+      "tr": "Butterfly"
+    },
+    "waterdrop_preview": {
+      "en": "Droplets",
+      "tr": "Damlacıklar"
+    },
+    "wifi_assistant_wifi_no_internet": {
+      "en": "This Wi-Fi network has no access to the internet",
+      "tr": "Bu Wi-Fi ağının internet erişimi bulunmamaktadır"
+    },
+    "wifi_assistant_wifi_no_internet_detail": {
+      "en": "Tap to view details",
+      "tr": "Ayrıntıları görüntülemek için dokunun"
+    },
+    "wifi_disable_micar_p2p_dialog_message": {
+      "en": "Connecting to a new Wi-Fi network will disconnect your device from your car. Disconnect now?",
+      "tr": "Yeni bir Wi-Fi ağına bağlanmak cihazınızın arabanızla bağlantısını kesecektir. Şimdi bağlantı kesilsin mi?"
+    },
+    "wifi_disable_micar_p2p_dialog_message_carwith": {
+      "en": "Connecting to a new Wi-Fi network will disconnect your device from CarWith. Disconnect now?",
+      "tr": "Yeni bir Wi-Fi ağına bağlanmak cihazınızın CarWith ile bağlantısını kesecektir. Şimdi bağlantı kesilsin mi?"
+    },
+    "wifi_disable_micar_p2p_dialog_message_carwith_china": {
+      "en": "Connecting to a new WLAN network will disconnect your device from CarWith. Disconnect now?",
+      "tr": "Connecting to a new WLAN network will disconnect your device from CarWith. Disconnect now?"
+    },
+    "wifi_disable_micar_p2p_dialog_message_china": {
+      "en": "Connecting to a new WLAN network will disconnect your device from your car. Disconnect now?",
+      "tr": "Connecting to a new WLAN network will disconnect your device from your car. Disconnect now?"
+    },
+    "wifi_disable_micar_p2p_dialog_negative_button": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "wifi_disable_micar_p2p_dialog_positive_button": {
+      "en": "Disconnect",
+      "tr": "Bağlantıyı kes"
+    },
+    "wifi_disable_micar_p2p_dialog_title": {
+      "en": "Disconnect from car?",
+      "tr": "Arabayla bağlantı kesilsin mi?"
+    },
+    "wifi_disable_micar_p2p_dialog_title_carwith": {
+      "en": "Disconnect from CarWith?",
+      "tr": "CarWith ile bağlantı kesilsin mi?"
+    },
+    "windchime": {
+      "en": "Wind chimes",
+      "tr": "Rüzgar çanları"
+    },
+    "wireless_charging_notification_message1": {
+      "en": "Couldn't find wireless devices to charge. Reverse wireless charging is turned off now.",
+      "tr": "Şarj edilecek kablosuz cihaz bulunamadı. Ters kablosuz şarj şimdi kapatıldı."
+    },
+    "wireless_charging_notification_message2": {
+      "en": "The battery is less than %s charged. Reverse wireless charging is turned off now.",
+      "tr": "Pil şarjı %s oranından daha az. Ters kablosuz şarj şimdi kapatıldı."
+    },
+    "wireless_charging_notification_message3": {
+      "en": "An error occurred during charging. Reverse wireless charging is turned off now.",
+      "tr": "Şarj sırasında bir hata oluştu. Ters kablosuz şarj şimdi kapatıldı."
+    },
+    "wireless_charging_notification_titile": {
+      "en": "Turned off reverse wireless charging",
+      "tr": "Ters kablosuz şarj kapatıldı"
+    },
+    "xiaomi": {
+      "en": "Mi",
+      "tr": "Mi"
+    },
+    "xiaomi_6": {
+      "en": "Mi 6",
+      "tr": "Mi 6"
+    },
+    "xiaomi_8": {
+      "en": "Mi 8",
+      "tr": "Mi 8"
+    },
+    "xiaomi_8_exp": {
+      "en": "Mi 8 Explorer Edition",
+      "tr": "Mi 8 Explorer Edition"
+    },
+    "xiaomi_8_se": {
+      "en": "Mi 8 SE",
+      "tr": "Mi 8 SE"
+    },
+    "xiaomi_8_ud": {
+      "en": "Mi 8 Pro",
+      "tr": "Mi 8 Pro"
+    },
+    "xiaomi_8_young": {
+      "en": "Mi 8 Lite",
+      "tr": "Mi 8 Lite"
+    },
+    "xiaomi_9": {
+      "en": "Mi 9",
+      "tr": "Mi 9"
+    },
+    "xiaomi_9_se": {
+      "en": "Mi 9 SE",
+      "tr": "Mi 9 SE"
+    },
+    "xiaomi_cc_9": {
+      "en": "Mi CC9",
+      "tr": "Mi CC9"
+    },
+    "xiaomi_cc_9_custom": {
+      "en": "Mi CC9 Meitu Edition",
+      "tr": "Mi CC9 Meitu Edition"
+    },
+    "xiaomi_cc_9e": {
+      "en": "Mi CC9e",
+      "tr": "Mi CC9e"
+    },
+    "xiaomi_max_3": {
+      "en": "Mi MAX 3",
+      "tr": "Mi MAX 3"
+    },
+    "xiaomi_mix_2": {
+      "en": "Mi MIX 2",
+      "tr": "Mi MIX 2"
+    },
+    "xiaomi_mix_2s": {
+      "en": "Mi MIX 2S",
+      "tr": "Mi MIX 2S"
+    },
+    "xiaomi_mix_3": {
+      "en": "Mi MIX 3",
+      "tr": "Mi MIX 3"
+    },
+    "xiaomi_mix_3_5g": {
+      "en": "Mi MIX 3 5G",
+      "tr": "Mi MIX 3 5G"
+    },
+    "xiaomi_note_3": {
+      "en": "Mi Note 3",
+      "tr": "Mi Note 3"
+    },
+    "xiaomi_phone": {
+      "en": "Xiaomi",
+      "tr": "Xiaomi"
+    },
+    "xiaomi_poco_f1": {
+      "en": "POCO F1",
+      "tr": "POCO F1"
+    },
+    "xspace_head": {
+      "en": "Dual app",
+      "tr": "Çift uygulama"
+    },
+    "xspace_resolver_activity_title": {
+      "en": "Select app",
+      "tr": "Uygulama seçin"
+    },
+    "zte": {
+      "en": "ZTE",
+      "tr": "ZTE"
+    },
+    "zte_phone": {
+      "en": "ZTE",
+      "tr": "ZTE"
+    },
+    "ability_dialog_button": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "ability_dialog_text": {
+      "en": "Due to screen size, some apps might be displayed incorrecly on outer screen.",
+      "tr": "Ekran boyutundan dolayı bazı uygulamalar dış ekranda hatalı görünebilir."
+    },
+    "ability_dialog_title": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "aon_reader_support_scene_des": {
+      "en": "Flip pages while reading",
+      "tr": "Okurken sayfaları çevirin"
+    },
+    "aon_video_support_scene_des": {
+      "en": "Control video playback",
+      "tr": "Video oynatmayı kontrol edin"
+    },
+    "config_quick_scanner_notification_content_text": {
+      "en": "Scan QR codes and directly open web pages",
+      "tr": "QR kodlarını tarayın ve internet sayfalarını doğrudan açın"
+    },
+    "config_quick_scanner_notification_title": {
+      "en": "Quick scanner",
+      "tr": "Hızlı tarayıcı"
+    },
+    "wallpaper_group_fold_dynamic_title": {
+      "en": "Dynamic wallpapers for foldable devices",
+      "tr": "Dynamic wallpapers for foldable devices"
+    },
+    "wallpaper_group_light_painting_title": {
+      "en": "Light painting",
+      "tr": "Işık boyama"
+    },
+    "wallpaper_group_sparkle_title": {
+      "en": "Glow",
+      "tr": "Parlat"
+    },
+    "flip_out_screen_on_proximity_sensor_summary_text": {
+      "en": "Here's how you can remove this notice:\n      %1$s. Remove obstructions from the area around the camera.\n      %2$s. If this doesn't help, press the Volume up button to turn off Pocket mode.",
+      "tr": "Bu bildirimi şu şekilde kaldırabilirsiniz:\n      %1$s. Kameranın etrafındaki alandaki engelleri kaldırın.\n      %2$s. Bu yardımcı olmazsa Cep modunu kapatmak için Ses açma tuşuna basın."
+    },
+    "fold_outer_app_blocked": {
+      "en": "Continue on the inner screen for a better experience",
+      "tr": "İç ekranda devam edin"
+    },
+    "global_help": {
+      "en": "Can't find device",
+      "tr": "Cihaz bulunamıyor"
+    },
+    "global_my": {
+      "en": "My device\n      %1$s",
+      "tr": ""
+    },
+    "ime_rotation_tip": {
+      "en": "The current angle does not support input, please rotate it to use",
+      "tr": "Bu açıda metin girilemiyor. Önce cihazı döndürün."
+    },
+    "ks_launch_global_search": {
+      "en": "App finder",
+      "tr": "App finder"
+    },
+    "ks_launch_global_search_china": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "ks_switch_tasks": {
+      "en": "Switch between apps",
+      "tr": "Son kullanılanları değiştir"
+    },
+    "linked_wallpaper": {
+      "en": "Wallpaper sets",
+      "tr": "Duvar kağıdı setleri"
+    },
+    "night_wakeup_notification_exit": {
+      "en": "Turn off",
+      "tr": "Kapat"
+    },
+    "night_wakeup_notification_message": {
+      "en": "Adjusting brightness to protect your eyes",
+      "tr": "Gözlerinizi korumak için parlaklığı ayarlayın"
+    },
+    "night_wakeup_notification_summary": {
+      "en": "Turning on…",
+      "tr": "Açılıyor…"
+    },
+    "night_wakeup_notification_title": {
+      "en": "Nighttime eye comfort is on",
+      "tr": "Gece göz konforu açık"
+    },
+    "projection_disable_camera_toast": {
+      "en": "This app doesn't allow using the camera of another connected device while casting. Switch to your phone instead.",
+      "tr": "Bu uygulama yansıtma sırasında diğer bağlı cihazın kamerasının kullanılmasına izin vermiyor. Bunun yerine telefonunuza geçin."
+    },
+    "screen_on_cover_guide_summary_for_back_screen": {
+      "en": "Press the Power button\n      to use back display",
+      "tr": "Arka ekranı kullanmak için\n      Güç tuşuna basın"
+    },
+    "screen_on_cover_guide_summary_for_main_screen": {
+      "en": "Game in progress on back display.\n      Press the Power button to use the front display.",
+      "tr": "Oyun arka ekranda devam ediyor.\n      Ön ekranı kullanmak için Güç tuşuna basın."
+    },
+    "screen_on_proximity_sensor_summary_for_back_screen": {
+      "en": "Remove obstructions from the red area\n      or press the Volume up button\n      to turn off Pocket mode",
+      "tr": "Cep modunu kapatmak için\n      kırmızı alandaki engelleri kaldırın\n      veya Sesi yükselt tuşuna basın"
+    },
+    "screen_on_proximity_sensor_summary_text": {
+      "en": "Here's how you can remove this notice:\n      %1$s. Remove obstructions from the area marked red on the image.\n      %2$s. If this doesn't help, press the Volume up button to turn off Pocket mode.",
+      "tr": "Bu bildirimi şu şekilde kaldırabilirsiniz:\n      %1$s. Görüntüde kırmızı işaretli alandaki engelleri kaldırın.\n      %2$s. Bu yardımcı olmazsa Cep modunu kapatmak için Ses açma tuşuna basın."
+    },
+    "skipcoreappanr_notification_text": {
+      "en": "System problem was fixed automatically",
+      "tr": "Sistem sorunu otomatik olarak düzeltildi"
+    },
+    "skipcoreappanr_notification_title": {
+      "en": "%1$s isn't responding",
+      "tr": "%1$s yanıt vermiyor"
+    },
+    "skipprocessanr_notification_text": {
+      "en": "Process \"%1$s\" isn't responding",
+      "tr": "''%1$s'' işlemi yanıt vermiyor"
+    },
+    "skipprocessanr_notification_title": {
+      "en": "System isn't responding",
+      "tr": "Sistem yanıt vermiyor"
+    },
+    "softap_notification_enable": {
+      "en": "On",
+      "tr": "Açık"
+    },
+    "softap_notification_new_device": {
+      "en": "New device connected",
+      "tr": "Yeni cihaz bağlandı"
+    },
+    "softap_notification_unknown_device": {
+      "en": "Wireless device",
+      "tr": "Kablosuz cihaz"
+    },
+    "softap_notification_usage": {
+      "en": "Hotspot is active",
+      "tr": "Bağlantı noktası aktif"
+    },
+    "super_wallpaper_list_label": {
+      "en": "Super wallpapers",
+      "tr": "Süper duvar kağıtları"
+    },
+    "theme_titile_classis": {
+      "en": "Classic",
+      "tr": "Klasik"
+    },
+    "theme_titile_classis_scenery": {
+      "en": "Scenery",
+      "tr": "Manzara"
+    },
+    "typec_acc_not_support_cancel": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "typec_acc_not_support_message": {
+      "en": "This product's USB Type-C port only supports digital audio devices.",
+      "tr": "Bu ürünün USB Type-C bağlantı noktası yalnızca dijital ses cihazlarını destekler."
+    },
+    "typec_acc_not_support_tile": {
+      "en": "Device isn't supported",
+      "tr": "Cihaz desteklenmiyor"
+    },
+    "typec_not_supporort_calls_toast": {
+      "en": "Can't use these earphones for calls",
+      "tr": "Aramalar için bu kulaklık kullanılamıyor"
+    },
+    "user_switching_message": {
+      "en": "Switching to %1$s…",
+      "tr": "Geçiş yapılıyor: %1$s…"
+    },
+    "wallpaper_Fragrant_title": {
+      "en": "Blossom",
+      "tr": "Çiçek"
+    },
+    "wallpaper_and_signature_title": {
+      "en": "Wallpapers and signatures",
+      "tr": "Duvar kağıtları ve imzalar"
+    },
+    "wallpaper_bright_title": {
+      "en": "Brilliance",
+      "tr": "Parlaklık"
+    },
+    "wallpaper_glazed_valley_title": {
+      "en": "Glaze",
+      "tr": "Sır"
+    },
+    "wallpaper_group_ai_zone_title": {
+      "en": "AI wallpapers",
+      "tr": "AI duvar kağıtları"
+    },
+    "wallpaper_group_arc_title": {
+      "en": "Arc lamp",
+      "tr": "Ark lambası"
+    },
+    "wallpaper_group_big_numbers_title": {
+      "en": "Big numbers",
+      "tr": "Büyük sayılar"
+    },
+    "wallpaper_group_blossom_title": {
+      "en": "Bloom",
+      "tr": "Çiçeklenme"
+    },
+    "wallpaper_group_creative_time_title": {
+      "en": "Creative clocks",
+      "tr": "Yaratıcı saatler"
+    },
+    "wallpaper_group_fun_wallpapers_title": {
+      "en": "Fun wallpapers",
+      "tr": "Eğlenceli duvar kağıtları"
+    },
+    "wallpaper_group_nature_title": {
+      "en": "Nature",
+      "tr": "Doğa"
+    },
+    "wallpaper_group_new_year_title": {
+      "en": "Chinese New Year",
+      "tr": "Çin Yeni Yılı"
+    },
+    "wallpaper_group_pets_title": {
+      "en": "Pets",
+      "tr": "Evcil hayvanlar"
+    },
+    "wallpaper_group_system_wallpaper_title": {
+      "en": "System wallpaper",
+      "tr": "Sistem duvar kağıdı"
+    },
+    "wallpaper_group_time_watch_title": {
+      "en": "Clocks",
+      "tr": "Saatler"
+    },
+    "wallpaper_group_xiaomi_car_title": {
+      "en": "Xiaomi EV",
+      "tr": "Xiaomi EV"
+    },
+    "wallpaper_manying_title": {
+      "en": "Shadows",
+      "tr": "Shadows"
+    },
+    "wallpaper_softlight_title": {
+      "en": "Soft light",
+      "tr": "Loş ışık"
+    },
+    "toast_unlock_to_use_key": {
+      "en": "Unlock to continue",
+      "tr": "Devam etmek için kilit açın"
+    },
+    "double_tap_power_wallet_launch_failed": {
+      "en": "Couldn't open the default wallet. Change your wallet and try again.",
+      "tr": "Varsayılan cüzdan açılamadı. Cüzdanınızı değiştirin ve tekrar deneyin."
+    },
+    "double_tap_power_wallet_not_supported": {
+      "en": "Can't open the default wallet by double pressing the Power button. Change your wallet settings.",
+      "tr": "Varsayılan cüzdan Güç tuşuna çift basılarak açılamıyor. Cüzdan ayarlarınızı değiştirin."
+    },
+    "sc_size_compat_control_unsupported_toast": {
+      "en": "Only works for some apps in portrait mode",
+      "tr": "Yalnızca portre modunda bazı uygulamalar için çalışır"
+    },
+    "wallpaper_group_entertainment_title": {
+      "en": "Entertainment",
+      "tr": "Entertainment"
+    },
+    "wallpaper_group_life_title": {
+      "en": "Lifestyle",
+      "tr": "Lifestyle"
+    },
+    "wallpaper_group_miguang_title": {
+      "en": "Radiance",
+      "tr": "Radiance"
+    },
+    "wallpaper_group_smart_title": {
+      "en": "Smart home and vehicle",
+      "tr": "Smart home and vehicle"
+    },
+    "wallpaper_group_tools_title": {
+      "en": "Tools",
+      "tr": "Tools"
+    },
+    "wallpaper_group_weather_title": {
+      "en": "Weather and calendar",
+      "tr": "Weather and calendar"
+    }
+  },
+  "plurals": {
+    "battery_authentic_failed_message": {
+      "en": {
+        "one": "Looks like battery disconnected. Your device will be powered off within %d second. Contact customer support to solve this issue.",
+        "other": "Looks like battery disconnected. Your device will be powered off within %d seconds. Contact customer support to solve this issue."
+      },
+      "tr": {
+        "one": "Pil bağlantısı kesilmiş görünüyor. Cihazınız %d saniye içinde kapatılacaktır. Bu sorunu çözmek için müşteri desteği ile iletişime geçin.",
+        "other": "Pil bağlantısı kesilmiş görünüyor. Cihazınız %d saniye içinde kapatılacaktır. Bu sorunu çözmek için müşteri desteği ile iletişime geçin."
+      }
+    },
+    "file_type_detail_count": {
+      "en": {
+        "one": "%1$d file",
+        "other": "%1$d files"
+      },
+      "tr": {
+        "one": "%1$d dosya",
+        "other": "%1$d dosya"
+      }
+    },
+    "softap_notification_multi_device_connected_message": {
+      "en": {
+        "one": "%1$s device connected",
+        "other": "%1$s devices connected"
+      },
+      "tr": {
+        "one": "%1$s cihaz bağlandı",
+        "other": "%1$s cihaz bağlandı"
+      }
+    },
+    "softap_notification_multi_device_message": {
+      "en": {
+        "one": "%1$s device",
+        "other": "%1$s devices"
+      },
+      "tr": {
+        "one": "%1$s cihaz",
+        "other": "%1$s cihaz"
+      }
+    },
+    "tethered_notification_multi_device_message": {
+      "en": {
+        "one": "%1$s device is connected. Your device might heat up and consume more power.",
+        "other": "%1$s devices are connected. Your device might heat up and consume more power."
+      },
+      "tr": {
+        "one": "%1$s cihaz bağlı. Cihazınız ısınabilir ve daha fazla güç tüketebilir.",
+        "other": "%1$s cihaz bağlı. Cihazınız ısınabilir ve daha fazla güç tüketebilir."
+      }
+    }
+  },
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "framework_ext_res",
+    "phase": "phase1_core",
+    "label": "HyperOS Çekirdek (framework-ext-res)",
+    "target_package": "com.miui.rom",
+    "apk_path": "work/hyperos4_apks/framework_ext_res.apk"
+  }
+}

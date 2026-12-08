@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="cloud_storage_full_upgrade_text">
+        <item quantity="one">Depo têrê nake. %d wêne nehat hevdemkirin.</item>
+        <item quantity="other">Depo têrê nake. %d wêne nehatin hevdemkirin.</item>
+    </plurals>
+    <plurals name="dirty_blocklist_count">
+        <item quantity="one">%d têketina lîsteya astengkiriyan</item>
+        <item quantity="other">%d têketinên lîsteya astengkiriyan</item>
+    </plurals>
+    <plurals name="dirty_browser_count">
+        <item quantity="one">%d hêmana gerokê</item>
+        <item quantity="other">%d hêmanên gerokê</item>
+    </plurals>
+    <plurals name="dirty_calendar_count">
+        <item quantity="one">%d hêmana salnameyê</item>
+        <item quantity="other">%d hêmanên salnameyê</item>
+    </plurals>
+    <plurals name="dirty_callog_count">
+        <item quantity="one">%d tomara rabirdûya bangê</item>
+        <item quantity="other">%d tomarên rabirdûya bangê</item>
+    </plurals>
+    <plurals name="dirty_contacts_count">
+        <item quantity="one">%d kes</item>
+        <item quantity="other">%d kes</item>
+    </plurals>
+    <plurals name="dirty_image_count">
+        <item quantity="one">%d wêne</item>
+        <item quantity="other">%d wêne</item>
+    </plurals>
+    <plurals name="dirty_mms_count">
+        <item quantity="one">%d peyam</item>
+        <item quantity="other">%d peyam</item>
+    </plurals>
+    <plurals name="dirty_note_count">
+        <item quantity="one">%d nîşe</item>
+        <item quantity="other">%d nîşe</item>
+    </plurals>
+    <plurals name="dirty_note_count_v2">
+        <item quantity="one">%d nîşe</item>
+        <item quantity="other">%d nîşe</item>
+    </plurals>
+    <plurals name="dirty_personalAssistant_count">
+        <item quantity="one">%d têketina kasaya sepanan</item>
+        <item quantity="other">%d têketinên kasaya sepanan</item>
+    </plurals>
+    <plurals name="dirty_phrase_count">
+        <item quantity="one">%d hevoka pir tê bikaranîn</item>
+        <item quantity="other">%d hevokên pir têne bikaranîn</item>
+    </plurals>
+    <plurals name="dirty_recorder_count">
+        <item quantity="one">%d tomar</item>
+        <item quantity="other">%d tomar</item>
+    </plurals>
+    <plurals name="dirty_wlan_count">
+        <item quantity="one">%d tora Wi-Fi</item>
+        <item quantity="other">%d torên Wi-Fi</item>
+    </plurals>
+    <plurals name="dirty_wlan_count_china">
+        <item quantity="one">%d tora Wi-Fi</item>
+        <item quantity="other">%d torên Wi-Fi</item>
+    </plurals>
+    <plurals name="display_number_of_devices">
+        <item quantity="one">Tenê %s cîhaza nebawerpêkirî ya pêşî tê nîşandan.</item>
+        <item quantity="other">Tenê %s cîhazên nebawerpêkirî yên pêşî têne nîşandan.</item>
+    </plurals>
+    <plurals name="e2ee_device_verification_num">
+        <item quantity="one">%s cîhaza nepiştrastkirî</item>
+        <item quantity="other">%s cîhazên nepiştrastkirî</item>
+    </plurals>
+    <plurals name="error_retry_hour">
+        <item quantity="one">%s saet</item>
+        <item quantity="other">%s saet</item>
+    </plurals>
+    <plurals name="error_retry_minute">
+        <item quantity="one">%s xulek</item>
+        <item quantity="other">%s xulek</item>
+    </plurals>
+    <plurals name="error_retry_second">
+        <item quantity="one">%s çirke</item>
+        <item quantity="other">%s çirke</item>
+    </plurals>
+    <plurals name="error_screen_pwd_next_retry_time">
+        <item quantity="one">Di %d çirkeyê de dîsa biceribîne</item>
+        <item quantity="other">Di %d çirkeyan de dîsa biceribîne</item>
+    </plurals>
+    <plurals name="gallery_auto_sync_fail_noti_title">
+        <item quantity="one">%s hêman nehat hevdemkirin</item>
+        <item quantity="other">%s hêman nehatin hevdemkirin</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Di 1 saetê de</item>
+        <item quantity="other">Di 1 saetê de</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Di nîv saetê de</item>
+        <item quantity="other">Di nîv saetê de</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Yekser</item>
+        <item quantity="other">Yekser</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">di %d xulekan de</item>
+    </plurals>
+    <plurals name="items_unsynced">
+        <item quantity="one">Hêmana ku li benda hevdemkirinê ye: %d</item>
+        <item quantity="other">Hêmanên ku li benda hevdemkirinê ne: %d</item>
+    </plurals>
+    <plurals name="last_sync_time_hours_ago">
+        <item quantity="one">Berî %s saetê</item>
+        <item quantity="other">Berî %s saetan</item>
+    </plurals>
+    <plurals name="last_sync_time_mins_ago">
+        <item quantity="one">Berî %s xlk.</item>
+        <item quantity="other">Berî %s xlk.</item>
+    </plurals>
+    <plurals name="local_lockscreen_error_hint_retry">
+        <item quantity="one">Zêde ceribandin çêbûn. Di %s çirkeyê de dîsa biceribîne.</item>
+        <item quantity="other">Zêde ceribandin çêbûn. Di %s çirkeyan de dîsa biceribîne.</item>
+    </plurals>
+    <plurals name="micloud_cloud_default_benefit_family_member_limit">
+        <item quantity="one">Bi heta %d endamê malbatê re parve bike</item>
+        <item quantity="other">Bi heta %d endamên malbatê re parve bike</item>
+    </plurals>
+    <plurals name="micloud_cloud_default_benefit_recover_days">
+        <item quantity="one">Hêmanên jêbirî di nava %d rojê de vegerîne</item>
+        <item quantity="other">Hêmanên jêbirî di nava %d rojan de vegerîne</item>
+    </plurals>
+    <plurals name="micloud_manual_pause_and_resume">
+        <item quantity="one">Hevdemkirin di %d xulekê de tê domandin</item>
+        <item quantity="other">Hevdemkirin di %d xulekan de tê domandin</item>
+    </plurals>
+    <plurals name="micloud_preference_family_detail">
+        <item quantity="one">Bi %1$d kesî re hate parvekirin. Endamê malbatê %2$s bi kar anî.</item>
+        <item quantity="other">Bi %1$d kesan re hate parvekirin. Endamên malbatê %2$s bi kar anîn.</item>
+    </plurals>
+    <plurals name="micloud_preference_items_count">
+        <item quantity="one">%s hêman</item>
+        <item quantity="other">%s hêman</item>
+    </plurals>
+    <plurals name="micloud_preference_photo_detail">
+        <item quantity="one">%1$s wêne</item>
+        <item quantity="other">%1$s wêne</item>
+    </plurals>
+    <plurals name="micloud_preference_premium_restore_deleted">
+        <item quantity="one">Endamên Premium dikarin piştî jêbirinê di nava %d rojê de hêmanan vegerînin</item>
+        <item quantity="other">Endamên Premium dikarin piştî jêbirinê di nava %d rojan de hêmanan vegerînin</item>
+    </plurals>
+    <plurals name="micloud_preference_premium_restore_deleted_1">
+        <item quantity="one">Bikarhênerên bê endametî dikarin hêmanên jêbirî di nava %d rojê de vegerînin</item>
+        <item quantity="other">Bikarhênerên bê endametî dikarin hêmanên jêbirî di nava %d rojan de vegerînin</item>
+    </plurals>
+    <plurals name="micloud_preference_premium_restore_deleted_2">
+        <item quantity="one">Endamên Mega dikarin hêmanên jêbirî di nava %d rojê de vegerînin</item>
+        <item quantity="other">Endamên Mega dikarin hêmanên jêbirî di nava %d rojan de vegerînin</item>
+    </plurals>
+    <plurals name="micloud_preference_premium_restore_deleted_3">
+        <item quantity="one">Endamên Ultra dikarin hêmanên jêbirî di nava %d rojê de vegerînin</item>
+        <item quantity="other">Endamên Ultra dikarin hêmanên jêbirî di nava %d rojan de vegerînin</item>
+    </plurals>
+    <plurals name="micloud_preference_record_detail">
+        <item quantity="one">%s hêman</item>
+        <item quantity="other">%s hêman</item>
+    </plurals>
+    <plurals name="micloud_preference_recover_summary">
+        <item quantity="one">Bikarhênerên bê endamtî dikarin kesan li her guhertoyeke ku di nava %d rojê de hatiye tomarkirin vegerînin</item>
+        <item quantity="other">Bikarhênerên bê endamtî dikarin kesan li her guhertoyeke ku di nava %d rojan de hatiye tomarkirin vegerînin</item>
+    </plurals>
+    <plurals name="micloud_preference_recover_summary_1">
+        <item quantity="one">Endamên Premium dikarin kesan li her guhertoyeke ku di nava %d rojê de hatiye tomarkirin vegerînin</item>
+        <item quantity="other">Endamên Premium dikarin kesan li her guhertoyeke ku di nava %d rojan de hatiye tomarkirin vegerînin</item>
+    </plurals>
+    <plurals name="micloud_preference_recover_summary_2">
+        <item quantity="one">Endamên Mega dikarin kesan li her guhertoyeke ku di nava %d rojê de hatiye tomarkirin vegerînin</item>
+        <item quantity="other">Endamên Mega dikarin kesan li her guhertoyeke ku di nava %d rojan de hatiye tomarkirin vegerînin</item>
+    </plurals>
+    <plurals name="micloud_preference_recover_summary_3">
+        <item quantity="one">Endamên Ultra dikarin kesan li her guhertoyeke ku di nava %d rojê de hatiye tomarkirin vegerînin</item>
+        <item quantity="other">Endamên Ultra dikarin kesan li her guhertoyeke ku di nava %d rojan de hatiye tomarkirin vegerînin</item>
+    </plurals>
+    <plurals name="micloud_preference_video_detail">
+        <item quantity="one">%1$s vîdyo</item>
+        <item quantity="other">%1$s vîdyo</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d hêman hat hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="not_authenticated_devices">
+        <item quantity="one">Bi giştî %s cîhaza te ya ne pêbawer heye.</item>
+        <item quantity="other">Bi giştî %s cîhazên te yên ne pêbawer hene.</item>
+    </plurals>
+    <plurals name="other_lockscreen_error_hint_retry">
+        <item quantity="one">Gelek hewldan. Piştî %d rojê dîsa biceribîne.</item>
+        <item quantity="other">Gelek hewldan. Piştî %d rojan dîsa biceribîne.</item>
+    </plurals>
+    <plurals name="provision_sync_items_status_off_title">
+        <item quantity="one">Hevdemkirin ji bo %s hêmanê ne vekirî ye</item>
+        <item quantity="other">Hevdemkirin ji bo %s hêmanan ne vekirî ye</item>
+    </plurals>
+    <plurals name="provision_sync_items_status_title">
+        <item quantity="one">%s xizmet dê bi Xiaomi Cloud re bê hevdemkirin</item>
+        <item quantity="other">%s xizmet dê bi Xiaomi Cloud re bên hevdemkirin</item>
+    </plurals>
+    <plurals name="select_no_more_than">
+        <item quantity="one">Ji %d hêmanê zêdetir nayê hilbijartin</item>
+        <item quantity="other">Ji %d hêmanan zêdetir nayê hilbijartin</item>
+    </plurals>
+    <plurals name="share_sdk_invitation_some_people_accepted">
+        <item quantity="one">Vexwendin ji aliyê %d kesî ve hat pejirandin</item>
+        <item quantity="other">Vexwendin ji aliyê %d kesan ve hat pejirandin</item>
+    </plurals>
+    <plurals name="time_format_day">
+        <item quantity="one">%1$s roj</item>
+        <item quantity="other">%1$s roj</item>
+    </plurals>
+    <plurals name="time_format_hour">
+        <item quantity="one">%1$s saet</item>
+        <item quantity="other">%1$s saet</item>
+    </plurals>
+    <plurals name="time_format_min">
+        <item quantity="one">%1$s dq.</item>
+        <item quantity="other">%1$s dq.</item>
+    </plurals>
+    <plurals name="verify_code_send_desc_more">
+        <item quantity="one">Ji bo domandinê, koda piştrastkirinê ya ku ji %6$d cîhazê re (%1$s, %2$s, %3$s, %4$s û %5$s jî di nav de) hatiye şandin têkevê.</item>
+        <item quantity="other">Ji bo domandinê, koda piştrastkirinê ya ku ji %6$d cîhazan re (%1$s, %2$s, %3$s, %4$s û %5$s jî di nav de) hatiye şandin têkevê.</item>
+    </plurals>
+    <plurals name="verify_open_SMS_dialog_positive_btn_timer">
+        <item quantity="one">Koda nû bişîne (%s çrk.)</item>
+        <item quantity="other">Koda nû bişîne (%s çrk.)</item>
+    </plurals>
+</resources>

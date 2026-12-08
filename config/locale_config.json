@@ -1,0 +1,17 @@
+{
+  "override_locale_code": "ku_001",
+  "extra_special_locale_codes": ["ku_001", "ku"],
+  "android_values_dir": "values-ku",
+  "framework_trigger_values_dirs": ["values-b+ku+001"],
+  "display_name": "Kurdî (Kurmancî)",
+  "display_names_by_values_dir": {
+    "values": "Kurdî (Kurmancî)"
+  },
+  "overlay_priority": 9999,
+  "overlay_package_prefix": "org.kurmanji.hyperos4.overlay",
+  "source_rom_dir": "work/hyperos4_apks",
+  "extracted_dir": "work/hyperos4_apks",
+  "partitions_dir": "work/partitions",
+  "mi_ext_uuid": "9e3d169a-6b13-5ec3-b3f6-4be8afde2f3c",
+  "mi_ext_timestamp": 1230768000
+}

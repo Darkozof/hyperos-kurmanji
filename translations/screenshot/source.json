@@ -1,0 +1,1809 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "accessibility_sliding_button_state_description_off": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "accessibility_sliding_button_state_description_on": {
+      "en": "Turned on",
+      "tr": "Açıldı"
+    },
+    "accessibility_tab_state_description_unselect": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "accessible_cancel": {
+      "en": "Cancel",
+      "tr": " İptal"
+    },
+    "accessible_ellipse": {
+      "en": "Ellipse",
+      "tr": "Elips"
+    },
+    "accessible_irregular": {
+      "en": "Custom shape",
+      "tr": "Özel şekil"
+    },
+    "accessible_rect": {
+      "en": "Rectangle",
+      "tr": "Dikdörtgen"
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "annotation_open": {
+      "en": "Show tools",
+      "tr": "Araçları göster"
+    },
+    "annotation_stow": {
+      "en": "Hide tools",
+      "tr": "Araçları gizle"
+    },
+    "app_name": {
+      "en": "Screenshot",
+      "tr": "Ekran görüntüsü"
+    },
+    "back": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "base_btn_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "brush_thickness": {
+      "en": "Brush thickness",
+      "tr": "Fırça kalınlığı"
+    },
+    "calendar_date_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "calendar_date_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "chooser_fragment_mishare_title": {
+      "en": "Share to",
+      "tr": "Şununla paylaş"
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": "Temizle"
+    },
+    "close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "copy_dialog_confirm": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "copy_dialog_content": {
+      "en": "Screenshots will be automatically added to your clipboard and can be pasted. You can turn off this feature in Settings by searching \"Add items to clipboard\".",
+      "tr": "Ekran görüntüleri otomatik olarak panoya eklenecek ve yapıştırılabilir. Bu özelliği Ayarlar menüsünde \"Ögeleri panoya kaydet\" ögesini arayarak kapatabilirsiniz."
+    },
+    "copy_dialog_title": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "copy_success_toast": {
+      "en": "Copied successfully",
+      "tr": "Başarıyla kopyalandı"
+    },
+    "cta_agree_desc": {
+      "en": "Allow this app to connect to the internet and grant the mandatory permissions listed above.",
+      "tr": "Bu uygulamanın internete bağlanmasına izin verin ve yukarıda listelenen zorunlu izinleri verin."
+    },
+    "cta_main_purpose": {
+      "en": "Welcome to Screenshot Editor! You can use this app to crop and edit your screenshots. This app needs to connect to the internet and access audio and video files on your device to be able to provide necessary services.\" string;name=cta_main_purpose:0,216\n      (ca) (styled string) \"Benvingut a l'Editor de captures de pantalla! Podeu utilitzar aquesta aplicació per retallar i editar les vostres captures de pantalla. Aquesta aplicació ha de connectar-se a Internet i accedir als fitxers d'àudio i vídeo del vostre dispositiu per poder oferir els serveis necessaris.\" string;name=cta_main_purpose:0,283\n      (da) (styled string) \"Velkommen til Screenshot Editor! Du kan bruge denne app til at beskære og redigere dine skærmbilleder. Appen skal have internetadgang samt adgang til lyd- og videofiler på din enhed for at kunne levere de nødvendige funktioner.\" string;name=cta_main_purpose:0,226\n      (ja) (styled string) \"スクリーンショットエディターへようこそ！このアプリを使用して、スクリーンショットをトリミングしたり編集したりできます。このアプリは、必要なサービスを提供するために、インターネットに接続し、デバイス上のオーディオファイルとビデオファイルにアクセスする必要があります。\" string;name=cta_main_purpose:0,131\n      (nb) (styled string) \"Velkommen til Skjermbilderedigering! Denne appen kan du bruke til å beskjære og redigere skjermbilder. For å kunne levere de nødvendige tjenestene må appen være tilkoblet Internett og ha tilgang til lyd- og videofiler på enheten.\" string;name=cta_main_purpose:0,228\n      (be) (styled string) \"Сардэчна запрашаем у Рэдактары скрыншотаў! Вы можаце выкарыстоўваць гэту праграму для абрэзкі і рэдагавання скрыншотаў. Ёй трэба падключыцца да Інтэрнэту і атрымаць доступ да аўдыё - і відэафайлаў на вашай прыладзе, каб падаваць неабходныя паслугі.\" string;name=cta_main_purpose:0,247\n      (de) (styled string) \"Willkommen beim Screenshot-Editor! Du kannst diese App verwenden, um deine Bildschirmfoto zu beschneiden und zu bearbeiten. Diese App muss eine Verbindung zum Internet herstellen und auf Audio- und Videodateien auf deinem Gerät zugreifen, um die erforderlichen Dienste bereitstellen zu können.\" string;name=cta_main_purpose:0,292\n      (bg) (styled string) \"Добре дошли в Редактор на екранни снимки! Можете да използвате това приложение, за да изрязвате и редактирате Вашите екранни снимки. Това приложение трябва да се свърже с интернет и да има достъп до аудио и видео файлове на Вашето устройство, за да може да предоставя необходимите услуги.\" string;name=cta_main_purpose:0,287\n      (th) (styled string) \"ยินดีต้อนรับสู่โปรแกรมแก้ไขภาพหน้าจอ! คุณสามารถใช้แอพนี้เพื่อครอบตัดและแก้ไขภาพหน้าจอของคุณได้ แอปนี้ต้องเชื่อมต่ออินเทอร์เน็ตและเข้าถึงไฟล์เสียงและวิดีโอบนอุปกรณ์ของคุณเพื่อให้สามารถให้บริการที่จำเป็นได้\" string;name=cta_main_Purpose:0,203\n      (fi) (styled string) \"Tervetuloa Kuvakaappauseditoriin! Tämän sovelluksen avulla voit rajata ja muokata kuvakaappauksiasi. Tämän sovelluksen on muodostettava yhteys Internetiin ja käytettävä laitteesi ääni- ja videotiedostoja voidakseen tarjota tarvittavat palvelut.\" string;name=cta_main_purpose:0,243\n      (hi) (styled string) \"स्क्रीनशॉट एडिटर में आपका स्वागत है! आप इस ऐप्प का उपयोग अपने स्क्रीनशॉट को क्रॉप और संपादित करने के लिए कर सकते हैं. आवश्यक सेवाएं दे पाने के लिए, इस ऐप्प का इंटरनेट से कनेक्ट होना ज़रूरी है और आपके डिवाइस पर ऑडियो और वीडियो फ़ाइलों का केसेस होना चाहिए.\" string;name=cta_main_purpose:0,252\n      (vi) (styled string) \"Chào mừng sử dụng Chỉnh sửa Ảnh chụp màn hình! Bạn có thể sử dụng ứng dụng này để cắt và chỉnh sửa ảnh chụp màn hình. Ứng dụng này cần kết nối internet và truy cập các tập tin âm thanh và video trên thiết bị để có thể cung cấp các dịch vụ cần thiết.\" string;name=cta_main_purpose:0,248\n      (sk) (styled string) \"Vitajte v aplikácii Editor snímky obrazovky! Túto aplikáciu môžete používať na orezávanie a úpravu snímok obrazovky. Táto aplikácia sa musí pripojiť k internetu a získať prístup k zvukovým a video súborom vo vašom zariadení, aby mohla poskytovať potrebné služby.\" string;name=cta_main_purpose:0,261\n      (uk) (styled string) \"Ласкаво просимо до Редактора знімків екрана! Використовуйте цю програму для кадрування та редагування знімків екрана. Для нормальної роботи цій програмі необхідне підключення до інтернету, а також доступ до ваших аудіо та відео файлів.\" string;name=cta_main_purpose:0,234\n      (el) (styled string) \"Καλώς ήρθατε στον Επεξεργαστή Στιγμιότυπων Οθόνης! Μπορείτε να χρησιμοποιήσετε αυτήν την εφαρμογή για να περικόψετε και να επεξεργαστείτε τα στιγμιότυπα οθόνης σας. Αυτή η εφαρμογή χρειάζεται σύνδεση στο διαδίκτυο και πρόσβαση σε αρχεία ήχου και βίντεο στη συσκευή σας για να μπορέσει να παρέχει τις απαραίτητες υπηρεσίες.\" string;name=cta_main_purpose:0,321\n      (nl) (styled string) \"Welkom bij Screenshot Editor! U kunt deze app gebruiken om uw screenshots bij te snijden en te bewerken. Deze app moet verbinding maken met het internet en toegang hebben tot audio- en videobestanden op uw apparaat om de benodigde functies te kunnen bieden.\" string;name=cta_main_purpose:0,256\n      (pl) (styled string) \"Witamy w Edytorze zrzutów ekranu! Za pomocą tej aplikacji możesz przycinać i edytować zrzuty ekranów. Do prawidłowego działania aplikacja potrzebuje połączenia z Internetem, a także dostępu do plików audio i wideo na urządzeniu.\" string;name=cta_main_purpose:0,227\n      (sl) (styled string) \"Dobrodošli v urejevalniku posnetka zaslona! To aplikacijo lahko uporabite za obrezovanje in urejanje posnetkov zaslona. Ta aplikacija mora biti povezana z internetom in dostopati do zvokovnih in video datotek v vaši napravi, da omogoča potrebne storitve.\" string;name=cta_main_purpose:0,253\n      (am) (styled string) \"ወደ ቅጽበታዊ ገፅ ዕይታ አርታዒ እንኳን በደህና መጡ! ይህንን መተግበሪያ ለመቁረጥ እና ለማረም የራስዎን የቅጽበታዊ ገፅ እይታ ምስሎች መጠቀም ይችላሉ። ይህ መተግበሪያ አስፈላጊ አገልግሎቶችን ለመስጠት ከበይነመረብ ጋር መገናኘት እና በመሣሪያዎ ላይ ያሉ የድምጽ እና የቪዲዮ ፋይሎችን መድረስ ያስፈልገዋል።\" string;name=cta_main_purpose:0,192\n      (om) (styled string) \"Baga gara Gulaalaa Suuraa Iskiriinii dhuftan! Appii kana fayyadamuun suuraawwan iskiriinii keessan cirreessuu fi gulaaluu dandeessu. Appiin kun tajaajila barbaachisaa kennuu akka danda’uuf interneetii waliin wal qunnamsiisuu fi faayiloota sagalee fi viidiyoo meeshaa keessan irratti argachuu qaba.\" string;name=cta_main_purpose:0,296\n      (in) (styled string) \"Selamat datang di Editor Screenshot! Anda dapat menggunakan apl ini untuk memotong dan mengubah screenshot. Apl ini perlu terhubung ke internet dan mengakses berkas audio dan video di perangkat agar dapat menyediakan layanan yang diperlukan.\" string;name=cta_main_purpose:0,240\n      (ko) (styled string) \"스크린샷 편집기에 오신 것을 환영합니다! 이 앱을 사용하여 스크린샷을 잘라내고 편집할 수 있습니다. 이 앱은 필요한 서비스를 제공하기 위해 인터넷에 연결하고 기기의 오디오 및 동영상 파일에 접근해야 합니다.\" string;name=cta_main_purpose:0,114\n      (ro) (styled string) \"Bine ați venit la Editor de capturi de ecran! Puteți folosi această aplicație pentru a decupa și edita capturile de ecran. Această aplicație trebuie să se conecteze la internet și să acceseze fișiere audio și video de pe dispozitivul dvs. pentru a putea oferi serviciile necesare.\" string;name=cta_main_purpose:0,279\n      (ar) (styled string) \"مرحبًا بك في محرر لقطات الشاشة! يمكنك استخدام هذا التطبيق لقص وتعديل لقطات الشاشة. يحتاج هذا التطبيق إلى الاتصال بالإنترنت والوصول إلى ملفات الصوت والفيديو على جهازك ليتمكن من تقديم الخدمات اللازمة.\" string;name=cta_main_purpose:0,197\n      (fr) (styled string) \"Bienvenue dans l'éditeur de capture d'écran ! Vous pouvez utiliser cette application pour rogner et modifier vos captures d'écran. Cette application doit se connecter à Internet et accéder aux fichiers audio et vidéo de votre appareil pour fournir les services nécessaires.\" string;name=cta_main_purpose:0,272\n      (hr) (styled string) \"Dobro došli u Uređivač snimki zaslona! Ovu aplikaciju možete koristiti za obrezivanje i uređivanje snimaka zaslona. Ova aplikacija mora se povezati s internetom i pristupiti zvukovnim i video datotekama na vašem uređaju kako bi mogla pružiti potrebne usluge.\" string;name=cta_main_purpose:0,257\n      (sr) (styled string) \"Добро дошли у Уређивање слике екрана! Ову апликацију можете користити за изрезивање и уређивање слика екрана. Апликација треба да се повеже на интернет и приступи аудио и видео фајловима на вашем уређају да би могла да пружа неопходне услуге.\" string;name=cta_main_purpose:0,241\n      (tr) (styled string) \"Ekran Görüntüsü Editörü'ne hoş geldiniz! Bu uygulamayı ekran görüntülerinizi kırpmak ve düzenlemek için kullanabilirsiniz. Bu uygulamanın gerekli hizmetleri sağlayabilmesi için internete bağlanması ve cihazınızdaki ses ve video dosyalarına erişmesi gerekir.\" string;name=cta_main_purpose:0,256\n      (bs) (styled string) \"Dobrodošli u Uređivač snimaka ekrana! Ovu aplikaciju možete koristiti za rezanje i uređivanje vaših snimaka ekrana. Ova aplikacija treba internet konekciju i pristup audio i video fajlovima na vašem uređaju da bi mogla pružiti neophodne usluge.\" string;name=cta_main_purpose:0,243\n      (cs) (styled string) \"Vítejte v Editoru snímků obrazovky! Pomocí této aplikace můžete ořezávat a upravovat své snímky obrazovky. Aby tato aplikace mohla správně fungovat, vyžaduje připojení k internetu a přístup k audio a video souborům ve vašem zařízení.\" string;name=cta_main_purpose:0,232\n      (es) (styled string) \"¡Bienvenido al Editor de capturas de pantalla! Puedes utilizar esta aplicación para recortar y editar tus capturas de pantalla. Esta aplicación necesita conectarse a internet y acceder a archivos de audio y vídeo en tu dispositivo para poder brindar los servicios necesarios.\" string;name=cta_main_Purpose:0,274\n      (it) (styled string) \"Benvenuto in Modifica screenshot! Puoi utilizzare quest'app per ritagliare e modificare i tuoi screenshot. Quest'app necessita di una connessione a Internet e dell'accesso ai file audio e video sul tuo dispositivo per poter fornire i servizi necessari.\" string;name=cta_main_purpose:0,251\n      (lt) (styled string) \"Sveikiname prisijungus prie „Ekranvaizdžių redaktoriaus“! Šią programėlę galite naudoti, kai reikia nukirpti arba redaguoti ekranvaizdžius. Programėlei būtinas internetas, taip pat, norint, kad ji tinkamai veiktų, turite suteikti prieigą prie savo įrenginio garso ir vaizdo failų.\" string;name=cta_main_purpose:0,279\n      (hu) (styled string) \"Üdvözöljük a Képernyőkép szerkesztőben! Ezzel az alkalmazással kivághatja és szerkesztheti képernyőképeit. Az alkalmazásnak csatlakoznia kell az internethez, és hozzá kell férnie a készülékén lévő hang- és videófájlokhoz a szükséges szolgáltatások nyújtásához.\" string;name=cta_main_purpose:0,259\n      (ru) (styled string) \"Добро пожаловать в Редактор снимков экрана! Вы можете использовать это приложение для обрезки и редактирования скриншотов. Ему нужно подключиться к Интернету и получить доступ к аудио - и видеофайлам на вашем устройстве, чтобы предоставлять необходимые услуги.\" string;name=cta_main_purpose:0,259\n      (lv) (styled string) \"Laipni lūdzam Ekrānuzņēmumu rediģētājā! Ar šo lietotni varat apgriezt un rediģēt ekrānuzņēmumus. Lai šī lietotne varētu sniegt nepieciešamos pakalpojumus, tai ir nepieciešams izveidot savienojumu ar internetu un piekļūt ierīcē esošajiem audio un video datnēm.\" string;name=cta_main_purpose:0,258\n      (sv) (styled string) \"Välkommen till Skärmredigeraren! Du kan använda den här appen för att beskära och redigera dina skärmdumpar. Den här appen behöver ansluta till internet och få åtkomst till ljud- och videofiler, på din enhet för att kunna tillhandahålla nödvändiga tjänster.\" string;name=cta_main_purpose:0,256\n      (sw) (styled string) \"Karibu kwenye Kihariri cha Picha za skrini! Unaweza kutumia programu hii kupunguza na kuhariri picha zako za skrini. Programu hii inahitaji kuunganishwa kwenye intaneti na ifikie faili za sauti na video kwenye kifaa chako ili kuweza kutoa huduma muhimu.\" string;name=cta_main_purpose:0,252\n      (lo-rLA) (styled string) \"ຍິນດີຕ້ອນຮັບເຂົ້າສູ່ການແກ້ໄຂພາບໜ້າຈໍ! ທ່ານສາມາດໃຊ້ແອັບເພື່ອຕັດແລະແກ້ໄຂພາບໜ້າຈໍຂອງທ່ານ. ແອັບນີ້ຕ້ອງເຊື່ອມຕໍ່ອິນເຕີເນັດແລະເຂົ້າເຖິງໄຟລ໌ສຽງ ແລະວິດີໂອຢູ່ໃນອຸປະກອນຂອງທ່ານເພື່ອໃຫ້ສາມາດໃຫ້ບໍລິການທີ່ຈໍາເປັນໄດ້.\" string;name=cta_main_purpose:0,201\n      (en-rGB) (styled string) \"Welcome to Screenshot Editor! You can use this app to crop and edit your screenshots. This app needs to connect to the internet and access audio and video files on your device to be able to provide necessary services.\" string;name=cta_main_purpose:0,216\n      (bn-rBD) (styled string) \"স্ক্রিনশট এডিটরে স্বাগতম! এই অ্যাপ ব্যবহার করে আপনি স্ক্রিনশট ক্রপ ও এডিট করতে পারবেন। প্রয়োজনীয় সার্ভিস প্রদান করার জন্য এই অ্যাপটিকে ইন্টারনেটের সাথে কানেক্ট করতে হবে এবং আপনার ডিভাইসে অডিও এবং ভিডিও ফাইল অ্যাকসেস করতে হবে।\" string;name=cta_main_purpose:0,226\n      (et-rEE) (styled string) \"Tere tulemast kuvatõmmiste redaktorisse! Selle rakenduse abil saate oma kuvatõmmiseid kärpida ja redigeerida. Vajalike teenuste pakkumiseks peab see rakendus looma Interneti-ühenduse ning pääsema juurde teie seadmes olevatele heli- ja videofailidele.\" string;name=cta_main_purpose:0,249\n      (ka-rGE) (styled string) \"კეთილი იყოს თქვენი მობრძანება Screenshot-ის რედაქტორში! შეგიძლიათ გამოიყენოთ ეს აპლიკაცია თქვენი ეკრანის Screenshot-ების მოსაჭრელად და რედაქტირებისთვის. ამ აპლიკაციას სჭირდება ინტერნეტთან დაკავშირება და აუდიო და ვიდეო ფაილებზე წვდომა თქვენს მოწყობილობაზე, რათა შეძლოს საჭირო სერვისების მიწოდება.\" string;name=cta_main_purpose:0,294\n      (ha-rNG) (styled string) \"Barka da zuwa Editan Hoton Allo! Kuna iya amfani da wannan manhaja don girka da gyara hotunan ka. Wannan manhaja yana buƙatar haɗi zuwa intanit da samun damar fayilolin sauti da bidiyo akan na'urarka don samun damar samar da ayyuka masu mahimmanci.\" string;name=cta_main_purpose:0,247\n      (km-rKH) (styled string) \"សូមស្វាគមន៍មកកាន់កម្មវិធីកែសម្រួលរូបថតអេក្រង់! អ្នកអាចប្រើកម្មវិធីនេះដើម្បីច្រឹប និងកែសម្រួលរូបថតអេក្រង់របស់អ្នក។ កម្មវិធីនេះត្រូវការភ្ជាប់អុីនធឺណិត និងចូលប្រើឯកសារសំឡេង និងវីដេអូនៅលើឧបករណ៍របស់អ្នក ដើម្បីផ្តល់សេវាកម្មចាំបាច់។\" string;name=cta_main_purpose:0,224\n      (zh-rHK) \"歡迎使用截圖編輯！您可使用此應用程式實現對圖片的塗鴉與剪裁。在使用本應用程式的過程中，我們需要連網及讀取媒體影音檔案爲您提供必要服務。",
+      "tr": "Ekran görüntüleri kaydetmek için"
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": "Çin Geleneksel Takvimi"
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": "Tarih ve saati ayarla"
+    },
+    "doodle_paint_select_heavy_talkback": {
+      "en": "Thick",
+      "tr": "Kalın"
+    },
+    "doodle_paint_select_light_talkback": {
+      "en": "Thin",
+      "tr": "İnce"
+    },
+    "doodle_paint_select_medium_talkback": {
+      "en": "Regular",
+      "tr": "Normal"
+    },
+    "download_failed": {
+      "en": "Couldn't download",
+      "tr": "İndirilemedi"
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "editor_talkback_redo": {
+      "en": "Redo",
+      "tr": "İleri al"
+    },
+    "editor_talkback_undo": {
+      "en": "Undo",
+      "tr": "Geri al"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "expand_button_title": {
+      "en": "Advanced",
+      "tr": "Gelişmiş"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "image_decode_failed": {
+      "en": "Couldn't decode image",
+      "tr": "Görüntünün şifresi çözülemedi"
+    },
+    "image_not_found": {
+      "en": "Couldn't find image",
+      "tr": "Görüntü bulunamadı"
+    },
+    "loading_resource": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn.…"
+    },
+    "loading_text_format": {
+      "en": "Removing private info from photos (%d/%d)…",
+      "tr": "Özel bilgiler fotoğraflarınızdan (%d/%d) kaldırılıyor…"
+    },
+    "long_screenshot_content_auto": {
+      "en": "Taking screenshot…",
+      "tr": "Ekran görüntüsü alınıyor…"
+    },
+    "long_screenshot_content_loading": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn.…"
+    },
+    "long_screenshot_content_manual": {
+      "en": "Manually adjust the endpoint of the screenshot, then tap \"Done\".",
+      "tr": "Ekran görüntüsünün bitiş noktasını manuel olarak ayarlayın, ardından \"Bitti\" seçeneğine dokunun."
+    },
+    "long_screenshot_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "long_screenshot_error": {
+      "en": "An error occurred. Try again.",
+      "tr": "Bir hata oluştu. Tekrar deneyin."
+    },
+    "long_screenshot_guide_text": {
+      "en": "Tap to make\n      a scrolling screenshot",
+      "tr": "Bir kayan ekran\n      görüntüsü almak için dokunun"
+    },
+    "long_screenshot_intercepted_error": {
+      "en": "An interruption occurred. Screenshot was saved to Gallery.",
+      "tr": "Bir kesinti oluştu. Ekran görüntüsü Galeri'ye kayedildi."
+    },
+    "long_screenshot_out_of_memory_error": {
+      "en": "Image is too big",
+      "tr": "Resim çok büyük"
+    },
+    "long_screenshot_processing": {
+      "en": "Processing…",
+      "tr": "İşleniyor…"
+    },
+    "long_screenshot_processing_complete_description_accessibility": {
+      "en": "Took a screenshot successfully",
+      "tr": "Ekran görüntüsü başarıyla alındı"
+    },
+    "long_screenshot_processing_description_accessibility": {
+      "en": "Processing",
+      "tr": "İşleniyor"
+    },
+    "long_screenshot_stop": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "long_screenshot_title": {
+      "en": "Scrolling screenshot",
+      "tr": "Kayan ekran görüntüsü"
+    },
+    "long_screenshot_top_msg": {
+      "en": "Creating screenshot…",
+      "tr": "Ekran görüntüsü oluşturuluyor…"
+    },
+    "long_screenshot_top_msg_description_accessibility": {
+      "en": "Creating screenshot",
+      "tr": "Ekran görüntüsü oluşturuluyor"
+    },
+    "long_screenshot_top_msg_manual": {
+      "en": "Crop the screenshot and tap the button to finish",
+      "tr": "Ekran görüntüsünü kesin ve bitirmek için tuşa dokunun"
+    },
+    "main_save_error_msg": {
+      "en": "Couldn't save changes due to an error",
+      "tr": "Değişiklikler bir hata nedeniyle kaydedilemedi"
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "miuix_accessibility_title": {
+      "en": "Title",
+      "tr": "Başlık"
+    },
+    "miuix_appcompat_accessibility_collapse_state": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_appcompat_accessibility_expand_state": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "miuix_appcompat_accessibility_finish_edit_action_mode": {
+      "en": "Exit editing mode",
+      "tr": "Düzenleme modundan çık"
+    },
+    "miuix_appcompat_accessibility_new_message": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "miuix_appcompat_accessibility_start_edit_action_mode": {
+      "en": "Enter editing mode",
+      "tr": "Düzenleme moduna gir"
+    },
+    "miuix_appcompat_action_mode_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_action_mode_title_empty": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_action_sheet_default_message": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_confirm_description": {
+      "en": "Confirm",
+      "tr": "Onayla"
+    },
+    "miuix_appcompat_delete_description": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "miuix_appcompat_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_deselect_all_description": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "miuix_appcompat_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_search_input_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "miuix_appcompat_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_all_description": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_item": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_show_dialog_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_popup_show_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_progressbar_loading": {
+      "en": "Just a sec…",
+      "tr": "Yükleniyor"
+    },
+    "miuix_sbl_tracking_progress_labe_pull_to_refresh": {
+      "en": "Pull down to refresh",
+      "tr": "Yenilemek için aşağı çekin"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshed": {
+      "en": "Refreshed successfully",
+      "tr": "Başarıyla yenilendi"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshing": {
+      "en": "Refreshing…",
+      "tr": "Yenileniyor…"
+    },
+    "miuix_sbl_tracking_progress_labe_release_to_refresh": {
+      "en": "Release to refresh",
+      "tr": "Yenilemek için bırakın"
+    },
+    "miuix_sbl_tracking_progress_labe_up_nodata": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_none": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh_fail": {
+      "en": "Couldn't load items",
+      "tr": "Ögeler yüklenemedi"
+    },
+    "miuix_show_password": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "miuix_stretchablewidget_collapsed": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_stretchablewidget_expanded": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "name_split": {
+      "en": ",",
+      "tr": ","
+    },
+    "night": {
+      "en": "Evening",
+      "tr": "Akşam"
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "not_set": {
+      "en": "Not set",
+      "tr": "Ayarlanmadı"
+    },
+    "opacity": {
+      "en": "Opacity",
+      "tr": "Opaklık"
+    },
+    "operation_send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "partial_screenshot_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "partial_screenshot_failed_to_save_title": {
+      "en": "Couldn't save. Not enough storage space.",
+      "tr": "Kaydedilemedi. Yeterli depolama alanı yok."
+    },
+    "partial_screenshot_insert_failed": {
+      "en": "Couldn't save",
+      "tr": "Kaydedilemedi"
+    },
+    "partial_screenshot_repaint": {
+      "en": "Start over",
+      "tr": "Baştan başlat"
+    },
+    "partial_screenshot_save": {
+      "en": "Save",
+      "tr": "Kaydet"
+    },
+    "partial_screenshot_save_successful": {
+      "en": "Saved successfully",
+      "tr": "Başarıyla kaydedildi"
+    },
+    "partial_screenshot_share": {
+      "en": "Share",
+      "tr": "Paylaş"
+    },
+    "photo_editor_beauty_compare": {
+      "en": "Original",
+      "tr": "Orijinal"
+    },
+    "photo_editor_doodle": {
+      "en": "Doodle",
+      "tr": "Karalama"
+    },
+    "photo_editor_font_default": {
+      "en": "System",
+      "tr": "Sistem"
+    },
+    "photo_editor_label": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "photo_editor_long_crop": {
+      "en": "Crop",
+      "tr": "Kırp"
+    },
+    "photo_editor_mosaic": {
+      "en": "Mosaic",
+      "tr": "Mozaik"
+    },
+    "photo_editor_saving": {
+      "en": "Saving…",
+      "tr": "Kaydediliyor…"
+    },
+    "photo_editor_talkback_doodle_add_shape_node_arrow_escription_accessibility": {
+      "en": "Add an arrow",
+      "tr": "Ok ekle"
+    },
+    "photo_editor_talkback_doodle_add_shape_node_circular_escription_accessibility": {
+      "en": "Add a circle",
+      "tr": "Daire ekle"
+    },
+    "photo_editor_talkback_doodle_add_shape_node_lined_escription_accessibility": {
+      "en": "Add a straight line",
+      "tr": "Düz bir çizgi ekle"
+    },
+    "photo_editor_talkback_doodle_add_shape_node_rectangle_escription_accessibility": {
+      "en": "Add a rectangle",
+      "tr": "Dikdörtgen ekle"
+    },
+    "photo_editor_talkback_doodle_arrow": {
+      "en": "Arrow",
+      "tr": "Ok"
+    },
+    "photo_editor_talkback_doodle_circular": {
+      "en": "Circle",
+      "tr": "Daire"
+    },
+    "photo_editor_talkback_doodle_line": {
+      "en": "Line",
+      "tr": "Çizgi"
+    },
+    "photo_editor_talkback_doodle_path": {
+      "en": "Brush",
+      "tr": "Fırça"
+    },
+    "photo_editor_talkback_doodle_rectangle": {
+      "en": "Rectangle",
+      "tr": "Dikdörtgen"
+    },
+    "photo_editor_talkback_effect": {
+      "en": "%d effect",
+      "tr": "%d efekt"
+    },
+    "photo_editor_talkback_redo": {
+      "en": "Redo",
+      "tr": "İleri al"
+    },
+    "photo_editor_talkback_undo": {
+      "en": "Undo",
+      "tr": "Geri al"
+    },
+    "photo_editor_text": {
+      "en": "Text",
+      "tr": "Metin"
+    },
+    "photo_font_download_failed_for_notwork": {
+      "en": "Couldn't download. Connect to the network and try again.",
+      "tr": "İndirilemedi. Ağa bağlanın ve tekrar deneyin."
+    },
+    "photo_save_to_msg": {
+      "en": "Saved to %s",
+      "tr": "%s konumuna kaydedildi"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "preference_copied": {
+      "en": "\"%1$s\" copied to clipboard.",
+      "tr": "\"%1$s\" panoya kopyalandı."
+    },
+    "privacy_mosaic_result_done": {
+      "en": "Private information is blocked out",
+      "tr": "Özel bilgiler engellendi"
+    },
+    "privacy_mosaic_result_fail": {
+      "en": "Couldn't block out private information. Try again.",
+      "tr": "Özel bilgiler engellenemedi. Tekrar deneyin."
+    },
+    "privacy_mosaic_result_none": {
+      "en": "No private information found",
+      "tr": "Özel bilgi yok"
+    },
+    "privacy_mosaic_tip": {
+      "en": "Tap to block out private information",
+      "tr": "Özel bilgileri engellemek için dokunun"
+    },
+    "privacy_mosaic_tip_long": {
+      "en": "Scrolling screenshots aren't supported",
+      "tr": "Kayan ekran görüntüsü desteklenmiyor"
+    },
+    "privacy_mosaic_tip_partial": {
+      "en": "Partial screenshots aren't supported",
+      "tr": "Kısmi ekran görüntüsü desteklenmiyor"
+    },
+    "prohibited_types_enterprise_model": {
+      "en": "Screenshots aren't supported in Enterprise mode",
+      "tr": "Ekran görüntüleri İşletme modunda desteklenmiyor"
+    },
+    "remover_menu_processing": {
+      "en": "Processing",
+      "tr": "İşleniyor"
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "save_success": {
+      "en": "Saved successfully",
+      "tr": "Başarıyla kaydedildi"
+    },
+    "scanning_device_tips": {
+      "en": "Searching for nearby devices. The other person needs to turn on Xiaomi Share in Control center. <a>Learn more</a>\" Data:0,112\n      (zh-rCN) (styled string) \"正在发现附近的设备，对方需要在控制中心打开互传开关。<a>了解更多</a>\" Data:0,36\n    resource 0x7f110233 string/screen_doodle_talkback_size\n      () \"Doodle line width",
+      "tr": "Karamala çizgisi genişliği"
+    },
+    "screen_editor_actived_double_click_to_pop_dialog_talkback": {
+      "en": "Activated. Double tap to show selection box.",
+      "tr": "Etkinleştirildi. Seçim kutusunu göstermek için çift dokunun."
+    },
+    "screen_editor_already_removed_talkback": {
+      "en": "Deleted",
+      "tr": "Silindi"
+    },
+    "screen_editor_big_box_talkback": {
+      "en": "Screenshot Editor",
+      "tr": "Ekran Görüntüsü Editörü"
+    },
+    "screen_editor_btn_delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "screen_editor_btn_save": {
+      "en": "Save",
+      "tr": "Kaydet"
+    },
+    "screen_editor_btn_shell_off": {
+      "en": "Remove device frame",
+      "tr": "Cihaz çerçevesini kaldır"
+    },
+    "screen_editor_btn_shell_on": {
+      "en": "Add device frame",
+      "tr": "Cihaz çerçevesi ekle"
+    },
+    "screen_editor_del_description_accessibility": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "screen_editor_delete_dialog_msg": {
+      "en": "Delete this screenshot?",
+      "tr": "Bu ekran görüntüsü silinsin mi?"
+    },
+    "screen_editor_delete_dialog_picture_msg": {
+      "en": "Delete this image now?",
+      "tr": "Bu görüntü silinsin mi?"
+    },
+    "screen_editor_double_click_to_switch_talkback": {
+      "en": "Double tap to switch",
+      "tr": "Değiştirmek için çift dokunun"
+    },
+    "screen_editor_dragging_description_accessibility": {
+      "en": "Dragging…",
+      "tr": "Sürükleniyor…"
+    },
+    "screen_editor_drawing_description_accessibility": {
+      "en": "Drawing…",
+      "tr": "Çiziliyor…"
+    },
+    "screen_editor_edit_description_accessibility": {
+      "en": "Enter text",
+      "tr": "Metin girin"
+    },
+    "screen_editor_end_of_draw_description_accessibility": {
+      "en": "Finish drawing",
+      "tr": "Çizimi bitir"
+    },
+    "screen_editor_finish": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "screen_editor_finish_take_screenshot_talkback": {
+      "en": "Finished taking screenshot",
+      "tr": "Ekran görüntüsü alma işlemi bitti"
+    },
+    "screen_editor_move_talkback": {
+      "en": "Move",
+      "tr": "Taşı"
+    },
+    "screen_editor_moving_description_accessibility": {
+      "en": "Moving…",
+      "tr": "Taşınıyor…"
+    },
+    "screen_editor_rotate_and_zoom_talkback": {
+      "en": "Rotate and zoom",
+      "tr": "Döndür ve yakınlaştır"
+    },
+    "screen_editor_rotate_description_accessibility": {
+      "en": "Rotate",
+      "tr": "Döndür"
+    },
+    "screen_editor_select_description_accessibility": {
+      "en": "%s selected",
+      "tr": "%s seçildi"
+    },
+    "screen_editor_selected_talkback": {
+      "en": "Selected: %s",
+      "tr": "Seçildi: %s"
+    },
+    "screen_editor_shape_box_talkback": {
+      "en": "Shape box",
+      "tr": "Şekil kutusu"
+    },
+    "screen_editor_shell_disallowed_with_crop": {
+      "en": "Can't add device frame to cropped screenshots",
+      "tr": "Kırpılmış ekran görüntülerine cihaz çerçevesi eklenemiyor"
+    },
+    "screen_editor_shell_net_error": {
+      "en": "Connect to the network to download device frame",
+      "tr": "Cihaz çerçevesi indirmek için ağa bağlanın"
+    },
+    "screen_editor_shell_res_downloading": {
+      "en": "Downloading device frame…",
+      "tr": "Cihaz çerçevesi indiriliyor…"
+    },
+    "screen_editor_stop_do_talkback": {
+      "en": "Stop",
+      "tr": "Durdur"
+    },
+    "screen_editor_text_box_talkback": {
+      "en": "Text box",
+      "tr": "Metin kutusu"
+    },
+    "screen_editor_zoom_description_accessibility": {
+      "en": "Zoom",
+      "tr": "Yakınlaştır"
+    },
+    "screen_save_dialog_btn_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "screen_save_dialog_btn_delete": {
+      "en": "Delete screenshot",
+      "tr": "Ekran görüntüsünü sil"
+    },
+    "screen_save_dialog_btn_save": {
+      "en": "Save to Gallery",
+      "tr": "Galeriye kaydet"
+    },
+    "screen_talkback_a_little_large": {
+      "en": "Large",
+      "tr": "Büyük"
+    },
+    "screen_talkback_a_little_small": {
+      "en": "Small",
+      "tr": "Küçük"
+    },
+    "screen_talkback_alpha_adjustment_description": {
+      "en": "Transparency %1$s, swipe left or right with two fingers to adjust.",
+      "tr": "Şeffaflık %1$s, ayarlamak için iki parmağınızla sola veya sağa kaydırın."
+    },
+    "screen_talkback_alpha_x": {
+      "en": "Opacity %s",
+      "tr": "Opaklık %s"
+    },
+    "screen_talkback_color_x": {
+      "en": "Color %d",
+      "tr": "Renk %d"
+    },
+    "screen_talkback_eraser": {
+      "en": "Eraser",
+      "tr": "Silgi"
+    },
+    "screen_talkback_large": {
+      "en": "Extra large",
+      "tr": "Çok büyük"
+    },
+    "screen_talkback_mark": {
+      "en": "Marker",
+      "tr": "İspirtolu kalem"
+    },
+    "screen_talkback_medium": {
+      "en": "Medium",
+      "tr": "Orta"
+    },
+    "screen_talkback_mosaic": {
+      "en": "Mosaic",
+      "tr": "Mozaik"
+    },
+    "screen_talkback_mosaic_size_x": {
+      "en": "Mosaic area: %s",
+      "tr": "Mozaik alan: %s"
+    },
+    "screen_talkback_pen": {
+      "en": "Pen",
+      "tr": "Tükenmez kalem"
+    },
+    "screen_talkback_row_x_column_x": {
+      "en": "Row %1$d. Position %2$d.",
+      "tr": "Sıra %1$d. Pozisyon %2$d."
+    },
+    "screen_talkback_shape": {
+      "en": "Shape",
+      "tr": "Şekil"
+    },
+    "screen_talkback_small": {
+      "en": "Extra small",
+      "tr": "Çok küçük"
+    },
+    "screen_talkback_text": {
+      "en": "Text",
+      "tr": "Metin"
+    },
+    "screenshot_color_selector_column_10_talkback": {
+      "en": "Dark blue %d",
+      "tr": "Koyu mavi %d"
+    },
+    "screenshot_color_selector_column_11_talkback": {
+      "en": "Purple %d",
+      "tr": "Mor %d"
+    },
+    "screenshot_color_selector_column_12_talkback": {
+      "en": "Pink %d",
+      "tr": "Pembe %d"
+    },
+    "screenshot_color_selector_column_13_1_talkback": {
+      "en": "White",
+      "tr": "Beyaz"
+    },
+    "screenshot_color_selector_column_13_7_talkback": {
+      "en": "Black",
+      "tr": "Siyah"
+    },
+    "screenshot_color_selector_column_13_talkback": {
+      "en": "Gray %d",
+      "tr": "Gri %d"
+    },
+    "screenshot_color_selector_column_1_talkback": {
+      "en": "Red %d",
+      "tr": "Kırmızı %d"
+    },
+    "screenshot_color_selector_column_2_talkback": {
+      "en": "Orange-red %d",
+      "tr": "Turuncu-kırmızı %d"
+    },
+    "screenshot_color_selector_column_3_talkback": {
+      "en": "Orange %d",
+      "tr": "Turuncu %d"
+    },
+    "screenshot_color_selector_column_4_talkback": {
+      "en": "Orange-yellow %d",
+      "tr": "Turuncu-sarı %d"
+    },
+    "screenshot_color_selector_column_5_talkback": {
+      "en": "Yellow %d",
+      "tr": "Sarı %d"
+    },
+    "screenshot_color_selector_column_6_talkback": {
+      "en": "Green %d",
+      "tr": "Yeşil %d"
+    },
+    "screenshot_color_selector_column_7_talkback": {
+      "en": "Dark green %d",
+      "tr": "Koyu yeşil %d"
+    },
+    "screenshot_color_selector_column_8_talkback": {
+      "en": "Teal %d",
+      "tr": "Turkuaz %d"
+    },
+    "screenshot_color_selector_column_9_talkback": {
+      "en": "Light blue %d",
+      "tr": "Açık mavi %d"
+    },
+    "screenshot_detected_multiple_template": {
+      "en": "Multiple apps including %1$s have detected this screenshot",
+      "tr": "%1$s dahil birden fazla uygulama bu ekran görüntüsünü algıladı"
+    },
+    "screenshot_detected_template": {
+      "en": "%1$s has detected this screenshot",
+      "tr": "%1$s bu ekran görüntüsünü algıladı"
+    },
+    "screenshot_disabled_secure_window": {
+      "en": "Can't take screenshots on this page",
+      "tr": "Bu sayfada ekran görüntüsü alınamıyor"
+    },
+    "screenshot_double_click_active_talkback": {
+      "en": "Double tap to activate",
+      "tr": "Etkinleştirmek için çift dokunun"
+    },
+    "screenshot_download_talkback": {
+      "en": "Downloading",
+      "tr": "İndiriliyor"
+    },
+    "screenshot_downloaded_failed_talkback": {
+      "en": "Couldn't download",
+      "tr": "İndirilemedi"
+    },
+    "screenshot_downloaded_success_talkback": {
+      "en": "Downloaded successfully",
+      "tr": "Başarıyla indirildi"
+    },
+    "screenshot_downloaded_talkback": {
+      "en": "Downloaded",
+      "tr": "İndirildi"
+    },
+    "screenshot_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "screenshot_failed_in_current_mode": {
+      "en": "Scrolling screenshots aren't supported in this mode",
+      "tr": "Kayan ekran görüntüsü bu modda desteklenmiyor"
+    },
+    "screenshot_failed_in_landscape_mode": {
+      "en": "Can't make scrolling screenshots in landscape mode",
+      "tr": "Manzara modunda ekran görüntüleri kaydırma yapılamıyor"
+    },
+    "screenshot_failed_in_one_hand_mode": {
+      "en": "Can't make scrolling screenshots in one hand mode",
+      "tr": "Kayan ekran görüntüsü Tek el modunda desteklenmiyor"
+    },
+    "screenshot_feedback_txt": {
+      "en": "Feedback",
+      "tr": "Geri bildirim"
+    },
+    "screenshot_insert_failed": {
+      "en": "Couldn't load the screenshot. Take a new one or view the image in the Gallery.",
+      "tr": "Ekran görüntüsü yüklenemedi. Yeni bir ekran görüntüsü alın veya resmi Galeri'de görüntüleyin."
+    },
+    "screenshot_long_screenshot": {
+      "en": "Scroll",
+      "tr": "Kaydır"
+    },
+    "screenshot_partial_screenshot_talkback": {
+      "en": "Partial screenshot",
+      "tr": "Kısmi ekran görüntüsü"
+    },
+    "screenshot_preview": {
+      "en": "Screenshot preview",
+      "tr": "Ekran görüntüsü önizlemesi"
+    },
+    "screenshot_rear": {
+      "en": "Screenshot",
+      "tr": "Ekran görüntüsü"
+    },
+    "screenshot_rear_content": {
+      "en": "Swipe down with three fingers to take a rear display screenshot",
+      "tr": "Arka ekranın ekran görüntüsünü almak için üç parmak ile aşağı kaydırın"
+    },
+    "screenshot_rear_style": {
+      "en": "Screenshot style",
+      "tr": "Ekran görüntüsü tarzı"
+    },
+    "screenshot_rear_title": {
+      "en": "Rear display screenshot",
+      "tr": "Arka ekran ekran görüntüsü"
+    },
+    "screenshot_rear_whole": {
+      "en": "Entire back",
+      "tr": "Tüm arka"
+    },
+    "screenshot_rear_with_shell": {
+      "en": "Screenshot with case",
+      "tr": "Kılıfla ekran görüntüsü"
+    },
+    "screenshot_rear_with_shell_content": {
+      "en": "Display the selected screenshot style",
+      "tr": "Seçili ekran görüntüsü tarzını göster"
+    },
+    "screenshot_rear_zoom": {
+      "en": "Half case",
+      "tr": "Yarım kılıf"
+    },
+    "screenshot_save": {
+      "en": "Save",
+      "tr": "Kaydet"
+    },
+    "screenshot_scroll_annotation_talkback": {
+      "en": "Start scrolling and annotating",
+      "tr": "Kaydırmaya ve açıklama eklemeye başlayın"
+    },
+    "screenshot_send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "screenshot_start_download_talkback": {
+      "en": "Starting to download",
+      "tr": "İndirmeye başlanıyor"
+    },
+    "screenshot_succeed": {
+      "en": "Screenshot captured",
+      "tr": "Ekran görüntüsü alındı"
+    },
+    "screenshot_talkback_enter_editor": {
+      "en": "Open screenshot editor",
+      "tr": "Ekran görüntüsü editörünü aç"
+    },
+    "screenshot_thumbnail": {
+      "en": "Screenshot thumbnail",
+      "tr": "Ekran görüntüsü küçük resmi"
+    },
+    "screenshot_type_button_talkback": {
+      "en": "Button",
+      "tr": "Tuş"
+    },
+    "scroll_annotation": {
+      "en": "Scroll and annotate",
+      "tr": "Kaydırın ve açıklama ekleyin"
+    },
+    "scroll_annotation_btn_quit": {
+      "en": "Exit annotations",
+      "tr": "Ek açıklamalardan çıkış yap"
+    },
+    "scroll_annotation_quit_dialog_picture_msg": {
+      "en": "Save annotations before exiting?",
+      "tr": "Çıkış yapmadan önce ek açıklamalar kaydedilsin mi?"
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "share_and_delete_picture": {
+      "en": "Delete after sharing",
+      "tr": "Paylaştıktan sonra sil"
+    },
+    "share_and_delete_screenshot": {
+      "en": "Delete after sharing",
+      "tr": "Paylaştıktan sonra sil"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "summary_collapsed_preference_list": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "take_screenshot": {
+      "en": "Whole screen",
+      "tr": "Tüm ekran"
+    },
+    "text_append_hint": {
+      "en": "Enter text",
+      "tr": "Metin girin"
+    },
+    "text_edit_dialog_font": {
+      "en": "Font",
+      "tr": "Yazı tipi"
+    },
+    "text_edit_dialog_keyboard": {
+      "en": "Keyboard",
+      "tr": "Klavye"
+    },
+    "text_edit_dialog_style": {
+      "en": "Style",
+      "tr": "Stil"
+    },
+    "text_edit_dialog_style_align_center": {
+      "en": "Center align",
+      "tr": "Ortaya hizala"
+    },
+    "text_edit_dialog_style_align_left": {
+      "en": "Left align",
+      "tr": "Sola hizala"
+    },
+    "text_edit_dialog_style_align_right": {
+      "en": "Right align",
+      "tr": "Sağa hizala"
+    },
+    "text_edit_dialog_style_bold": {
+      "en": "Bold",
+      "tr": "Kalın"
+    },
+    "text_edit_dialog_style_color": {
+      "en": "Color ",
+      "tr": "Renk "
+    },
+    "text_edit_dialog_style_shadow": {
+      "en": "Shadow",
+      "tr": "Gölge"
+    },
+    "text_edit_dialog_style_stroke": {
+      "en": "Outline",
+      "tr": "Ana hat"
+    },
+    "text_edit_dialog_style_toast": {
+      "en": "Can't place outlined text on backdrops",
+      "tr": "Ana hatlarıyla belirtilen metin arka planlara yerleştirilemiyor"
+    },
+    "text_edit_dialog_style_transparent": {
+      "en": "Opacity",
+      "tr": "Opaklık"
+    },
+    "text_item_type_talkback_bubble_circular": {
+      "en": "Speech bubble",
+      "tr": "Konuşma baloncuğu"
+    },
+    "text_item_type_talkback_bubble_none": {
+      "en": "Text field",
+      "tr": "Metin alanı"
+    },
+    "text_item_type_talkback_bubble_oval": {
+      "en": "Oval speech bubble",
+      "tr": "Oval konuşma baloncuğu"
+    },
+    "text_item_type_talkback_bubble_signature": {
+      "en": "Signature",
+      "tr": "İmza"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": "Zamanı ayarla"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "toast_download_with_metered_network_btn_continue": {
+      "en": "Download",
+      "tr": "İndir"
+    },
+    "toast_download_with_metered_network_msg": {
+      "en": "Looks like your device isn't connected to Wi-Fi. Download items using mobile data?",
+      "tr": "Cihazınız Wi-Fi ağına bağlı değil gibi görünüyor. Ögeler mobil veri kullanılarak indirilsin mi?"
+    },
+    "toast_download_with_metered_network_title": {
+      "en": "Data usage warning",
+      "tr": "Veri kullanım uyarısı"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "typography": {
+      "en": "Layout",
+      "tr": "Düzen"
+    },
+    "v7_preference_off": {
+      "en": "OFF",
+      "tr": "KAPALI"
+    },
+    "v7_preference_on": {
+      "en": "ON",
+      "tr": "AÇIK"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "xiao_ai_screen_recognition": {
+      "en": "Screen recognition",
+      "tr": "Ekran tanıma"
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": "Dün"
+    }
+  },
+  "plurals": {
+    "abbrev_a_hour_ago": {
+      "en": {
+        "other": "%d hour ago"
+      },
+      "tr": {
+        "one": "%d saat önce",
+        "other": "%d saat önce"
+      }
+    },
+    "abbrev_half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "abbrev_in_a_hour": {
+      "en": {
+        "other": "In %d hour"
+      },
+      "tr": {
+        "one": "%d saat içinde",
+        "other": "%d saat içinde"
+      }
+    },
+    "abbrev_in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "abbrev_in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "abbrev_in_num_minutes": {
+      "en": {
+        "one": "In %d min",
+        "other": "In %d mins"
+      },
+      "tr": {
+        "one": "%d dk. içerisinde",
+        "other": "%d dk. içerisinde"
+      }
+    },
+    "abbrev_less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "abbrev_num_minutes_ago": {
+      "en": {
+        "one": "%d min ago",
+        "other": "%d mins ago"
+      },
+      "tr": {
+        "one": "%d dk. önce",
+        "other": "%d dk. önce"
+      }
+    },
+    "half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {
+        "one": "1 dakika içerisinde",
+        "other": "%d dakika içerisinde"
+      }
+    },
+    "miuix_appcompat_items_selected": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    }
+  },
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "screenshot",
+    "phase": "phase3_apps",
+    "label": "Ekran Görüntüsü (MiuiScreenshot)",
+    "target_package": "com.miui.screenshot",
+    "apk_path": "work/hyperos4_apks/screenshot.apk"
+  }
+}

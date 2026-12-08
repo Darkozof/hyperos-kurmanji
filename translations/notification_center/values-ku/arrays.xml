@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="drop_down_menu">
+        <item>Li gorî dema wergirtinê rêz bike</item>
+        <item>Li gorî hejmara agahdariyan rêz bike</item>
+        <item>Sepanên ku dikarin agahdariyan nîşan bidin</item>
+        <item>Sepanên ku nikarin agahdariyan nîşan bidin</item>
+    </string-array>
+    <string-array name="guide_des">
+        <item>Ji bo ku di navbera gelek hêmanan de bi lez derbas bibin bitikînin</item>
+        <item>Ji bo nîşandan an veşartina naverokê bi berwarî bişemitînin</item>
+        <item>Ji bo vekirina paceyeke herikbar ji binî ber bi jêr bikişînin</item>
+    </string-array>
+    <string-array name="guide_des_description">
+        <item>Ji bo ku di navbera gelek hêmanan de bi lez derbas bibin bitikînin. Rûpela %1$d ji %2$d. Ji bo guhertina rûpelan bi du tiliyan bi berwarî bişemitînin.</item>
+        <item>Ji bo nîşandan an veşartina naverokê bi berwarî bişemitînin. Rûpela %1$d ji %2$d. Ji bo guhertina rûpelan bi du tiliyan bi berwarî bişemitînin.</item>
+        <item>Ji bo vekirina paceyeke herikbar ji binî ber bi jêr bikişînin. Rûpela %1$d ji %2$d. Ji bo guhertina rûpelan bi du tiliyan bi berwarî bişemitînin.</item>
+    </string-array>
+</resources>

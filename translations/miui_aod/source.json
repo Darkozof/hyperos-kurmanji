@@ -1,0 +1,4984 @@
+{
+  "strings": {
+    "UVI_level_0": {
+      "en": "Low",
+      "tr": "Düşük"
+    },
+    "UVI_level_1": {
+      "en": "Moderate",
+      "tr": "Orta"
+    },
+    "UVI_level_2": {
+      "en": "High",
+      "tr": "Yüksek"
+    },
+    "UVI_level_3": {
+      "en": "Very high",
+      "tr": "Çok yüksek"
+    },
+    "UVI_level_4": {
+      "en": "Extreme",
+      "tr": "Aşırı"
+    },
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_menu_overflow_description": {
+      "en": "More options",
+      "tr": "Diğer seçenekler"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_activity_chooser_view_see_all": {
+      "en": "See all",
+      "tr": "Tümünü göster"
+    },
+    "abc_activitychooserview_choose_application": {
+      "en": "Choose an app",
+      "tr": "Bir uygulama seçin"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_query": {
+      "en": "Search query",
+      "tr": "Arama sorgusu"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_shareactionprovider_share_with": {
+      "en": "Share with",
+      "tr": "Şununla paylaş:"
+    },
+    "abc_shareactionprovider_share_with_application": {
+      "en": "Share with %s",
+      "tr": "%s ile paylaş"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "above_image": {
+      "en": "Up",
+      "tr": "Yukarı"
+    },
+    "accessibility_battery_level": {
+      "en": "Battery %d percent.",
+      "tr": "Pil yüzdesi: %d."
+    },
+    "accessibility_battery_level_charging": {
+      "en": "Battery charging, %d percent.",
+      "tr": "Pil şarj oluyor, yüzde %d."
+    },
+    "accessibility_sliding_button_state_description_off": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "accessibility_sliding_button_state_description_on": {
+      "en": "Turned on",
+      "tr": "Açıldı"
+    },
+    "accessibility_tab_state_description_unselect": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "add_custom_image": {
+      "en": "Custom image",
+      "tr": "Özel resim"
+    },
+    "add_from_local": {
+      "en": "Select image",
+      "tr": "Resim seç"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "air_quality_index_abbreviation": {
+      "en": "AQI",
+      "tr": "HKE"
+    },
+    "align_center_horizontally": {
+      "en": "Horizontal and center aligned",
+      "tr": "Yatay ve ortaya hizalanmış"
+    },
+    "align_center_vertically": {
+      "en": "Stacked and center aligned",
+      "tr": "Yığınlanmış ve ortaya hizalanmış"
+    },
+    "align_left_horizontally": {
+      "en": "Horizontal and left aligned",
+      "tr": "Yatay ve sola hizalanmış"
+    },
+    "align_left_vertically": {
+      "en": "Stacked and left aligned",
+      "tr": "Yığınlanmış ve sola hizalanmış"
+    },
+    "align_right_horizontally": {
+      "en": "Horizontal and right aligned",
+      "tr": "Yatay ve sağa hizalanmış"
+    },
+    "align_right_vertically": {
+      "en": "Stacked and right aligned",
+      "tr": "Yığınlanmış ve sağa hizalanmış"
+    },
+    "align_type": {
+      "en": "Align",
+      "tr": "Hiza"
+    },
+    "always_style": {
+      "en": "Always",
+      "tr": "Her zaman"
+    },
+    "always_style_symmary": {
+      "en": "Consumes more power",
+      "tr": "Daha fazla güç tüketir"
+    },
+    "always_style_symmary_new": {
+      "en": "Increases power consumption",
+      "tr": "Güç tüketimini arttırır"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "ambient_display_screen_title": {
+      "en": "Always-on display",
+      "tr": "Her zaman açık ekran"
+    },
+    "ambient_display_screen_title_sp": {
+      "en": "Ambient display",
+      "tr": "Ortam ekranı"
+    },
+    "ambient_display_screen_title_summary": {
+      "en": "Set the inner screen style. The outer screen will keep its Lock screen style.",
+      "tr": "İç ekran stilini ayarlayın. Dış ekran Kilit ekranı stilini koruyacaktır."
+    },
+    "animation_clock_panel": {
+      "en": "Wave dial",
+      "tr": "Dalga arama"
+    },
+    "animation_clock_panel1": {
+      "en": "Blue and pink spiral clock",
+      "tr": "Mavi ve pembe spiral saat"
+    },
+    "animation_clock_panel2": {
+      "en": "Light blue spiral clock",
+      "tr": "Açık mavi spiral saat"
+    },
+    "animation_clock_panel3": {
+      "en": "Orange spiral clock",
+      "tr": "Turuncu spiral saat"
+    },
+    "animation_clock_panel4": {
+      "en": "Blue and purple spiral clock",
+      "tr": "Mavi ve mor spiral saat"
+    },
+    "aod_app_name": {
+      "en": "Always-on display and Lock screen editor",
+      "tr": "Her zaman açık ekran ve Kilit ekranı düzenleyici"
+    },
+    "aod_close_color_inversion": {
+      "en": "This feature can't be combined with color inversion. Turn off color inversion first.",
+      "tr": "Bu özellik, renk ters çevirme ile birlikte kullanılamaz. Önce renk ters çevirme özelliğini kapatın."
+    },
+    "aod_component": {
+      "en": "Displayed items",
+      "tr": "Ögeler görüntülendi"
+    },
+    "aod_failure_reason_invalid_value": {
+      "en": "Invalid value",
+      "tr": "Invalid value"
+    },
+    "aod_failure_reason_not_support": {
+      "en": "The current device model does not support theme switching.",
+      "tr": "The current device model does not support theme switching."
+    },
+    "aod_failure_reason_precondition_not_met": {
+      "en": "Requirements not met.",
+      "tr": "Requirements not met."
+    },
+    "aod_find_more": {
+      "en": "More options",
+      "tr": "Daha fazla seçenek"
+    },
+    "aod_gradient_1": {
+      "en": "Light blue and teal gradient",
+      "tr": "Açık mavi ve turkuaz degrade"
+    },
+    "aod_gradient_10": {
+      "en": "Pink, orange, and purple gradient",
+      "tr": "Pembe, turuncu ve mor degrade"
+    },
+    "aod_gradient_11": {
+      "en": "Mint gradient",
+      "tr": "Mint gradyen"
+    },
+    "aod_gradient_2": {
+      "en": "Pink and purple gradient",
+      "tr": "Pembe ve mor degrade"
+    },
+    "aod_gradient_3": {
+      "en": "Light and dark blue gradient",
+      "tr": "Açık ve koyu mavi degrade"
+    },
+    "aod_gradient_4": {
+      "en": "Pink, purple, and blue gradient",
+      "tr": "Pembe, mor ve mavi degrade"
+    },
+    "aod_gradient_5": {
+      "en": "Orange, pink, and red gradient",
+      "tr": "Turuncu, pembe ve kırmızı degrade"
+    },
+    "aod_gradient_5_1": {
+      "en": "Lavender, pink, and red gradient",
+      "tr": "Lavanta, pembe ve kırmızı degrade"
+    },
+    "aod_gradient_6": {
+      "en": "Mint green and blue gradient",
+      "tr": "Mint yeşili ve mavi degrade"
+    },
+    "aod_gradient_6_1": {
+      "en": "Blue and purple gradient",
+      "tr": "Mavi ve mor degrade"
+    },
+    "aod_gradient_7": {
+      "en": "Light yellow and green gradient",
+      "tr": "Açık sarı ve yeşil degrade"
+    },
+    "aod_gradient_8": {
+      "en": "Light yellow gradient",
+      "tr": "Açık sarı degrade"
+    },
+    "aod_gradient_9": {
+      "en": "Orange and yellow gradient",
+      "tr": "Turuncu ve sarı degrade"
+    },
+    "aod_lock_screen_date": {
+      "en": "EE, MMMM d",
+      "tr": "d MMMM, EE"
+    },
+    "aod_lock_screen_date_12": {
+      "en": "EE, MMMM d",
+      "tr": "d MMMM, EE"
+    },
+    "aod_lock_screen_date_smartcover": {
+      "en": "EE\n      MM/dd",
+      "tr": "dd/MM\n      EE"
+    },
+    "aod_lock_screen_date_smartcover_b": {
+      "en": "EE MM/dd",
+      "tr": "dd/MM EE"
+    },
+    "aod_mode_preview": {
+      "en": "Preview",
+      "tr": "Önizleme"
+    },
+    "aod_mode_style": {
+      "en": "Clock style and background",
+      "tr": "Saat stili ve arka planı"
+    },
+    "aod_mode_style_title": {
+      "en": "More options",
+      "tr": "Daha fazla seçenek"
+    },
+    "aod_mode_summary": {
+      "en": "Display clock, date, notifications, and background images when the screen is off",
+      "tr": "Ekran kapalıyken saati, tarihi, bildirimleri ve arka plan resimlerini görüntüle"
+    },
+    "aod_mode_time_summary": {
+      "en": "Schedule time to turn Always on mode on and off",
+      "tr": "Her zaman açık modunun açılıp kapatılacağı zamanı planlayın"
+    },
+    "aod_mode_time_title": {
+      "en": "Schedule",
+      "tr": "Program"
+    },
+    "aod_mode_title": {
+      "en": "Always-on display",
+      "tr": "Her zaman açık ekran"
+    },
+    "aod_multi_window_not_support": {
+      "en": "This action isn't supported in Split screen",
+      "tr": "Bu eylem Ekran bölme'de desteklenmiyor"
+    },
+    "aod_preview_title": {
+      "en": "Preview",
+      "tr": "Önizleme"
+    },
+    "aod_pure_color_1": {
+      "en": "White",
+      "tr": "Beyaz"
+    },
+    "aod_pure_color_10": {
+      "en": "Light blue-green",
+      "tr": "Açık mavi-yeşil"
+    },
+    "aod_pure_color_11": {
+      "en": "Light sky blue",
+      "tr": "Açık gök mavisi"
+    },
+    "aod_pure_color_12": {
+      "en": "Sky blue",
+      "tr": "Gök mavisi"
+    },
+    "aod_pure_color_13": {
+      "en": "Light blue",
+      "tr": "Açık mavi"
+    },
+    "aod_pure_color_14": {
+      "en": "Light blue-gray",
+      "tr": "Açık mavi-gri"
+    },
+    "aod_pure_color_15": {
+      "en": "Blue-purple",
+      "tr": "Mavi-mor"
+    },
+    "aod_pure_color_16": {
+      "en": "Lavender",
+      "tr": "Lavanta"
+    },
+    "aod_pure_color_17": {
+      "en": "Light purple",
+      "tr": "Açık mor"
+    },
+    "aod_pure_color_18": {
+      "en": "Light pink",
+      "tr": "Açık pembe"
+    },
+    "aod_pure_color_19": {
+      "en": "Pink",
+      "tr": "Pembe"
+    },
+    "aod_pure_color_2": {
+      "en": "Red-orange",
+      "tr": "Kırmızı-turuncu"
+    },
+    "aod_pure_color_20": {
+      "en": "Rose",
+      "tr": "Gül"
+    },
+    "aod_pure_color_3": {
+      "en": "Light coral",
+      "tr": "Açık mercan"
+    },
+    "aod_pure_color_4": {
+      "en": "Light orange",
+      "tr": "Açık turuncu"
+    },
+    "aod_pure_color_5": {
+      "en": "Yellow-orange",
+      "tr": "Sarı-turuncu"
+    },
+    "aod_pure_color_6": {
+      "en": "Light yellow",
+      "tr": "Açık sarı"
+    },
+    "aod_pure_color_7": {
+      "en": "Yellow-green",
+      "tr": "Sarı-yeşil"
+    },
+    "aod_pure_color_8": {
+      "en": "Light green",
+      "tr": "Açık yeşil"
+    },
+    "aod_pure_color_9": {
+      "en": "Green",
+      "tr": "Yeşil"
+    },
+    "aod_resting_screen_define": {
+      "en": "Custom",
+      "tr": "Özel"
+    },
+    "aod_resting_screen_same_to_lock": {
+      "en": "Same as Lock screen",
+      "tr": "Kilit ekranı ile aynı"
+    },
+    "aod_resting_screen_style_title": {
+      "en": "Theme",
+      "tr": "Tema"
+    },
+    "aod_setting_fold_full_aod_summary": {
+      "en": "This style can only be used on outer screen",
+      "tr": "Bu stil yalnızca dış ekranda kullanılabilir"
+    },
+    "aod_setting_pad_des2": {
+      "en": "Clock color will match that of your wallpaper",
+      "tr": "Saat rengi duvar kağıdınızın rengiyle uyumlu olacak"
+    },
+    "aod_show_date_and_time": {
+      "en": "Show date and time",
+      "tr": "Tarih ve zamanı göster"
+    },
+    "aod_show_mode_title_des_pad": {
+      "en": "Always show when charging",
+      "tr": "Şarj olurken her zaman göster"
+    },
+    "aod_show_style_title": {
+      "en": "Display items",
+      "tr": "Ögeleri görüntüle"
+    },
+    "aod_show_title_des_pad": {
+      "en": "Turn the screen off when the device detects someone looking at it. This may increase power consumption.",
+      "tr": "Cihaz birinin ona baktığını algıladığında ekranı kapatın. Bu güç tüketimini arttırabilir."
+    },
+    "aod_show_widget_date": {
+      "en": "Show date",
+      "tr": "Tarihi göster"
+    },
+    "aod_style": {
+      "en": "Theme",
+      "tr": "Tema"
+    },
+    "aod_theme_store": {
+      "en": "Always-on display themes",
+      "tr": "Her zaman açık ekran temaları"
+    },
+    "aod_to_close": {
+      "en": "Turn off",
+      "tr": "Kapat"
+    },
+    "apply": {
+      "en": "Apply",
+      "tr": "Uygula"
+    },
+    "apply_succeed": {
+      "en": "Applied successfully",
+      "tr": "Başarıyla uygulandı"
+    },
+    "aqi_format": {
+      "en": "AQI %s",
+      "tr": "HKE %s"
+    },
+    "aqi_format_desc": {
+      "en": "Air quality index: %s",
+      "tr": "Hava Kalite İndeksi: %s"
+    },
+    "background_icon": {
+      "en": "Background",
+      "tr": "Arka plan"
+    },
+    "battery_level": {
+      "en": "%d%%",
+      "tr": "%%%d"
+    },
+    "battery_level_rtl": {
+      "en": "%%%d",
+      "tr": "%%%d"
+    },
+    "below_image": {
+      "en": "Down",
+      "tr": "Aşağı"
+    },
+    "bold_font": {
+      "en": "Bold font",
+      "tr": "Kalın yazı tipi"
+    },
+    "bottomsheet_action_collapse": {
+      "en": "Collapse the bottom sheet",
+      "tr": "Alt sayfayı daralt"
+    },
+    "bottomsheet_action_expand": {
+      "en": "Expand the bottom sheet",
+      "tr": "Alt sayfayı genişlet"
+    },
+    "bottomsheet_action_expand_halfway": {
+      "en": "Expand halfway",
+      "tr": "Yarım genişlet"
+    },
+    "bottomsheet_drag_handle_clicked": {
+      "en": "Drag handle double-tapped",
+      "tr": "Sürükleme tutamacına iki kez dokunuldu"
+    },
+    "bottomsheet_drag_handle_content_description": {
+      "en": "Drag handle",
+      "tr": "Sürükleme tutamacı"
+    },
+    "btn_know": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "calendar_date_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "calendar_date_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "call_notification_answer_action": {
+      "en": "Answer",
+      "tr": "Yanıtla"
+    },
+    "call_notification_answer_video_action": {
+      "en": "Video",
+      "tr": "Video"
+    },
+    "call_notification_decline_action": {
+      "en": "Decline",
+      "tr": "Reddet"
+    },
+    "call_notification_hang_up_action": {
+      "en": "Hang Up",
+      "tr": "Kapat"
+    },
+    "call_notification_incoming_text": {
+      "en": "Incoming call",
+      "tr": "Gelen arama"
+    },
+    "call_notification_ongoing_text": {
+      "en": "Ongoing call",
+      "tr": "Devam eden arama"
+    },
+    "call_notification_screening_text": {
+      "en": "Screening an incoming call",
+      "tr": "Gelen arama süzülüyor"
+    },
+    "cancel": {
+      "en": "Cancel",
+      "tr": "İptal et"
+    },
+    "center_horizon": {
+      "en": "Horizontal center",
+      "tr": "Yatay orta"
+    },
+    "center_vertical": {
+      "en": "Vertical center",
+      "tr": "Dikey orta"
+    },
+    "change_picture": {
+      "en": "Change image",
+      "tr": "Görüntüyü değiştir"
+    },
+    "character_counter_content_description": {
+      "en": "Characters entered %1$d of %2$d",
+      "tr": "Girilen karakter: %1$d / %2$d"
+    },
+    "character_counter_overflowed_content_description": {
+      "en": "Character limit exceeded %1$d of %2$d",
+      "tr": "Karakter sınırı aşıldı %1$d / %2$d"
+    },
+    "choose_aod_style": {
+      "en": "Select theme",
+      "tr": "Tema seç"
+    },
+    "chosen_picture": {
+      "en": "Select background",
+      "tr": "Arkaplan seç"
+    },
+    "classic_calendar_day_of_week_format": {
+      "en": "EE",
+      "tr": "EE"
+    },
+    "classic_calendar_month_of_year_format": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "clear_text_end_icon_content_description": {
+      "en": "Clear text",
+      "tr": "Metni temizle"
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": "Temizle"
+    },
+    "clock_panel_icon": {
+      "en": "Clock face",
+      "tr": "Saat arayüzü"
+    },
+    "clock_style_static_1": {
+      "en": "Bold line dial",
+      "tr": "Kalın hat kadranı"
+    },
+    "clock_style_static_2": {
+      "en": "Dot dial",
+      "tr": "Nokta kadranı"
+    },
+    "clock_style_static_3": {
+      "en": "Dot and line dial",
+      "tr": "Nokta ve hat kadranı"
+    },
+    "clock_style_static_4": {
+      "en": "Number dial",
+      "tr": "Numara kadranı"
+    },
+    "clock_style_static_5": {
+      "en": "Dual ring dial",
+      "tr": "Çift halkalı kadran"
+    },
+    "clock_style_static_6": {
+      "en": "Fine line dial",
+      "tr": "İnce hat kadranı"
+    },
+    "clock_style_static_7": {
+      "en": "Short line dial",
+      "tr": "Kısa hat kadranı"
+    },
+    "close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "color_change_with_time_description": {
+      "en": "Change text color automatically over time",
+      "tr": "Metin rengini zamanla otomatik olarak değiştir"
+    },
+    "color_change_with_time_title": {
+      "en": "Change color automatically",
+      "tr": "Otomatik olarak renk değiştir"
+    },
+    "component_battery": {
+      "en": "Battery",
+      "tr": "Pil"
+    },
+    "component_date_time": {
+      "en": "Date and time",
+      "tr": "Tarih ve saat"
+    },
+    "component_lunar": {
+      "en": "Traditional Chinese calendar",
+      "tr": "Geleneksel Çin takvimi"
+    },
+    "component_notification": {
+      "en": "Notifications",
+      "tr": "Bildirimler"
+    },
+    "component_step": {
+      "en": "Steps",
+      "tr": "Adım"
+    },
+    "continue_to_use": {
+      "en": "Continue",
+      "tr": "Devam et"
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "custom_image": {
+      "en": "Custom image",
+      "tr": "Özel resim"
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": "Çin Geleneksel Takvimi"
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": "Tarih ve saati ayarla"
+    },
+    "deep_space_planet": {
+      "en": "Outer space",
+      "tr": "Dış uzay"
+    },
+    "deep_space_planet_des": {
+      "en": "This theme reflects the light changes happening around you during the day. Sunrises and sunsets are also synced with your location.",
+      "tr": "Bu tema, gün boyunca etrafınızda meydana gelen ışık değişimlerini yansıtır. Bu temadaki gün doğumları ve gün batımları konumunuz ile senkronize edilir."
+    },
+    "default_clock_style": {
+      "en": "Unknown dial",
+      "tr": "Bilinmeyen kadran"
+    },
+    "delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "description_aod_display_mode": {
+      "en": "AOD display mode: style selection, scheduled time range, and battery saver.",
+      "tr": "AOD display mode: style selection, scheduled time range, and battery saver."
+    },
+    "description_aod_notification": {
+      "en": "AOD notification light effect animation style settings.",
+      "tr": "AOD notification light effect animation style settings."
+    },
+    "description_aod_state": {
+      "en": "AOD main settings: global AOD switch and full-screen theme mode.",
+      "tr": "AOD main settings: global AOD switch and full-screen theme mode."
+    },
+    "description_aod_state_pad": {
+      "en": "AOD main settings for this tablet: the global AOD on/off switch and an 'always show when charging' toggle. This tablet has NO separate AOD display-mode page (no style selection / scheduled time); requests to open or jump to an AOD display-mode page are NOT supported on this device.",
+      "tr": "AOD main settings for this tablet: the global AOD on/off switch and an 'always show when charging' toggle. This tablet has NO separate AOD display-mode page (no style selection / scheduled time); requests to open or jump to an AOD display-mode page are NOT supported on this device."
+    },
+    "digital_clock": {
+      "en": "Digital",
+      "tr": "Dijital"
+    },
+    "disable_aod_in_power_save_mode": {
+      "en": "Turn off when Battery saver is on",
+      "tr": "Pil tasarrufu açıldığında kapat"
+    },
+    "disable_aod_in_power_save_mode_summary": {
+      "en": "Don't display items to save power",
+      "tr": "Güçten tasarruf etmek için ögeleri görüntüleme"
+    },
+    "dual_clock_tip": {
+      "en": "Dual clock is on. Tap to open Settings.",
+      "tr": "Çift saat açık. Ayarları açmak için dokunun."
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "error_a11y_label": {
+      "en": "Error: invalid",
+      "tr": "Hata: geçersiz"
+    },
+    "error_icon_content_description": {
+      "en": "Error",
+      "tr": "Hata"
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "expand_button_title": {
+      "en": "Advanced",
+      "tr": "Gelişmiş"
+    },
+    "exposed_dropdown_menu_content_description": {
+      "en": "Show dropdown menu",
+      "tr": "Açılır menüyü göster"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "font_thickness": {
+      "en": "Bold font",
+      "tr": "Kalın yazı tipi"
+    },
+    "format_day_desc": {
+      "en": "Day of the month: %s",
+      "tr": "Ayın günü: %s"
+    },
+    "format_day_week_desc": {
+      "en": "Day of the month: %1$s, %2$s",
+      "tr": "Ayın günü: %1$s, %2$s"
+    },
+    "format_lunar_calendar_month_day_desc": {
+      "en": "Date according to the traditional Chinese calendar: %s",
+      "tr": "Geleneksel Çin takvimine göre tarih: %s"
+    },
+    "format_minute_desc": {
+      "en": "%s",
+      "tr": "%s"
+    },
+    "format_month_and_day": {
+      "en": "%1$s/%2$s",
+      "tr": "%1$s/%2$s"
+    },
+    "format_month_day_desc": {
+      "en": "%1$s %2$s",
+      "tr": "%1$s %2$s"
+    },
+    "format_month_day_lunar_calendar_month_day_desc": {
+      "en": "%1$s %2$s, date according to the traditional Chinese calendar: %3$s, holiday: %4$s",
+      "tr": "%1$s %2$s, geleneksel Çin takvimine göre tarih: %3$s, holiday: %4$s"
+    },
+    "format_month_day_style1": {
+      "en": "MMM/d",
+      "tr": "d/MMM"
+    },
+    "format_month_day_style2": {
+      "en": "M/d",
+      "tr": "d/M"
+    },
+    "format_month_day_style_interactive_pets": {
+      "en": "M/d",
+      "tr": "d/M"
+    },
+    "format_month_day_week": {
+      "en": "MMM dd, EEE",
+      "tr": "EEE, dd MMM"
+    },
+    "format_month_day_week_desc": {
+      "en": "%1$s %2$s, %3$s",
+      "tr": "%1$s %2$s, %3$s"
+    },
+    "format_month_day_week_lunar_calendar_month_day_desc": {
+      "en": "%1$s %2$s, %3$s, date according to the traditional Chinese calendar: %4$s",
+      "tr": "%1$s %2$s, %3$s, geleneksel Çin takvimine göre tarih: %4$s"
+    },
+    "format_month_day_week_solar_desc": {
+      "en": "%1$s %2$s, %3$s, holiday: %4$s",
+      "tr": "%1$s %2$s, %3$s, tatil: %4$s"
+    },
+    "format_number_hour_desc": {
+      "en": "%s",
+      "tr": "%s"
+    },
+    "format_week_day_style1": {
+      "en": "EE d",
+      "tr": "d EE"
+    },
+    "format_week_day_style1_desc": {
+      "en": "%1$s, day of the month: %2$s",
+      "tr": "%1$s, ayın günü: %2$s"
+    },
+    "format_week_day_style2": {
+      "en": "dd EE",
+      "tr": ""
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "full_aod_not_support_reason_depth_video": {
+      "en": "Can't set same style as Lock screen when using video depth effect",
+      "tr": "Video derinlik efekti kullanılıyorken Kilit ekranıyla aynı stil ayarlanamıyor"
+    },
+    "full_aod_not_support_reason_super_wallpaper": {
+      "en": "Always-on display with Super wallpapers can't be consistent with Lock screen",
+      "tr": "Süper duvar kağıtlarının olduğu her zaman açık ekran Kilit ekranı ile uyumlu olmayabilir"
+    },
+    "full_aod_not_support_reason_template": {
+      "en": "Always-on display with doodles can't be consistent with Lock screen",
+      "tr": "Karalamaların olduğu her zaman açık ekran Kilit ekranı ile uyumlu olmayabilir"
+    },
+    "full_aod_not_support_reason_third_theme": {
+      "en": "Always-on display with third party themes can't be consistent with Lock screen",
+      "tr": "Süper duvar temaların olduğu her zaman açık ekran Kilit ekranı ile uyumlu olmayabilir"
+    },
+    "full_aod_not_support_reason_third_wallpaper": {
+      "en": "Always-on display with third party wallpapers can't be consistent with Lock screen",
+      "tr": "Üçüncü taraf duvar kağıtlarının olduğu her zaman açık ekran Kilit ekranı ile uyumlu olmayabilir"
+    },
+    "full_aod_not_support_toast_notification": {
+      "en": "Current Always-on display theme doesn't support using notification effects",
+      "tr": "Mevcut her zaman açık ekran teması, bildirim efektlerini kullanmayı desteklemiyor"
+    },
+    "health_chart_calories_schedule_format_desc": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "health_chart_calories_unit": {
+      "en": "Calories",
+      "tr": "Kalori"
+    },
+    "health_chart_sleep_time_format": {
+      "en": "%1$sh %2$sm",
+      "tr": "%1$ssa. %2$sdk."
+    },
+    "health_chart_sleep_time_good": {
+      "en": "Sufficient",
+      "tr": "Yeterli"
+    },
+    "health_chart_sleep_time_low": {
+      "en": "Insufficient",
+      "tr": "Yetersiz"
+    },
+    "health_chart_sleep_time_normal": {
+      "en": "Normal",
+      "tr": "Normal"
+    },
+    "health_chart_sleep_time_very_good": {
+      "en": "Good",
+      "tr": "İyi"
+    },
+    "health_chart_sport_time_schedule_format_desc": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "health_chart_stand_schedule_format_desc": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "health_chart_step_count_schedule_format_desc": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "health_chart_step_count_unit": {
+      "en": "Steps",
+      "tr": "Adım"
+    },
+    "health_no_data": {
+      "en": "No health data",
+      "tr": "Sağlık verisi yok"
+    },
+    "health_sleep_desc": {
+      "en": "Sleep duration %1$s, sleep quality: %2$s",
+      "tr": "Uyku süresi %1$s, uyku kalitesi: %2$s"
+    },
+    "hint_text_aod_battery_saver": {
+      "en": "Boolean. When true, AOD is automatically disabled during Battery Saver mode.",
+      "tr": "Boolean. When true, AOD is automatically disabled during Battery Saver mode."
+    },
+    "hint_text_aod_charging_always": {
+      "en": "Boolean (tablet only). The 'always show when charging' toggle. When true, AOD stays on while charging; when false, AOD shows only when looking at the screen. Requires AOD_SWITCH enabled. This is NOT a display-mode page and does not support jumping to one.",
+      "tr": "Boolean (tablet only). The 'always show when charging' toggle. When true, AOD stays on while charging; when false, AOD shows only when looking at the screen. Requires AOD_SWITCH enabled. This is NOT a display-mode page and does not support jumping to one."
+    },
+    "hint_text_aod_display_items_scheduled": {
+      "en": "Schedule time range for AOD.Format: startTime:HH:mm,endTime:HH:mm. Omit value to keep current. Range: 00:00 to 23:59. Requires AOD enabled and scheduled mode active.",
+      "tr": "Schedule time range for AOD.Format: startTime:HH:mm,endTime:HH:mm. Omit value to keep current. Range: 00:00 to 23:59. Requires AOD enabled and scheduled mode active."
+    },
+    "hint_text_aod_display_items_style": {
+      "en": "AOD display mode. Values: 0=temporary(10s after tap), 1=scheduled, 2=always, 3=smart. Requires AOD_SWITCH enabled.",
+      "tr": "AOD display mode. Values: 0=temporary(10s after tap), 1=scheduled, 2=always, 3=smart. Requires AOD_SWITCH enabled."
+    },
+    "hint_text_aod_fullscreen": {
+      "en": "AOD fullscreen theme style. Values: 0=custom, 1=same as lock screen.",
+      "tr": "AOD fullscreen theme style. Values: 0=custom, 1=same as lock screen."
+    },
+    "hint_text_aod_notification": {
+      "en": "It contains animation effect for AOD.",
+      "tr": "It contains animation effect for AOD."
+    },
+    "hint_text_aod_switch": {
+      "en": "Boolean. Global AOD toggle. All other AOD settings depend on this being enabled.",
+      "tr": "Boolean. Global AOD toggle. All other AOD settings depend on this being enabled."
+    },
+    "horizontal_clock": {
+      "en": "Horizontal clock",
+      "tr": "Yatay saat"
+    },
+    "humidity_format": {
+      "en": "Humidity %s",
+      "tr": "Nem %s"
+    },
+    "humidity_format_with_unit": {
+      "en": "%s",
+      "tr": "%s"
+    },
+    "icon_content_description": {
+      "en": "Dialog Icon",
+      "tr": "İletişim kutusu simgesi"
+    },
+    "item_view_role_description": {
+      "en": "Tab",
+      "tr": "Sekme"
+    },
+    "keyguard_shortcut_empty": {
+      "en": "None",
+      "tr": "Hiçbiri"
+    },
+    "keyguard_shortcut_open_failed": {
+      "en": "Couldn't launch app. Try again.",
+      "tr": "Uygulama başlatılamadı. Tekrar deneyin."
+    },
+    "keyguard_shortcut_slide_enter": {
+      "en": "Slide to open",
+      "tr": "Açmak için kaydırın"
+    },
+    "keyguard_shortcut_tab_left": {
+      "en": "Left",
+      "tr": "Sol"
+    },
+    "keyguard_shortcut_tab_right": {
+      "en": "Right",
+      "tr": "Sağ"
+    },
+    "keyguard_shortcut_title": {
+      "en": "Shortcuts",
+      "tr": "Kısayollar"
+    },
+    "kg_activity_label": {
+      "en": "Edit Lock screen",
+      "tr": "Kilit ekranını düzenle"
+    },
+    "kg_allinone_drag_bottom": {
+      "en": "Drag the bottom of the clock to adjust its height",
+      "tr": "Saatin yüksekliğini ayarlamak için saatin alt kısmını sürükleyin"
+    },
+    "kg_allinone_drag_corner": {
+      "en": "Drag the bottom right corner of the clock to resize",
+      "tr": "Saatin sağ alt köşesini sürükleyerek yeniden boyutlandırın"
+    },
+    "kg_allinone_font_type_MiHaus": {
+      "en": "MiHaus",
+      "tr": "MiHaus"
+    },
+    "kg_allinone_font_type_MiSans_RC": {
+      "en": "MiSans (Heiti)",
+      "tr": "MiSans (Heiti)"
+    },
+    "kg_allinone_font_type_MiSans_Rounded": {
+      "en": "MiSans (Rounded)",
+      "tr": "MiSans (Yuvarlak)"
+    },
+    "kg_allinone_font_type_MiSans_Square": {
+      "en": "MiSans (Square)",
+      "tr": "MiSans (Kare)"
+    },
+    "kg_allinone_font_type_MiSerif": {
+      "en": "Serif",
+      "tr": "Serif"
+    },
+    "kg_allinone_hollow_not_support_current_font": {
+      "en": "This font doesn't support outline styles",
+      "tr": "Bu yazı tipi anahat stillerini desteklemiyor"
+    },
+    "kg_allinone_hollow_not_support_current_style": {
+      "en": "Current font style, size, and weight don't support outline styles",
+      "tr": "Mevcut yazı tipi, boyutu ve ağırlığı anahat stillerini desteklemiyor"
+    },
+    "kg_allinone_hollow_style_both": {
+      "en": "Hours and minutes: Outlined",
+      "tr": "Saat ve dakika: Belirtilmiş"
+    },
+    "kg_allinone_hollow_style_hour": {
+      "en": "Hours: Outlined. Minutes: Solid.",
+      "tr": "Saat: Belirtilmiş. Dakika: Kesin."
+    },
+    "kg_allinone_hollow_style_minute": {
+      "en": "Hours: Solid. Minutes: Outlined.",
+      "tr": "Saat: Kesin. Dakika: Belirtilmiş."
+    },
+    "kg_allinone_hollow_style_none": {
+      "en": "Hours and minutes: Solid",
+      "tr": "Saat ve dakika: Kesin"
+    },
+    "kg_allinone_hollow_style_title": {
+      "en": "Outline style",
+      "tr": "Anahat stili"
+    },
+    "kg_allinone_transparency_name": {
+      "en": "Clock transparency",
+      "tr": "Saat şeffaflığı"
+    },
+    "kg_allinone_transparency_title": {
+      "en": "Transparency",
+      "tr": "Şeffaflık"
+    },
+    "kg_allinone_weight_title": {
+      "en": "Font weight",
+      "tr": "Yazı tipi ağırlığı"
+    },
+    "kg_aod_settings_depth_video_toast": {
+      "en": "Only custom Always-on display is supported when using depth effect",
+      "tr": "Derinlik efekti kullanılırken yalnızca özel Her zaman açık ekran desteklenir"
+    },
+    "kg_apply": {
+      "en": "Apply",
+      "tr": "Uygula"
+    },
+    "kg_apply_dialog_desktop_preview": {
+      "en": "Home screen preview",
+      "tr": "Ana ekran önizlemesi"
+    },
+    "kg_apply_to_all_alert_dialog_negative_text": {
+      "en": "Only Lock screen",
+      "tr": "Yalnızca Kilit ekranı"
+    },
+    "kg_apply_to_all_alert_dialog_positive_text": {
+      "en": "Apply to both",
+      "tr": "İkisine de uygula"
+    },
+    "kg_apply_to_all_alert_dialog_title": {
+      "en": "Apply this wallpaper to Home screen as well?",
+      "tr": "Bu duvar kağıdı Ana ekrana da uygulansın mı?"
+    },
+    "kg_apply_to_aod_alert_dialog_negative_text": {
+      "en": "No thanks",
+      "tr": "Hayır, teşekkürler"
+    },
+    "kg_apply_to_aod_alert_dialog_positive_text": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "kg_apply_to_aod_alert_dialog_title": {
+      "en": "Turn on Always-on display as well?",
+      "tr": "Her zaman açık ekran da açılsın mı?"
+    },
+    "kg_applying": {
+      "en": "Applying…",
+      "tr": "Uygulanıyor…"
+    },
+    "kg_cancel": {
+      "en": "Exit",
+      "tr": "Çıkış"
+    },
+    "kg_capsule_button_text_finish": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "kg_choose_video_dialog_invalid_default_message": {
+      "en": "This video isn't supported.",
+      "tr": "Bu video desteklenmiyor."
+    },
+    "kg_choose_video_dialog_invalid_direction_title": {
+      "en": "Horizontal videos aren't supported.",
+      "tr": "Yatay videolar desteklenmiyor."
+    },
+    "kg_choose_video_dialog_invalid_format_message": {
+      "en": "Only non-HDR *.mp4 and *.mov files are supported.",
+      "tr": "Yalnızca HDR *.mp4 ve *.mov olmayan dosyalar deteklenir."
+    },
+    "kg_choose_video_dialog_invalid_format_title": {
+      "en": "Unsupported video format",
+      "tr": "Desteklenmeyen video biçimi"
+    },
+    "kg_choose_video_dialog_invalid_unsupport_video_message": {
+      "en": "The video's resolution is too high. 4K, 8K, and Dolby videos can't be set as video wallpapers.",
+      "tr": "Video çözünürlüğü çok yüksek. 4K, 8K ve Dolby videolar, video duvar kağıtları olarak ayarlanamaz."
+    },
+    "kg_classic_align_label": {
+      "en": "Alignment",
+      "tr": "Hizalama"
+    },
+    "kg_classic_font_type_handwriting_bold": {
+      "en": "Handwritten bold",
+      "tr": "El yazısı kalın"
+    },
+    "kg_classic_font_type_misans_bold": {
+      "en": "Mi Sans bold",
+      "tr": "Mi Sans kalın"
+    },
+    "kg_classic_font_type_misans_extra_bold": {
+      "en": "Mi Sans extra bold",
+      "tr": "Mi Sans ekstra kalın"
+    },
+    "kg_classic_font_type_misans_round": {
+      "en": "Mi Sans round",
+      "tr": "Mi Sans yuvarlak"
+    },
+    "kg_classic_font_type_misans_serif": {
+      "en": "Serif",
+      "tr": "Serif"
+    },
+    "kg_classic_font_type_misans_slim": {
+      "en": "Mi Sans narrow",
+      "tr": "Mi Sans dar"
+    },
+    "kg_classic_font_type_misans_square": {
+      "en": "Square",
+      "tr": "Kare"
+    },
+    "kg_classic_font_type_wide_black_bold": {
+      "en": "Wide bold",
+      "tr": "Geniş kalın"
+    },
+    "kg_classic_item_air_pressure": {
+      "en": "Pressure",
+      "tr": "Basınç"
+    },
+    "kg_classic_item_air_quality": {
+      "en": "Air quality",
+      "tr": "Hava kalitesi"
+    },
+    "kg_classic_item_calorie": {
+      "en": "Calories",
+      "tr": "Kalori"
+    },
+    "kg_classic_item_chinese_clock": {
+      "en": "Chinese",
+      "tr": "Çince"
+    },
+    "kg_classic_item_chinese_hour": {
+      "en": "Hours (Chinese)",
+      "tr": "Saat (Çince)"
+    },
+    "kg_classic_item_chinese_min": {
+      "en": "Minutes (Chinese)",
+      "tr": "Dakika (Çince)"
+    },
+    "kg_classic_item_date": {
+      "en": "Date",
+      "tr": "Tarih"
+    },
+    "kg_classic_item_day": {
+      "en": "Day",
+      "tr": "Gün"
+    },
+    "kg_classic_item_empty": {
+      "en": "None",
+      "tr": "Hiçbiri"
+    },
+    "kg_classic_item_humidity": {
+      "en": "Humidity",
+      "tr": "Nem"
+    },
+    "kg_classic_item_lunar_date": {
+      "en": "Traditional Chinese calendar",
+      "tr": "Geleneksel Çin takvimi"
+    },
+    "kg_classic_item_lunar_date1": {
+      "en": "Traditional Chinese calendar",
+      "tr": "Geleneksel Çin takvimi"
+    },
+    "kg_classic_item_lunar_month_day": {
+      "en": "Traditional Chinese calendar",
+      "tr": "Geleneksel Çin takvimi"
+    },
+    "kg_classic_item_lunar_year": {
+      "en": "Year (Traditional Chinese calendar)",
+      "tr": "Yıl (Geleneksel Çin takvimi)"
+    },
+    "kg_classic_item_month": {
+      "en": "Month",
+      "tr": "Ay"
+    },
+    "kg_classic_item_number_clock": {
+      "en": "Digital",
+      "tr": "Dijital"
+    },
+    "kg_classic_item_number_hour": {
+      "en": "Hours (digital)",
+      "tr": "Saat (dijital)"
+    },
+    "kg_classic_item_number_min": {
+      "en": "Minutes (digital)",
+      "tr": "Dakika (dijital)"
+    },
+    "kg_classic_item_operator": {
+      "en": "Carrier",
+      "tr": "Operatör"
+    },
+    "kg_classic_item_rainfall_probability": {
+      "en": "Precipitation",
+      "tr": "Yağış"
+    },
+    "kg_classic_item_sleep": {
+      "en": "Sleep",
+      "tr": "Uyku"
+    },
+    "kg_classic_item_somatosensory": {
+      "en": "Feels like",
+      "tr": "Hissedilen"
+    },
+    "kg_classic_item_stand": {
+      "en": "Standing up",
+      "tr": "Ayakta durma"
+    },
+    "kg_classic_item_step_number": {
+      "en": "Steps",
+      "tr": "Adım"
+    },
+    "kg_classic_item_sunrise_or_sunset": {
+      "en": "Sunrise and sunset",
+      "tr": "Gün doğumu ve gün batımı"
+    },
+    "kg_classic_item_temperature": {
+      "en": "Temperature",
+      "tr": "Sıcaklık"
+    },
+    "kg_classic_item_type_date": {
+      "en": "Date",
+      "tr": "Tarih"
+    },
+    "kg_classic_item_type_health": {
+      "en": "Health",
+      "tr": "Sağlık"
+    },
+    "kg_classic_item_type_time": {
+      "en": "Time",
+      "tr": "Saat"
+    },
+    "kg_classic_item_type_weather": {
+      "en": "Weather",
+      "tr": "Hava durumu"
+    },
+    "kg_classic_item_ultraviolet_ray": {
+      "en": "UV index",
+      "tr": "UV endeksi"
+    },
+    "kg_classic_item_vitality": {
+      "en": "Stats",
+      "tr": "İstatistikler"
+    },
+    "kg_classic_item_weather_cloudy": {
+      "en": "Cloudy",
+      "tr": "Bulutlu"
+    },
+    "kg_classic_item_week": {
+      "en": "Week",
+      "tr": "Hafta"
+    },
+    "kg_classic_item_wind": {
+      "en": "Wind",
+      "tr": "Rüzgar"
+    },
+    "kg_classic_plus_clock_type_centered_horizontally": {
+      "en": "Horizontal, center-aligned",
+      "tr": "Yatay, ortaya hizalanmış"
+    },
+    "kg_classic_plus_clock_type_centered_vertically": {
+      "en": "Vertical, center-aligned",
+      "tr": "Dikey, ortaya hizalanmış"
+    },
+    "kg_classic_primary_color_label": {
+      "en": "Primary color",
+      "tr": "Ana renk"
+    },
+    "kg_classic_secondary_color_label": {
+      "en": "Secondary color",
+      "tr": "İkincil renk"
+    },
+    "kg_classic_signature_area_hint": {
+      "en": "Tap to enter signature",
+      "tr": "İmza girmek için dokunun"
+    },
+    "kg_classic_signature_label": {
+      "en": "Signature",
+      "tr": "İmza"
+    },
+    "kg_color_editor_high_text_contrast_tips": {
+      "en": "Can't change text color when using high contrast text",
+      "tr": "Yüksek kontrastlı metin kullanırken metin rengi değiştirilemiyor"
+    },
+    "kg_color_value_editor_hue": {
+      "en": "Hue",
+      "tr": "Renk tonu"
+    },
+    "kg_color_value_editor_lightness": {
+      "en": "Lightness",
+      "tr": "Açıklık"
+    },
+    "kg_color_value_editor_saturation": {
+      "en": "Saturation",
+      "tr": "Doygunluk"
+    },
+    "kg_color_value_editor_title": {
+      "en": "Edit color",
+      "tr": "Rengi düzenle"
+    },
+    "kg_common_home_screen_summary": {
+      "en": "Enter the home screen edit mode to customize the home screen wallpaper and blur effect.",
+      "tr": "Enter the home screen edit mode to customize the home screen wallpaper and blur effect."
+    },
+    "kg_common_lock_screen_summary": {
+      "en": "Enter the lock screen edit mode. Open the MiuiAod system personalization lock screen editor to customize lock screen wallpaper, clock style, fonts, shortcuts, and widgets.",
+      "tr": "Enter the lock screen edit mode. Open the MiuiAod system personalization lock screen editor to customize lock screen wallpaper, clock style, fonts, shortcuts, and widgets."
+    },
+    "kg_confirm": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "kg_continue_editing": {
+      "en": "Keep editing",
+      "tr": "Düzenlemeye devam et"
+    },
+    "kg_cross_building_summary": {
+      "en": "Access the lock style to display preset lock screen styles in the cross grid.",
+      "tr": "Access the lock style to display preset lock screen styles in the cross grid."
+    },
+    "kg_customize": {
+      "en": "Customize",
+      "tr": "Özelleştir"
+    },
+    "kg_customize_lock_screen_summary": {
+      "en": "Access the lock screen editor. Open the MiuiAod lock screen style page and enter the lock screen style editor for customizing wallpaper, clock, fonts, shortcuts, and widgets.",
+      "tr": "Access the lock screen editor. Open the MiuiAod lock screen style page and enter the lock screen style editor for customizing wallpaper, clock, fonts, shortcuts, and widgets."
+    },
+    "kg_delete_this_collocation": {
+      "en": "Delete this set?",
+      "tr": "Bu set silinsin mi?"
+    },
+    "kg_delete_this_collocation_desc": {
+      "en": "This set's Lock screen and Home screen settings will be deleted. Delete set now?",
+      "tr": "Bu setin Kilit ekranı ve Ana ekran ayarları silinecek. Set şimdi silinsin mi?"
+    },
+    "kg_depth_preset_button_download": {
+      "en": "Download dynamic wallpaper",
+      "tr": "Dinamik duvar kağıdı indir"
+    },
+    "kg_depth_preset_button_downloading": {
+      "en": "Downloading…",
+      "tr": "İndiriliyor…"
+    },
+    "kg_depth_preset_button_dynamic": {
+      "en": "Dynamic",
+      "tr": "Dinamik"
+    },
+    "kg_depth_preset_button_static": {
+      "en": "Static",
+      "tr": "Sabit"
+    },
+    "kg_depth_preset_dialog_content": {
+      "en": "Download and apply the dynamic version of this depth effect wallpaper?",
+      "tr": "Bu derinlik efektli duvar kağıdının dinamik sürümü indirilsin ve uygulansın mı?"
+    },
+    "kg_depth_preset_dialog_download_button": {
+      "en": "Download",
+      "tr": "İndir"
+    },
+    "kg_depth_preset_dialog_image_button": {
+      "en": "Static version",
+      "tr": "Statik sürüm"
+    },
+    "kg_depth_preset_dialog_title": {
+      "en": "Download dynamic wallpaper",
+      "tr": "Dinamik duvar kağıdı indir"
+    },
+    "kg_depth_preset_network_fail": {
+      "en": "No network connection",
+      "tr": "Ağ bağlantısı yok"
+    },
+    "kg_depth_preset_network_fail_download_pause": {
+      "en": "No network connection. Paused download.",
+      "tr": "Ağ bağlantısı yok. İndirme duraklatıldı."
+    },
+    "kg_depth_produce_video_detail_failed": {
+      "en": "Depth effect can only be used for people, dogs, and cats",
+      "tr": "Derinlik efekti yalnızca insanlar, köpekler ve kediler için kullanılabilir"
+    },
+    "kg_depth_produce_video_failed": {
+      "en": "Couldn't apply depth effect",
+      "tr": "Derinlik efekti uygulanamadı"
+    },
+    "kg_depth_produce_video_progress_dialog_label": {
+      "en": "AI is processing video depth effect…",
+      "tr": "AI, video derinlik efektini işliyor…"
+    },
+    "kg_depth_video_apply_aod_close_toast": {
+      "en": "Video depth effect is on. Full screen Always-on display is off.",
+      "tr": "Derinlik efekti açık. Tam ekran Her zaman açık ekran kapalı."
+    },
+    "kg_dialog_ai_blocking_for_account_abnormal": {
+      "en": "There's a problem with your account. Try again later or sign in with a different one.",
+      "tr": "Hesabınızla ilgili bir sorun var. Daha sonra tekrar deneyin veya farklı bir hesapla oturum açın."
+    },
+    "kg_dialog_ai_blocking_for_account_abnormal_title": {
+      "en": "Service error",
+      "tr": "Hizmet hatası"
+    },
+    "kg_dialog_ai_blocking_for_ai_generated": {
+      "en": "AI-generated content can't be used for further generation",
+      "tr": "AI tarafından oluşturulan içerik daha fazla oluşturma için kullanılamaz"
+    },
+    "kg_dialog_ai_blocking_for_content_violation": {
+      "en": "This content may go against our guidelines and can't be used.",
+      "tr": "Bu içerik kurallarımıza aykırı olabilir ve kullanılamaz."
+    },
+    "kg_dialog_ai_blocking_for_content_violation_title": {
+      "en": "Content may violate guidelines",
+      "tr": "İçerik kuralları ihlal edebilir"
+    },
+    "kg_dialog_ai_blocking_for_image_not_clear": {
+      "en": "Make sure the main subject is clear and fully visible.",
+      "tr": "Ana konunun net ve tam görülebilir olduğundan emin olun."
+    },
+    "kg_dialog_ai_blocking_for_image_not_clear_title": {
+      "en": "Can't use this image",
+      "tr": "Bu özellik kullanılamıyor"
+    },
+    "kg_dialog_ai_blocking_for_not_support_video": {
+      "en": "AI generation isn't supported for dynamic wallpaper",
+      "tr": "AI oluşturma dinamik duvar kağıdı için desteklenmiyor"
+    },
+    "kg_dialog_ai_blocking_for_not_support_wallpaper": {
+      "en": "Can't use AI with this wallpaper",
+      "tr": "AI bu duvar kağıdı ile kullanılamıyor"
+    },
+    "kg_dialog_ai_blocking_for_resolution_too_small": {
+      "en": "Wallpaper image resolution must be at least %1$d×%2$d px",
+      "tr": "Duvar kağıdı görüntü çözünürlüğü en az %1$d×%2$d px olmalı"
+    },
+    "kg_dialog_ai_blocking_for_service_unavailable": {
+      "en": "Your account has violated our guidelines multiple times. The service is paused for now. Try again later.",
+      "tr": "Hesabınız birçok kez kurallarımızı ihlal etti. Hizmet şu an için duraklatıldı. Daha sonra tekrar deneyin."
+    },
+    "kg_dialog_ai_blocking_for_service_unavailable_title": {
+      "en": "Service isn't available",
+      "tr": "Hizmet kullanılamıyor"
+    },
+    "kg_dialog_ai_blocking_for_too_large": {
+      "en": "Wallpaper image size must be under %d MB",
+      "tr": "Duvar kağıdı görüntü boyutu %d MB'nin altında olmalı"
+    },
+    "kg_dialog_apply_linkage_video_wallpaper_confirm": {
+      "en": "You're currently using a wallpaper set. If you apply a new theme, both the Lock screen and Home screen wallpapers will be replaced. Continue anyway?",
+      "tr": "Şu anda bir duvar kağıdı seti kullanıyorsunuz. Yeni temayı uygularsanız hem Kilit ekranı hem Ana ekran duvar kağıdı değiştirilecek. Yine de devam edilsin mi?"
+    },
+    "kg_dialog_apply_linkage_video_wallpaper_confirm_title": {
+      "en": "Apply theme",
+      "tr": "Temayı uygula"
+    },
+    "kg_dialog_apply_linkage_video_wallpaper_negative_button": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "kg_dialog_apply_linkage_video_wallpaper_positive_button": {
+      "en": "Apply",
+      "tr": "Uygula"
+    },
+    "kg_dialog_apply_linkage_video_wallpaper_wallpaper_confirm": {
+      "en": "You're using a wallpaper set now. If you apply a new theme, both the Lock screen and Home screen wallpapers will be replaced, and the Always-on display will be restored to the previous style. Apply anyway?",
+      "tr": "Şu anda bir duvar kağıdı seti kullanıyorsunuz. Yeni temayı uygularsanız hem Kilit ekranı hem Ana ekran duvar kağıdı değiştirilecek ve Her zaman açık ekran önceki stiline geri yüklenecek. Yine de uygulansın mı?"
+    },
+    "kg_dialog_apply_not_support_super_wallpaper_confirm": {
+      "en": "This Lock screen doesn't support Super wallpapers. Wallpaper on both your Home and Lock screens will be replaced if you continue. Continue anyway?",
+      "tr": "Bu Kilit ekranı Süper duvar kağıtlarını desteklemiyor. Devam ederseniz hem Ana ekrandaki hem Kilit ekranındaki duvar kağıdı değiştirilecek. Yine de devam edilsin mi?"
+    },
+    "kg_dialog_apply_successful": {
+      "en": "Applied successfully",
+      "tr": "Başarıyla uygulandı"
+    },
+    "kg_dialog_apply_super_wallpaper_confirm": {
+      "en": "You're using a Super wallpaper now. If you apply a new theme, both the Lock screen and Home screen wallpapers will be replaced, and the Always-on display will be restored to default. Apply now?",
+      "tr": "Şu anda bir Süper duvar kağıdı kullanıyorsunuz. Yeni temayı uygularsanız hem Kilit ekranı hem Ana ekran duvar kağıdı değiştirilecek ve Her zaman açık ekran varsayılana geri yüklenecek. Şimdi uygulansın mı?"
+    },
+    "kg_dialog_apply_super_wallpaper_confirm_title": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "kg_dialog_apply_super_wallpaper_nagetive_button": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "kg_dialog_apply_super_wallpaper_negative_button": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "kg_dialog_apply_super_wallpaper_positive_button": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "kg_dialog_enable_depth_function": {
+      "en": "Turn on depth effect first",
+      "tr": "Önce derinlik efektini açın"
+    },
+    "kg_dialog_fashion_gallery_button_abandon": {
+      "en": "Discard",
+      "tr": "Yok say"
+    },
+    "kg_dialog_fashion_gallery_button_negative": {
+      "en": "Apply",
+      "tr": "Uygula"
+    },
+    "kg_dialog_fashion_gallery_button_positive": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "kg_dialog_fashion_gallery_message": {
+      "en": "You're currently using Wallpaper Carousel. Applying a dynamic wallpaper will turn off Wallpaper Carousel. Apply anyway?",
+      "tr": "Şu anda Duvar Kağıdı Döngüsü'nü kullanıyorsunuz. Dinamik bir duvar kağıdı uygulamak Duvar Kağıdı Döngüsü'nü kapatacak. Şimdi uygulansın mı?"
+    },
+    "kg_dialog_fashion_gallery_title": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "kg_dialog_fontfilter_dualclock_button": {
+      "en": "Can't edit font when Dual clock is on",
+      "tr": "Çift saat açık iken yazı tipi düzenlenemiyor"
+    },
+    "kg_dialog_no_content_available_the_moment": {
+      "en": "Nothing here yet",
+      "tr": "Burada henüz hiçbir şey yok"
+    },
+    "kg_dialog_too_much_time_blocking": {
+      "en": "Clock is obscured. Can't use depth effect.",
+      "tr": "Saat belirsiz. Derinlik efekti kullanılamıyor."
+    },
+    "kg_discard_changes_text": {
+      "en": "Discard changes?",
+      "tr": "Değişiklikler yok sayılsın mı?"
+    },
+    "kg_doodle_chinese_talkback": {
+      "en": "Doodle (Chinese characters)",
+      "tr": "Müsvedde (Çince karakterler)"
+    },
+    "kg_doodle_clock_type_chinese": {
+      "en": "Doodle (Chinese characters)",
+      "tr": "Müsvedde (Çince karakterler)"
+    },
+    "kg_doodle_clock_type_digital": {
+      "en": "Doodle (Numbers)",
+      "tr": "Müsvedde (Sayılar)"
+    },
+    "kg_doodle_clock_type_multilingual": {
+      "en": "Doodle (Letters)",
+      "tr": "Müsvedde (Harfler)"
+    },
+    "kg_doodle_font_label": {
+      "en": "Doodle",
+      "tr": "Karalama"
+    },
+    "kg_doodle_multilingual_talkback": {
+      "en": "Doodle (Letters)",
+      "tr": "Müsvedde (Harfler)"
+    },
+    "kg_doodle_primary_label": {
+      "en": "Doodles",
+      "tr": "Karalamalar"
+    },
+    "kg_doodle_secondary_disable_tip": {
+      "en": "Turn on depth effect",
+      "tr": "Derinlik efektini aç"
+    },
+    "kg_doodle_secondary_label": {
+      "en": "Background",
+      "tr": "Arka plan"
+    },
+    "kg_doodle_text_not_support_clock_tip": {
+      "en": "Can't use doodles when using this clock",
+      "tr": "Bu saati kullandığınızda müsveddeler kullanılamaz"
+    },
+    "kg_doodle_text_not_support_gallery_tip": {
+      "en": "Wallpaper Carousel doesn't support doodles",
+      "tr": "Duvar Kağıdı Döngüsü karalamaları desteklemez"
+    },
+    "kg_doodle_text_not_support_third_party_wallpaper_service_tip": {
+      "en": "Third party wallpapers don't support doodles",
+      "tr": "Üçüncü taraf duvar kağıtları karalamaları desteklemiyor"
+    },
+    "kg_doodle_text_not_support_wallpaper_tip": {
+      "en": "This wallpaper doesn't support doodles",
+      "tr": "Bu duvar kağıdı karalamaları desteklemiyor"
+    },
+    "kg_easternart_a_clock_type_vertical_clock": {
+      "en": "Vertical clock",
+      "tr": "Dikey saat"
+    },
+    "kg_easternart_a_clock_type_vertical_clock_temperature_combination": {
+      "en": "Vertical, clock and temperature",
+      "tr": "Dikey, saat ve sıcaklık"
+    },
+    "kg_easternart_b_clock_type_horizontally": {
+      "en": "Horizontal",
+      "tr": "Yatay"
+    },
+    "kg_easternart_b_clock_type_vertical": {
+      "en": "Vertical",
+      "tr": "Dikey"
+    },
+    "kg_easternart_c_clock_type_handwritten_fonts": {
+      "en": "Handwritten",
+      "tr": "El yazısı"
+    },
+    "kg_edit_cancel_dialog_content": {
+      "en": "Discard all changes now?",
+      "tr": "Tüm değişiklikler şimdi yok sayılsın mı?"
+    },
+    "kg_edit_cancel_dialog_title": {
+      "en": "Discard changes?",
+      "tr": "Değişiklikler yok sayılsın mı?"
+    },
+    "kg_editing_not_available_when_using_loop": {
+      "en": "Can't edit wallpapers when using wallpaper slideshow",
+      "tr": "Duvar kağıdı slayt gösterisini kullanırken duvar kağıtları düzenlenemiyor"
+    },
+    "kg_editing_not_available_when_using_theme": {
+      "en": "Can't edit Lock screen when a theme is applied",
+      "tr": "Bir tema uygulandığında Kilit ekranı düzenlenemez"
+    },
+    "kg_editor_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "kg_editor_history_more": {
+      "en": "View more",
+      "tr": "Daha fazla görüntüle"
+    },
+    "kg_editor_history_select_option": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "kg_effects_not_support_gallery_tip": {
+      "en": "Can't set effects when using wallpaper slideshow",
+      "tr": "Duvar kağıdı slayt gösterisini kullanırken efektler ayarlanamıyor"
+    },
+    "kg_effects_tip_button": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "kg_effects_tip_desc": {
+      "en": "Depth of field effect can't be combined with filters. Using one of them will replace the other.",
+      "tr": "Alan derinliği filtrelerle birleştirilemez. Birini kullanmak diğerinin yerini alacaktır."
+    },
+    "kg_effects_tip_not_support": {
+      "en": "Can't apply effects to dynamic wallpapers",
+      "tr": "Dinamik duvar kağıtlarına efekt uygulanmıyor"
+    },
+    "kg_effects_tip_not_support_glass_filter": {
+      "en": "Glass clock doesn't support effects",
+      "tr": "Cam saat efektleri desteklemiyor"
+    },
+    "kg_effects_tip_not_support_third_party_wallpaper_service": {
+      "en": "Third-party wallpapers don't support effects",
+      "tr": "Üçüncü taraf duvar kağıtları efektleri desteklemiyor"
+    },
+    "kg_effects_tip_title": {
+      "en": "Depth of field and filters",
+      "tr": "Alan derinliği ve filtreler"
+    },
+    "kg_enable_blur": {
+      "en": "Matte effect",
+      "tr": "Mat efekt"
+    },
+    "kg_exit": {
+      "en": "Exit",
+      "tr": "Çıkış"
+    },
+    "kg_follow_the_theme": {
+      "en": "Follow theme",
+      "tr": "Temayı takip et"
+    },
+    "kg_font_filter_classic_primary_label": {
+      "en": "Primary",
+      "tr": "Birincil"
+    },
+    "kg_font_filter_classic_secondary_label": {
+      "en": "Secondary",
+      "tr": "İkincil"
+    },
+    "kg_font_filter_color_customize": {
+      "en": "Custom color",
+      "tr": "Özel renk"
+    },
+    "kg_font_filter_color_default": {
+      "en": "Default color",
+      "tr": "Varsayılan renk"
+    },
+    "kg_font_filter_color_grey": {
+      "en": "Gray",
+      "tr": "Gri"
+    },
+    "kg_font_filter_color_light_green": {
+      "en": "Yellow-green",
+      "tr": "Sarı-yeşil"
+    },
+    "kg_font_filter_color_light_purple": {
+      "en": "Purple",
+      "tr": "Mor"
+    },
+    "kg_font_filter_color_pale_blue": {
+      "en": "Blue",
+      "tr": "Mavi"
+    },
+    "kg_font_filter_color_pale_green": {
+      "en": "Green",
+      "tr": "Yeşil"
+    },
+    "kg_font_filter_color_pale_orange": {
+      "en": "Orange",
+      "tr": "Turuncu"
+    },
+    "kg_font_filter_color_pale_orange_red": {
+      "en": "Light orange-red",
+      "tr": "Açık turuncu-kırmızı"
+    },
+    "kg_font_filter_color_pale_pink": {
+      "en": "Pink",
+      "tr": "Pembe"
+    },
+    "kg_font_filter_color_pale_pink_purple": {
+      "en": "Pink-purple",
+      "tr": "Pembe-mor"
+    },
+    "kg_font_filter_color_pale_purple": {
+      "en": "Blue-purple",
+      "tr": "Mavi-mor"
+    },
+    "kg_font_filter_color_pale_red": {
+      "en": "Red",
+      "tr": "Kırmızı"
+    },
+    "kg_font_filter_color_pale_yellow": {
+      "en": "Yellow",
+      "tr": "Sarı"
+    },
+    "kg_font_filter_color_white": {
+      "en": "White",
+      "tr": "Beyaz"
+    },
+    "kg_font_filter_doodle_primary_label": {
+      "en": "Doodle",
+      "tr": "Karalama"
+    },
+    "kg_font_filter_doodle_secondary_label": {
+      "en": "Background",
+      "tr": "Arka plan"
+    },
+    "kg_font_filter_group_label_BlurObscure": {
+      "en": "Blur and blend",
+      "tr": "Bulanıklaştır ve karıştır"
+    },
+    "kg_font_filter_group_label_glass": {
+      "en": "Glass",
+      "tr": "Cam"
+    },
+    "kg_font_filter_group_label_glow": {
+      "en": "Glow",
+      "tr": "Parlat"
+    },
+    "kg_font_filter_group_label_gradient_blur": {
+      "en": "Gradient",
+      "tr": "Gradyan"
+    },
+    "kg_font_filter_group_label_obscure": {
+      "en": "Blend",
+      "tr": "Karıştır"
+    },
+    "kg_font_filter_group_label_overlap": {
+      "en": "Overlap",
+      "tr": "Üst üste binme"
+    },
+    "kg_font_filter_group_label_solid": {
+      "en": "Solid",
+      "tr": "Sert"
+    },
+    "kg_font_filter_hsl_title": {
+      "en": "Custom color",
+      "tr": "Özel renk"
+    },
+    "kg_font_filter_magazine_a_b_primary_label": {
+      "en": "Time",
+      "tr": "Saat"
+    },
+    "kg_font_filter_magazine_a_b_secondary_label": {
+      "en": "Signature",
+      "tr": "İmza"
+    },
+    "kg_font_filter_magazine_c2_secondary_label": {
+      "en": "Secondary",
+      "tr": "İkincil"
+    },
+    "kg_font_filter_magazine_c_style_1_primary_label": {
+      "en": "Primary",
+      "tr": "Birincil"
+    },
+    "kg_font_filter_magazine_c_style_3_primary_label": {
+      "en": "Hours",
+      "tr": "Saat"
+    },
+    "kg_font_filter_object_label_date": {
+      "en": "Date",
+      "tr": "Tarih"
+    },
+    "kg_font_filter_object_label_date_color": {
+      "en": "Date color",
+      "tr": "Tarih rengi"
+    },
+    "kg_font_filter_object_label_decorate": {
+      "en": "Decorative elements",
+      "tr": "Dekoratif unsurlar"
+    },
+    "kg_font_filter_object_label_hour": {
+      "en": "Hours",
+      "tr": "Saat"
+    },
+    "kg_font_filter_object_label_hour_date": {
+      "en": "Hour and date",
+      "tr": "Saat ve tarih"
+    },
+    "kg_font_filter_object_label_main_content": {
+      "en": "Main",
+      "tr": "Ana"
+    },
+    "kg_font_filter_object_label_minute": {
+      "en": "Minutes",
+      "tr": "Dakika"
+    },
+    "kg_font_filter_object_label_primary": {
+      "en": "Primary",
+      "tr": "Birincil"
+    },
+    "kg_font_filter_object_label_secondary": {
+      "en": "Secondary",
+      "tr": "İkincil"
+    },
+    "kg_font_filter_object_label_signature": {
+      "en": "Signature",
+      "tr": "İmza"
+    },
+    "kg_font_filter_object_label_time": {
+      "en": "Time",
+      "tr": "Saat"
+    },
+    "kg_font_filter_object_label_time_weather": {
+      "en": "Weather clock",
+      "tr": "Hava durumu saati"
+    },
+    "kg_font_filter_rhombus_secondary_label": {
+      "en": "Colon",
+      "tr": "Kolon"
+    },
+    "kg_function_button_text_ai_generate": {
+      "en": "AI generate",
+      "tr": "AI oluştur"
+    },
+    "kg_function_button_text_color": {
+      "en": "Color",
+      "tr": "Renk"
+    },
+    "kg_function_button_text_effect": {
+      "en": "Wallpaper effects",
+      "tr": "Duvar kağıdı efektleri"
+    },
+    "kg_function_button_text_follow": {
+      "en": "Lock screen",
+      "tr": "Kilit Ekranı"
+    },
+    "kg_function_button_text_font": {
+      "en": "Font effects",
+      "tr": "Yazı tipi efektleri"
+    },
+    "kg_function_button_text_hierarchy": {
+      "en": "Depth",
+      "tr": "Derinlik"
+    },
+    "kg_function_button_text_home_pick": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "kg_function_button_text_lang": {
+      "en": "Language",
+      "tr": "Dil"
+    },
+    "kg_function_button_text_wallpaper": {
+      "en": "Wallpaper",
+      "tr": "Duvar kağıdı"
+    },
+    "kg_function_font_filter_type_title": {
+      "en": "Effect",
+      "tr": "Efekt"
+    },
+    "kg_function_text_omponent_contents": {
+      "en": "Displayed items",
+      "tr": "Görüntülenen ögeler"
+    },
+    "kg_function_wallpaper_pinch_to_zoom": {
+      "en": "Zoom and pan with two fingers",
+      "tr": "İki parmakla yakınlaştırın ve kaydırın"
+    },
+    "kg_gallery_label": {
+      "en": "Edit slideshow",
+      "tr": "Slayt gösterisini düzenle"
+    },
+    "kg_gallery_reset_magic_type_tips": {
+      "en": "Can't set effects when using wallpaper slideshow. Restored original image.",
+      "tr": "Duvar kağıdı slayt gösterisini kullanırken efektler ayarlanamıyor. Orijinal görüntüye geri yüklendi."
+    },
+    "kg_giving_up_editing": {
+      "en": "Discard",
+      "tr": "Yok say"
+    },
+    "kg_giving_up_editing_collocations": {
+      "en": "Discard your changes now?",
+      "tr": "Değişiklikleriniz şimdi yok sayılsın mı?"
+    },
+    "kg_glass_filter_on_time": {
+      "en": "Apply to clock",
+      "tr": "Saate uygula"
+    },
+    "kg_guidance_dialog_positive_button_text_next_step": {
+      "en": "Next",
+      "tr": "İleri"
+    },
+    "kg_guidance_dialog_positive_button_text_start": {
+      "en": "Start",
+      "tr": "Başlat"
+    },
+    "kg_guidance_dialog_tip_browse_more": {
+      "en": "Swipe up to switch between templates. Swipe horizontally to view more personalization options.",
+      "tr": "Şablonlar arasında geçiş yapmak için yukarı kaydırın. Daha fazla kişiselleştirme seçeneği görüntülemek için yatay olarak kaydırın."
+    },
+    "kg_guidance_dialog_tip_customize": {
+      "en": "Customize your Lock screen to make it truly yours.",
+      "tr": "Kilit ekranınızı tamamen size ait hale getirmek için özelleştirin."
+    },
+    "kg_guidance_dialog_title": {
+      "en": "All-new personalized Lock screen",
+      "tr": "Yepyeni kişiselleştirilmiş Kilit ekranı"
+    },
+    "kg_hierarchy_loading_tip": {
+      "en": "Detecting layers…",
+      "tr": "Katmanlar algılanıyor…"
+    },
+    "kg_hierarchy_not_support_avoid_tip": {
+      "en": "Adjust wallpaper position to make depth effect visible",
+      "tr": "Derinlik efektini görünür yapmak için duvar kağıdı konumunu ayarlayın"
+    },
+    "kg_hierarchy_not_support_gallery_tip": {
+      "en": "Can't turn on depth effect when using wallpaper slideshow",
+      "tr": "Duvar kağıdı slayt gösterisini kullanırken derinlik efekti açılamıyor"
+    },
+    "kg_hierarchy_not_support_third_party_wallpaper_service_tip": {
+      "en": "Third-party wallpapers don't support depth effects",
+      "tr": "Üçüncü taraf duvar kağıtları derinlik efektlerini desteklemiyor"
+    },
+    "kg_hierarchy_not_support_wallpaper_tip": {
+      "en": "This wallpaper doesn't support depth effect",
+      "tr": "Bu duvar kağıdı derinlik efektini desteklemiyor"
+    },
+    "kg_hierarchy_switch_label": {
+      "en": "Depth effect",
+      "tr": "Derinlik efekti"
+    },
+    "kg_history_delete_tip_desc": {
+      "en": "Both the Lock screen and Home screen wallpapers of this set will be deleted. Delete now?",
+      "tr": "Bu setin hem Kilit ekranı hem Ana ekran duvar kağıdı silinecek. Şimdi silinsin mi?"
+    },
+    "kg_history_limit": {
+      "en": "You've reached the maximum number of sets. Delete some and try again.",
+      "tr": "Maksimum set sayısına ulaştınız. Bazılarını silin ve tekrar deneyin."
+    },
+    "kg_line_spacing": {
+      "en": "Line spacing",
+      "tr": "Satır aralığı"
+    },
+    "kg_live_photo_land_tips": {
+      "en": "Horizontal Live photos can only be set as static photos",
+      "tr": "Yatay Canlı fotoğraflar yalnızca statik fotoğraf olarak ayarlanabilir"
+    },
+    "kg_lock_screen_and_desktop": {
+      "en": "Both",
+      "tr": "Her ikisi"
+    },
+    "kg_magazine_a_b_primary_color_label": {
+      "en": "Clock",
+      "tr": "Saat"
+    },
+    "kg_magazine_a_b_secondary_color_label": {
+      "en": "Signature",
+      "tr": "İmza"
+    },
+    "kg_magazine_a_clock_type_center": {
+      "en": "Align center",
+      "tr": "Ortaya hizala"
+    },
+    "kg_magazine_a_clock_type_left": {
+      "en": "Align left",
+      "tr": "Sola hizala"
+    },
+    "kg_magazine_a_clock_type_right": {
+      "en": "Align right",
+      "tr": "Sağa hizala"
+    },
+    "kg_magazine_b_signature_teype_reduce_word_spacing": {
+      "en": "Reduce word spacing",
+      "tr": "Kelime aralığını azalt"
+    },
+    "kg_magazine_b_signature_type_ends_horizontal_row_aligned": {
+      "en": "Justified alignment",
+      "tr": "Gerekçeli hizalama"
+    },
+    "kg_magazine_b_signature_type_horizontal_row_centered": {
+      "en": "Horizontal, center-aligned",
+      "tr": "Yatay, ortaya hizalanmış"
+    },
+    "kg_magazine_b_signature_type_horizontal_row_left": {
+      "en": "Horizontal, left-aligned",
+      "tr": "Yatay, sola hizalanmış"
+    },
+    "kg_magazine_b_signature_type_horizontal_row_right": {
+      "en": "Horizontal, right-aligned",
+      "tr": "Yatay, sağa hizalanmış"
+    },
+    "kg_magazine_b_signature_type_increase_font_size": {
+      "en": "Increase text size",
+      "tr": "Metin boyutunu artır"
+    },
+    "kg_magazine_b_signature_type_increase_line_spacing": {
+      "en": "Increase line spacing",
+      "tr": "Satır aralığını artır"
+    },
+    "kg_magazine_b_signature_type_increase_word_spacing": {
+      "en": "Increase word spacing",
+      "tr": "Kelime aralığını artır"
+    },
+    "kg_magazine_b_signature_type_reduce_font_size": {
+      "en": "Reduce text size",
+      "tr": "Metin boyutunu azalt"
+    },
+    "kg_magazine_b_signature_type_reduce_line_spacing": {
+      "en": "Reduce line spacing",
+      "tr": "Satır aralığını azalt"
+    },
+    "kg_magazine_b_signature_type_sans_serif_font": {
+      "en": "Sans serif",
+      "tr": "Sans serif"
+    },
+    "kg_magazine_b_signature_type_vertical_row_to_left": {
+      "en": "Vertical, left-aligned",
+      "tr": "Dikey, sola hizalanmış"
+    },
+    "kg_magazine_b_signature_type_vertical_row_to_right": {
+      "en": "Vertical, right-aligned",
+      "tr": "Dikey, sağa hizalanmış"
+    },
+    "kg_magazine_c_clock_type_bold_stroke_combinatio": {
+      "en": "Half-bold, half-outline",
+      "tr": "Yarı kalın, yarı ana hatlı"
+    },
+    "kg_magazine_c_clock_type_extra_bold": {
+      "en": "Extra bold",
+      "tr": "Ekstra kalın"
+    },
+    "kg_magazine_c_clock_type_stroke": {
+      "en": "Outline",
+      "tr": "Ana hat"
+    },
+    "kg_magazine_c_clock_type_three_lines_bold": {
+      "en": "Triple-lined bold",
+      "tr": "Üçlü çizgili kalın"
+    },
+    "kg_magazine_c_primary_color_label": {
+      "en": "Other text",
+      "tr": "Diğer metin"
+    },
+    "kg_magazine_c_secondary_color_label": {
+      "en": "Minutes",
+      "tr": "Dakika"
+    },
+    "kg_main_add_template_forbidden_toast": {
+      "en": "Can't add more Lock screens. You can delete some of them to add new ones.",
+      "tr": "Daha fazla Kilit ekranı eklenemiyor. Yenilerini eklemek için bazılarını silebilirsiniz."
+    },
+    "kg_main_dual_clock_close_ask_dialog_desc": {
+      "en": "New clocks can't be displayed when Dual clock is on. Turn off Dual clock now?",
+      "tr": "Çift saat açıkken yeni saatler görüntülenemez. Çift saat şimdi kapatılsın mı?"
+    },
+    "kg_main_dual_clock_close_ask_dialog_negative_button": {
+      "en": "Keep on",
+      "tr": "Açık tut"
+    },
+    "kg_main_dual_clock_close_ask_dialog_positive_button": {
+      "en": "Turn off",
+      "tr": "Kapat"
+    },
+    "kg_main_dual_clock_close_ask_dialog_title": {
+      "en": "Dual clock",
+      "tr": "Çift saat"
+    },
+    "kg_main_item_delete_button_text": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "kg_main_toast_current_template_delete": {
+      "en": "Can't delete current Lock screen",
+      "tr": "Mevcut Kilit ekranı silinemiyor"
+    },
+    "kg_main_toast_current_template_delete_third_party_theme": {
+      "en": "Can't delete this item when a theme is applied",
+      "tr": "Bir tema uygulandığında bu öge silinemez"
+    },
+    "kg_main_toast_recover_default_style": {
+      "en": "Dual clock is off now. Using the default layout instead.",
+      "tr": "Çift saat şimdi kapalı. Varsayılan düzen kullanılıyor."
+    },
+    "kg_oversize_clock_type_bold": {
+      "en": "Bold",
+      "tr": "Kalın"
+    },
+    "kg_oversize_clock_type_serif_font": {
+      "en": "Serif",
+      "tr": "Serif"
+    },
+    "kg_oversize_clock_type_stroke": {
+      "en": "Outline",
+      "tr": "Ana hat"
+    },
+    "kg_pop_clock_font_filter_dialog_summary": {
+      "en": "Access the wallpaper font filter dialog for changing the lock screen clock font.",
+      "tr": "Access the wallpaper font filter dialog for changing the lock screen clock font."
+    },
+    "kg_pop_wall_paper_dialog_summary": {
+      "en": "Access the wallpaper dialog for changing the lock screen wallpaper.",
+      "tr": "Access the wallpaper dialog for changing the lock screen wallpaper."
+    },
+    "kg_resource_re_choose": {
+      "en": "Select again",
+      "tr": "Tekrar seçin"
+    },
+    "kg_rhombus_clock_type_bold_serif_font": {
+      "en": "Bold serif",
+      "tr": "Kalın serif"
+    },
+    "kg_rhombus_clock_type_brush_font": {
+      "en": "Brush",
+      "tr": "Fırça"
+    },
+    "kg_rhombus_clock_type_bubble_font": {
+      "en": "Bubble",
+      "tr": "Baloncuk"
+    },
+    "kg_rhombus_clock_type_flower_font": {
+      "en": "Cursive",
+      "tr": "El yazısı"
+    },
+    "kg_rhombus_clock_type_mechanical_font": {
+      "en": "Mechanical",
+      "tr": "Mekanik"
+    },
+    "kg_rhombus_clock_type_modern_style_serif_font": {
+      "en": "Modern serif",
+      "tr": "Modern serif"
+    },
+    "kg_rhombus_clock_type_narrow_sans_serif_font": {
+      "en": "Narrow sans serif",
+      "tr": "Dar sans serif"
+    },
+    "kg_rhombus_clock_type_square_font": {
+      "en": "Square",
+      "tr": "Kare"
+    },
+    "kg_rhombus_primary_color_label": {
+      "en": "Digits",
+      "tr": "Rakamlar"
+    },
+    "kg_rhombus_secondary_color_label": {
+      "en": "Divider",
+      "tr": "Ayırıcı"
+    },
+    "kg_rhombus_switch_label": {
+      "en": "Multicolored digits",
+      "tr": "Çok renkli rakamlar"
+    },
+    "kg_settings_apply": {
+      "en": "Apply",
+      "tr": "Uygula"
+    },
+    "kg_settings_apply_loading": {
+      "en": "Applying…",
+      "tr": "Uygulanıyor…"
+    },
+    "kg_settings_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "kg_settings_customize": {
+      "en": "Custom",
+      "tr": "Özel"
+    },
+    "kg_settings_delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "kg_settings_delete_this_collocation": {
+      "en": "Delete this set?",
+      "tr": "Bu set silinsin mi?"
+    },
+    "kg_settings_delete_this_collocation_desc": {
+      "en": "Lock screen and Home screen settings from this set will be deleted as well.",
+      "tr": "Bu setten Kilit ekranı ve Ana ekran ayarları da silinecek."
+    },
+    "kg_settings_editor_history_mine": {
+      "en": "My sets",
+      "tr": "Setlerim"
+    },
+    "kg_settings_talkback_desktop_wallpaper_custom": {
+      "en": "Home screen wallpaper settings",
+      "tr": "Ana ekran duvar kağıdı ayarları"
+    },
+    "kg_settings_talkback_keyguard_wallpaper_custom": {
+      "en": "Lock screen wallpaper settings",
+      "tr": "Kilit ekranı duvar kağıdı ayarları"
+    },
+    "kg_settings_template_add_new_match": {
+      "en": "Add new set",
+      "tr": "Yeni set ekle"
+    },
+    "kg_settings_template_apply_dialog_btn_known": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "kg_settings_template_apply_dialog_failed": {
+      "en": "Couldn't apply. Try again.",
+      "tr": "Uygulanamadı. Tekrar deneyin."
+    },
+    "kg_settings_template_loading": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn.…"
+    },
+    "kg_settings_template_new_match": {
+      "en": "New set",
+      "tr": "Yeni set"
+    },
+    "kg_settings_template_using": {
+      "en": "Applied",
+      "tr": "Uygulandı"
+    },
+    "kg_signature_edite_hint": {
+      "en": "Enter signature",
+      "tr": "İmza girin"
+    },
+    "kg_signature_text_size": {
+      "en": "Size",
+      "tr": "Boyut"
+    },
+    "kg_signature_title": {
+      "en": "Signature",
+      "tr": "İmza"
+    },
+    "kg_smart_frame_primary_label": {
+      "en": "Text",
+      "tr": "Metin"
+    },
+    "kg_smart_frame_secondary_label": {
+      "en": "Background",
+      "tr": "Arka plan"
+    },
+    "kg_split_switch_label": {
+      "en": "Use separate colors for hours and minutes",
+      "tr": "Saatler ve dakikalar için farklı renkler kullanın"
+    },
+    "kg_talkback_apply_wallpaper": {
+      "en": "Apply this wallpaper",
+      "tr": "Bu duvar kağıdını uygula"
+    },
+    "kg_talkback_back": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "kg_talkback_cancel_wallpaper_custom": {
+      "en": "Cancel wallpaper setup",
+      "tr": "Duvar kağıdı kurulumunu iptal et"
+    },
+    "kg_talkback_desktop_wallpaper_preview": {
+      "en": "Home screen wallpaper preview",
+      "tr": "Ana ekran duvar kağıdı önizlemesi"
+    },
+    "kg_talkback_double_tap_to_activate": {
+      "en": "Double tap to activate",
+      "tr": "Etkinleştirmek için çift dokunun"
+    },
+    "kg_talkback_effect_dialog": {
+      "en": "Effect panel, current effect: %s",
+      "tr": "Efekt paneli, mevcut efekt: %s"
+    },
+    "kg_talkback_follow_the_keyguard": {
+      "en": "Sync wallpaper, Home screen will match Lock screen wallpaper",
+      "tr": "Duvar kağıdını senkronize et, Ana ekran Kilit ekranı duvar kağıdıyla eşleşecek"
+    },
+    "kg_talkback_giving_up_editing": {
+      "en": "Discard changes, wallpaper edits won't be saved",
+      "tr": "Değişiklikleri yok say, duvar kağıdı düzenlemeleri kaydedilmeyecek"
+    },
+    "kg_talkback_keyguard_wallpaper_preview": {
+      "en": "Lock screen wallpaper preview",
+      "tr": "Kilit ekranı duvar kağıdı önizlemesi"
+    },
+    "kg_talkback_not_selected": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "kg_talkback_off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    },
+    "kg_talkback_on": {
+      "en": "On",
+      "tr": "Açık"
+    },
+    "kg_talkback_pick_wallpaper": {
+      "en": "Wallpaper, select from library",
+      "tr": "Duvar kağıdı, kütüphaneden seç"
+    },
+    "kg_talkback_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "kg_talkback_selected": {
+      "en": "Selected",
+      "tr": "Seçildi"
+    },
+    "kg_talkback_slide_up_or_down": {
+      "en": "Swipe up or down to adjust",
+      "tr": "Ayarlamak için aşağı veya yukarı kaydırın"
+    },
+    "kg_talkback_unselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "kg_template_description_car": {
+      "en": "Where technology meets beauty: capture the speed of the future with every unlock.",
+      "tr": "Teknolojinin güzellikle buluştuğu yer: Her kilidi açtığınızda geleceğin hızını yakalayın."
+    },
+    "kg_template_description_classic": {
+      "en": "What's classic never goes out of style.",
+      "tr": "Klasik olanın modası asla geçmez."
+    },
+    "kg_template_description_eastern_art": {
+      "en": "Showcasing a contemporary interpretation of Eastern elements using classical cross-symmetry, distinctive vertical layout, and calligraphic expression",
+      "tr": "Klasik çapraz simetri, ayırt edici dikey düzen ve kaligrafik ifadeyi kullanarak Doğu unsurlarının çağdaş bir yorumunu destekliyor"
+    },
+    "kg_template_description_magazine": {
+      "en": "Turn your Lock screen into a magazine cover.",
+      "tr": "Kilit ekranınızı bir dergi kapağına dönüştürün."
+    },
+    "kg_template_description_magazine_natural": {
+      "en": "A clock style that pairs natural landscapes with layered visuals for a refined, expressive look",
+      "tr": "Doğal manzaraları katmanlı görsellerle birleştirerek zarif ve etkileyici bir görünüm sunan saat tasarımı"
+    },
+    "kg_template_description_rhombus": {
+      "en": "Time is important. Make it count.",
+      "tr": "Zaman önemlidir. Anlamlı kılın."
+    },
+    "kg_template_preview_content_description": {
+      "en": "Preview",
+      "tr": "Önizleme"
+    },
+    "kg_template_title_Ultra_longtime_a_talkback": {
+      "en": "Big clock A",
+      "tr": "Büyük saat A"
+    },
+    "kg_template_title_Ultra_longtime_b_talkback": {
+      "en": "Big clock B",
+      "tr": "Büyük saat B"
+    },
+    "kg_template_title_Ultra_longtime_c_talkback": {
+      "en": "Big clock C",
+      "tr": "Büyük saat C"
+    },
+    "kg_template_title_Ultra_longtime_d_talkback": {
+      "en": "Big clock D",
+      "tr": "Büyük saat D"
+    },
+    "kg_template_title_car": {
+      "en": "Xiaomi EV",
+      "tr": "Xiaomi EV"
+    },
+    "kg_template_title_classic": {
+      "en": "Classic",
+      "tr": "Klasik"
+    },
+    "kg_template_title_classic_max_talkback": {
+      "en": "Classic Lock screen MAX",
+      "tr": "Klasik Kilit ekranı MAX"
+    },
+    "kg_template_title_classic_phone": {
+      "en": "Scenery",
+      "tr": "Manzara"
+    },
+    "kg_template_title_desktop": {
+      "en": "Home screen",
+      "tr": "Ana ekran"
+    },
+    "kg_template_title_eastern_a_three_talkback": {
+      "en": "Eastern aesthetics A, three rows",
+      "tr": "Doğu estetiği A, üç sıra"
+    },
+    "kg_template_title_eastern_a_two_talkback": {
+      "en": "Eastern aesthetics A, two rows",
+      "tr": "Doğu estetiği A, iki sıra"
+    },
+    "kg_template_title_eastern_art": {
+      "en": "Eastern aesthetics",
+      "tr": "Doğu estetiği"
+    },
+    "kg_template_title_eastern_art_b_horizontal_talkback": {
+      "en": "Eastern aesthetics B, horizontal",
+      "tr": "Doğu estetiği B, yatay"
+    },
+    "kg_template_title_eastern_art_b_vertical_talkback": {
+      "en": "Eastern aesthetics B, vertical",
+      "tr": "Doğu estetiği B, dikey"
+    },
+    "kg_template_title_eastern_art_c_handwriting_talkback": {
+      "en": "Eastern aesthetics C, handwritten",
+      "tr": "Doğu estetiği C, el yazısı"
+    },
+    "kg_template_title_eastern_art_c_verdana_talkback": {
+      "en": "Eastern aesthetics C, Song typeface",
+      "tr": "Doğu estetiği C, Şarkı yazı tipi"
+    },
+    "kg_template_title_graffiti_lock": {
+      "en": "Doodle Lock screen",
+      "tr": "Karalama kilit ekranı"
+    },
+    "kg_template_title_lock_screen": {
+      "en": "Lock screen",
+      "tr": "Kilit Ekranı"
+    },
+    "kg_template_title_magazine": {
+      "en": "Magazine",
+      "tr": "Dergi"
+    },
+    "kg_template_title_magazine_a_talkback": {
+      "en": "Magazine A",
+      "tr": "Dergi A"
+    },
+    "kg_template_title_magazine_b_talkback": {
+      "en": "Magazine B",
+      "tr": "Dergi B"
+    },
+    "kg_template_title_magazine_c_one_talkback": {
+      "en": "Magazine C, outlined",
+      "tr": "Dergi C, özetlendi"
+    },
+    "kg_template_title_magazine_c_three_talkback": {
+      "en": "Magazine C, triple-lined",
+      "tr": "Dergi C, üç çizgili"
+    },
+    "kg_template_title_magazine_natural": {
+      "en": "Nature visuals",
+      "tr": "Doğa görselleri"
+    },
+    "kg_template_title_magazine_phone": {
+      "en": "People",
+      "tr": "Kişiler"
+    },
+    "kg_template_title_mine": {
+      "en": "Lock screen",
+      "tr": "Kilit ekranı"
+    },
+    "kg_template_title_mine_collocation": {
+      "en": "My sets",
+      "tr": "Setlerim"
+    },
+    "kg_template_title_oriental_aesthetics": {
+      "en": "Eastern aesthetics",
+      "tr": "Doğu estetiği"
+    },
+    "kg_template_title_oversize_time": {
+      "en": "Big clock",
+      "tr": "Büyük saat"
+    },
+    "kg_template_title_pets": {
+      "en": "Animals",
+      "tr": "Hayvanlar"
+    },
+    "kg_template_title_pets_bichondog_talkback": {
+      "en": "Bichon Frise",
+      "tr": "Bişon Çuha"
+    },
+    "kg_template_title_pets_blackfacesheep_talkback": {
+      "en": "Sheep",
+      "tr": "Koyun"
+    },
+    "kg_template_title_pets_capybara_talkback": {
+      "en": "Capybara",
+      "tr": "Kapibara"
+    },
+    "kg_template_title_pets_germancat_talkback": {
+      "en": "Devon Rex",
+      "tr": "Devon Rex"
+    },
+    "kg_template_title_pets_harpseal_talkback": {
+      "en": "Harp seal",
+      "tr": "Grönland foku"
+    },
+    "kg_template_title_pets_otter_talkback": {
+      "en": "Otter",
+      "tr": "Su samuru"
+    },
+    "kg_template_title_pets_panther_talkback": {
+      "en": "Panther",
+      "tr": "Panter"
+    },
+    "kg_template_title_pets_potcoveredbird_talkback": {
+      "en": "Bird",
+      "tr": "Kuş"
+    },
+    "kg_template_title_pets_siamesekitten_talkback": {
+      "en": "Siamese cat",
+      "tr": "Siyam kedisi"
+    },
+    "kg_template_title_plus_horizontal_talkback": {
+      "en": "Classic Lock screen Plus, horizontal",
+      "tr": "Klasik Kilit ekranı Plus, yatay"
+    },
+    "kg_template_title_plus_vertical_talkback": {
+      "en": "Classic Lock screen Plus, vertical",
+      "tr": "Klasik Kilit ekranı Plus, dilkey"
+    },
+    "kg_template_title_rhombus": {
+      "en": "Rhombus",
+      "tr": "Eşkenar dörtgen"
+    },
+    "kg_template_title_tablet_exclusive_a_talkback": {
+      "en": "For tablets A",
+      "tr": "Tablet A için"
+    },
+    "kg_template_title_tablet_exclusive_b_talkback": {
+      "en": "For tablets B",
+      "tr": "Tablet B için"
+    },
+    "kg_template_title_tablet_exclusive_c_talkback": {
+      "en": "For tablets C",
+      "tr": "Tablet C için"
+    },
+    "kg_time_language_string": {
+      "en": "Digits",
+      "tr": "Rakamlar"
+    },
+    "kg_tip_cant_get_third_party_wallpaper": {
+      "en": "Can't access third party wallpaper",
+      "tr": "Üçüncü taraf duvar kağıdına erişilemiyor"
+    },
+    "kg_title_ai_generate": {
+      "en": "AI",
+      "tr": "AI"
+    },
+    "kg_title_ai_generating": {
+      "en": "Generating…",
+      "tr": "Oluşturuluyor…"
+    },
+    "kg_title_clock_name": {
+      "en": "Clock",
+      "tr": "Saat"
+    },
+    "kg_title_content": {
+      "en": "Content",
+      "tr": "İçerik"
+    },
+    "kg_title_effect_name": {
+      "en": "Effects",
+      "tr": "Efektler"
+    },
+    "kg_title_font_name": {
+      "en": "Font",
+      "tr": "Yazı tipi"
+    },
+    "kg_title_fonts_and_content": {
+      "en": "Font and content",
+      "tr": "Yazı tipi ve içerik"
+    },
+    "kg_title_typography_name": {
+      "en": "Layout",
+      "tr": "Düzen"
+    },
+    "kg_typesetting_string": {
+      "en": "Style",
+      "tr": "Stil"
+    },
+    "kg_use_wallpaper_for": {
+      "en": "Apply wallpaper to",
+      "tr": "Duvar kağıdını uygula"
+    },
+    "kg_wallpaper_blur_effect": {
+      "en": "Blur wallpaper",
+      "tr": "Bulanık duvar kağıdı"
+    },
+    "kg_wallpaper_filter_title": {
+      "en": "Wallpaper effects",
+      "tr": "Duvar kağıdı efektleri"
+    },
+    "kg_wallpaper_filter_type_crystallized": {
+      "en": "Crystals",
+      "tr": "Kristaller"
+    },
+    "kg_wallpaper_filter_type_focus": {
+      "en": "Focus",
+      "tr": "Odak"
+    },
+    "kg_wallpaper_filter_type_front_back": {
+      "en": "Layered",
+      "tr": "Katmanlı"
+    },
+    "kg_wallpaper_filter_type_obscure": {
+      "en": "Blur",
+      "tr": "Bulanık"
+    },
+    "kg_wallpaper_filter_type_pinstripes": {
+      "en": "Reeded",
+      "tr": "Çıkıntılı"
+    },
+    "kg_wallpaper_filter_type_raw": {
+      "en": "Original",
+      "tr": "Orijinal"
+    },
+    "kg_wallpaper_filter_type_striped_glass": {
+      "en": "Glass",
+      "tr": "Cam"
+    },
+    "kg_wallpaper_filter_type_striped_glass_filament": {
+      "en": "Grooves",
+      "tr": "Oluklar"
+    },
+    "kg_wallpaper_filter_type_striped_glass_prism": {
+      "en": "Prism",
+      "tr": "Prizma"
+    },
+    "kg_wallpaper_filter_type_striped_glass_ripple": {
+      "en": "Waves",
+      "tr": "Dalgalar"
+    },
+    "kg_wallpaper_filter_type_striped_glass_striola": {
+      "en": "Reeded",
+      "tr": "Çıkıntılı"
+    },
+    "kg_wallpaper_filter_type_striped_glass_thick_stripes": {
+      "en": "Ribbed",
+      "tr": "Nervürlü"
+    },
+    "kg_wallpaper_filter_type_striped_lens": {
+      "en": "Lens",
+      "tr": "Lens"
+    },
+    "kg_wallpaper_filter_type_water": {
+      "en": "Water",
+      "tr": "Su"
+    },
+    "kg_wallpaper_scale_hint_text": {
+      "en": "Pinch to crop",
+      "tr": "Kırpmak için sıkıştırın"
+    },
+    "kg_wallpaper_scroll_type_disable_tips": {
+      "en": "Can't turn on scrolling for this wallpaper",
+      "tr": "Bu duvar kağıdı için kaydırma açılamıyor"
+    },
+    "kg_wallpaper_scroll_type_tips": {
+      "en": "Wallpaper scroll",
+      "tr": "Duvar kağıdı kaydırma"
+    },
+    "kg_word_spacing": {
+      "en": "Character spacing",
+      "tr": "Karakter aralığı"
+    },
+    "large_time": {
+      "en": "Big clock",
+      "tr": "Büyük saat"
+    },
+    "left_horizon": {
+      "en": "Horizontal left",
+      "tr": "Yatay sol"
+    },
+    "letter_space": {
+      "en": "Letter-spacing",
+      "tr": "Harf boşluğu"
+    },
+    "line_space": {
+      "en": "Line spacing",
+      "tr": "Satır aralığı"
+    },
+    "linkage_select_title": {
+      "en": "Animate transition to Lock screen",
+      "tr": "Kilit ekranına geçişi canlandırın"
+    },
+    "material_clock_toggle_content_description": {
+      "en": "Select AM or PM",
+      "tr": "ÖÖ veya ÖS'yi seçin"
+    },
+    "material_hour_24h_suffix": {
+      "en": "%1$s hours",
+      "tr": "%1$s saat"
+    },
+    "material_hour_selection": {
+      "en": "Select hour",
+      "tr": "Saat seçin"
+    },
+    "material_hour_suffix": {
+      "en": "%1$s o'clock",
+      "tr": "Saat %1$s"
+    },
+    "material_minute_selection": {
+      "en": "Select minutes",
+      "tr": "Dakikayı seçin"
+    },
+    "material_minute_suffix": {
+      "en": "%1$s minutes",
+      "tr": "%1$s dakika"
+    },
+    "material_timepicker_am": {
+      "en": "AM",
+      "tr": "AM"
+    },
+    "material_timepicker_clock_mode_description": {
+      "en": "Switch to clock mode for the time input.",
+      "tr": "Zaman girişi için saat moduna geçin."
+    },
+    "material_timepicker_hour": {
+      "en": "Hour",
+      "tr": "Saat"
+    },
+    "material_timepicker_minute": {
+      "en": "Minute",
+      "tr": "Dakika"
+    },
+    "material_timepicker_pm": {
+      "en": "PM",
+      "tr": "PM"
+    },
+    "material_timepicker_select_time": {
+      "en": "Select time",
+      "tr": "Zamanı seçin"
+    },
+    "material_timepicker_text_input_mode_description": {
+      "en": "Switch to text input mode for the time input.",
+      "tr": "Zaman girişi için metin girişi moduna geçin."
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "mini_time": {
+      "en": "Small clock",
+      "tr": "Küçük saat"
+    },
+    "minimalist_clock": {
+      "en": "Simple clock",
+      "tr": "Basit saat"
+    },
+    "miui_clock_city_name_local": {
+      "en": "Local",
+      "tr": "Yerel"
+    },
+    "miui_clock_city_name_second": {
+      "en": "Second clock",
+      "tr": "İkinci saat"
+    },
+    "miui_clock_classic_signature_area_hint": {
+      "en": "Tap to enter signature",
+      "tr": "İmza girmek için dokunun"
+    },
+    "miui_clock_os2_pad_exclusive_b_air_quality": {
+      "en": "AQI",
+      "tr": "HKE"
+    },
+    "miui_clock_os2_pad_exclusive_b_ultraviolet_radiation": {
+      "en": "UVI",
+      "tr": "UVI"
+    },
+    "miui_clock_pad_exclusive_format_week_full_date": {
+      "en": "EEEE\n      d. MMMM yyyy",
+      "tr": "EEEE\n      d/M/yyyy"
+    },
+    "miui_depth_pets_moth_format": {
+      "en": "MMM.d",
+      "tr": ""
+    },
+    "miui_lock_aqi_level_description_critical": {
+      "en": "Hazardous",
+      "tr": "Tehlikeli"
+    },
+    "miui_lock_aqi_level_description_excellent": {
+      "en": "Good",
+      "tr": "İyi"
+    },
+    "miui_lock_aqi_level_description_good": {
+      "en": "Fair",
+      "tr": "Hassas"
+    },
+    "miui_lock_aqi_level_description_mild": {
+      "en": "Moderate",
+      "tr": "Orta"
+    },
+    "miui_lock_aqi_level_description_moderate": {
+      "en": "Unhealthy",
+      "tr": "Sağlıksız"
+    },
+    "miui_lock_aqi_level_description_serious": {
+      "en": "Severe",
+      "tr": "Kötü"
+    },
+    "miui_lock_eastern_art_date_time_12": {
+      "en": "M/d h:mm aa",
+      "tr": "d/M h:mm aa"
+    },
+    "miui_lock_eastern_art_date_time_24": {
+      "en": "M/d H:mm",
+      "tr": "d/M H:mm"
+    },
+    "miui_lock_eastern_art_week_am": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "miui_lock_screen_date": {
+      "en": "EEE, MMM dd",
+      "tr": "dd MMM, EEE"
+    },
+    "miui_lock_screen_date_12": {
+      "en": "EEE, MMM dd",
+      "tr": "dd MMM, EEE"
+    },
+    "miui_lock_screen_date_two_lines": {
+      "en": "MMM dd\n      EEE",
+      "tr": "dd MMM\n      EEE"
+    },
+    "miui_lock_screen_date_two_lines_12": {
+      "en": "MMM dd\n      EEE",
+      "tr": "dd MMM\n      EEE"
+    },
+    "miui_lock_screen_large_date": {
+      "en": "EEE\n      M/d",
+      "tr": "EEE\n      d/M"
+    },
+    "miui_lock_screen_large_date_12": {
+      "en": "EEE\n      M/d",
+      "tr": "EEE\n      d/M"
+    },
+    "miui_magazine_c_clock_style1_week": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "miui_magazine_c_clock_style2_date": {
+      "en": "M/d EE",
+      "tr": "d/M EE"
+    },
+    "miui_magazine_c_clock_style2_date_content_description": {
+      "en": "EEEE, MMM dd",
+      "tr": "dd MMM, EEEE"
+    },
+    "miui_magazine_clock_date": {
+      "en": "M/d",
+      "tr": "d/M"
+    },
+    "miui_magazine_clock_date_content_description": {
+      "en": "MM/dd",
+      "tr": "dd/MM"
+    },
+    "miui_magazine_clock_week": {
+      "en": "EEE",
+      "tr": "EEE"
+    },
+    "miui_oversize_a_date": {
+      "en": "M\n      /\n      d",
+      "tr": "d\n      /\n      M"
+    },
+    "miui_rhombus_clock_date": {
+      "en": "MMMM dd",
+      "tr": "dd MMMM"
+    },
+    "miui_rhombus_clock_week": {
+      "en": "EEE",
+      "tr": "EEE"
+    },
+    "miui_rhombus_clock_week_full": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "miui_smart_frame_clock_date": {
+      "en": "M/d",
+      "tr": "d/M"
+    },
+    "miui_smart_frame_clock_week": {
+      "en": "EEE",
+      "tr": "EEE"
+    },
+    "miui_vertical_time_format_12": {
+      "en": "hh\n      mm",
+      "tr": "hh\n      mm"
+    },
+    "miui_vertical_time_format_24": {
+      "en": "HH\n      mm",
+      "tr": "HH\n      mm"
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "miuix_accessibility_title": {
+      "en": "Title",
+      "tr": "Başlık"
+    },
+    "miuix_appcompat_accessibility_collapse_state": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_appcompat_accessibility_expand_state": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "miuix_appcompat_accessibility_finish_edit_action_mode": {
+      "en": "Exit editing mode",
+      "tr": "Düzenleme modundan çık"
+    },
+    "miuix_appcompat_accessibility_new_message": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "miuix_appcompat_accessibility_start_edit_action_mode": {
+      "en": "Enter editing mode",
+      "tr": "Düzenleme moduna gir"
+    },
+    "miuix_appcompat_action_mode_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_action_mode_title_empty": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_action_sheet_default_message": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_confirm_description": {
+      "en": "Confirm",
+      "tr": "Onayla"
+    },
+    "miuix_appcompat_delete_description": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "miuix_appcompat_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_deselect_all_description": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "miuix_appcompat_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_search_input_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "miuix_appcompat_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_all_description": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_item": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_show_dialog_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_bottom_sheet_accessibility_scroll_down_to_close": {
+      "en": "Swipe down to close",
+      "tr": "Kapatmak için aşağı kaydır"
+    },
+    "miuix_bottom_sheet_accessibility_scroll_down_to_half_screen": {
+      "en": "Swipe down to switch to half screen",
+      "tr": "Yarım ekrana geçmek için aşağı kaydır"
+    },
+    "miuix_bottom_sheet_accessibility_scroll_down_to_minimized": {
+      "en": "Swipe down to minimize",
+      "tr": "Küçültmek için aşağı kaydır"
+    },
+    "miuix_bottom_sheet_accessibility_scroll_up_to_half_screen": {
+      "en": "Swipe up to switch to half screen",
+      "tr": "Yarım ekrana geçmek için yukarı kaydır"
+    },
+    "miuix_bottom_sheet_accessibility_scroll_up_to_maximized": {
+      "en": "Swipe up to maximize",
+      "tr": "Büyütmek için yukarı kaydır"
+    },
+    "miuix_bottom_sheet_accessibility_state_half_screen": {
+      "en": "Half screen",
+      "tr": "Yarım ekran"
+    },
+    "miuix_bottom_sheet_accessibility_state_maximized": {
+      "en": "Maximized",
+      "tr": "Büyütüldü"
+    },
+    "miuix_bottom_sheet_accessibility_state_minimized": {
+      "en": "Minimized",
+      "tr": "Küçültüldü"
+    },
+    "miuix_bottom_sheet_accessibility_switch_to_half_screen": {
+      "en": "Switch to half screen",
+      "tr": "Yarım ekrana geç"
+    },
+    "miuix_bottom_sheet_accessibility_switch_to_maximized": {
+      "en": "Maximize",
+      "tr": "Büyüt"
+    },
+    "miuix_bottom_sheet_accessibility_switch_to_minimized": {
+      "en": "Minimize",
+      "tr": "Küçült"
+    },
+    "miuix_popup_show_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_popup_window_default_title": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_progressbar_loading": {
+      "en": "Just a sec…",
+      "tr": "Yükleniyor"
+    },
+    "miuix_sbl_tracking_progress_labe_pull_to_refresh": {
+      "en": "Pull down to refresh",
+      "tr": "Yenilemek için aşağı çekin"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshed": {
+      "en": "Refreshed successfully",
+      "tr": "Başarıyla yenilendi"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshing": {
+      "en": "Refreshing…",
+      "tr": "Yenileniyor…"
+    },
+    "miuix_sbl_tracking_progress_labe_release_to_refresh": {
+      "en": "Release to refresh",
+      "tr": "Yenilemek için bırakın"
+    },
+    "miuix_sbl_tracking_progress_labe_up_nodata": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_none": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh_fail": {
+      "en": "Couldn't load items",
+      "tr": "Ögeler yüklenemedi"
+    },
+    "miuix_show_password": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "miuix_stretchablewidget_collapsed": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_stretchablewidget_expanded": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "modify_scheduled_time": {
+      "en": "Change time",
+      "tr": "Saati değiştir"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "more_online_theme": {
+      "en": "Online items",
+      "tr": "Çevrimiçi ögeler"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "mtrl_badge_numberless_content_description": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "mtrl_checkbox_state_description_checked": {
+      "en": "Checked",
+      "tr": "İşaretlendi"
+    },
+    "mtrl_checkbox_state_description_indeterminate": {
+      "en": "Partially checked",
+      "tr": "Kısmi olarak işaretlendi"
+    },
+    "mtrl_checkbox_state_description_unchecked": {
+      "en": "Not checked",
+      "tr": "İşaretlenmedi"
+    },
+    "mtrl_chip_close_icon_content_description": {
+      "en": "Remove %1$s",
+      "tr": "%1$s içeriğini kaldır"
+    },
+    "mtrl_exceed_max_badge_number_content_description": {
+      "en": "More than %1$d new notifications",
+      "tr": "%1$d adetten fazla yeni bildirim"
+    },
+    "mtrl_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "mtrl_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "mtrl_picker_announce_current_range_selection": {
+      "en": "Start date selection: %1$s – End date selection: %2$s",
+      "tr": "Başlangıç tarihi seçimi: %1$s – Bitiş tarihi seçimi: %2$s"
+    },
+    "mtrl_picker_announce_current_selection": {
+      "en": "Current selection: %1$s",
+      "tr": "Geçerli seçim: %1$s"
+    },
+    "mtrl_picker_announce_current_selection_none": {
+      "en": "none",
+      "tr": "yok"
+    },
+    "mtrl_picker_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "mtrl_picker_confirm": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "mtrl_picker_date_header_selected": {
+      "en": "%1$s",
+      "tr": "%1$s"
+    },
+    "mtrl_picker_date_header_title": {
+      "en": "Select Date",
+      "tr": "Tarih Seçin"
+    },
+    "mtrl_picker_date_header_unselected": {
+      "en": "Selected date",
+      "tr": "Seçilen tarih"
+    },
+    "mtrl_picker_day_of_week_column_header": {
+      "en": "%1$s",
+      "tr": "%1$s"
+    },
+    "mtrl_picker_end_date_description": {
+      "en": "End date %1$s",
+      "tr": "Bitiş tarihi: %1$s"
+    },
+    "mtrl_picker_invalid_format": {
+      "en": "Invalid format.",
+      "tr": "Geçersiz biçim."
+    },
+    "mtrl_picker_invalid_format_example": {
+      "en": "Example: %1$s",
+      "tr": "Örnek: %1$s"
+    },
+    "mtrl_picker_invalid_format_use": {
+      "en": "Use: %1$s",
+      "tr": "Tarih biçimi: %1$s"
+    },
+    "mtrl_picker_invalid_range": {
+      "en": "Invalid range.",
+      "tr": "Geçersiz aralık."
+    },
+    "mtrl_picker_navigate_to_current_year_description": {
+      "en": "Navigate to current year %1$d",
+      "tr": "Geçerli yıla (%1$d) git"
+    },
+    "mtrl_picker_navigate_to_year_description": {
+      "en": "Navigate to year %1$d",
+      "tr": "%1$d yılına git"
+    },
+    "mtrl_picker_out_of_range": {
+      "en": "Out of range: %1$s",
+      "tr": "İzin verilen aralığın dışında: %1$s"
+    },
+    "mtrl_picker_range_header_only_end_selected": {
+      "en": "Start date – %1$s",
+      "tr": "Başlangıç tarihi – %1$s"
+    },
+    "mtrl_picker_range_header_only_start_selected": {
+      "en": "%1$s – End date",
+      "tr": "%1$s – Bitiş tarihi"
+    },
+    "mtrl_picker_range_header_selected": {
+      "en": "%1$s – %2$s",
+      "tr": "%1$s-%2$s"
+    },
+    "mtrl_picker_range_header_title": {
+      "en": "Select Range",
+      "tr": "Aralık Seçin"
+    },
+    "mtrl_picker_range_header_unselected": {
+      "en": "Start date – End date",
+      "tr": "Başlangıç tarihi - Bitiş tarihi"
+    },
+    "mtrl_picker_save": {
+      "en": "Save",
+      "tr": "Kaydet"
+    },
+    "mtrl_picker_start_date_description": {
+      "en": "Start date %1$s",
+      "tr": "Başlangıç tarihi: %1$s"
+    },
+    "mtrl_picker_text_input_date_hint": {
+      "en": "Date",
+      "tr": "Tarih"
+    },
+    "mtrl_picker_text_input_date_range_end_hint": {
+      "en": "End date",
+      "tr": "Bitiş tarihi"
+    },
+    "mtrl_picker_text_input_date_range_start_hint": {
+      "en": "Start date",
+      "tr": "Başlangıç tarihi"
+    },
+    "mtrl_picker_text_input_day_abbr": {
+      "en": "d",
+      "tr": "g"
+    },
+    "mtrl_picker_text_input_month_abbr": {
+      "en": "m",
+      "tr": "a"
+    },
+    "mtrl_picker_text_input_year_abbr": {
+      "en": "y",
+      "tr": "y"
+    },
+    "mtrl_picker_today_description": {
+      "en": "Today %1$s",
+      "tr": "Bugün, %1$s"
+    },
+    "mtrl_picker_toggle_to_calendar_input_mode": {
+      "en": "Switch to calendar input mode",
+      "tr": "Takvim giriş moduna geç"
+    },
+    "mtrl_picker_toggle_to_day_selection": {
+      "en": "Tap to switch to Calendar view",
+      "tr": "Takvim görünümüne geçmek için dokunun"
+    },
+    "mtrl_picker_toggle_to_text_input_mode": {
+      "en": "Switch to text input mode",
+      "tr": "Metin giriş moduna geç"
+    },
+    "mtrl_picker_toggle_to_year_selection": {
+      "en": "Tap to switch to year view",
+      "tr": "Yıl görünümüne geçmek için dokunun"
+    },
+    "mtrl_timepicker_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "mtrl_timepicker_confirm": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "my_style_title": {
+      "en": "My theme",
+      "tr": "Temam"
+    },
+    "night": {
+      "en": "Evening",
+      "tr": "Akşam"
+    },
+    "no_sensitivity": {
+      "en": "No Sensitivity",
+      "tr": "No Sensitivity"
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "normal_temperature_format": {
+      "en": "%1$s° %2$s",
+      "tr": "%1$s° %2$s"
+    },
+    "not_set": {
+      "en": "Not set",
+      "tr": "Ayarlanmadı"
+    },
+    "notification_anim_pulse": {
+      "en": "Pulse (Red)",
+      "tr": "Nabız (Kırmızı)"
+    },
+    "notification_anim_rhythm": {
+      "en": "Pulse (Blue)",
+      "tr": "Nabız (Mavi)"
+    },
+    "notification_anim_star": {
+      "en": "Starlight",
+      "tr": "Yıldız ışığı"
+    },
+    "notification_nothing": {
+      "en": "None",
+      "tr": "Hiçbiri"
+    },
+    "notification_screen_on": {
+      "en": "Light up screen",
+      "tr": "Ekranı yak"
+    },
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    },
+    "on": {
+      "en": "On",
+      "tr": "Açık"
+    },
+    "oneline_clock_with_cactus": {
+      "en": "Cactus with clock",
+      "tr": "Saatli kaktüs"
+    },
+    "oneline_clock_with_forest": {
+      "en": "Forest with clock",
+      "tr": "Saatli orman"
+    },
+    "oneline_clock_with_ghost": {
+      "en": "Fractal with clock",
+      "tr": "Saatli fraktal"
+    },
+    "oneline_clock_with_spaceman": {
+      "en": "Astronaut with clock",
+      "tr": "Saatli astronot"
+    },
+    "oneline_clock_with_spirit": {
+      "en": "Four-leaf clover with clock",
+      "tr": "Saatli dört yapraklı yonca"
+    },
+    "oneline_clock_with_succulent": {
+      "en": "Succulent with clock",
+      "tr": "Saatli sukulent"
+    },
+    "only_show_bg_description": {
+      "en": "Don't show time, date, and other items",
+      "tr": "Saat, tarih ve diğer ögeleri gösterme"
+    },
+    "only_show_bg_title": {
+      "en": "Only show background",
+      "tr": "Sadece arka planı göster"
+    },
+    "open_aod_mode": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "panel_clock": {
+      "en": "Analog",
+      "tr": "Analog"
+    },
+    "paper_mode_end_time_title": {
+      "en": "Turn off",
+      "tr": "Kapat"
+    },
+    "paper_mode_start_time_title": {
+      "en": "Turn on",
+      "tr": "Aç"
+    },
+    "password_toggle_content_description": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "personalize_notify_style_title": {
+      "en": "Always-on display notifications",
+      "tr": "Her zaman açık ekran bildirimleri"
+    },
+    "photo_editor_saving": {
+      "en": "Saving…",
+      "tr": "Kaydediliyor…"
+    },
+    "please_input_signature": {
+      "en": "Enter signature",
+      "tr": "İmza girin"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "preference_copied": {
+      "en": "\"%1$s\" copied to clipboard.",
+      "tr": "\"%1$s\" panoya kopyalandı."
+    },
+    "rain_probability_desc": {
+      "en": "Chance of precipitation: %s",
+      "tr": "Yağış ihtimali: %s"
+    },
+    "right_horizon": {
+      "en": "Horizontal right",
+      "tr": "Yatay sağ"
+    },
+    "right_vertical": {
+      "en": "Vertical right",
+      "tr": "Dikey sağ"
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "scheduled_mode_dialog_msg": {
+      "en": "Items will be displayed on your Always-on display within this period: %s.",
+      "tr": "Ögeler bu dönemde Daima açık ekranınızda gösterilecektir: %s."
+    },
+    "scheduled_mode_dialog_msg_12": {
+      "en": "hh:mm aa",
+      "tr": "hh:mm aa"
+    },
+    "scheduled_mode_dialog_msg_24": {
+      "en": "HH:mm",
+      "tr": "HH:mm"
+    },
+    "scheduled_mode_msg": {
+      "en": "Active period: %s",
+      "tr": "Aktif dönem: %s"
+    },
+    "scheduled_possible": {
+      "en": "startTime:HH:mm,endTime:HH:mm",
+      "tr": "startTime:HH:mm,endTime:HH:mm"
+    },
+    "scheduled_style": {
+      "en": "Scheduled",
+      "tr": "Planlı"
+    },
+    "scheduled_style_summary": {
+      "en": "Set custom time",
+      "tr": "Özel zaman ayarla"
+    },
+    "scope_des": {
+      "en": "Every kaleidoscope contains 5 different patterns which will be displayed in turn every time when the screen lights up.",
+      "tr": "Her kaleydoskop, ekran her açıldığında görüntülenecek olan 5 farklı desen içerir."
+    },
+    "scope_icon": {
+      "en": "Kaleidoscope style",
+      "tr": "Kaleydoskop tarzı"
+    },
+    "scope_time": {
+      "en": "Kaleidoscope",
+      "tr": "Kaleydoskop"
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "searchview_clear_text_content_description": {
+      "en": "Clear text",
+      "tr": "Metni temizle"
+    },
+    "searchview_navigation_content_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "select_notification_animation_style": {
+      "en": "Select special effect",
+      "tr": "Özel efekt seçin"
+    },
+    "select_notification_notify_style": {
+      "en": "Select notification effect",
+      "tr": "Bildirim efekti seçin"
+    },
+    "send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "sensitivity": {
+      "en": "Sensitivity",
+      "tr": "Sensitivity"
+    },
+    "settings_view_btn_check_off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    },
+    "settings_view_btn_check_on": {
+      "en": "On",
+      "tr": "Açık"
+    },
+    "settings_view_btn_stoped": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "settings_view_switch_type": {
+      "en": "Switch",
+      "tr": "Anahtar"
+    },
+    "share": {
+      "en": "Share",
+      "tr": "Paylaş"
+    },
+    "show_battery": {
+      "en": "Show battery status",
+      "tr": "Pil durumunu göster"
+    },
+    "show_battery_status": {
+      "en": "Show battery status",
+      "tr": "Pil durumunu göster"
+    },
+    "show_lunar": {
+      "en": "Show Traditional Chinese calendar",
+      "tr": "Geleneksel Çin takvimini göster"
+    },
+    "show_lunar_desc": {
+      "en": "Dual clock doesn't support Traditional Chinese calendar",
+      "tr": "Çift saat, Geleneksel Çin takvimini desteklemiyor"
+    },
+    "show_notification": {
+      "en": "Show notifications",
+      "tr": "Bildirimleri göster"
+    },
+    "show_notificaton": {
+      "en": "Show notifications",
+      "tr": "Bildirimleri göster"
+    },
+    "shownone_arround_image": {
+      "en": "None",
+      "tr": "Hiçbiri"
+    },
+    "side_sheet_accessibility_pane_title": {
+      "en": "Side Sheet",
+      "tr": "Yan Sayfa"
+    },
+    "signature": {
+      "en": "Signature",
+      "tr": "İmza"
+    },
+    "signature_default_content": {
+      "en": "Always believe that something\n      wonderful is about to happen",
+      "tr": "Daima güzel şeylerin\n      olacağına inanın"
+    },
+    "smart_style": {
+      "en": "Smart",
+      "tr": "Akıllı"
+    },
+    "smart_style_summary": {
+      "en": "When someone looks at the screen",
+      "tr": "Birisi ekrana baktığında"
+    },
+    "smart_style_summary_inner": {
+      "en": "When someone looks at the inner screen",
+      "tr": "Birisi iç ekrana baktığında"
+    },
+    "smart_style_summary_outer": {
+      "en": "When someone looks at the outer screen",
+      "tr": "Birisi dış ekrana baktığında"
+    },
+    "somatosensory_temperature_format": {
+      "en": "Feels like %s°",
+      "tr": "Hissedilen %s°"
+    },
+    "standard_clock_panel": {
+      "en": "Standard",
+      "tr": "Standart"
+    },
+    "standard_style": {
+      "en": "Standard",
+      "tr": "Standart"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "step_component_info_active_tip": {
+      "en": "Step count is provided by Xiaomi Health. Agree to Xiaomi Health terms and conditions to continue.",
+      "tr": "Adım sayar Xiaomi Sağlık tarafından sağlanmaktadır. Devam etmek için Xiaomi Sağlık şartları ve koşullarını kabul edin."
+    },
+    "step_component_info_desc": {
+      "en": "Step count will turn into a trophy when your goal is reached. Step count is provided by Xiaomi Health.",
+      "tr": "Hedefinize ulaştığınızda adım sayar bir kupaya dönüşecektir. Adım sayar, Xiaomi Sağlık tarafından sağlanmaktadır."
+    },
+    "step_component_info_tip": {
+      "en": "Step count is provided by Xiaomi Health. Install or update Xiaomi Health and agree to its terms and conditions to continue.",
+      "tr": "Adım sayar Xiaomi Sağlık tarafından sağlanmaktadır. Devam etmek için Xiaomi Sağlık'ı yükleyin veya güncelleyin ve şartlar ve koşulları kabul edin."
+    },
+    "step_to_image_community": {
+      "en": "Find more in Xiaomi Community",
+      "tr": "Daha fazlasını Xiaomi Community'de bulun"
+    },
+    "summary": {
+      "en": "To reduce power consumption, items won't be displayed when your device lies in the dark for a long time.",
+      "tr": "Güç tüketimini azaltmak için, cihazınız uzun bir süre karanlıkta kaldığında ögeler görüntülenmeyecek."
+    },
+    "summary_collapsed_preference_list": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunrise_time_format": {
+      "en": "Sunrise %s",
+      "tr": "Gün doğumu %s"
+    },
+    "sunrise_time_format_desc": {
+      "en": "Sunrise time: %s",
+      "tr": "Gün doğumu saati: %s"
+    },
+    "sunrise_time_format_tomorrow_desc": {
+      "en": "Tomorrow's sunrise: %s",
+      "tr": "Yarın gün doğumu: %s"
+    },
+    "sunset_time_format": {
+      "en": "Sunset %s",
+      "tr": "Gün batımı %s"
+    },
+    "sunset_time_format_desc": {
+      "en": "Sunset time: %s",
+      "tr": "Gün batımı saati: %s"
+    },
+    "super_wallpaper_date_inter": {
+      "en": "EEEE\n      M/dd",
+      "tr": "dd/M\n      EEEE"
+    },
+    "talkback_invert_color": {
+      "en": "Invert colors",
+      "tr": "Renkleri ters çevir"
+    },
+    "temporary_style": {
+      "en": "For 10 seconds after tapping",
+      "tr": "Dokunduktan sonra 10 saniye boyunca"
+    },
+    "temporary_style_5": {
+      "en": "For 5 seconds after tapping",
+      "tr": "Dokunduktan sonra 5 saniye boyunca"
+    },
+    "temporary_style_summary": {
+      "en": "Recommended",
+      "tr": "Önerilen"
+    },
+    "text_color": {
+      "en": "Text color",
+      "tr": "Metin rengi"
+    },
+    "text_length_exceed_limit_alert": {
+      "en": "*The text you entered is too long",
+      "tr": "*Girdiğiniz metin çok uzun"
+    },
+    "text_size": {
+      "en": "Text size",
+      "tr": "Metin boyutu"
+    },
+    "the_anniversary_of_lifting_martial_law": {
+      "en": "Anniversary of Lifting Martial Law",
+      "tr": "Sıkıyönetim Kanunun Yıldönümü"
+    },
+    "the_anti_aggression_day": {
+      "en": "Anti-Aggression Day",
+      "tr": "Saldırganlık Karşıtı Günü"
+    },
+    "the_arbor_day": {
+      "en": "Arbor Day",
+      "tr": "Ağaç Dikme Günü"
+    },
+    "the_armed_forces_day": {
+      "en": "Armed Forces Day",
+      "tr": "Silahlı Kuvvetler Günü"
+    },
+    "the_armys_day": {
+      "en": "PLA Day",
+      "tr": "PLA Günü"
+    },
+    "the_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_chinese_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_christmas_day": {
+      "en": "Christmas",
+      "tr": "Noel"
+    },
+    "the_double_ninth_festival": {
+      "en": "Double Ninth Festival",
+      "tr": "Çift Dokuzuncu Festivali"
+    },
+    "the_dragon_boat_festival": {
+      "en": "Dragon Boat Festival",
+      "tr": "Ejderha Botu Festivali"
+    },
+    "the_easter_day": {
+      "en": "Easter",
+      "tr": "Paskalya"
+    },
+    "the_eve_of_the_spring_festival": {
+      "en": "Eve of Chinese New Year",
+      "tr": "Çin Yeni Yılı Arifesi"
+    },
+    "the_fifth_day": {
+      "en": "Fifth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Beşinci Günü"
+    },
+    "the_fools_day": {
+      "en": "April Fool's Day",
+      "tr": "1 Nisan Şaka Günü"
+    },
+    "the_forth_day": {
+      "en": "Fourth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Dördüncü Günü"
+    },
+    "the_hksar_establishment_day": {
+      "en": "Hong Kong SAR Establishment Day",
+      "tr": "Hong Kong SAR Kuruluş Günü"
+    },
+    "the_international_womens_day": {
+      "en": "Women's Day",
+      "tr": "Kadınlar Günü"
+    },
+    "the_laba_festival": {
+      "en": "Laba Festival",
+      "tr": "Laba Festivali"
+    },
+    "the_labour_day": {
+      "en": "Labor Day",
+      "tr": "İşçi Bayramı"
+    },
+    "the_lantern_festival": {
+      "en": "Lantern Festival",
+      "tr": "Fener Festivali"
+    },
+    "the_mid_autumn_festival": {
+      "en": "Mid-Autumn Festival",
+      "tr": "Ay Festivali"
+    },
+    "the_national_day": {
+      "en": "National Day",
+      "tr": "Ulusal Gün"
+    },
+    "the_national_father_day": {
+      "en": "Sun Yat-sen's Birthday",
+      "tr": "Sun Yat-sen'in Doğum Günü"
+    },
+    "the_new_years_day": {
+      "en": "New Year",
+      "tr": "Yeni Yıl"
+    },
+    "the_night_of_sevens": {
+      "en": "Qixi Festival",
+      "tr": "Qixi Festivali"
+    },
+    "the_partys_day": {
+      "en": "CPC Day",
+      "tr": "TBM Günü"
+    },
+    "the_peace_day": {
+      "en": "Remembrance Day",
+      "tr": "Anma Günü"
+    },
+    "the_retrocession_day": {
+      "en": "Retrocession Day",
+      "tr": "Gerileme Günü"
+    },
+    "the_second_day": {
+      "en": "Second day of Chinese New Year",
+      "tr": "Çin Yeni Yılının İkinci Günü"
+    },
+    "the_seventh_day": {
+      "en": "Seventh day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Yedinci Günü"
+    },
+    "the_sixth_day": {
+      "en": "Sixth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Altıncı Günü"
+    },
+    "the_spirit_festival": {
+      "en": "Ghost Festival",
+      "tr": "Hayalet Festivali"
+    },
+    "the_spring_festival": {
+      "en": "Chinese New Year",
+      "tr": "Çin Yeni Yılı"
+    },
+    "the_teachers_day": {
+      "en": "Teachers' Day",
+      "tr": "Öğretmenler Günü"
+    },
+    "the_third_day": {
+      "en": "Third day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Üçüncü Günü"
+    },
+    "the_tw_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_tw_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_united_nations_day": {
+      "en": "United Nations Day",
+      "tr": "Birleşmiş Milletler günü"
+    },
+    "the_valentines_day": {
+      "en": "Valentine's Day",
+      "tr": "Sevgililer Günü"
+    },
+    "the_water_lantern_festival": {
+      "en": "Water Lantern Festival",
+      "tr": "Su Feneri Festivali"
+    },
+    "theme_manager_other": {
+      "en": "More items",
+      "tr": "Daha fazla öge"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_location": {
+      "en": "Clock position",
+      "tr": "Saat pozisyonu"
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": "Zamanı ayarla"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "time_style": {
+      "en": "Style",
+      "tr": "Stil"
+    },
+    "time_style_layout": {
+      "en": "Layout",
+      "tr": "Düzen"
+    },
+    "tiny_accessibility_kg_battery_level": {
+      "en": "Battery",
+      "tr": "Pil"
+    },
+    "tiny_bubble_date_week_format": {
+      "en": "M/d EE",
+      "tr": "d/M EE"
+    },
+    "tiny_camera_content_description": {
+      "en": "Camera",
+      "tr": "Kamera"
+    },
+    "tiny_classic_date_format": {
+      "en": "M/d EE",
+      "tr": "d/M EE"
+    },
+    "tiny_pets_date_format": {
+      "en": "M/d",
+      "tr": "d/M"
+    },
+    "tiny_splicing_date_format": {
+      "en": "M/d",
+      "tr": "d/M"
+    },
+    "tip_to_open_aod_mode": {
+      "en": "Always-on display is off. Turn on now?",
+      "tr": "Her zaman açık ekran kapalı. Şimdi açılsın mı?"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "uvi_format": {
+      "en": "UVI %1$s %2$s",
+      "tr": "UVI %1$s %2$s"
+    },
+    "uvi_format_desc": {
+      "en": "Ultraviolet index: %1$s, %2$s",
+      "tr": "Ultraviyole indeksi: %1$s, %2$s"
+    },
+    "v7_preference_off": {
+      "en": "OFF",
+      "tr": "KAPALI"
+    },
+    "v7_preference_on": {
+      "en": "ON",
+      "tr": "AÇIK"
+    },
+    "vertical_clock": {
+      "en": "Vertical clock",
+      "tr": "Dikey saat"
+    },
+    "vertical_clock_with_paint": {
+      "en": "Vertical clock with paint",
+      "tr": "Boya ile dikey saat"
+    },
+    "vertical_clock_with_planet": {
+      "en": "Vertical clock with planet",
+      "tr": "Gezegen ile dikey saat"
+    },
+    "vertical_clock_with_shadow": {
+      "en": "Vertical clock with shadow",
+      "tr": "Gölge ile dikey saat"
+    },
+    "weather_no_data": {
+      "en": "No weather data",
+      "tr": "Hava durumu verisi yok"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wind_direction_0": {
+      "en": "N wind",
+      "tr": "K rüzgarı"
+    },
+    "wind_direction_1": {
+      "en": "NE wind",
+      "tr": "KD rüzgarı"
+    },
+    "wind_direction_1_f": {
+      "en": "NE wind",
+      "tr": "KD rüzgarı"
+    },
+    "wind_direction_2": {
+      "en": "E wind",
+      "tr": "D rüzgarı"
+    },
+    "wind_direction_3": {
+      "en": "SE wind",
+      "tr": "GD rüzgarı"
+    },
+    "wind_direction_3_f": {
+      "en": "SE wind",
+      "tr": "GD rüzgarı"
+    },
+    "wind_direction_4": {
+      "en": "S wind",
+      "tr": "G rüzgarı"
+    },
+    "wind_direction_5": {
+      "en": "SW wind",
+      "tr": "GB rüzgarı"
+    },
+    "wind_direction_5_f": {
+      "en": "SW wind",
+      "tr": "GB rüzgarı"
+    },
+    "wind_direction_6": {
+      "en": "W wind",
+      "tr": "B rüzgarı"
+    },
+    "wind_direction_7": {
+      "en": "NW wind",
+      "tr": "KB rüzgarı"
+    },
+    "wind_direction_7_f": {
+      "en": "NW wind",
+      "tr": "KB rüzgarı"
+    },
+    "wind_format": {
+      "en": "%1$s | Level %2$s",
+      "tr": "%1$s | Seviye %2$s"
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": "Dün"
+    }
+  },
+  "plurals": {
+    "a_hour_ago": {
+      "en": {
+        "other": "1 hour ago"
+      },
+      "tr": {
+        "one": "1 saat önce",
+        "other": "1 saat önce"
+      }
+    },
+    "abbrev_a_hour_ago": {
+      "en": {
+        "other": "%d hour ago"
+      },
+      "tr": {
+        "one": "%d saat önce",
+        "other": "%d saat önce"
+      }
+    },
+    "abbrev_half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "abbrev_in_a_hour": {
+      "en": {
+        "other": "In %d hour"
+      },
+      "tr": {
+        "one": "%d saat içinde",
+        "other": "%d saat içinde"
+      }
+    },
+    "abbrev_in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "abbrev_in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "abbrev_in_num_minutes": {
+      "en": {
+        "one": "In %d min",
+        "other": "In %d mins"
+      },
+      "tr": {
+        "one": "%d dk. içerisinde",
+        "other": "%d dk. içerisinde"
+      }
+    },
+    "abbrev_less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "abbrev_num_minutes_ago": {
+      "en": {
+        "one": "%d min ago",
+        "other": "%d mins ago"
+      },
+      "tr": {
+        "one": "%d dk. önce",
+        "other": "%d dk. önce"
+      }
+    },
+    "aod_dual_togother_city": {
+      "en": {
+        "one": " %shour %s",
+        "other": " %shours %s"
+      },
+      "tr": {
+        "one": " %ssaat %s",
+        "other": " %ssaat %s"
+      }
+    },
+    "atmospheric_pressure_desc": {
+      "en": {
+        "one": "Atmospheric pressure: %s hectopascal",
+        "other": "Atmospheric pressure: %s hectopascals"
+      },
+      "tr": {
+        "one": "Atmosfer basıncı: %s hektopascal",
+        "other": "Atmosfer basıncı: %s hektopascal"
+      }
+    },
+    "character_pitch_minus": {
+      "en": {
+        "one": "Reduced character spacing. Character spacing %s.",
+        "other": "Reduced character spacing. Character spacing %s."
+      },
+      "tr": {
+        "one": "Karakter aralığı azaltıldı. Karakter aralığı %s.",
+        "other": "Karakter aralığı azaltıldı. Karakter aralığı %s."
+      }
+    },
+    "character_pitch_plus": {
+      "en": {
+        "one": "Increased character spacing. Character spacing %s.",
+        "other": "Increased character spacing. Character spacing %s."
+      },
+      "tr": {
+        "one": "Karakter aralığı arttırıldı. Karakter aralığı %s.",
+        "other": "Karakter aralığı arttırıldı. Karakter aralığı %s."
+      }
+    },
+    "count_selected": {
+      "en": {
+        "one": "Selected %d item",
+        "other": "Selected %d items"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "health_chart_calories_burned_schedule_format_desc": {
+      "en": {
+        "one": "Burned %1$s Calorie",
+        "other": "Burned %1$s Calories"
+      },
+      "tr": {
+        "one": "%1$s kalori yakıldı",
+        "other": "%1$s kalori yakıldı"
+      }
+    },
+    "health_chart_calories_goal_schedule_format_desc": {
+      "en": {
+        "one": "Calorie goal: %1$s Calorie",
+        "other": "Calorie goal: %1$s Calories"
+      },
+      "tr": {
+        "one": "Kalori hedefi: %1$s kalori",
+        "other": "Kalori hedefi: %1$s kalori"
+      }
+    },
+    "health_chart_calories_schedule_format": {
+      "en": {
+        "one": "%1$s/%2$s kcal",
+        "other": "%1$s/%2$s kcal"
+      },
+      "tr": {
+        "one": "%1$s/%2$s kal",
+        "other": "%1$s/%2$s kal"
+      }
+    },
+    "health_chart_sport_time_current_schedule_format_desc": {
+      "en": {
+        "one": "Activity time: %1$s minute",
+        "other": "Activity time: %1$s minutes"
+      },
+      "tr": {
+        "one": "Etkinlik zamanı: %1$s dakika",
+        "other": "Etkinlik zamanı: %1$s dakika"
+      }
+    },
+    "health_chart_sport_time_goal_schedule_format_desc": {
+      "en": {
+        "one": "Activity goal: %1$s minute",
+        "other": "Activity goal: %1$s minutes"
+      },
+      "tr": {
+        "one": "Etkinlik hedefi: %1$s dakika",
+        "other": "Etkinlik hedefi: %1$s dakika"
+      }
+    },
+    "health_chart_sport_time_schedule_format": {
+      "en": {
+        "one": "%1$s/%2$s min",
+        "other": "%1$s/%2$s mins"
+      },
+      "tr": {
+        "one": "%1$s/%2$s dk.",
+        "other": "%1$s/%2$s dk."
+      }
+    },
+    "health_chart_stand_count_schedule_format_desc": {
+      "en": {
+        "one": "Stood up within %1$s hour",
+        "other": "Stood up within %1$s hours"
+      },
+      "tr": {
+        "one": "%1$s saat içinde ayağa kalkıldı",
+        "other": "%1$s saat içinde ayağa kalkıldı"
+      }
+    },
+    "health_chart_stand_goal_schedule_format_desc": {
+      "en": {
+        "one": "Standing goal: %1$s hour",
+        "other": "Standing goal: %1$s hours"
+      },
+      "tr": {
+        "one": "Ayakta durma hedefi: %1$s saat",
+        "other": "Ayakta durma hedefi: %1$s saat"
+      }
+    },
+    "health_chart_stand_schedule_format": {
+      "en": {
+        "one": "%1$s/%2$s hr",
+        "other": "%1$s/%2$s hrs"
+      },
+      "tr": {
+        "one": "%1$s/%2$s sa.",
+        "other": "%1$s/%2$s sa."
+      }
+    },
+    "health_chart_step_count_current_schedule_format_desc": {
+      "en": {
+        "one": "Current step count: %1$s step",
+        "other": "Current step count: %1$s steps"
+      },
+      "tr": {
+        "one": "Mevcut adım sayısı: %1$s adım",
+        "other": "Mevcut adım sayısı: %1$s adım"
+      }
+    },
+    "health_chart_step_count_goal_schedule_format_desc": {
+      "en": {
+        "one": "Step goal: %1$s step",
+        "other": "Step goal: %1$s steps"
+      },
+      "tr": {
+        "one": "Adım hedefi: %1$s adım",
+        "other": "Adım hedefi: %1$s adım"
+      }
+    },
+    "health_chart_step_count_schedule_format": {
+      "en": {
+        "one": "%1$s/%2$s step",
+        "other": "%1$s/%2$s steps"
+      },
+      "tr": {
+        "one": "%1$s/%2$s adım",
+        "other": "%1$s/%2$s adım"
+      }
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {
+        "one": "1 dakika içerisinde",
+        "other": "%d dakika içerisinde"
+      }
+    },
+    "kg_history_count_selected": {
+      "en": {
+        "one": "Selected %d item",
+        "other": "Selected %d items"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "kg_history_delete_tip_title": {
+      "en": {
+        "one": "Delete %d item now?",
+        "other": "Delete %d items now?"
+      },
+      "tr": {
+        "one": "%d öge şimdi silinsin mi?",
+        "other": "%d öge şimdi silinsin mi?"
+      }
+    },
+    "less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "line_spacing_puls": {
+      "en": {
+        "one": "Increased line spacing. Line spacing %s.",
+        "other": "Increased line spacing. Line spacing %s."
+      },
+      "tr": {
+        "one": "Satır aralığı arttırıldı. Satır aralığı %s.",
+        "other": "Satır aralığı arttırıldı. Satır aralığı %s."
+      }
+    },
+    "lines_pacing_minus": {
+      "en": {
+        "one": "Reduced line spacing. Line spacing %s.",
+        "other": "Reduced line spacing. Line spacing %s."
+      },
+      "tr": {
+        "one": "Satır aralığı azaltıldı. Satır aralığı %s.",
+        "other": "Satır aralığı azaltıldı. Satır aralığı %s."
+      }
+    },
+    "miuix_appcompat_items_selected": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "mtrl_badge_content_description": {
+      "en": {
+        "one": "%d new notification",
+        "other": "%d new notifications"
+      },
+      "tr": {
+        "one": "%d yeni bildirim",
+        "other": "%d yeni bildirim"
+      }
+    },
+    "num_minutes_ago": {
+      "en": {
+        "one": "1 minute ago",
+        "other": "%d minutes ago"
+      },
+      "tr": {
+        "one": "1 dakika önce",
+        "other": " %d dakika önce"
+      }
+    },
+    "tiny_accessibility_battery_level": {
+      "en": {
+        "one": "Battery level is %s percent now",
+        "other": "Battery level is %s percent now"
+      },
+      "tr": {
+        "one": "Pil seviyesi şu anda yüzde %s",
+        "other": "Pil seviyesi şu anda yüzde %s"
+      }
+    },
+    "tiny_accessibility_battery_level_charging": {
+      "en": {
+        "one": "Charging. Battery level is %d percent now.",
+        "other": "Charging. Battery level is %d percent now."
+      },
+      "tr": {
+        "one": "Şarj oluyor. Pil seviyesi şu anda yüzde %d.",
+        "other": "Şarj oluyor. Pil seviyesi şu anda yüzde %d."
+      }
+    },
+    "weather_temperature_desc": {
+      "en": {
+        "one": "Temperature: %1$s degree, %2$s",
+        "other": "Temperature: %1$s degrees, %2$s"
+      },
+      "tr": {
+        "one": "Sıcaklık: %1$s derece, %2$s",
+        "other": "Sıcaklık: %1$s derece, %2$s"
+      }
+    }
+  },
+  "arrays": {
+    "big_time_clock_title_array": {
+      "en": [
+        "System font",
+        "Wide square",
+        "Simple black",
+        "Double layered"
+      ],
+      "tr": [
+        "Sistem yazı tipi",
+        "Geniş kare",
+        "Basit siyah",
+        "Çift katmanlı"
+      ]
+    },
+    "kg_glass_filters": {
+      "en": [
+        "Original",
+        "Blur",
+        "Reeded",
+        "Ribbed",
+        "Prism",
+        "Grooves",
+        "Waves",
+        "Squares"
+      ],
+      "tr": [
+        "Orijinal",
+        "Bulanık",
+        "Çıkıntılı",
+        "Nervürlü",
+        "Prizma",
+        "Oluklar",
+        "Dalgalar",
+        "Kareler"
+      ]
+    }
+  },
+  "special_locales": {},
+  "meta": {
+    "key": "miui_aod",
+    "phase": "phase2_settings_modules",
+    "label": "Her Zaman Açık Ekran (MiuiAod)",
+    "target_package": "com.miui.aod",
+    "apk_path": "work/hyperos4_apks/miui_aod.apk"
+  }
+}

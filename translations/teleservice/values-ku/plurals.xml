@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="auto_answer_summary_delay">
+        <item quantity="one">derengmayîn: %d çirke</item>
+        <item quantity="other">derengmayîn: %d çirke</item>
+    </plurals>
+    <plurals name="beidou_receiving">
+        <item quantity="one">Tê wergirtin (%d ç.)</item>
+        <item quantity="other">Tê wergirtin (%d ç.)</item>
+    </plurals>
+    <plurals name="beidou_sending">
+        <item quantity="one">Tê şandin (%d ç.)</item>
+        <item quantity="other">Tê şandin (%d ç.)</item>
+    </plurals>
+    <plurals name="call_record_add_white_list_over_reminder">
+        <item quantity="one">Tu dikarî herî zêde %s kesî lê zêde bikî, dîsa hilbijêre.</item>
+        <item quantity="other">Tu dikarî herî zêde %s kesan lê zêde bikî, dîsa hilbijêre.</item>
+    </plurals>
+    <plurals name="call_record_auto_whitelist_summary">
+        <item quantity="one">%d hejmar</item>
+        <item quantity="other">%d hejmar</item>
+    </plurals>
+    <plurals name="call_remove_exception_numbers_confirm">
+        <item quantity="one">%d hejmar dê bê jêbirin.</item>
+        <item quantity="other">%d hejmar dê bên jêbirin.</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d hêman hat hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="satellite_low_battery_turn_off_message">
+        <item quantity="one">Pîl kêm e. Ragihandina Satelayta Tiantong dê di nav %d ç. de bê girtin.</item>
+        <item quantity="other">Pîl kêm e. Ragihandina Satelayta Tiantong dê di nav %d ç. de bê girtin.</item>
+    </plurals>
+    <plurals name="satellite_pa_megathermal_turn_off_message">
+        <item quantity="one">Cîhaz zêde germ bûye. Ragihandina satelaytan dê di nav %d çirkeyê de bê girtin.</item>
+        <item quantity="other">Cîhaz zêde germ bûye. Ragihandina satelaytan dê di nav %d çirkeyan de bê girtin.</item>
+    </plurals>
+    <plurals name="satellite_privacy_withdrawal_dialog_disable_negative">
+        <item quantity="one">Xizmetan betal bike (%d ç.)</item>
+        <item quantity="other">Xizmetan betal bike (%d ç.)</item>
+    </plurals>
+</resources>

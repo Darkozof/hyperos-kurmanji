@@ -1,0 +1,1244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="accessibility_button_location_selector_titles">
+        <item>Li ser sepanên din herikbar</item>
+        <item>Darika rêberiyê</item>
+    </string-array>
+    <string-array name="accessibility_button_size_selector_titles">
+        <item>Biçûk</item>
+        <item>Mezin</item>
+    </string-array>
+    <string-array name="action_corner_action_titles">
+        <item>Tune</item>
+        <item>Dîmendera sereke</item>
+        <item>Sepanên dawî</item>
+        <item>Agahdarî</item>
+        <item>Mîhengên bilez</item>
+        <item>Dîmendera kilîtkirî</item>
+    </string-array>
+    <string-array name="ai_key_item_name">
+        <item>Bi Google Assistant re biaxive</item>
+        <item>Lêgerîna Google veke</item>
+        <item>Kameraya paşîn veke</item>
+        <item>Kameraya pêşîn veke</item>
+        <item>Sepana berê veke</item>
+        <item>Çirayê veke</item>
+        <item>Moda xwendinê veke</item>
+        <item>Tune</item>
+    </string-array>
+    <string-array name="alarm_repeat_type">
+        <item>Her roj</item>
+        <item>Şevên nava hefteyê</item>
+        <item>Dawiya hefteyê</item>
+        <item>Taybet</item>
+    </string-array>
+    <string-array name="alarm_repeat_type_no_workdays">
+        <item>Her roj</item>
+        <item>Şevên nava hefteyê</item>
+        <item>Dawiya hefteyê</item>
+        <item>Taybet</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Anîmasyon girtî</item>
+        <item>Pîvana anîmasyonê 0.5x</item>
+        <item>Pîvana anîmasyonê 1x</item>
+        <item>Pîvana anîmasyonê 1.5x</item>
+        <item>Pîvana anîmasyonê 2x</item>
+        <item>Pîvana anîmasyonê 5x</item>
+        <item>Pîvana anîmasyonê 10x</item>
+    </string-array>
+    <string-array name="ap_identify">
+        <item>Berdest</item>
+        <item>Xala girêdanê ya veguhêzbar</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Tune</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP an CHAP</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Cih</item>
+        <item>Cih</item>
+        <item>Cih</item>
+        <item>Lerzîn</item>
+        <item>Kesan bixwîne</item>
+        <item>Kesan biguherîne</item>
+        <item>Tomara bangan bixwîne</item>
+        <item>Tomara bangan biguherîne</item>
+        <item>Salnameyê bixwîne</item>
+        <item>Salnameyê biguherîne</item>
+        <item>Cih</item>
+        <item>Agahdariyê bişîne</item>
+        <item>Cih</item>
+        <item>Telefon bike</item>
+        <item>SMS/MMS bixwîne</item>
+        <item>SMS/MMS binivîse</item>
+        <item>SMS/MMS bistîne</item>
+        <item>SMS/MMS bistîne</item>
+        <item>SMS/MMS bistîne</item>
+        <item>SMS/MMS bistîne</item>
+        <item>SMS/MMS bişîne</item>
+        <item>SMS/MMS bixwîne</item>
+        <item>SMS/MMS binivîse</item>
+        <item>Mîhengan biguherîne</item>
+        <item>Li ser xêz bike</item>
+        <item>Bigihîje agahdariyan</item>
+        <item>Kamera</item>
+        <item>Deng tomar bike</item>
+        <item>Deng lê bide</item>
+        <item>Panoyê bixwîne</item>
+        <item>Panoyê biguherîne</item>
+        <item>Bişkokên medyayê</item>
+        <item>Fokusa deng</item>
+        <item>Asta deng a sereke</item>
+        <item>Asta dengê axaftinê</item>
+        <item>Asta dengê zengilê</item>
+        <item>Asta dengê medyayê</item>
+        <item>Asta dengê alarmê</item>
+        <item>Asta dengê agahdariyê</item>
+        <item>Asta dengê Bluetoothê</item>
+        <item>Şiyar bihêle</item>
+        <item>Cih</item>
+        <item>Cih</item>
+        <item>Amarên bikaranînê bistîne</item>
+        <item>Mîkrofonê bêdeng bike/veke</item>
+        <item>Peyama kurt nîşan bide</item>
+        <item>Medyayê proje bike</item>
+        <item>VPN çalak bike</item>
+        <item>Wêneyê rûerdê binivîse</item>
+        <item>Binyata alîkariyê</item>
+        <item>Wêneyê dîmenderê yê alîkariyê</item>
+        <item>Rewşa telefonê bixwîne</item>
+        <item>Peyama dengî lê zêde bike</item>
+        <item>SIP bi kar bîne</item>
+        <item>Banga derketî bi rê ve bibe</item>
+        <item>Şopa tiliyê</item>
+        <item>Sensorên laş</item>
+        <item>Weşanên şaneyê bixwîne</item>
+        <item>Cihê sexte</item>
+        <item>Depoyê bixwîne</item>
+        <item>Li depoyê binivîse</item>
+        <item>Dîmenderê veke</item>
+        <item>Hesaban bistîne</item>
+        <item>Li paşxaneyê bixebitîne</item>
+        <item>Asta dengê gihîştîbûnê</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>cihê nêzîk</item>
+        <item>cihê hûrgulî</item>
+        <item>GPS</item>
+        <item>lerzîn</item>
+        <item>kesan bixwîne</item>
+        <item>kesan biguherîne</item>
+        <item>tomara bangan bixwîne</item>
+        <item>tomara bangan biguherîne</item>
+        <item>salnameyê bixwîne</item>
+        <item>salnameyê biguherîne</item>
+        <item>lêgerîna Wi-Fi</item>
+        <item>agahdarî</item>
+        <item>şopandina şaneyê</item>
+        <item>telefon bike</item>
+        <item>SMS bixwîne</item>
+        <item>SMS binivîse</item>
+        <item>SMS bistîne</item>
+        <item>SMS a rewşa awarte bistîne</item>
+        <item>MMS bistîne</item>
+        <item>WAP push bistîne</item>
+        <item>SMS bişîne</item>
+        <item>ICC SMS bixwîne</item>
+        <item>ICC SMS binivîse</item>
+        <item>mîhengan biguherîne</item>
+        <item>li ser xêz bike</item>
+        <item>bigihîje agahdariyan</item>
+        <item>kamera</item>
+        <item>deng tomar bike</item>
+        <item>deng lê bide</item>
+        <item>panoyê bixwîne</item>
+        <item>panoyê biguherîne</item>
+        <item>bişkokên medyayê</item>
+        <item>fokusa deng</item>
+        <item>asta deng a sereke</item>
+        <item>asta dengê axaftinê</item>
+        <item>asta dengê zengilê</item>
+        <item>asta dengê medyayê</item>
+        <item>asta dengê alarmê</item>
+        <item>asta dengê agahdariyê</item>
+        <item>asta dengê Bluetoothê</item>
+        <item>şiyar bihêle</item>
+        <item>cihî bişopîne</item>
+        <item>cihê bi hêza bilind bişopîne</item>
+        <item>amarên bikaranînê bistîne</item>
+        <item>mîkrofonê bêdeng bike/veke</item>
+        <item>peyama kurt nîşan bide</item>
+        <item>medyayê proje bike</item>
+        <item>VPN çalak bike</item>
+        <item>wêneyê rûerdê binivîse</item>
+        <item>binyata alîkariyê</item>
+        <item>wêneyê dîmenderê yê alîkariyê</item>
+        <item>rewşa telefonê bixwîne</item>
+        <item>peyama dengî lê zêde bike</item>
+        <item>SIP bi kar bîne</item>
+        <item>banga derketî bi rê ve bibe</item>
+        <item>şopa tiliyê</item>
+        <item>sensorên laş</item>
+        <item>weşanên şaneyê bixwîne</item>
+        <item>cihê sexte</item>
+        <item>depoyê bixwîne</item>
+        <item>li depoyê binivîse</item>
+        <item>dîmenderê veke</item>
+        <item>hesaban bistîne</item>
+        <item>li paşxaneyê bixebitîne</item>
+        <item>asta dengê gihîştîbûnê</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Sînorê standard</item>
+        <item>Pêvajoyên paşxaneyê tune</item>
+        <item>Herî zêde 1 pêvajo</item>
+        <item>Herî zêde 2 pêvajo</item>
+        <item>Herî zêde 3 pêvajo</item>
+        <item>Herî zêde 4 pêvajo</item>
+    </string-array>
+    <string-array name="autofill_logging_level_entries">
+        <item>Girtî</item>
+        <item>Rastkirina çewtiyan</item>
+        <item>Berfireh</item>
+    </string-array>
+    <string-array name="automatic_storage_management_days">
+        <item>Ji 30 rojan kevntir</item>
+        <item>Ji 60 rojan kevntir</item>
+        <item>Ji 90 rojan kevntir</item>
+    </string-array>
+    <string-array name="battery_indicator_style_entries">
+        <item>Grafîkî</item>
+        <item>Rêje (di hundirê îkonê de)</item>
+        <item>Rêje (li kêleka îkonê)</item>
+        <item>Darika jorîn</item>
+    </string-array>
+    <string-array name="battery_indicator_style_summaries">
+        <item>Grafîkî</item>
+        <item>Rêje (di hundirê îkonê de)</item>
+        <item>Rêje (li kêleka îkonê)</item>
+        <item>Darika pêşveçûnê</item>
+    </string-array>
+    <string-array name="battery_labels">
+        <item>0%</item>
+        <item>50%</item>
+        <item>100%</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>Nediyarkirî</item>
+        <item>LTE</item>
+        <item>HSPAP</item>
+        <item>HSPA</item>
+        <item>HSUPA</item>
+        <item>HSDPA</item>
+        <item>UMTS</item>
+        <item>EDGE</item>
+        <item>GPRS</item>
+        <item>eHRPD</item>
+        <item>EVDO_B</item>
+        <item>EVDO_A</item>
+        <item>EVDO_0</item>
+        <item>1xRTT</item>
+        <item>IS95B</item>
+        <item>IS95A</item>
+        <item>NR</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_aptxadaptive_mode_summaries">
+        <item>Moda kalîteya bilind (Berdest)</item>
+        <item>Moda derengiya kêm</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_aptxadaptive_mode_titles">
+        <item>Moda kalîteya bilind (Berdest)</item>
+        <item>Moda derengiya kêm</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_bits_per_sample_summaries">
+        <item>Hilbijartina sîstemê bi kar bîne (Berdest)</item>
+        <item>16 bît/mînak</item>
+        <item>24 bît/mînak</item>
+        <item>32 bît/mînak</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_bits_per_sample_titles">
+        <item>Hilbijartina sîstemê bi kar bîne (Berdest)</item>
+        <item>16 bît/mînak</item>
+        <item>24 bît/mînak</item>
+        <item>32 bît/mînak</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_channel_mode_summaries">
+        <item>Hilbijartina sîstemê bi kar bîne (Berdest)</item>
+        <item>Mono</item>
+        <item>Stereo</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_channel_mode_titles">
+        <item>Hilbijartina Sîstemê bi kar bîne (Berdest)</item>
+        <item>Mono</item>
+        <item>Stereo</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_ldac_playback_quality_summaries">
+        <item>Ji bo Kalîteya Deng hatiye baştirkirin</item>
+        <item>Kalîteya Deng û Girêdanê ya Hevseng</item>
+        <item>Ji bo Kalîteya Girêdanê hatiye baştirkirin</item>
+        <item>Hewldana Herî Baş (Rêjeya Bîta Guncaw)</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_ldac_playback_quality_titles">
+        <item>Ji bo kalîteya deng hatiye baştirkirin (990kbps/909kbps)</item>
+        <item>Kalîteya deng û girêdanê ya hevseng (660kbps/606kbps)</item>
+        <item>Ji bo kalîteya girêdanê hatiye baştirkirin (330kbps/303kbps)</item>
+        <item>Bandora herî baş (Rêjeya bîta guncaw)</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_lhdc_latency_summaries">
+        <item>Derengiya kurt</item>
+        <item>Derengiya navîn</item>
+        <item>Derengiya dirêj</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_lhdc_latency_titles">
+        <item>Derengiya kurt (50~100ms)</item>
+        <item>Derengiya navîn (150~200ms)</item>
+        <item>Derengiya dirêj (300~500ms)</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+        <item>Ji bo derengiya kêm hatiye baştirkirin</item>
+        <item>Ji bo kalîteya girêdanê hatiye baştirkirin</item>
+        <item>Kalîteya deng û girêdanê ya hevseng</item>
+        <item>Ji bo kalîteya deng hatiye baştirkirin</item>
+        <item>Hewldana herî baş (Rêjeya bîta xweber)</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+        <item>Ji bo derengiya kêm hatiye baştirkirin (256kbps)</item>
+        <item>Ji bo kalîteya girêdanê hatiye baştirkirin (400kbps)</item>
+        <item>Kalîteya deng û girêdanê ya hevseng (500/560kbps)</item>
+        <item>Ji bo kalîteya deng hatiye baştirkirin (900kbps)</item>
+        <item>Hewldana herî baş (Rêjeya bîta xweber)</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_sample_rate_summaries">
+        <item>Vebijêrka sîstemê bi kar bîne (Berdest)</item>
+        <item>44.1 kHz</item>
+        <item>48.0 kHz</item>
+        <item>88.2 kHz</item>
+        <item>96.0 kHz</item>
+        <item>192.0 kHz</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_sample_rate_titles">
+        <item>Vebijêrka sîstemê bi kar bîne (Berdest)</item>
+        <item>44.1 kHz</item>
+        <item>48.0 kHz</item>
+        <item>88.2 kHz</item>
+        <item>96.0 kHz</item>
+        <item>192.0 kHz</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_summaries">
+        <item>Vebijêrka sîstemê bi kar bîne (Berdest)</item>
+        <item>SBC</item>
+        <item>AAC</item>
+        <item>Dengê Qualcomm® aptX™</item>
+        <item>Dengê Qualcomm® aptX™ HD</item>
+        <item>LDAC</item>
+        <item>Dengê Qualcomm® aptX™ Adaptive</item>
+        <item>Dengê Qualcomm® aptX™ TWS+</item>
+        <item>LHDC V5</item>
+        <item>LHDC V3/V4</item>
+        <item>LHDC V2</item>
+        <item>LHDC V1</item>
+        <item>Kodekên vebijarkî çalak bike</item>
+        <item>Kodekên vebijarkî neçalak bike</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_titles">
+        <item>Vebijêrka sîstemê bi kar bîne (Berdest)</item>
+        <item>SBC</item>
+        <item>AAC</item>
+        <item>Dengê Qualcomm® aptX™</item>
+        <item>Dengê Qualcomm® aptX™ HD</item>
+        <item>LDAC</item>
+        <item>Dengê Qualcomm® aptX™ Adaptive</item>
+        <item>Dengê Qualcomm® aptX™ TWS+</item>
+        <item>LHDC V5</item>
+        <item>LHDC V3/V4</item>
+        <item>LHDC V2</item>
+        <item>LHDC V1</item>
+        <item>Kodekên vebijarkî çalak bike</item>
+        <item>Kodekên vebijarkî neçalak bike</item>
+    </string-array>
+    <string-array name="bluetooth_audio_active_device_array">
+        <item></item>
+        <item>Tê bikaranîn (medya û bang)</item>
+        <item>Tê bikaranîn (medya)</item>
+        <item>Tê bikaranîn (bang)</item>
+    </string-array>
+    <string-array name="bluetooth_audio_active_device_summaries">
+        <item></item>
+        <item>| Çalak</item>
+        <item>| Çalak (medya)</item>
+        <item>| Çalak (dengê bangê)</item>
+    </string-array>
+    <string-array name="bluetooth_audio_routing_titles">
+        <item>Berdestê sepanê bi kar bîne</item>
+        <item>Li ser cîhaza bihîstinê lê bide</item>
+        <item>Li ser hoparlora telefonê lê bide</item>
+    </string-array>
+    <string-array name="bluetooth_avrcp_versions">
+        <item>AVRCP 1.6 (Berdest)</item>
+        <item>AVRCP 1.3</item>
+        <item>AVRCP 1.4</item>
+        <item>AVRCP 1.5</item>
+    </string-array>
+    <string-array name="bluetooth_leaudio_mode">
+        <item>Neçalak</item>
+        <item>Unicast</item>
+        <item>Unicast û Broadcast</item>
+    </string-array>
+    <string-array name="bluetooth_map_versions">
+        <item>MAP 1.2 (Berdest)</item>
+        <item>MAP 1.3</item>
+        <item>MAP 1.4</item>
+    </string-array>
+    <string-array name="bluetooth_max_connected_audio_devices">
+        <item>Berdestê Sîstemê bi kar bîne: %1$d</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+    <string-array name="bt_half_close_switch_list_entries">
+        <item>Girêdana hemûyan qut bike</item>
+        <item>Destûrê bide xizmetên sîstemê</item>
+    </string-array>
+    <string-array name="bt_half_close_switch_list_summary">
+        <item>Girêdana hemû cîhaz û taybetmendiyên Bluetoothê dê were qutkirin</item>
+        <item>Hin xizmetên sîstemê dê bikaranîna Bluetoothê bidomînin</item>
+    </string-array>
+    <string-array name="bt_hci_snoop_log_entries">
+        <item>Neçalak</item>
+        <item>Çalak (Parzûnkirî)</item>
+        <item>Çalak</item>
+    </string-array>
+    <string-array name="bt_hci_snoop_log_filters_entries">
+        <item>Tenê sernavên ACL bihêle</item>
+        <item>Pakêtên medyaya A2DP parzûn bike</item>
+        <item>Kanala RFCOMM parzûn bike</item>
+    </string-array>
+    <string-array name="bt_hci_snoop_log_profile_filter_entries">
+        <item>Neçalak bike</item>
+        <item>Bi rêzikeke karakteran tije bike</item>
+        <item>Tenê sernavê bihêle</item>
+        <item>Bi tevahî rake</item>
+    </string-array>
+    <string-array name="bt_stack_log_level_entries">
+        <item>Berfireh</item>
+        <item>Çareserkirina çewtiyan</item>
+        <item>Agahî</item>
+        <item>Hişyarî</item>
+        <item>Çewtî</item>
+    </string-array>
+    <string-array name="button_light_timeout_entries">
+        <item>1 çirke</item>
+        <item>2 çirke</item>
+        <item>5 çirke</item>
+        <item>10 çirke</item>
+        <item>20 çirke</item>
+        <item>Her tim</item>
+    </string-array>
+    <string-array name="captioning_edge_type_selector_titles">
+        <item>Berdest</item>
+        <item>Tune</item>
+        <item>Xêza derve</item>
+        <item>Sîber</item>
+        <item>Bilindkirî</item>
+        <item>Kûrkirî</item>
+    </string-array>
+    <string-array name="captioning_font_size_selector_summaries">
+        <item>Mezinahiya nivîsa pir biçûk</item>
+        <item>Mezinahiya nivîsa biçûk</item>
+        <item>Mezinahiya nivîsa berdest</item>
+        <item>Mezinahiya nivîsa mezin</item>
+        <item>Mezinahiya nivîsa pir mezin</item>
+    </string-array>
+    <string-array name="captioning_font_size_selector_titles">
+        <item>Pir biçûk</item>
+        <item>Biçûk</item>
+        <item>Navîn</item>
+        <item>Mezin</item>
+        <item>Pir mezin</item>
+    </string-array>
+    <string-array name="captioning_opacity_selector_titles">
+        <item>25%</item>
+        <item>50%</item>
+        <item>75%</item>
+        <item>100%</item>
+    </string-array>
+    <string-array name="captioning_preset_selector_titles">
+        <item>Ji aliyê sepanê ve hatiye sazkirin</item>
+        <item>Spî li ser reş</item>
+        <item>Reş li ser spî</item>
+        <item>Zer li ser reş</item>
+        <item>Zer li ser şîn</item>
+        <item>Taybet</item>
+    </string-array>
+    <string-array name="captioning_typeface_selector_titles">
+        <item>Berdest</item>
+        <item>Sans-serif</item>
+        <item>Sans-serif a teng</item>
+        <item>Sans-serif a yekfirehî</item>
+        <item>Serif</item>
+        <item>Serif a yekfirehî</item>
+        <item>Nefermî</item>
+        <item>Destnivîs</item>
+        <item>Tîpên mezin ên biçûk</item>
+    </string-array>
+    <string-array name="cdma_system_select_choices">
+        <item>Tenê mal</item>
+        <item>Otomatîk</item>
+    </string-array>
+    <string-array name="change_security_lock_picker">
+        <item>Vekirina bi rû</item>
+        <item>Şêwe</item>
+        <item>PIN</item>
+        <item>Şîfre</item>
+    </string-array>
+    <string-array name="color_mode_descriptions">
+        <item>Rengên pêşxistî</item>
+        <item>Rengên xwezayî wekî ku çav dibîne</item>
+        <item>Rengên ji bo naveroka dîjîtal hatine baştirkirin</item>
+    </string-array>
+    <string-array name="color_mode_names">
+        <item>Zindî (berdest)</item>
+        <item>Xwezayî</item>
+        <item>Standard</item>
+    </string-array>
+    <string-array name="color_picker">
+        <item>Siyan</item>
+        <item>Şîn</item>
+        <item>Kesk</item>
+        <item>Mor</item>
+        <item>Pembe</item>
+        <item>Pirteqalî</item>
+    </string-array>
+    <string-array name="common_password_business_names">
+        <item>Dîmendera kilîtkirî</item>
+        <item>Şîfreya nepeniyê</item>
+        <item>Moda zarokan</item>
+        <item>Rêveberê Pelan</item>
+        <item>Kilîta sepanê</item>
+        <item>Qada duyem</item>
+    </string-array>
+    <string-array name="connect_mode_entries">
+        <item>Lihevhatin</item>
+        <item>Leza bilind</item>
+    </string-array>
+    <string-array name="dark_ui_mode_entries">
+        <item>Tarî</item>
+        <item>Ronî</item>
+    </string-array>
+    <string-array name="date_of_app_all">
+        <item>Îro (daneyên mobîl)</item>
+        <item>Ev meh (daneyên mobîl)</item>
+        <item>Meha borî (daneyên mobîl)</item>
+        <item>Îro (Wi-Fi)</item>
+        <item>Ev meh (Wi-Fi)</item>
+        <item>Meha borî (Wi-Fi)</item>
+    </string-array>
+    <string-array name="date_of_traffic">
+        <item>Îro</item>
+        <item>Ev meh</item>
+        <item>Meha borî</item>
+    </string-array>
+    <string-array name="date_of_traffic_prefix">
+        <item>Îro:</item>
+        <item>Ev meh:</item>
+        <item>Meha borî:</item>
+    </string-array>
+    <string-array name="debug_hw_overdraw_entries">
+        <item>Girtî</item>
+        <item>Qadên zêdexêzkirinê nîşan bide</item>
+        <item>Qadên ji bo Deuteranomaliyê nîşan bide</item>
+    </string-array>
+    <string-array name="eap_ocsp_type">
+        <item>Piştrast neke</item>
+        <item>Rewşa sertîfîkayê bixwaze</item>
+        <item>Rewşa sertîfîkayê pêwîst bike</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Tune</item>
+        <item>Logcat</item>
+        <item>Systrace (Grafîk)</item>
+        <item>Stûna bangê li ser glGetError</item>
+    </string-array>
+    <string-array name="ethernet_ip_settings">
+        <item>DHCP</item>
+        <item>Statîk</item>
+    </string-array>
+    <string-array name="fluency_mode_confirms">
+        <item>Ji bo sepandina vê mîhengê cîhaz ji nû ve bê destpêkirin?</item>
+        <item>Ji bo sepandina vê mîhengê cîhaz ji nû ve bê destpêkirin?</item>
+    </string-array>
+    <string-array name="fluency_mode_entries">
+        <item>Anîmasyonên sîstemê veşêre</item>
+        <item>Anîmasyonên sîstemê nîşan bide</item>
+    </string-array>
+    <string-array name="fluency_mode_summaries">
+        <item>Performansa cîhazê bileztir dike</item>
+        <item>Dibe ku performansa cîhazê hêdî bike</item>
+    </string-array>
+    <string-array name="handy_mode_size_text_entries">
+        <item>4.5″</item>
+        <item>4.0″</item>
+        <item>3.5″</item>
+    </string-array>
+    <string-array name="haptic_feedback_level_texts">
+        <item>Girtî</item>
+        <item>Sivik</item>
+        <item>Navîn</item>
+        <item>Xurt</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Qet kontrola HDCP bi kar neyne</item>
+        <item>Kontrola HDCP tenê ji bo naveroka DRM bi kar bîne</item>
+        <item>Her tim kontrola HDCP bi kar bîne</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Qet kontrol neke</item>
+        <item>Tenê ji bo naveroka DRM kontrol bike</item>
+        <item>Her tim kontrol bike</item>
+    </string-array>
+    <string-array name="led_color_entries">
+        <item>Şîn</item>
+        <item>Sor</item>
+        <item>Zer</item>
+        <item>Kesk</item>
+        <item>Siyan</item>
+        <item>Spî</item>
+        <item>Macenta</item>
+    </string-array>
+    <string-array name="led_freq_entries">
+        <item>2 çirke</item>
+        <item>3 çirke</item>
+        <item>4 çirke</item>
+        <item>5 çirke</item>
+        <item>6 çirke</item>
+        <item>7 çirke</item>
+        <item>8 çirke</item>
+        <item>9 çirke</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Yekser</item>
+        <item>5 çirke</item>
+        <item>15 çirke</item>
+        <item>30 çirke</item>
+        <item>1 xulek</item>
+        <item>2 xulek</item>
+        <item>5 xulek</item>
+        <item>10 xulek</item>
+        <item>30 xulek</item>
+    </string-array>
+    <string-array name="lock_screen_secure_after_timeout_entries">
+        <item>Yekser</item>
+        <item>Piştî 30 çirkeyan</item>
+        <item>Piştî 1 xulekê</item>
+        <item>Piştî 2 xulekan</item>
+        <item>Piştî 5 xulekan</item>
+        <item>Qet</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_list_titles">
+        <item>Kurt</item>
+        <item>Navîn</item>
+        <item>Dirêj</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Kurt</item>
+        <item>Navîn</item>
+        <item>Dirêj</item>
+    </string-array>
+    <string-array name="long_press_volume_down_action">
+        <item>Tune</item>
+        <item>Moda kişandina bilez (wêne)</item>
+        <item>Moda kişandina bilez (vîdyo)</item>
+        <item>Kurteriyên veguhastina giştî</item>
+    </string-array>
+    <string-array name="max_number_titles">
+        <item>6</item>
+        <item>5</item>
+        <item>4</item>
+        <item>3</item>
+        <item>2</item>
+        <item>1</item>
+        <item>Bêsînor</item>
+    </string-array>
+    <string-array name="media_feedback_level_entries">
+        <item>Bihêz</item>
+        <item>Navîn</item>
+        <item>Sivik</item>
+    </string-array>
+    <string-array name="mi1_led_color_entries">
+        <item>Şîn</item>
+        <item>Sor</item>
+        <item>Kesk</item>
+        <item>Pembe</item>
+        <item>Macenta</item>
+        <item>Mor</item>
+    </string-array>
+    <string-array name="miui_entries_font_size">
+        <item>XS</item>
+        <item>S</item>
+        <item>M</item>
+        <item>L</item>
+        <item>XL</item>
+        <item>XXL</item>
+    </string-array>
+    <string-array name="msd_pc_system">
+        <item>Windows XP û kevntir</item>
+        <item>Windows Vista û nûtir</item>
+        <item>OSX</item>
+        <item>Linux</item>
+    </string-array>
+    <string-array name="msd_pc_system_install_summary">
+        <item>2. Rêwerzên li ser dîmenderê bişopîne</item>
+        <item></item>
+        <item></item>
+        <item></item>
+    </string-array>
+    <string-array name="msd_pc_system_retry_linux">
+        <item>Amûrê saz bike: sudo aptitude install mtpfs libfuse-dev libmad0-dev</item>
+        <item>Peldankekê biafirîne: mkdir /media/mtp</item>
+        <item>Di koma bikarhênerên fuse ya heyî de destûrên koma bikarhêneran piştrast bike</item>
+        <item>Dîsa têkeve</item>
+        <item>Bigihîje cîhaza girêdayî: mtpfs /media/mtp bi rêya Rêveberê Pelan; wekî peldanka herêmî ye.</item>
+        <item>Cîhazê rake: fusermount -u /media/mtp Têbinî: Tenê ji bo Ubuntu 8.04!</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>Tune</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+        <item>ICCID</item>
+    </string-array>
+    <string-array name="network_speed_slow_summary">
+        <item>Tor ji ber trafîka zêde hêdî ye</item>
+        <item>Tor ji ber hêza sînyala qels hêdî ye</item>
+        <item>Di tevgerê de…</item>
+    </string-array>
+    <string-array name="nfc_notification_mode_summaries">
+        <item>Kartên dayînê, gihîştinê û mala jîr</item>
+        <item>Cotkirina Bluetooth, girêdana bêtêl û kartên mala jîr</item>
+    </string-array>
+    <string-array name="nfc_notification_mode_titles">
+        <item>Hemû kart</item>
+        <item>Kartên ku ji aliyê sîstemê ve tên naskirin</item>
+    </string-array>
+    <string-array name="nfc_payment_favor">
+        <item>Her tim</item>
+        <item>Ji bilî dema ku sepaneke din a dayînê vekirî be</item>
+    </string-array>
+    <string-array name="notch_battery_indicator_style_entries">
+        <item>Grafîkî</item>
+        <item>Ji sedî (di hundirê îkonê de)</item>
+        <item>Ji sedî (li kêleka îkonê)</item>
+    </string-array>
+    <string-array name="notch_battery_indicator_style_summaries">
+        <item>Grafîkî</item>
+        <item>Ji sedî (di hundirê îkonê de)</item>
+        <item>Ji sedî (li kêleka îkonê)</item>
+    </string-array>
+    <string-array name="notification_shade_shortcut_entries">
+        <item>Lêgerîn</item>
+        <item>Mîheng</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Tune</item>
+        <item>480p</item>
+        <item>480p (ewle)</item>
+        <item>720p</item>
+        <item>720p (ewle)</item>
+        <item>1080p</item>
+        <item>1080p (ewle)</item>
+        <item>4K</item>
+        <item>4K (ewle)</item>
+        <item>4K (bilindkirî)</item>
+        <item>4K (bilindkirî, ewle)</item>
+        <item>720p, 1080p (du dîmender)</item>
+    </string-array>
+    <string-array name="paper_color_values">
+        <item>Rengên tam</item>
+        <item>Rengên sivik</item>
+        <item>Reş û spî</item>
+    </string-array>
+    <string-array name="perm_hips_action">
+        <item>Destûrê bide</item>
+        <item>Bipirse</item>
+        <item>Red bike</item>
+    </string-array>
+    <string-array name="phone_call_noise_suppression_title">
+        <item>Kêmkirina xirecirê bi yek mîkrofonê</item>
+        <item>Kêmkirina xirecirê bi du mîkrofonan</item>
+    </string-array>
+    <string-array name="power_mode_entries">
+        <item>Performans</item>
+        <item>Hevseng</item>
+    </string-array>
+    <string-array name="preferred_app_entries">
+        <item>Destpêker</item>
+        <item>Jimarelêdan</item>
+        <item>Peyamşandin</item>
+        <item>Gerok</item>
+        <item>Kamera</item>
+        <item>Galerî</item>
+        <item>Muzîk</item>
+        <item>E-name</item>
+        <item>Vîdeoyê lê bide</item>
+    </string-array>
+    <string-array name="priority_storage_entries">
+        <item>Depoya hundirîn</item>
+        <item>Depoya derveyî</item>
+    </string-array>
+    <string-array name="privacy_password_function_specfication_names">
+        <item>Peyam</item>
+        <item>Wêne</item>
+        <item>Pel</item>
+        <item>Nîşe</item>
+    </string-array>
+    <string-array name="ram_states">
+        <item>Normal</item>
+        <item>Navîn</item>
+        <item>Nizm</item>
+        <item>Krîtîk</item>
+        <item>\?</item>
+    </string-array>
+    <string-array name="screen_button_style">
+        <item>Şêwaza destê çepê</item>
+        <item>Şêwaza destê rastê</item>
+    </string-array>
+    <string-array name="screen_color_title">
+        <item>Germ</item>
+        <item>Standard</item>
+        <item>Sar</item>
+    </string-array>
+    <string-array name="screen_key_long_press_timeout">
+        <item>0.5 çirke</item>
+        <item>1 çirke</item>
+        <item>1.5 çirke</item>
+        <item>2 çirke</item>
+    </string-array>
+    <string-array name="screen_key_position_action">
+        <item>Bişkoja Menuyê li çepê, bişkoja Paşve li rastê</item>
+        <item>Bişkoja Paşve li çepê, bişkoja Menuyê li rastê</item>
+    </string-array>
+    <string-array name="screen_key_press_action">
+        <item>Sepanên dawî nîşan bide</item>
+        <item>Menuyê nîşan bide</item>
+    </string-array>
+    <string-array name="screen_optimize_summary">
+        <item>Li gorî naveroka ku tê nîşandan rengan eyar bike</item>
+        <item>Her tim rengan baştir bike</item>
+        <item>Kontrast dê sabît bimîne</item>
+    </string-array>
+    <string-array name="screen_optimize_summary_new">
+        <item>Ji bo dîmendereke zindîtir rengên baştirkirî</item>
+        <item>Rengên standard ên dîmenderê vegerîne</item>
+    </string-array>
+    <string-array name="screen_optimize_title">
+        <item>Zindî (pêşniyarkirî)</item>
+        <item>Têr</item>
+        <item>Standard</item>
+    </string-array>
+    <string-array name="screen_optimize_title_new">
+        <item>Zindî (pêşniyarkirî)</item>
+        <item>Standard</item>
+    </string-array>
+    <string-array name="screen_saturation_title">
+        <item>Geş</item>
+        <item>Standard</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 çirke</item>
+        <item>30 çirke</item>
+        <item>1 xulek</item>
+        <item>2 xulek</item>
+        <item>5 xulek</item>
+        <item>10 xulek</item>
+        <item>Qet</item>
+    </string-array>
+    <string-array name="screen_zoom_level">
+        <item>GP</item>
+        <item>P</item>
+        <item>M</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Bipirse</item>
+        <item>Qet destûrê nede</item>
+        <item>Her tim destûrê bide</item>
+    </string-array>
+    <string-array name="select_gpo_version_summaries">
+        <item>Girtî</item>
+        <item>GPO4</item>
+        <item>GPO5</item>
+        <item>GPO6</item>
+    </string-array>
+    <string-array name="select_gpo_version_titles">
+        <item>Girtî</item>
+        <item>GPO4</item>
+        <item>GPO5</item>
+        <item>GPO6</item>
+    </string-array>
+    <string-array name="select_logd_size_lowram_titles">
+        <item>Girtî</item>
+        <item>64K</item>
+        <item>256K</item>
+        <item>1M</item>
+    </string-array>
+    <string-array name="select_logd_size_summaries">
+        <item>Girtî</item>
+        <item>Ji bo her pêşbîra tomarê 64K</item>
+        <item>Ji bo her pêşbîra tomarê 256K</item>
+        <item>Ji bo her pêşbîra tomarê 1M</item>
+        <item>Ji bo her pêşbîra tomarê 4M</item>
+        <item>Ji bo her pêşbîra tomarê 8M</item>
+    </string-array>
+    <string-array name="select_logd_size_titles">
+        <item>Girtî</item>
+        <item>64K</item>
+        <item>256K</item>
+        <item>1M</item>
+        <item>4M</item>
+        <item>8M</item>
+    </string-array>
+    <string-array name="select_logpersist_summaries">
+        <item>Girtî</item>
+        <item>Hemû pêşbîrên tomaran</item>
+        <item>Ji bilî pêşbîrên tomarên radyoyê hemû</item>
+        <item>tenê pêşbîra tomara navikê</item>
+    </string-array>
+    <string-array name="select_logpersist_titles">
+        <item>Girtî</item>
+        <item>Hemû</item>
+        <item>Ji bilî radyoyê hemû</item>
+        <item>tenê navik</item>
+    </string-array>
+    <string-array name="shade_display_awareness_entries">
+        <item>Tenê dîmendera cîhazê (Berdest)</item>
+        <item>Dîmendera derveyî</item>
+        <item>Destdana dawî ya darika rewşê</item>
+        <item>Li gorî fokuskirinê</item>
+    </string-array>
+    <string-array name="shade_display_awareness_summaries">
+        <item>Sîberê tenê li ser dîmendera cîhazê nîşan bide</item>
+        <item>Sîberê li ser yek dîmendera derveyî nîşan bide</item>
+        <item>Sîberê li ser dîmendera ku dawî bi darika rewşê re têkilî pê re hatiye danîn nîşan bide</item>
+        <item>Sîberê li ser dîmendera ku dawî hatiye fokuskirin nîşan bide</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Girtî</item>
+        <item>Herêma jêkirinê ya neçargoşeyî bi şîn xêz bike</item>
+        <item>Fermanên xêzkirinê yên ceribandî bi kesk diyar bike</item>
+    </string-array>
+    <string-array name="silent_mode_duration_text">
+        <item>Her tim</item>
+        <item>30 xulek</item>
+        <item>1 saet</item>
+        <item>2 saet</item>
+        <item>8 saet</item>
+    </string-array>
+    <string-array name="smart_device_control_entries">
+        <item>Xiaomi Smart Hub</item>
+        <item>Mala jîr</item>
+        <item>Tune</item>
+    </string-array>
+    <string-array name="smart_home_entries">
+        <item>Mala jîr</item>
+        <item>Tune</item>
+    </string-array>
+    <string-array name="startup_hips_action">
+        <item>Destûrê bide</item>
+        <item>Red bike</item>
+    </string-array>
+    <string-array name="switch_to_dock_user_when_docked_timeout_entries">
+        <item>Qet</item>
+        <item>Piştî 1 xulekê</item>
+        <item>Piştî 5 xulekan</item>
+    </string-array>
+    <string-array name="tabs_taptic_detail">
+        <item>Zelal</item>
+        <item>Bingehîn</item>
+        <item>Pop</item>
+    </string-array>
+    <string-array name="tabs_taptic_detail_m2">
+        <item>Zelal</item>
+        <item>Hişk</item>
+    </string-array>
+    <string-array name="time_format_entries">
+        <item>12 saet 1:00 PN</item>
+        <item>24 saet 13:00</item>
+        <item>Xweser (li gorî zimanê sîstemê)</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Girtî</item>
+        <item>Li ser dîmenderê wekî darikan</item>
+        <item>Di adb shell dumpsys gfxinfo de</item>
+    </string-array>
+    <string-array name="traffic_balance_entries">
+        <item>Girtî</item>
+        <item>Asayî</item>
+        <item>Zêde</item>
+    </string-array>
+    <string-array name="traffic_type">
+        <item>Bikaranîna daneyên mobîl</item>
+        <item>Bikaranîna Wi-Fi</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Anîmasyon girtî</item>
+        <item>Pîvana anîmasyonê 0,5x</item>
+        <item>Pîvana anîmasyonê 1x</item>
+        <item>Pîvana anîmasyonê 1,5x</item>
+        <item>Pîvana anîmasyonê 2x</item>
+        <item>Pîvana anîmasyonê 5x</item>
+        <item>Pîvana anîmasyonê 10x</item>
+    </string-array>
+    <string-array name="true_color_screen_optimize_summary">
+        <item>Rengan li gorî naveroka ku tê nîşandan eyar bike</item>
+        <item>Her tim rengan baştir bike</item>
+        <item>Bi kalîbrasyona rengan renga standard a naveroka dîmenderê vegerîne</item>
+    </string-array>
+    <string-array name="true_color_screen_optimize_summary_new">
+        <item>Rengên baştirkirî ji bo dîmendereke zindîtir</item>
+        <item>Bi kalîbrasyona rengan renga standard a naveroka dîmenderê vegerîne</item>
+    </string-array>
+    <string-array name="true_color_screen_optimize_title">
+        <item>Zindî (tê pêşniyarkirin)</item>
+        <item>Têr</item>
+        <item>Rengê resen</item>
+    </string-array>
+    <string-array name="true_color_screen_optimize_title_new">
+        <item>Zindî (tê pêşniyarkirin)</item>
+        <item>Resen</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>%60</item>
+        <item>%80</item>
+        <item>%100</item>
+        <item>%150</item>
+        <item>%200</item>
+        <item>%250</item>
+        <item>%300</item>
+        <item>%350</item>
+        <item>%400</item>
+    </string-array>
+    <string-array name="tts_rate_xunfei_entries">
+        <item>Pir hêdî</item>
+        <item>Hêdî</item>
+        <item>Asayî</item>
+        <item>Bilez</item>
+        <item>Leztir</item>
+    </string-array>
+    <string-array name="typing_style_entries">
+        <item>Standard</item>
+        <item>Destlêdan</item>
+        <item>Destlêdana rasterast</item>
+    </string-array>
+    <string-array name="usb_configuration_titles">
+        <item>Tê şarjkirin</item>
+        <item>MTP (Protokola Veguhastina Medyayê)</item>
+        <item>PTP (Protokola Veguhastina Wêneyan)</item>
+        <item>RNDIS (USB Ethernet)</item>
+        <item>Çavkaniya Deng</item>
+        <item>MIDI</item>
+    </string-array>
+    <string-array name="usb_connection_mode_entries">
+        <item>Dema girêdanê bipirse</item>
+        <item>Tenê şarjkirin</item>
+        <item>Karta SD girêde</item>
+    </string-array>
+    <string-array name="vip_mode_text">
+        <item>Ji her kesî</item>
+        <item>Tenê ji kesan</item>
+        <item>Tenê ji kesên stêrkirî</item>
+        <item>Tune</item>
+    </string-array>
+    <string-array name="vpn_proxy_settings">
+        <item>Tune</item>
+        <item>Destî</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Qutbûyî</item>
+        <item>Tê destpêkirin…</item>
+        <item>Tê girêdan…</item>
+        <item>Girêdayî</item>
+        <item>Dem derbas bû</item>
+        <item>Bêserkeftin</item>
+    </string-array>
+    <string-array name="wfd_status">
+        <item>Danişîn tê destpêkirin…</item>
+        <item>Danişîn dest pê kir</item>
+        <item>Xizmet tê girtin…</item>
+        <item>Danişîn nayê destpêkirin</item>
+        <item>Dem derbas bû. Dîsa tê ceribandin…</item>
+        <item>Cîhaz hate girêdan</item>
+    </string-array>
+    <string-array name="whetstone_level_entries">
+        <item>Girtî</item>
+        <item>Nizm</item>
+        <item>Navîn</item>
+        <item>Bilind</item>
+    </string-array>
+    <string-array name="wide_notch_battery_indicator_style_entries">
+        <item>Grafîkî</item>
+        <item>Ji sedî (di hundirê îkonê de)</item>
+        <item>Ji sedî (li kêleka îkonê di qada agahdariyan de)</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2">
+        <item>Wi-Fi</item>
+        <item>Mobîl</item>
+        <item>Tenê Wi-Fi</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2_without_wifi_only">
+        <item>Wi-Fi</item>
+        <item>Mobîl</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Bixweber girêde</item>
+        <item>Bi destî girêde</item>
+        <item>Her tim bipirse</item>
+    </string-array>
+    <string-array name="wifi_dhcp_entries">
+        <item>Navê cîhazê ji torê re bişîne</item>
+        <item>Navê cîhazê ji torê re neşîne</item>
+    </string-array>
+    <string-array name="wifi_hidden_entries">
+        <item>Na</item>
+        <item>Erê</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statîk</item>
+    </string-array>
+    <string-array name="wifi_link_turbo_mode_entries">
+        <item>Alîkar</item>
+        <item>Tevahî</item>
+    </string-array>
+    <string-array name="wifi_link_turbo_mode_summary_entries">
+        <item>Tenê dema sînyala Wi-Fi qels be bi bikaranîna daneyên mobîl lezê zêde bike</item>
+        <item>Ji bo zêdekirina leza girêdanê Wi-Fi û daneyên mobîl bike yek</item>
+    </string-array>
+    <string-array name="wifi_metered_entries">
+        <item>Bixweber tespît bike</item>
+        <item>Wekî bi pîvan bihesibîne</item>
+        <item>Wekî bê pîvan bihesibîne</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Girêdayî</item>
+        <item>Vexwendî</item>
+        <item>Bêserkeftin</item>
+        <item>Berdest</item>
+        <item>Derveyî qadê</item>
+    </string-array>
+    <string-array name="wifi_privacy_entries">
+        <item>MAC-a rasthatî bi kar bîne</item>
+        <item>MAC-a cîhazê bi kar bîne</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Tune</item>
+        <item>Destî</item>
+        <item>Veavakirina Xweser a Proxy</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Qels</item>
+        <item>Qels</item>
+        <item>Baş</item>
+        <item>Pir baş</item>
+    </string-array>
+    <string-array name="wifi_ssid_type_entries">
+        <item>Bixweber girê bide</item>
+        <item>Bi destan girê bide</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Tê lêgerîn…</item>
+        <item>Tê girêdan…</item>
+        <item>Nasname tê piştrastkirin…</item>
+        <item>Navnîşana IP tê wergirtin…</item>
+        <item>Girêdayî</item>
+        <item>Rawestandî</item>
+        <item>Girêdan tê qutkirin…</item>
+        <item>Qutbûyî</item>
+        <item>Serneketî</item>
+        <item>Astengkirî</item>
+        <item>Bi demkî ji girêdana qels dûr dikeve</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Tê lêgerîn…</item>
+        <item>Bi %1$s ve tê girêdan…</item>
+        <item>Nasname bi %1$s re tê piştrastkirin…</item>
+        <item>Navnîşana IP ji %1$s tê wergirtin…</item>
+        <item>Bi %1$s ve girêdayî ye</item>
+        <item>Rawestandî</item>
+        <item>Girêdana ji %1$s tê qutkirin…</item>
+        <item>Qutbûyî</item>
+        <item>Serneketî</item>
+        <item>Astengkirî</item>
+        <item>Bi demkî ji girêdana qels dûr dikeve</item>
+    </string-array>
+    <string-array name="wifitrackerlib_wifi_status">
+        <item></item>
+        <item>Tê lêgerîn…</item>
+        <item>Tê girêdan…</item>
+        <item>Nasname tê piştrastkirin…</item>
+        <item>Navnîşana IP tê wergirtin…</item>
+        <item>Girêdayî</item>
+        <item>Rawestandî</item>
+        <item>Girêdan tê qutkirin…</item>
+        <item>Qutbûyî</item>
+        <item>Serneketî</item>
+        <item>Astengkirî</item>
+        <item>Bi demkî ji girêdana qels dûr dikeve</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Anîmasyon girtî</item>
+        <item>Pîvana anîmasyonê 0.5x</item>
+        <item>Pîvana anîmasyonê 1x</item>
+        <item>Pîvana anîmasyonê 1.5x</item>
+        <item>Pîvana anîmasyonê 2x</item>
+        <item>Pîvana anîmasyonê 5x</item>
+        <item>Pîvana anîmasyonê 10x</item>
+    </string-array>
+    <string-array name="zen_mode_icon_options_descriptions">
+        <item>Çenteyê belgeyan</item>
+        <item>Avahiya klasîk</item>
+        <item>Avahiya apartmanê</item>
+        <item>Balona axaftinê</item>
+        <item>Koma mirovan</item>
+        <item>Ampûl</item>
+        <item>Salname</item>
+        <item>Aciz neke</item>
+        <item>Kesê dibeze</item>
+        <item>Golf</item>
+        <item>Dambila salona werzişê</item>
+        <item>Avjenî</item>
+        <item>Kesê meşa xwezayê dike</item>
+        <item>Kesê gogê diavêje</item>
+        <item>Kesê pehînê diavêje</item>
+        <item>Kontrolkerê lîstikê</item>
+        <item>Paleta rengan a hunermend</item>
+        <item>Kuliya berfê</item>
+        <item>Sîwana peravê</item>
+        <item>Amûrên kargehê</item>
+        <item>Piyano</item>
+        <item>Bobîna fîlmê</item>
+        <item>Pirtûk</item>
+        <item>Kulîlka lotûsê</item>
+        <item>Hişê mirov</item>
+        <item>Guhdarok</item>
+        <item>TV</item>
+        <item>Trên</item>
+        <item>Otomobîl</item>
+        <item>Çetel û kêr</item>
+        <item>Ereboka kirînê</item>
+        <item>Zarok</item>
+        <item>Pençê ajelê</item>
+        <item>Nîşana stêrkê</item>
+        <item>Du kes</item>
+        <item>Stêrk</item>
+        <item>Dil</item>
+        <item>Mal</item>
+        <item>Nîvheyv</item>
+        <item>Saet</item>
+    </string-array>
+</resources>

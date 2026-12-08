@@ -1,0 +1,32 @@
+# Geçici derleme klasörleri ve cihazdan çekilen telifli stok APK'lar
+work/
+tools/
+
+# Özel imzalama anahtarları (ASLA public repoya eklemeyin!)
+keys/
+*.jks
+*.keystore
+*.pk8
+*.pem
+*.idsig
+
+# Ara derleme çıktıları ve eski sürümler (yalnızca güncel v4.2 dağıtım çıktıları kalır)
+dist/overlays/
+dist/overlays_hyperos4/
+dist/HyperOS_Kurmanji_Universal_v1.0.zip
+dist/annibale_kurmanji/
+
+# Eski values-en-rAU XML artıkları (tüm aktif çeviriler values-ku/ ve *.json içinde)
+translations/*/values-en-rAU/
+
+# Kişisel çalışma alanı / oturum notları
+GEMINI.md
+PROJECT_MEMORY.md
+HANDOFF_WINDOWS.md
+
+# Python & OS artıkları
+__pycache__/
+*.py[cod]
+*.tmp
+.DS_Store
+Thumbs.db

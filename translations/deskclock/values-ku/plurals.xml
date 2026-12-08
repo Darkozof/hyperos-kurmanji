@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="one">Berî 1 saetê</item>
+        <item quantity="other">Berî 1 saetê</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Berî %d saetê</item>
+        <item quantity="other">Berî %d saetan</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Berî nîv saetê</item>
+        <item quantity="other">Berî nîv saetê</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Di nav %d saetê de</item>
+        <item quantity="other">Di nav %d saetan de</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Di nav nîv saetê de</item>
+        <item quantity="other">Di nav nîv saetê de</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Demildest</item>
+        <item quantity="other">Demildest</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Di nav %d xlk. de</item>
+        <item quantity="other">Di nav %d xlk. de</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Niha</item>
+        <item quantity="other">Niha</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">Berî %d xlk.</item>
+        <item quantity="other">Berî %d xlk.</item>
+    </plurals>
+    <plurals name="alarm_alert_snooze_set">
+        <item quantity="one">Ji bo %d xulekê tê paşxistin.</item>
+        <item quantity="other">Ji bo %d xulekan tê paşxistin.</item>
+    </plurals>
+    <plurals name="alarms_count">
+        <item quantity="one">%s nobet</item>
+        <item quantity="other">%s nobet</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">%d roj</item>
+        <item quantity="other">%d roj</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">Berî nîv saetê</item>
+        <item quantity="other">Berî nîv saetê</item>
+    </plurals>
+    <plurals name="hour">
+        <item quantity="one">%d saet</item>
+        <item quantity="other">%d saet</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Di nav 1 saetê de</item>
+        <item quantity="other">Di nav 1 saetê de</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Di nav nîv saetê de</item>
+        <item quantity="other">Di nav nîv saetê de</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Demildest</item>
+        <item quantity="other">Demildest</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">di nav %d xulekan de</item>
+    </plurals>
+    <plurals name="index_in_shift_alarms">
+        <item quantity="one">Roj %s</item>
+        <item quantity="other">Roj %s</item>
+    </plurals>
+    <plurals name="index_in_shift_alarms_des">
+        <item quantity="one">Roja nobetê %s</item>
+        <item quantity="other">Roja nobetê %s</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Niha</item>
+        <item quantity="other">Niha</item>
+    </plurals>
+    <plurals name="minute">
+        <item quantity="one">%d xulek</item>
+        <item quantity="other">%d xulek</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d hêman hat hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d agahdariya nû</item>
+        <item quantity="other">%d agahdariyên nû</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">Berî %d xulekan</item>
+    </plurals>
+    <plurals name="second">
+        <item quantity="one">%d çirke</item>
+        <item quantity="other">%d çirke</item>
+    </plurals>
+    <plurals name="shift_alarm_duration">
+        <item quantity="one">%s roj</item>
+        <item quantity="other">%s roj</item>
+    </plurals>
+    <plurals name="sleep_duration_hour">
+        <item quantity="one">%1$s saet</item>
+        <item quantity="other">%1$s saet</item>
+    </plurals>
+    <plurals name="sleep_duration_hour_avg">
+        <item quantity="one">%1$s sa</item>
+        <item quantity="other">%1$s sa</item>
+    </plurals>
+    <plurals name="sleep_duration_hour_new">
+        <item quantity="one">%1$d saet</item>
+        <item quantity="other">%1$d saet</item>
+    </plurals>
+    <plurals name="sleep_duration_min">
+        <item quantity="one">%1$s xulek</item>
+        <item quantity="other">%1$s xulek</item>
+    </plurals>
+    <plurals name="sleep_duration_min_avg">
+        <item quantity="one">%1$s xlk</item>
+        <item quantity="other">%1$s xlk</item>
+    </plurals>
+    <plurals name="sleep_duration_min_new">
+        <item quantity="one">%1$d xulek</item>
+        <item quantity="other">%1$d xulek</item>
+    </plurals>
+    <plurals name="snooze_duration_changed_info">
+        <item quantity="one">Navbera bipaşxistinê wekî %d xulek hat guhertin</item>
+        <item quantity="other">Navbera bipaşxistinê wekî %d xulek hat guhertin</item>
+    </plurals>
+    <plurals name="snooze_duration_count">
+        <item quantity="one">%1$s carê lê bide</item>
+        <item quantity="other">%1$s caran lê bide</item>
+    </plurals>
+    <plurals name="snooze_duration_min">
+        <item quantity="one">Her %1$s xulekê</item>
+        <item quantity="other">Her %1$s xulekan</item>
+    </plurals>
+    <plurals name="snooze_duration_minute">
+        <item quantity="one">Her %1$d xulekê</item>
+        <item quantity="other">Her %1$d xulekan</item>
+    </plurals>
+    <plurals name="snooze_duration_time">
+        <item quantity="one">%1$d carê lê bide</item>
+        <item quantity="other">%1$d caran lê bide</item>
+    </plurals>
+    <plurals name="snooze_message">
+        <item quantity="one">%d xlk bi paş bixe</item>
+        <item quantity="other">%d xlk bi paş bixe</item>
+    </plurals>
+    <plurals name="stopwatch_running_notification_day">
+        <item quantity="one">Kronometre ev %s roj e dixebite. Ji bo dîtinê bitikîne.</item>
+        <item quantity="other">Kronometre ev %s roj in dixebite. Ji bo dîtinê bitikîne.</item>
+    </plurals>
+    <plurals name="stopwatch_running_notification_hour">
+        <item quantity="one">Kronometre ev %s saet e dixebite. Ji bo dîtinê bitikîne.</item>
+        <item quantity="other">Kronometre ev %s saet in dixebite. Ji bo dîtinê bitikîne.</item>
+    </plurals>
+    <plurals name="timer_message_hour">
+        <item quantity="one">%1$d saet</item>
+        <item quantity="other">%1$d saet</item>
+    </plurals>
+    <plurals name="timer_message_minute">
+        <item quantity="one">%1$d xulek</item>
+        <item quantity="other">%1$d xulek</item>
+    </plurals>
+    <plurals name="timer_message_second">
+        <item quantity="one">%1$d çirke</item>
+        <item quantity="other">%1$d çirke</item>
+    </plurals>
+    <plurals name="worldcolock_timezone_gap_fast">
+        <item quantity="one">+%s sa.</item>
+        <item quantity="other">+%s sa.</item>
+    </plurals>
+    <plurals name="worldcolock_timezone_gap_fast_new">
+        <item quantity="one">+%1$s sa.</item>
+        <item quantity="other">+%1$s sa.</item>
+    </plurals>
+    <plurals name="worldcolock_timezone_gap_slow">
+        <item quantity="one">-%s sa.</item>
+        <item quantity="other">-%s sa.</item>
+    </plurals>
+    <plurals name="worldcolock_timezone_gap_slow_new">
+        <item quantity="one">-%1$s sa.</item>
+        <item quantity="other">-%1$s sa.</item>
+    </plurals>
+</resources>

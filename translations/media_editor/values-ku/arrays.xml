@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="acc_category_color_description">
+        <item>Spî</item>
+        <item>Şînê tarî</item>
+        <item>Şînê vekirî</item>
+        <item>Sor</item>
+        <item>Kesk</item>
+        <item>Pembe</item>
+        <item>Qehweyî</item>
+        <item>Gewr</item>
+    </string-array>
+    <string-array name="acc_magic_matting_background_description">
+        <item>Wêneyî bîne</item>
+        <item>Paşperdeya zelal</item>
+    </string-array>
+    <string-array name="magic_effects_audio_titles">
+        <item></item>
+        <item></item>
+        <item>Bêhnvedan</item>
+        <item>Bayê hênik</item>
+        <item>Xewn</item>
+        <item>Ewr</item>
+        <item>Raman</item>
+        <item>Bişkoj</item>
+        <item>Metamorfoz</item>
+        <item>Kûrahî</item>
+        <item>Şewqvedan</item>
+        <item>Mînîmalîst</item>
+        <item>Raz</item>
+        <item>Mij</item>
+    </string-array>
+    <string-array name="magic_effects_description">
+        <item>Paşperdeya geometrîk a pêşerojî</item>
+        <item>Atmosfera çapên hostayên kevn</item>
+        <item>Paşperdeyan veguherîne xêzkirinan</item>
+        <item>Paşperdeyên bi şêwaza rengavê</item>
+        <item>Cyberpunk retro</item>
+        <item>Parçeyên stûnî yên şaş bicihkirî</item>
+        <item>Şêlibûna mijawî</item>
+        <item>Hesta pêşerojî</item>
+    </string-array>
+    <string-array name="magic_effects_title">
+        <item>Poliya nizm</item>
+        <item>Kolan</item>
+        <item>Xêzkirin</item>
+        <item>Rengav</item>
+        <item>RGB</item>
+        <item>Panjûr</item>
+        <item>Pencereya mijawî</item>
+        <item>Teknolojî</item>
+    </string-array>
+    <string-array name="magic_effects_video_titles">
+        <item></item>
+        <item>Xêza derve ya rengîn</item>
+        <item>Xêza derve ya qutqutî</item>
+        <item>Xêza derve ya floresan</item>
+        <item>Siya rengîn</item>
+        <item>Pêla elektrîkê</item>
+        <item>Herikîn</item>
+        <item>Pêl</item>
+        <item>Parçik</item>
+        <item>Nivîs</item>
+        <item>Bask</item>
+        <item>Milyaket</item>
+    </string-array>
+    <string-array name="magic_idp_size_category">
+        <item>Giştî</item>
+        <item>Rêwîtî</item>
+        <item>Kar</item>
+        <item>Belge</item>
+        <item>Perwerde</item>
+        <item>Ezmûn</item>
+    </string-array>
+    <string-array name="magic_idp_size_category_certificates">
+        <item>Ewlehiya civakî</item>
+        <item>Daxuyaniya tenduristiyê</item>
+        <item>Sîgortaya tenduristiyê</item>
+        <item>Nasname</item>
+        <item>Destûra rûniştinê</item>
+    </string-array>
+    <string-array name="magic_idp_size_category_common">
+        <item></item>
+        <item>Yek cun</item>
+        <item>Du cun</item>
+        <item>Yek cunê biçûktir</item>
+        <item>Du cunên biçûktir</item>
+    </string-array>
+    <string-array name="magic_idp_size_category_education">
+        <item>Serlêdana pejirandinê</item>
+        <item>Tora xwendekaran</item>
+        <item>Tora xwendekaran ji bo dibistanên seretayî</item>
+        <item>Profîla tora xwendekaran</item>
+        <item>Pejirandina zanîngehê</item>
+        <item>NCEE</item>
+        <item>Kurtejiyan</item>
+    </string-array>
+    <string-array name="magic_idp_size_category_examination">
+        <item>Testa Îngilîzî ya Zanîngehê 1</item>
+        <item>Testa Îngilîzî ya Zanîngehê 2</item>
+        <item>Testa Îngilîzî ya Zanîngehê 3</item>
+        <item>Testa Jêhatîbûna Putonghua 1</item>
+        <item>Testa Jêhatîbûna Putonghua 2</item>
+        <item>Testa Îngilîzî ya Pileya Akademîk</item>
+        <item>PET ji bo zanîngehan</item>
+        <item>PETS Asta 3</item>
+        <item>Ezmûna Neteweyî ya Asta Komputerê 1</item>
+        <item>Ezmûna Neteweyî ya Asta Komputerê 2</item>
+    </string-array>
+    <string-array name="magic_idp_size_category_profession">
+        <item>Sertîfîkaya mamostetiya dibistana seretayî û navîn</item>
+        <item>Sertîfîkaya mamostetiyê</item>
+        <item>Destûrnameya ajotinê</item>
+        <item>Destûra rêbertiyê</item>
+        <item>Destûra rêbertiyê ya elektronîk</item>
+        <item>Ezmûna dadwerî ya neteweyî</item>
+        <item>Sertîfîkaya avahîsaziyê ya pola yekem a elektronîk</item>
+        <item>Sertîfîkaya avahîsaziyê ya pola duyem</item>
+        <item>Ezmûna sernavê hesabdariyê ya asta destpêkê</item>
+        <item>Hesabdarê giştî yê pejirandî</item>
+        <item>Destûra rêbertiyê ya Pekînê</item>
+        <item>Ezmûna sernavê hesabdariyê ya asta navîn</item>
+        <item>Ezmûna sernavê hesabdariyê ya asta bilind</item>
+        <item>Sertîfîkaya jêhatîbûna hesabdariyê</item>
+        <item>Ezmûna hesabdarê giştî yê pejirandî</item>
+    </string-array>
+    <string-array name="magic_idp_size_category_visa">
+        <item>Dewletên Yekbûyî yên Amerîkayê</item>
+        <item>Vîetnam</item>
+        <item>Japonya</item>
+        <item>Hong Kong û Makao</item>
+        <item>Koreya Başûr</item>
+        <item>Tayland (geştyarî)</item>
+        <item>Tayland (dema gihîştinê)</item>
+        <item>Hindistan</item>
+        <item>Îsraîl</item>
+        <item>Taywan</item>
+        <item>Malezya</item>
+        <item>Zelandaya Nû</item>
+        <item>Îtalya</item>
+        <item>Arjantîn</item>
+        <item>Brezîlya</item>
+        <item>Îslanda</item>
+        <item>Kenya</item>
+    </string-array>
+</resources>

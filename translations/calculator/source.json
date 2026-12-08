@@ -1,0 +1,4006 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_menu_overflow_description": {
+      "en": "More options",
+      "tr": "Diğer seçenekler"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_activity_chooser_view_see_all": {
+      "en": "See all",
+      "tr": "Tümünü göster"
+    },
+    "abc_activitychooserview_choose_application": {
+      "en": "Choose an app",
+      "tr": "Bir uygulama seçin"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_query": {
+      "en": "Search query",
+      "tr": "Arama sorgusu"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_shareactionprovider_share_with": {
+      "en": "Share with",
+      "tr": "Şununla paylaş:"
+    },
+    "abc_shareactionprovider_share_with_application": {
+      "en": "Share with %s",
+      "tr": "%s ile paylaş"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "accessibility_sliding_button_state_description_off": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "accessibility_sliding_button_state_description_on": {
+      "en": "Turned on",
+      "tr": "Açıldı"
+    },
+    "accessibility_tab_state_description_unselect": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "age": {
+      "en": "Age",
+      "tr": "Yaş"
+    },
+    "allow": {
+      "en": "Agree",
+      "tr": "Kabul et"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "app_name": {
+      "en": "Calculator",
+      "tr": "Hesaplayıcı"
+    },
+    "baby_care": {
+      "en": "Infant care",
+      "tr": "Bebek bakımı"
+    },
+    "base_rate": {
+      "en": "Base interest rate",
+      "tr": "Temel faiz oranı"
+    },
+    "base_rate_first_house": {
+      "en": "First property base interest rate (%1$s)",
+      "tr": "İlk emlak taban faiz oranı (%1$s)"
+    },
+    "base_rate_second_house": {
+      "en": "Second property base interest rate (%1$s)",
+      "tr": "İkinci emlak taban faiz oranı (%1$s)"
+    },
+    "bmi": {
+      "en": "BMI",
+      "tr": "VKE"
+    },
+    "bmi_input_age_error": {
+      "en": "Can't calculate BMI for people younger than 14 years old",
+      "tr": "14 yaşından küçük çocukların VKE verileri hesaplanamıyor"
+    },
+    "bmi_input_error": {
+      "en": "The info you entered isn't correct",
+      "tr": "Girmiş olduğunuz bilgiler yanlış"
+    },
+    "bmi_label": {
+      "en": "About BMI",
+      "tr": "VKE hakkında"
+    },
+    "bmi_result_label": {
+      "en": "Body mass index",
+      "tr": "Vücut kitle endeksi"
+    },
+    "bmi_tips": {
+      "en": "Body mass index (BMI) is a person's weight in kilograms divided by the square of height in meters. BMI is an easy screening method for weight category.",
+      "tr": "Vücut kitle endeksi (VKE), bir kişinin kilogram cinsinden ağırlığının metre cinsinden boyunun karesine bölünmesidir. VKE, ağırlık kategorisi için kolay bir tarama yöntemidir."
+    },
+    "cal_convert_to_word_figure": {
+      "en": "Convert to financial characters",
+      "tr": "Finansal karakterlere dönüştür"
+    },
+    "cal_copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "cal_paste": {
+      "en": "Paste",
+      "tr": "Yapıştır"
+    },
+    "cal_result_format": {
+      "en": "= %s",
+      "tr": "= %s"
+    },
+    "cal_text_copied": {
+      "en": "Text copied",
+      "tr": "Metin kopyalandı"
+    },
+    "calendar_date_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "calendar_date_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "card_individual_income_tax": {
+      "en": "PIT (CNY)",
+      "tr": "Kişisel Gelir Vergisi (CNY)"
+    },
+    "card_insurance_and_fund": {
+      "en": "Insurance (CNY)",
+      "tr": "Sigorta (CNY)"
+    },
+    "card_mortgage_average_repayment_monthly": {
+      "en": "Monthly payment",
+      "tr": "Aylık ödeme"
+    },
+    "card_mortgage_interest_amount_myriad": {
+      "en": "Interest (10K CNY)",
+      "tr": "Faiz (1OK CNY)"
+    },
+    "card_mortgage_interest_amount_yuan": {
+      "en": "Interest (CNY)",
+      "tr": "Faiz (CNY)"
+    },
+    "card_mortgage_loans_amount_myriad": {
+      "en": "Loan (10K CNY)",
+      "tr": "Kredi (10K CNY)"
+    },
+    "card_mortgage_loans_amount_yuan": {
+      "en": "Loan (CNY)",
+      "tr": "Kredi (CNY)"
+    },
+    "card_mortgage_repayment_amount_myriad": {
+      "en": "Repayment (10K CNY)",
+      "tr": "Geri ödeme (10K CNY)"
+    },
+    "card_mortgage_repayment_amount_yuan": {
+      "en": "Repayment (CNY)",
+      "tr": "Geri ödeme (CNY)"
+    },
+    "card_pretax_income": {
+      "en": "Pretax (CNY)",
+      "tr": "Vergi öncesi (CNY)"
+    },
+    "children_education": {
+      "en": "Children's education",
+      "tr": "Çocukların eğitimi"
+    },
+    "city_picker_hint": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "clearDesc": {
+      "en": "clear",
+      "tr": "temizle"
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": "Temizle"
+    },
+    "close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "combine_loan": {
+      "en": "Combined loan",
+      "tr": "Bileşik kredi"
+    },
+    "commercial_loan": {
+      "en": "Commercial loan",
+      "tr": "Ticari kredi"
+    },
+    "convert_currency": {
+      "en": "Currency converter",
+      "tr": "Para birimi dönüştürücü"
+    },
+    "convertion_unit_finance": {
+      "en": "Finance",
+      "tr": "Finans"
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "cosDesc": {
+      "en": "cosine",
+      "tr": "kosinüs"
+    },
+    "cta_desc": {
+      "en": "Welcome to Calculator! This app combines the features of a regular calculator with multiple converters and lifestyle features. This app needs to connect to the Internet to work normally.",
+      "tr": "Hesaplayıcı'ya hoş geldiniz! Bu uygulama, birden fazla dönüştürücü ve yaşam tarzı özellileri ile normal bir hesap makinesinin özelliklerini birleştirir. Bu uygulamanın normal çalışabilmesi için internete bağlanması gerekir."
+    },
+    "currency_update_connect_to_get_data": {
+      "en": "Exchange rates are provided by Webull. Connect to the network to get the latest info.",
+      "tr": "Döviz kurları Webull tarafından sağlanmaktadır. En son kur bilgilerini almak için ağa bağlanın."
+    },
+    "currency_update_support": {
+      "en": "Exchange rates are provided by Webull. ",
+      "tr": "Kur verileri Webull tarafından sağlanmaktadır. "
+    },
+    "currency_update_time_format": {
+      "en": "Exchange rates are provided by Webull (%s)",
+      "tr": "Kur verileri WeBull (%s) tarafından sağlanmaktadır"
+    },
+    "currency_update_updating": {
+      "en": "Updating rates…",
+      "tr": "Oranlar güncelleniyor…"
+    },
+    "data_analysis": {
+      "en": "Analysis",
+      "tr": "Analiz"
+    },
+    "date_format": {
+      "en": "MMM dd, yyyy",
+      "tr": "dd MMM yyy"
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": "Çin Geleneksel Takvimi"
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": "Tarih ve saati ayarla"
+    },
+    "degDesc": {
+      "en": "Angle",
+      "tr": "Açı"
+    },
+    "delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "deleteDesc": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "delete_tips": {
+      "en": "Deleting items",
+      "tr": "Ögeler siliniyor"
+    },
+    "detail_close_btn": {
+      "en": "Hide repayment statement",
+      "tr": "Geri ödeme durumunu sakla"
+    },
+    "detail_expand_btn": {
+      "en": "Show repayment statement",
+      "tr": "Geri ödeme durumunu göster"
+    },
+    "devided_by_zero_reminder_message": {
+      "en": "Can't divide by zero",
+      "tr": "Sıfır ile bölünemiyor"
+    },
+    "dialog_privacy_disagree_msg": {
+      "en": "By toggling off the switch, you withdraw your consent to the Privacy Policy of Calculator. We will cease to collect your personal information. The personal information already collected and retained will be deleted within the specific period as required by applicable laws. Calculator needs to collect necessary personal information to provide you with basic services. Your withdrawal of consent to its Privacy Policy will be held as refusing to accept its services based on collected personal information.",
+      "tr": "Anahtarı kapatarak Hesaplayıcı Gizlilik Politikası'na verdiğiniz izni geri çekiyorsunuz. Kişisel bilgilerinizi toplamaya son vereceğiz. Halihazırda toplanan ve saklanan kişisel veriler, uygulanabilir yasaların gerektirdiği gibi belirli bir süre içinde silinecektir. Hesaplayıcı uygulamasının, temel hizmetleri sağlayabilmesi için gerekli kişisel bilgileri toplaması gerekir. Gizlilik Politikası'na verdiğiniz izni geri çekmeniz, toplanan kişisel bilgilere dayanan hizmetlerini kabul etmeyi reddetmeniz olarak kabul edilecektir."
+    },
+    "dialog_privacy_revoke_btn_ok": {
+      "en": "Withdraw",
+      "tr": "Geri çek"
+    },
+    "dialog_privacy_revoke_title": {
+      "en": "Withdrawal of consent",
+      "tr": "İznin geri çekilmesi"
+    },
+    "dialog_rating_desc_ask": {
+      "en": "How do you feel about Calculator?",
+      "tr": "Hesaplayıcı hakkında ne düşünüyorsunuz?"
+    },
+    "dialog_rating_desc_less": {
+      "en": "Could you give us your feedback as well?",
+      "tr": "Bize geri bildirim de verebilir misiniz?"
+    },
+    "dialog_rating_desc_perfect": {
+      "en": "Nice! Rate Calculator in App Store as well?",
+      "tr": "Harika! Hesaplayıcı'ya Uygulama Mağazasında da puan vermek ister misiniz?"
+    },
+    "dialog_rating_title": {
+      "en": "Rate our app",
+      "tr": "Uygulamamıza puan verin"
+    },
+    "digit0": {
+      "en": "0",
+      "tr": "0"
+    },
+    "digit00": {
+      "en": "00",
+      "tr": "00"
+    },
+    "digit1": {
+      "en": "1",
+      "tr": "1"
+    },
+    "digit2": {
+      "en": "2",
+      "tr": "2"
+    },
+    "digit3": {
+      "en": "3",
+      "tr": "3"
+    },
+    "digit4": {
+      "en": "4",
+      "tr": "4"
+    },
+    "digit5": {
+      "en": "5",
+      "tr": "5"
+    },
+    "digit6": {
+      "en": "6",
+      "tr": "6"
+    },
+    "digit7": {
+      "en": "7",
+      "tr": "7"
+    },
+    "digit8": {
+      "en": "8",
+      "tr": "8"
+    },
+    "digit9": {
+      "en": "9",
+      "tr": "9"
+    },
+    "disallow": {
+      "en": "Don't agree",
+      "tr": "Reddet"
+    },
+    "divDesc": {
+      "en": "divide",
+      "tr": "bölme"
+    },
+    "dotDesc": {
+      "en": "point",
+      "tr": "nokta"
+    },
+    "e": {
+      "en": "e",
+      "tr": "e"
+    },
+    "eDesc": {
+      "en": "Euler's number",
+      "tr": "Euler sayısı"
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "empty_history": {
+      "en": "No items here yet",
+      "tr": "Burada henüz öge yok"
+    },
+    "equalDesc": {
+      "en": "equals",
+      "tr": "eşittir"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "error": {
+      "en": "Error",
+      "tr": "Hata"
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "expand_button_title": {
+      "en": "Advanced",
+      "tr": "Gelişmiş"
+    },
+    "extra_deduction_instruction": {
+      "en": "Deduction details",
+      "tr": "Kesinti ayrıntıları"
+    },
+    "extra_deduction_title": {
+      "en": "Additional deductions",
+      "tr": "Ek kesintiler"
+    },
+    "factorialDesc": {
+      "en": "factorial",
+      "tr": "faktöriyel"
+    },
+    "fat": {
+      "en": "Overweight",
+      "tr": "Kilolu"
+    },
+    "female": {
+      "en": "Gender: Female",
+      "tr": "Cinsiyet: Kadın"
+    },
+    "finance_interest": {
+      "en": "Interest rate (%s)",
+      "tr": "Faiz oranı (%s)"
+    },
+    "float_window": {
+      "en": "Minimize",
+      "tr": "Küçült"
+    },
+    "fmt_calendar_date_picker_header_date": {
+      "en": "MM/dd/yyyy",
+      "tr": "dd/MM/yyyy"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "full_window": {
+      "en": "Maxmize",
+      "tr": "Maksimuma çıkar"
+    },
+    "fund_loan": {
+      "en": "Fund loan",
+      "tr": "Fon kredisi"
+    },
+    "further_education": {
+      "en": "Further education",
+      "tr": "İleri eğitim"
+    },
+    "get_loaction_permission_title": {
+      "en": "Access location",
+      "tr": "Konuma eriş"
+    },
+    "get_location_fail_prompt": {
+      "en": "Couldn't get location",
+      "tr": "Konum alınamadı"
+    },
+    "gst_initial_value": {
+      "en": "%d",
+      "tr": "%d"
+    },
+    "gst_percentage": {
+      "en": "%s",
+      "tr": "%s"
+    },
+    "height": {
+      "en": "Height (cm)",
+      "tr": "Boy (cm)"
+    },
+    "help_content_desc": {
+      "en": "Help",
+      "tr": "Yardım"
+    },
+    "hint_age": {
+      "en": "Enter age",
+      "tr": "Yaş girin"
+    },
+    "hint_enter_amount": {
+      "en": "Enter amount",
+      "tr": "Miktar girin"
+    },
+    "hint_height": {
+      "en": "Enter height",
+      "tr": "Boy girin"
+    },
+    "hint_weight": {
+      "en": "Enter weight",
+      "tr": "Kilo girin"
+    },
+    "histories": {
+      "en": "History",
+      "tr": "Geçmiş"
+    },
+    "history_guidance": {
+      "en": "View history here",
+      "tr": "Geçmişi burada görüntüle"
+    },
+    "history_time_date_format": {
+      "en": "MM/dd/yyyy",
+      "tr": "dd/MM/yyyy"
+    },
+    "home_loan": {
+      "en": "Mortgage interest",
+      "tr": "Konut kredisi faizi"
+    },
+    "house_rent": {
+      "en": "Rent",
+      "tr": "Kira"
+    },
+    "input_limit": {
+      "en": "Can't enter more items",
+      "tr": "Daha fazla öge girilemiyor"
+    },
+    "interest_rate_hint": {
+      "en": "Enter interest rate",
+      "tr": "Faiz oranını girin"
+    },
+    "investment_invalid_duration": {
+      "en": "Investment duration must be greater than zero",
+      "tr": "Yatırım süresi sıfırdan büyük olmalıdır"
+    },
+    "investment_loan_result": {
+      "en": "Details",
+      "tr": "Ayrıntılar"
+    },
+    "investment_type": {
+      "en": "Investment type",
+      "tr": "Yatırım türü"
+    },
+    "investment_type_once": {
+      "en": "One-time",
+      "tr": "Bir kez"
+    },
+    "investment_type_recurring": {
+      "en": "Recurring",
+      "tr": "Yinelenen"
+    },
+    "item_title_area_conversion": {
+      "en": "Area",
+      "tr": "Alan"
+    },
+    "item_title_bmi": {
+      "en": "BMI",
+      "tr": "VKE"
+    },
+    "item_title_currency": {
+      "en": "Currency",
+      "tr": "Para birimi"
+    },
+    "item_title_data_conversion": {
+      "en": "Data",
+      "tr": "Veri"
+    },
+    "item_title_date_calculator": {
+      "en": "Date",
+      "tr": "Tarih"
+    },
+    "item_title_discount": {
+      "en": "Discount",
+      "tr": "İndirim"
+    },
+    "item_title_finance": {
+      "en": "Finance",
+      "tr": "Finans"
+    },
+    "item_title_gst": {
+      "en": "GST",
+      "tr": "GST"
+    },
+    "item_title_investment": {
+      "en": "Investment",
+      "tr": "Yatırım"
+    },
+    "item_title_length_conversion": {
+      "en": "Length",
+      "tr": "Uzunluk"
+    },
+    "item_title_loan": {
+      "en": "Loan",
+      "tr": "Kredi"
+    },
+    "item_title_menu_income_tax": {
+      "en": "Income tax",
+      "tr": "Gelir vergisi"
+    },
+    "item_title_menu_mortgage": {
+      "en": "Mortgage",
+      "tr": "Mortgage"
+    },
+    "item_title_radix": {
+      "en": "Numeral system",
+      "tr": "Numeral sistem"
+    },
+    "item_title_result": {
+      "en": "Your current BMI",
+      "tr": "Mevcut VKE"
+    },
+    "item_title_scientific_calculator": {
+      "en": "Scientific",
+      "tr": "Bilimsel"
+    },
+    "item_title_temprature_conversion": {
+      "en": "Temperature",
+      "tr": "Sıcaklık"
+    },
+    "item_title_time_conversion": {
+      "en": "Time",
+      "tr": "Zaman"
+    },
+    "item_title_vel_conversion": {
+      "en": "Speed",
+      "tr": "Hız"
+    },
+    "item_title_volume_conversion": {
+      "en": "Volume",
+      "tr": "Hacim"
+    },
+    "item_title_weight_conversion": {
+      "en": "Mass",
+      "tr": "Kütle"
+    },
+    "label_date_difference": {
+      "en": "Difference",
+      "tr": "Fark"
+    },
+    "label_days": {
+      "en": "Days",
+      "tr": "Gün"
+    },
+    "label_emi": {
+      "en": "EMI",
+      "tr": "Aylık Eşit Taksit"
+    },
+    "label_from_date": {
+      "en": "From",
+      "tr": "Başlangıç"
+    },
+    "label_interest": {
+      "en": "Interest (percentage)",
+      "tr": "Faiz (yüzde)"
+    },
+    "label_investment_duration": {
+      "en": "Duration",
+      "tr": "Süre"
+    },
+    "label_months": {
+      "en": "Months",
+      "tr": "Ay"
+    },
+    "label_powered_by": {
+      "en": "Powered by Mi Calculator",
+      "tr": "Mi Hesaplayıcı tarafından desteklenmektedir"
+    },
+    "label_principal": {
+      "en": "Principal",
+      "tr": "Ana para"
+    },
+    "label_share": {
+      "en": "Share",
+      "tr": "Paylaş"
+    },
+    "label_statistics": {
+      "en": "Stats",
+      "tr": "İstatistikler"
+    },
+    "label_to_date": {
+      "en": "To",
+      "tr": "Bitiş"
+    },
+    "label_total_interest": {
+      "en": "Total interest",
+      "tr": "Toplam faiz"
+    },
+    "label_total_investment": {
+      "en": "Total investment",
+      "tr": "Toplam yatırım"
+    },
+    "label_total_payment": {
+      "en": "Total payment",
+      "tr": "Toplam ödeme"
+    },
+    "label_total_principal": {
+      "en": "Total principal",
+      "tr": "Toplam ana para"
+    },
+    "label_total_value": {
+      "en": "Total value",
+      "tr": "Toplam değer"
+    },
+    "label_years": {
+      "en": "Years",
+      "tr": "Yıl"
+    },
+    "leftParenDesc": {
+      "en": "left parenthesis",
+      "tr": "sol parantez"
+    },
+    "lgDesc": {
+      "en": "logarithm",
+      "tr": "logaritma"
+    },
+    "lnDesc": {
+      "en": "natural logarithm",
+      "tr": "doğal logaritma"
+    },
+    "loan_basic_point": {
+      "en": "Basis point",
+      "tr": "Temel puan"
+    },
+    "loan_edittext_hint_commercial_combined": {
+      "en": "Commercial (×10K)",
+      "tr": "Ticari (×10 bin)"
+    },
+    "loan_edittext_hint_fund_combined": {
+      "en": "Fund loan (×10K)",
+      "tr": "Kredi fonu (×10 bin)"
+    },
+    "loan_edittext_title_commercial_combined": {
+      "en": "Commercial (×10K)",
+      "tr": "Ticari (×10 bin)"
+    },
+    "loan_edittext_title_fund_combined": {
+      "en": "Fund loan (×10K)",
+      "tr": "Kredi fonu (×10 bin)"
+    },
+    "loan_first_pay_date": {
+      "en": "First payment",
+      "tr": "İlk ödeme"
+    },
+    "loan_interest_rate": {
+      "en": "Interest",
+      "tr": "Faiz"
+    },
+    "loan_type_summary_lpr": {
+      "en": "LPR",
+      "tr": "LPR"
+    },
+    "loan_type_title": {
+      "en": "Interest rate standard",
+      "tr": "Faiz oranı standardı"
+    },
+    "locating_prompt": {
+      "en": "Locating",
+      "tr": "Konum bulunuyor"
+    },
+    "lpr_info": {
+      "en": "LPR info",
+      "tr": "LPR bilgileri"
+    },
+    "lpr_ok": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "lpr_tips_msg": {
+      "en": "Starting from October 8, 2019, personal commercial housing loan interest rate will be calculated according to the loan prime rate (LPR) instead of the previously implemented benchmark interest rate of 4.9%. Now, the final rate will be confirmed by adding an LPR basis point.\n\n      One-year and five-year LPRs will be quoted on the 20th of each month (delays might occur due to banking holidays) on the website of the People's Bank of China.",
+      "tr": "8 Ekim 2019'dan itibaren, bireysel ticari konut kredisi faiz oranı, daha önce uygulanmış %4.9 gösterge faiz oranı yerine, kredi primine göre hesaplanacaktır. Şimdi, nihai oran Kredi Faiz Oranı temel puanına eklenerek onaylanacaktır.\n\n      Bir yıllık ve beş yıllık Kredi Faiz Oranları, her ayın 20'sinde (banka tatillerinden dolayı gecikmeler yaşanabilir) Çin Bankası'nın resmi sitesinde belirtilecektir."
+    },
+    "lpr_tips_title": {
+      "en": "LPR (Loan prime rate)",
+      "tr": "Kredi Faiz Oranı (Kredi Faiz Oranı)"
+    },
+    "male": {
+      "en": "Gender: Male",
+      "tr": "Cinsiyet: Erkek"
+    },
+    "medical_treatment": {
+      "en": "Medical treatment",
+      "tr": "Tıbbi tedavi"
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "minusDesc": {
+      "en": "minus",
+      "tr": "çıkarma"
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "miuix_accessibility_title": {
+      "en": "Title",
+      "tr": "Başlık"
+    },
+    "miuix_appcompat_accessibility_collapse_state": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_appcompat_accessibility_expand_state": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "miuix_appcompat_accessibility_finish_edit_action_mode": {
+      "en": "Exit editing mode",
+      "tr": "Düzenleme modundan çık"
+    },
+    "miuix_appcompat_accessibility_new_message": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "miuix_appcompat_accessibility_start_edit_action_mode": {
+      "en": "Enter editing mode",
+      "tr": "Düzenleme moduna gir"
+    },
+    "miuix_appcompat_action_mode_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_action_mode_title_empty": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_action_sheet_default_message": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_confirm_description": {
+      "en": "Confirm",
+      "tr": "Onayla"
+    },
+    "miuix_appcompat_delete_description": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "miuix_appcompat_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_deselect_all_description": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "miuix_appcompat_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_search_input_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "miuix_appcompat_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_all_description": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_item": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_show_dialog_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_popup_show_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_progressbar_loading": {
+      "en": "Just a sec…",
+      "tr": "Yükleniyor"
+    },
+    "miuix_sbl_tracking_progress_labe_pull_to_refresh": {
+      "en": "Pull down to refresh",
+      "tr": "Yenilemek için aşağı çekin"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshed": {
+      "en": "Refreshed successfully",
+      "tr": "Başarıyla yenilendi"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshing": {
+      "en": "Refreshing…",
+      "tr": "Yenileniyor…"
+    },
+    "miuix_sbl_tracking_progress_labe_release_to_refresh": {
+      "en": "Release to refresh",
+      "tr": "Yenilemek için bırakın"
+    },
+    "miuix_sbl_tracking_progress_labe_up_nodata": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_none": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh_fail": {
+      "en": "Couldn't load items",
+      "tr": "Ögeler yüklenemedi"
+    },
+    "miuix_show_password": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "miuix_stretchablewidget_collapsed": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_stretchablewidget_expanded": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "more_analysis": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "mortgage_amount": {
+      "en": "Total (×10K)",
+      "tr": "Toplam (×10K)"
+    },
+    "mortgage_calculate": {
+      "en": "Calculate",
+      "tr": "Hesapla"
+    },
+    "mortgage_detail_month": {
+      "en": "Month",
+      "tr": "Ay"
+    },
+    "mortgage_detail_monthly_interest": {
+      "en": "Interest",
+      "tr": "Faiz"
+    },
+    "mortgage_detail_monthly_principal": {
+      "en": "Principal",
+      "tr": "Ana para"
+    },
+    "mortgage_detail_monthly_remain": {
+      "en": "Remaining",
+      "tr": "Kalan"
+    },
+    "mortgage_detail_monthly_repayment_commercial": {
+      "en": "Commercial",
+      "tr": "Ticari"
+    },
+    "mortgage_detail_monthly_repayment_lending": {
+      "en": "Provident fund",
+      "tr": "Tasarruf fonu"
+    },
+    "mortgage_detail_yearly_interest": {
+      "en": "Interest",
+      "tr": "Faiz"
+    },
+    "mortgage_detail_yearly_repayment": {
+      "en": "Repayment",
+      "tr": "Geri ödeme"
+    },
+    "mortgage_hint_loan": {
+      "en": "Enter your amount",
+      "tr": "Miktar girin"
+    },
+    "mortgage_input_error": {
+      "en": "Enter value",
+      "tr": "Değer girin"
+    },
+    "mortgage_interest_rate": {
+      "en": "Commercial interest",
+      "tr": "Ticari faiz"
+    },
+    "mortgage_item_repayment": {
+      "en": "Repayment method",
+      "tr": "Geri ödeme yöntemi"
+    },
+    "mortgage_item_start_time": {
+      "en": "Start date",
+      "tr": "Başlangıç tarihi"
+    },
+    "mortgage_item_years_commercial": {
+      "en": "Commercial loan term",
+      "tr": "Ticari kredi vadesi"
+    },
+    "mortgage_item_years_lending": {
+      "en": "Provident fund loan term",
+      "tr": "Tasarruf fonu kredi süresi"
+    },
+    "mortgage_provident_found_interest_rate": {
+      "en": "Fund's interest rate",
+      "tr": "Kredi faiz oranı"
+    },
+    "mortgage_provider_east_money": {
+      "en": "Data is provided by East Money",
+      "tr": "Veriler East Money tarafından sağlanmıştır"
+    },
+    "mortgage_result": {
+      "en": "Results",
+      "tr": "Sonuçlar"
+    },
+    "mt_max": {
+      "en": "The amount you entered is too big",
+      "tr": "Girdiğiniz miktar çok büyük"
+    },
+    "mulDesc": {
+      "en": "multiply",
+      "tr": "çarpma"
+    },
+    "n_a": {
+      "en": "N/A",
+      "tr": "N/A"
+    },
+    "name_cgst": {
+      "en": "CGST/SGST: 2.5",
+      "tr": "CGST/SGST: 2.5"
+    },
+    "name_discount": {
+      "en": "Discount (%s)",
+      "tr": "İndirim (%s)"
+    },
+    "name_original": {
+      "en": "Original price",
+      "tr": "Orijinal fiyat"
+    },
+    "name_price": {
+      "en": "Final price",
+      "tr": "Son fiyat"
+    },
+    "name_save": {
+      "en": "You save ",
+      "tr": "Biriktirdiğiniz  "
+    },
+    "negDesc": {
+      "en": "Switch between temperatures below and above zero",
+      "tr": "Sıfırın altında ve üstündeki sıcaklıklarda değiştir"
+    },
+    "new_privacy_string": {
+      "en": "Welcome to Calculator!<br/>This app contains the following features:<br/>• Basic calculator<br/>• Scientific calculator<br/>• Universal converter (e.g. currency, units of measurement, etc.)<br/>• Calculation templates for loans, investment, EMI, and more<br/>You can learn how we handle the information we collect in our <a href=\"%1$s\">Privacy Policy</a>. Read and agree to our <a href=\"%2$s\">User Agreement</a> and <a href=\"%3$s\">Privacy Policy</a> before using Calculator. You can withdraw your consent to the Privacy Policy of Calculator in the Settings at any time. If you don't agree to our Privacy Policy, you won't be able to use some features of this app; however, its basic functionality will still be available to you.\" Data:0,727\n      (ca) (styled string) \"Benvingut a Calculadora!<br/>Aquesta aplicació conté les funcions següents:<br/>•Calculadora bàsica <br/>• Calculadora científica <br/>• Convertidor universal (per exemple, moneda , unitats de mesura, etc.) <br/>• Plantilles de càlcul de préstecs, inversions, EMI, etc. <br/>Podeu obtenir informació sobre com gestionem la informació que recopilem a la nostra <a href=\"%1$s\">Política de privadesa</a>. Llegiu i accepteu el nostre <a href=\"%2$s\">Acord d'usuari</a> i la <a href=\"%3$s\">Política de privadesa</a> abans d'utilitzar Calculadora. Podeu retirar el vostre consentiment a la Política de privadesa de Calculadora a Configuració en qualsevol moment. Si no accepteu la nostra Política de privadesa, no podreu utilitzar algunes funcions d'aquesta aplicació; tanmateix, la seva funcionalitat bàsica encara estarà disponible.\" Data:0,826\n      (da) (styled string) \"Velkommen til Lommeregner!<br/>Denne app indeholder følgende funktioner:<br/>• Basal lommeregner<br/>• Videnskabelig lommeregner<br/>• Universel omregner (f.eks. valuta, måleenheder osv.)<br/>• Beregningsskabeloner for lån, investering, EMI mv.<br/>Du kan få at vide, hvordan vi behandler de oplysninger, vi indsamler, i vores <a href=\"%1$s\">privatlivspolitik</a>. Læs og acceptér vores <a href=\"%2$s\">brugeraftale</a> og <a href=\"%3$s\">privatlivspolitik</a>, inden du bruger Lommeregner. I Indstillinger kan du til enhver tid tilbagetrække dit samtykke til privatlivspolitikken for Lommeregner. Hvis du ikke accepterer vores privatlivspolitik, vil du ikke kunne bruge nogle af denne apps funktioner, men dens grundlæggende funktioner vil stadig være tilgængelige for dig.\" Data:0,771\n      (ja) (styled string) \"電卓へようこそ。<br/>このアプリには、次の機能が含まれています：<br/>• 基本的な計算機能<br/>• 関数電卓<br/>• ユニバーサルコンバーター（通貨、測定単位など）<br/>• ローン、投資、毎月の支払い金額などの計算テンプレート<br/>当社が収集した情報の取り扱いについては、<a href=\"%1$s\">プライバシーポリシー</a>をご覧ください。電卓の利用を開始する前に、<a href=\"%2$s\">利用規約</a>および<a href=\"%3$s\">プライバシーポリシー</a>を読んで、これらに同意してください。電卓に対するプライバシーポリシーへの同意は、いつでも設定で撤回することができます。プライバシーポリシーに同意しない場合は、このアプリの一部機能が使用できません。ただし、基本的な機能については引き続きご利用いただけます。\" Data:0,379\n      (nb) (styled string) \"Velkommen til Kalkulator!<br/>Denne appen inneholder følgende funksjoner:<br/>• Enkel kalkulator<br/>• Vitenskapelig kalkulator<br/>• Universell konverterer (f.eks. valuta, måleenheter osv.)<br/>• Regnemaler for lån, investeringer, EMI m.m.<br/>Les om hvordan vi behandler opplysningene vi innhenter i vår <a href=\"%1$s\">personvernerklæring</a>. Les og godta vår <a href=\"%2$s\">brukeravtale</a> og <a href=\"%3$s\">personvernerklæring</a> før du bruker Kalkulator. Du kan trekke tilbake samtykket til personvernerklæringen i Kalkulator fra Innstillinger når som helst. Hvis du ikke godtar personvernerklæringen, vil du ikke kunne bruke enkelte av funksjonene i denne appen; men de grunnleggende funksjonene vil fortsatt være tilgjengelige for deg.\" Data:0,744\n      (be) (styled string) \"Сардэчна запрашаем у праграму Калькулятар!<br/>Гэтая праграма выконвае наступныя функцыі:<br/>• Базавы калькулятар<br/>• Інжынерны калькулятар<br/>• Універсальны канвэртар (канвертар валют, адзінак вымярэння і інш.)<br/>• Шаблоны разлікаў для пазык, інвестыцый, штомесячных плацяжоў і шмат чаго іншага<br/>Вы можаце даведацца, як мы апрацоўваем інфармацыю, якую збіраем, у нашай <a href=\"%1$s\">Палітыцы прыватнасці</a>. Прачытайце нашы <a href=\"%2$s\">Карыстальніцкае пагадненне</a> і <a href=\"%3$s\">Палітыку прыватнасці</a> перад выкарыстаннем праграмы Калькулятар. Вы можаце ў любы момант адклікаць сваю згоду з Палітыкай прыватнасці праграмы Калькулятар у Наладах. Калі вы не згодныя з нашай Палітыкай прыватнасці, вы не зможаце выкарыстоўваць некаторыя функцыі гэтай праграмы, аднак яе базавая функцыянальнасць па-ранейшаму будзе вам даступная.\" Data:0,846\n      (de) (styled string) \"Willkommen bei Rechner!<br/>Diese App beinhaltet die folgenden Funktionen:<br/>• Einfacher Rechner<br/>• Wissenschaftlicher Rechner<br/>• Universalumrechner (z. B. Währung, Maßeinheiten usw.)<br/>• Berechnungsvorlagen für Kredite, Investitionen, EWI und mehr<br/>Du kannst in unserer <a href= \"%1$s\">Datenschutzerklärung</a>erfahren, wie wir mit den gesammelten Informationen umgehen. Lies und stimme unserer <a href=\"%2$s\">Nutzungsvereinbarung</a> und <a href=\"%3$s\">Datenschutzerklärung</a> zu, bevor du Rechner verwendest. Du kannst deine Zustimmung zur Datenschutzerklärung von Rechner jederzeit in den Einstellungen widerrufen. Wenn du unserer Datenschutzerklärung nicht zustimmst, wirst du einige Funktionen dieser App nicht nutzen können; die Grundfunktionen stehen dir jedoch weiterhin zur Verfügung.\" Data:0,807\n      (bg) (styled string) \"Добре дошли в Калкулатор!<br/>Това приложение съдържа следните функции:<br/>• Основен калкулатор<br/>• Научен калкулатор<br/>• Универсален конвертер (тоест за обръщане на валути, единици за измерване и др.)<br/>• Шаблони за измерване на заеми, инвестиции, EMI и др.<br/>Можете да научите как обработваме събраните лични данни в нашите <a href=\"%1$s\">Правила за поверителност</a>. Прочетете и приемете нашето <a href=\"%2$s\">Потребителско споразумение</a> и <a href=\"%3$s\">Правила за поверителност</a> преди да използвате Калкулатор. Можете да оттеглите съгласието за Правилата на поверителност на Калкулатор в Настройки по всяко време. Ако не приемете нашите Правила за поверителност, няма да можете да използвате някои от функциите на приложението, но основните функции все още ще бъдат достъпни за Вас.\" Data:0,802\n      (th) (styled string) \"ยินดีต้อนรับสู่เครื่องคิดเลข!<br/>แอปนี้มีคุณสมบัติดังต่อไปนี้:<br/>• เครื่องคิดเลขพื้นฐาน<br/>• เครื่องคิดเลขวิทยาศาสตร์<br/>• ตัวแปลงสากล (เช่น สกุลเงินหน่วยการวัด ฯลฯ)<br/>• เทมเพลตการคำนวณ สินเชื่อ การลงทุน EMI และอื่นๆ<br/>คุณสามารถเรียนรู้วิธีจัดการข้อมูลที่เรารวบรวมได้ใน <a href=\"%1$s\">นโยบายความเป็นส่วนตัว</a> ของเรา อ่านและยอมรับ <a href=\"%2$s\">ข้อตกลงการใช้งาน</a> และ <a href=\"%3$s\">นโยบายความเป็นส่วนตัว</a> ของเราก่อนใช้งานเครื่องคิดเลข คุณสามารถเพิกถอนความยินยอมของคุณต่อนโยบายความเป็นส่วนตัวของเครื่องคิดเลขในการตั้งค่าได้ตลอดเวลา หากคุณไม่ยอมรับนโยบายความเป็นส่วนตัวของเราคุณจะไม่สามารถใช้คุณสมบัติบางอย่างของแอปนี้ได้ อย่างไรก็ตามฟังก์ชันพื้นฐานจะยังคงพร้อมใช้งานสำหรับคุณ\" Data:0,690\n      (fi) (styled string) \"Tervetuloa Laskimeen!<br/>Tämä sovellus sisältää seuraavat ominaisuudet:<br/>• Peruslaskin<br/>• Tieteellinen laskin<br/>• Yleismuunnin (esim. valuutta , mittayksiköt jne.)<br/>• Laskentamallit lainoille, sijoituksille, EMI:lle ym.<br/>Voit oppia, kuinka käsittelemme keräämiämme tietoja meidän <a href=\"%1$s\">Tietosuojakäytännössä</a>. Lue ja hyväksy <a href=\"%2$s\">käyttäjäsopimuksemme</a> ja <a href=\"%3$s\">tietosuojakäytäntömme</a> ennen kuin käytät Laskinta. Voit milloin tahansa peruuttaa suostumuksesi Laskimen tietosuojakäytäntöön asetuksista. Jos et hyväksy tietosuojakäytäntöämme, et voi käyttää joitain tämän sovelluksen ominaisuuksia. sen perustoiminnot ovat kuitenkin edelleen käytettävissäsi.\" Data:0,705\n      (hi) (styled string) \"कैल्क्युलेटर में आपका स्वागत है!<br/>इस ऐप्प में निम्नलिखित फ़ीचर हैं:<br/>• बुनियादी कैल्क्युलेटर<br/>• वैज्ञानिक कैल्क्युलेटर<br/>• यूनिवर्सल कन्वर्टर (जैसे कि मुद्रा, माप की इकाइयां, आदि)<br/>• ऋण, निवेश, ईएमआई, और भी बहुत कुछ कैल्क्युलेट करने के लिए कैल्क्युलेशन टेम्पलेट्स<br/>आप यह जान सकते हैं कि हम अपनी <a href=\"%1$s\">गोपनीयता नीति</a> के तहत इकट्ठा की गई जानकारी को कैसे हैंडल करते हैं. कैल्क्युलेटर का उपयोग करने से पहले, हमारे <a href=\"%2$s\">उपयोगकर्ता अनुबंध</a> और <a href=\"%3$s\">गोपनीयता नीति</a> पढ़ें और इनसे सहमत हों.आप किसी भी समय सेटिंग्स में जाकर, कैल्क्युलेटर की गोपनीयता नीति पर दी गई अपनी सहमति वापस ले सकते हैं. अगर आप हमारी गोपनीयता नीति से सहमत नहीं हैं, तो आप इस ऐप्प के कुछ फ़ीचरों का उपयोग नहीं कर पाएंगे; हालांकि, इसकी मूल फंक्शनालिटी अब भी आपके लिए उपलब्ध होगी.\" Data:0,790\n      (vi) (styled string) \"Chào mừng sử dụng Máy tính!<br/>Ứng dụng này bao gồm các tính năng sau:<br/>• Máy tính cơ bản<br/>• Máy tính khoa học<br/>• Bộ chuyển đổi đa năng (ví dụ: ngoại tệ , đơn vị đo lường, v.v.)<br/>• Các mẫu tính toán cho khoản vay, đầu tư, EMI và nhiều thứ khác<br/>Bạn có thể tìm hiểu cách chúng tôi xử lý thông tin mà chúng tôi thu thập được trong <a href=\"%1$s\">Chính sách Riêng tư</a> của chúng tôi. Đọc và đồng ý với <a href=\"%2$s\">Thỏa thuận Người dùng</a> và <a href=\"%3$s\">Chính sách Riêng tư</a> của chúng tôi trước khi sử dụng Máy tính. Bạn có thể rút lại chấp thuận của mình đối với Chính sách Riêng tư của Máy tính trong Cài đặt bất kỳ lúc nào. Nếu bạn không đồng ý với Chính sách Riêng tư của chúng tôi, bạn sẽ không thể sử dụng một số tính năng của ứng dụng này; tuy nhiên, chức năng cơ bản vẫn sẽ khả dụng cho bạn.\" Data:0,823\n      (sk) (styled string) \"Vitajte v Kalkulačke!<br/>Táto aplikácia obsahuje nasledovné funkcie:<br/>• Základná kalkulačka<br/>• Vedecká kalkulačka<br/>• Univerzálny prevodník (napr. meny, jednotky merania atď.)<br/>• Šablóny na výpočet pôžičiek, investícií, EMI a ďalších<br/>Spôsob, akým zaobchádzame s informáciami sa môžete dozvedieť v našich <a href=\"%1$s\">Zásadách ochrany osobných údajov</a>. Pred použitím Kalkulačky si prečítajte a vyjadrite súhlas s našimi zmluvami <a href=\"%2$s\">Podmienky používania</a> a <a href=\"%3$s\">Zásady ochrany osobných údajov</a>. Svoj súhlas so Zásadami ochrany osobných údajov Kalkulačky môžete kedykoľvek odvolať v Nastaveniach. Ak nesúhlasíte s našimi Zásadami ochrany osobných údajov, niektoré funkcie aplikácie nebudete môcť používať. Avšak, základná funkcionalita ostane pre vás aj naďalej dostupná.\" Data:0,816\n      (uk) (styled string) \"Ласкаво просимо до програми Калькулятор!<br/>Ця програма містить наступні функції:<br/>• Основні функції калькулятора<br/>• Інженерний калькулятор<br/>• Універсальний конвертер (конвертер валют, одиниць виміру та ін.)<br/>• Шаблони розрахунків для позик, інвестицій, щомісячних платежів і багато іншого<br/>Ви можете докладніше дізнатися про те, як ми обробляємо інформацію, у <a href=\"%1$s\">Політиці конфіденційності</a>. Перед початком використання програми Калькулятор, ознайомтеся і погодьтеся з нашою <a href=\"%2$s\">Угодою користувача</a> та <a href=\"%3$s\">Політикою конфіденційності</a>. Ви можете в будь-який час відкликати свою згоду з Політикою конфіденційності програми Калькулятор в Налаштуваннях. Якщо ви не згодні з нашою Політикою конфіденційності, ви не зможете використовувати деякі функції цієї програми, однак основні функції залишаться доступними.\" Data:0,865\n      (el) (styled string) \"Καλώς ορίσατε στην Αριθμομηχανή!<br/>Η εφαρμογή αυτή περιέχει τις ακόλουθες λειτουργίες:<br/>• Βασική αριθμομηχανή<br/>• Επιστημονική αριθμομηχανή<br/>• Γενικός μετατροπέας (π.χ. νομίσματα, μονάδες μέτρησης κ.λπ.)<br/>• Πρότυπα υπολογισμού για δάνεια, επενδύσεις, μηνιαίες δόσεις και άλλα<br/>Μπορείτε να μάθετε πως διαχειριζόμαστε τα δεδομένα που συλλέγουμε στην <a href=\"%1$s\">Πολιτική Απορρήτου</a> μας. Διαβάστε και αποδεχτείτε τη <a href=\"%2$s\">Συμφωνία Χρήστη</a> και την <a href=\"%3$s\">Πολιτική Απορρήτου</a> μας πριν χρησιμοποιήσετε την Αριθμομηχανή. Μπορείτε να ανακαλέσετε τη συγκατάθεσή σας στην Πολιτική Απορρήτου στις Ρυθμίσεις της Αριθμομηχανής οποιαδήποτε στιγμή. Εάν δεν αποδεχτείτε την Πολιτική Απορρήτου, δεν θα μπορείτε να χρησιμοποιείτε ορισμένες λειτουργίες αυτής της εφαρμογής. Ωστόσο, οι βασικές της λειτουργίες θα εξακολουθήσουν να είναι διαθέσιμες.\" Data:0,872\n      (nl) (styled string) \"Welkom bij Rekenmachine!<br/>Deze app bevat de volgende functies:<br/>• Basis rekenmachine<br/>• Grafische rekenmachine<br/>• Universele omzetter (Bijv. valuta, meeteenheden, etc.)<br/>• Berekeningssjablonen voor leningen, investeringen, EMI en meer<br/>Hoe we omgaan met de informatie die we verzamelen, leest u in ons <a href=\"%1$s\">Privacybeleid</a>. Lees en ga akkoord met onze <a href=\"%2$s\">Gebruikersovereenkomst</a> en <a href=\"%3$s\">Privacybeleid</a> voordat u Rekenmachine gebruikt. U kunt uw toestemming voor het Privacybeleid van Rekenmachine op elk moment in de Instellingen intrekken. Als u niet akkoord gaat met ons Privacybeleid, kunt u sommige functies van deze app niet gebruiken; de basisfunctionaliteit blijft echter voor u beschikbaar.\" Data:0,755\n      (pl) (styled string) \"Witamy w Kalkulatorze!<br/>Ta aplikacja zawiera następujące funkcje:<br/>• Podstawowy kalkulator<br/>• Kalkulator naukowy<br/>• Uniwersalny przelicznik (np. waluty, jednostki miary itp.).<br/>•Szablony obliczeń dla pożyczek, inwestycji, EMI i nie tylko<br/>Możesz dowiedzieć się, jak wykorzystujemy dane, które zbierami w naszej <a href=\"%1$s\">Polityce Prywatności</a>. Przeczytaj i zaakceptuj naszą <a href=\"%2$s\">Umowę Użytkownika</a> i <a href=\"%3$s\">Politykę Prywatności</a> przed skorzystaniem z Kalkulatora. W dowolonym momencie możesz wycofać swoją zgodę na Politykę Prywatności w Ustawieniach. Jeśli nie zgadzasz się z naszą Polityką Prywatności, nie będziesz mógł korzystać z niektórych funkcji tej aplikacji; jednak jego podstawowa funkcjonalność będzie nadal dostępna.\" Data:0,778\n      (sl) (styled string) \"Dobrodošli v Kalkulator!<br/>Ta aplikacija vsebuje naslednje funkcije:<br/>• Osnovni kalkulator<br/>• Znanstveni kalkulator<br/>• Univerzalni pretvornik (npr. valute, merske enote, ipd.)<br/>• Predloge za izračun posojil, naložb, enačenih mesečnih obrokov in še več<br/>Več o tem, kako ravnamo s podatki, ki jih zbiramo lahko izvedete v <a href=\"%1$s\">Pravilniku o zasebnosti</a>. Pred uporabo aplikacije Kalkulator preberite in se strinjajte z <a href=\"%2$s\">Uporabniškim dogovorom</a> in <a href=\"%3$s\">Pravilnikom o zasebnosti</a>. V Nastavitvah lahko kadarkoli prekličete vaše soglasje s Pravilnikom o zasebnosti aplikacije Kalkulator. Če se ne strinjate z našim Pravilnikom o zasebnosti ne boste mogli uporabljati nekatere funkcije te aplikacije, vendarle osnovne funkcije vam bodo še zmeraj na voljo.\" Data:0,805\n      (am) (styled string) \"እንኳን ወደ ካልኩሌተር በደህና መጡ!<br/>ይህ መተግበሪያ የሚከተሉትን ባህሪያት ይዟል:<br/>• መሰረታዊ ካልኩሌተር<br/>• ሳይንሳዊ ካልኩሌተር<br/>• ሁለንተናዊ መለወጫ (ለምሳሌ. ምንዛሬ, የመለኪያ አሃዶች, ወዘተ.)<br/>• የብድር፣ የኢንቨስትመንት፣ ተመጣጣኝ ወርሃዊ ክፍያ ማስያ ቅፆች እና ለሌሎችም<br/> የምንሰበስበውን መረጃ በእኛ ውስጥ እንዴት እንደምንይዝ መማር ትችላለህ <a href=\"%1$s\">የግላዊነት ፖሊሲ</a>. ካልኩሌተሩን ከመጠቀምዎ በፊት <a href=\"%2$s\">የተጠቃሚ ስምምነት</a> እና <a href=\"%3$s\">የግላዊነት ፖለሲ</a> ያንብቡ እና በእኛ ተስማማ፡፡ከካልኩሌተር ቅንብሮች ውስጥ የግላዊነት ፖሊሲ በማንኛውም ጊዜ ስምምነትዎን መሰረዝ ይችላሉ። በእኛ የግላዊነት መመሪያ ካልተስማማህ የዚህን መተግበሪያ አንዳንድ ባህሪያት መጠቀም አትችልም። ሆኖም ግን፣ መሰረታዊ ተግባራቱ አሁንም ለእርስዎ ተደራሽ ይሆናል።\" Data:0,539\n      (om) (styled string) \"Baga gara Shallagduu dhuftan!<br/>Appiin kun tajaajiloota armaan gadii of keessaa qaba:<br/>• Shallagduu bu’uuraa<br/>• Shallagduu saayinsawaa<br/>• Jijjiirraa waliigalaa (fakkeenyaaf: maallaqa, yuunitii safartuu, fi kkf)<br/>• Unka shallaggii liqii, invastimantii, EMI, fi dabalataan<br/>Akka odeeffannoo walitti qabnu ittiin fayyadamnu <a href=\"%1$s\">Imaammata Mateenyaa</a> keessatti baruu dandeessu. Shallagduu fayyadamuun dura <a href=\"%2$s\">Waliigaltee Fayyadamaa</a> fi <a href=\"%3$s\">Imaammata Mateenyaa</a> keenya dubbisuu fi waliigaluu qabda. Yeroo barbaaddetti Qindaa’ina Imaammata Mateenyaa Shallagduu keessatti heyyama kee addaan kutuu dandeessa. Imaammata Mateenyaa keenya waliin yoo walii hin galle, tajaajiloota appii kanaa muraasa fayyadamuu hin dandeessu; garuu, dalagaa bu’uuraa isaa siif ni jiraata.\" Data:0,818\n      (in) (styled string) \"Selamat datang di apl Kalkulator!<br/>Apl ini menyediakan fitur-fitur berikut ini:<br/>• Kalkulator dasar<br/>• Kalkulator ilmiah<br/>• Konverter universal (contoh: mata uang, satuan ukuran, dll.)<br/>• Templat kalkulator untuk kredit, investasi, Angsuran bulanan yang disamakan (EMI), dll.<br/>Anda dapat mempelajari bagaimana kami mengelola informasi yang kami kumpulkan di <a href=\"%1$s\">Kebijakan Privasi</a> kami. Baca dan setujui <a href=\"%2$s\">Perjanjian Pengguna</a> dan <a href=\"%3$s\">Kebijakan Privasi</a> kami sebelum menggunakan Kalkulator. Anda dapat menarik persetujuan terhadap Kebijakan Privasi Kalkulator kapan saja di Setelan. Jika Anda tidak menyetujui Kebijakan Privasi kami, maka Anda tidak dapat menggunakan beberapa fitur dari apl ini. Namun, Anda tetap masih bisa menggunakan fitur dasar.\" Data:0,811\n      (ko) (styled string) \"계산기에 오신 것을 환영합니다!<br/>이 앱은 다음의 기능들을 포함하고 있습니다:<br/>• 기본 계산기<br/>• 공학 계산기<br/>• 다용도 변환기 (예: 환율, 측정 단위, 기타 등)<br/>• 대출, 투자, EMI 등을 위한 계산 템플릿<br/>저희가 수집한 정보를 처리하는 방법은 <a href=\"%1$s\">개인 정보 보호 정책</a>에서 확인하실 수 있습니다. 계산기를 사용하시기 전, 저희의 <a href=\"%2$s\">이용자 약관</a> 및 <a href=\"%3$s\">개인 정보 보호 정책</a>을 읽고 동의하세요. 언제든지 설정에서 계산기 개인 정보 보호 정책에 대한 동의를 철회하실 수 있습니다. 개인 정보 보호 정책에 동의하지 않으시는 경우, 이 앱의 일부 기능을 사용할 수 없게 됩니다. 하지만 기본적인 기능은 계속 제공될 것입니다.\" Data:0,422\n      (ro) (styled string) \"Bine ați venit la Calculator!<br/>Această aplicație conține următoarele funcții:<br/>•Calculator de bază<br/>• Calculator științific<br/>• Convertor universal (ex. valută, unități de măsură etc.)<br/>• Șabloane de calcul pentru împrumuturi, investiții, IME și multe altele<br/> Puteți afla cum gestionăm informațiile pe care le colectăm în <a href=\"%1$s\">Politica de confidențialitate</a>. Citiți și acceptați <a href=\"%2$s\">Acordul utilizatorului</a> și <a href=\"%3$s\">Politica de confidențialitate</a> înainte de a utiliza Calculator. Vă puteți retrage oricând consimțământul cu privire la Politica de confidențialitate a Calculatorului din Setări. Dacă nu sunteți de acord cu Politica de confidențialitate, nu veți putea utiliza unele funcții ale acestei aplicații; cu toate acestea, funcționalitatea sa de bază va fi în continuare disponibilă pentru dvs.\" Data:0,857\n      (ar) (styled string) \"مرحبا بك في الآلة الحاسبة<br/>يحتوي هذا التطبيق على الميزات التالية:<br/>• الحاسبة الأساسية<br/>• الحاسبة العلمية<br/>• المحول العالمي (مثل تحويل العملات ووحدات القياس)<br/>• قوالب الحساب للقروض والاستثمارات والأقساط الشهرية والمزيد.<br/>يمكنك التعرف على كيفية تعاملنا مع البيانات التي نجمعها في <a href=\"%1$s\">سياسة الخصوصية</a>. يجب أن تقرأ وتوافق على <a href=\"%2$s\">اتفاقية المستخدم</a> و<a href=\"%3$s\">سياسة الخصوصية</a> قبل استخدام الآلة الحاسبة. يمكنك سحب الموافقة على سياسة خصوصية الآلة الحاسبة في أي وقت من الإعدادات. إذا كنت لا توافق على سياسة الخصوصية الخاصة بنا، فلن تعمل بعض الوظائف بشكل صحيح ولكنها لن تؤثر على استخدامك للوظائف الأساسية لهذا التطبيق.\" Data:0,662\n      (fr) (styled string) \"Bienvenue dans Calculatrice!<br/>Cette application contient les fonctionnalités suivantes:<br/>• Calculatrice de base<br/>• Calculatrice scientifique<br/>• Convertisseur universel (par exemple, devise , unités de mesure, etc.)<br/>• Modèles de calcul pour les prêts, investissements, EMI, et plus <br/> Vous pouvez apprendre comment nous traitons les informations que nous recueillons dans notre <a href=\"%1$s\">Politique de Confidentialité</a>. Lisez et acceptez notre <a href=\"%2$s\">Accord Utilisateur</a> et <a href=\"%3$s\">Politique de Confidentialité</a> avant d'utiliser Calculatrice. Vous pouvez à tout moment retirer votre consentement à la Politique de Confidentialité de Calculatrice dans les paramètres. Si vous n'acceptez pas notre Politique de Confidentialité, vous ne pourrez pas utiliser certaines fonctionnalités de cette application; cependant, sa fonctionnalité de base sera toujours disponible pour vous.\" Data:0,920\n      (hr) (styled string) \"Dobrodošli u Kalkulator!<br/>Ova aplikacija sadrži sljedeće značajke:<br/>• Osnovni kalkulator<br/>• Znanstveni kalkulator<br/>• Univerzalni pretvarač (npr. valute, mjerne jedinice, itd)<br/>• Izračun kredita, ulaganja, EMI i više<br/>Možete provjeriti kako koristimo podatke koje prikupljamo u našim <a href=\"%1$s\">Pravilima o privatnosti</a>. Pročitajte i potvrdite naš <a href=\"%2$s\">Korisnički ugovor</a> i <a href=\"%3$s\">Pravila o privatnosti</a> prije korištenja Kalkulatora. Bilo kada možete opozvati svoju suglasnost na Pravila o privatnosti Kalkulatora u Postavkama. Ako se ne slažete s našim Pravilima o privatnosti, nećete moći koristiti neke od značajki ove aplikacije, međutim njene osnovne značajke i dalje će Vam biti dostupne.\" Data:0,741\n      (sr) (styled string) \"Добро дошли у Калкулатор!<br/>Ова апликација садржи следеће функције:<br/>• Основни калкулатор<br/>• Научни калкулатор<br/>• Универзални конвертор (нпр. валута , мерне јединице итд.)<br/>• Шаблони за обрачун за кредите, инвестиције, EMI и друго<br/>Можете да сазнате како поступамо са информацијама које прикупљамо у нашим <a href=\"%1$s\">Правилима о приватности</a>. Прочитајте и прихватите наш <a href=\"%2$s\">Кориснички уговор</a> и <a href=\"%3$s\">Правила о приватности</a> пре коришћења Калкулатора. Свој пристанак на Правила о приватности Калкулатора увек можете повући у Подешавањима. Ако не прихватите наша Правила о приватности, нећете моћи да користите неке функције ове апликације; међутим, њене основне функције ће вам и даље бити доступне.\" Data:0,748\n      (tr) (styled string) \"Hesaplayıcı'ya hoş geldiniz!<br/>Bu uygulama aşağıdakileri içerir:<br/>• Temel hesaplayıcı<br/>• Bilimsel hesaplayıcı<br/>•Evrensel dönüştürücü (ör. para birimi, ölçüm birimleri, vb.)<br/>• Kredi, yatırım, EMI ve daha fazlası için hesaplama şablonları<br/>Topladığımız bilgileri nasıl işlediğimizi <a href=\"%1$s\">Gizlilik Politikası'nda</a> öğrenebilirsiniz. Hesaplayıcı'yı kullanmadan önce <a href=\"%2$s\">Kullanıcı Sözleşmemizi</a> ve <a href=\"%3$s\">Gizlilik Politikamızı</a> okuyun ve kabul edin. İstediğiniz zaman Ayarlar menüsünden Hesaplayıcı'nın Gizlilik Politikası'na verdiğiniz izni geri çekebilirsiniz. Gizlilik Politikamızı kabul etmezseniz bu uygulamanın bazı özelliklerini kullanamayacaksınız; bununla birlikte, temel işlevler hala kullanılabilir olacaktır.\" Data:0,768\n      (bs) (styled string) \"Dobrodošli u Kalkulator!<br/>Ova aplikacija sadržava sljedeće opcije:<br/>•Osnovni kalkulator<br/>• Naučni kalkulator<br/>•Univerzalni pretvarač (npr. valute, jedinice mjerenja, itd.)<br/>• Obrasci za kalkulacije za kredite, investicije, plaćanje rata i više<br/>Možete saznati kako upravljamo informacijama koje prikupimo u našim <a href=\"%1$s\">Odredbama o privatnosti</a>. Trebate pročitati i pristati na naš <a href=\"%2$s\">Korisnički ugovor</a> i naše <a href=\"%3$s\">Odredbe o privatnosti</a> prije korištenja Kalkulatora. Možete povući vašu saglasnost na Odredbe o privatnosti Kalkulatora u Postavkama u bilo kojem trenutku. Ako se ne slažete sa našim Odredbama o privatnosti, nećete moći koristiti neke opcije ove aplikacije; osnovne opcije će vam još uvijek biti dostupne.\" Data:0,777\n      (cs) (styled string) \"Vítejte v aplikaci Kalkulačka!<br/>Tato aplikace obsahuje následující funkce:<br/>• Základní kalkulačka<br/>• Vědecká kalkulačka<br/>• Univerzální převodník jednotek (např. převodník měn, jednotek délky, atd.)<br/>• Kalkulačka pro výpočet půjček, investic, měsíční splátkový kalendář, apod.<br/>Více informací o tom, jak vaše osobní informace využíváme, najdete v našich <a href=\"%1$s\">Zásadách ochrany osobních údajů</a>. Před využitím této aplikace si přečtěte a souhlaste s našimi <a href=\"%2$s\">Smluvními podmínkami</a> a <a href=\"%3$s\">Zásadami ochrany osobních údajů</a>. Souhlas se Zásadami ochrany osobních údajů Kalkulačky můžete kdykoli odebrat v Nastavení. Pokud se rozhodnete souhlas neudělit, některé z funkcí aplikace vám nebudou dostupné. Základní funkce aplikace však budou i nadále dostupné.\" Data:0,807\n      (es) (styled string) \"¡Bienvenido a la Calculadora!<br/>Esta aplicación contiene las siguientes características:<br/>• Calculadora básica<br/>• Calculadora científica<br/>• Conversor universal (por ejemplo, moneda, unidades de medida, etc.)<br/>• Plantillas de cálculo para préstamos, inversiones, EMI y mucho más<br/>Puedes aprender cómo manejamos la información que recopilamos en nuestra <a href=\"%1$s\">Política de Privacidad</a>. Lee y acepta nuestro <a href=\"%2$s\">Acuerdo de Usuario</a> y nuestra <a href=\"%3$s\">Política de Privacidad</a> antes de usar la Calculadora. Puedes retirar tu consentimiento a la Política de Privacidad de la Calculadora en Ajustes en cualquier momento. Si no estás de acuerdo con nuestra Política de Privacidad, no podrás usar algunas funciones de esta aplicación; sin embargo, sus funcionalidades básicas aún estarán disponibles para ti.\" Data:0,849\n      (it) (styled string) \"Benvenuto in Calcolatrice!<br/>Questa app contiene le seguenti funzionalità:<br/>• Calcolatrice di base<br/>• Calcolatrice scientifica<br/>• Convertitore universale (valuta, unità di misura, ecc.)<br/>• Modelli di calcolo per prestiti, investimenti, EMI e altro ancora<br/>Puoi scoprire come gestiamo le informazioni che raccogliamo nella nostra <a href=\"%1$s\">Informativa sulla privacy</a>. Leggi e accetta il nostro <a href=\"%2$s\">Accordo utente</a> e la nostra <a href=\"%3$s\">Informativa sulla privacy</a> prima di utilizzare Calcolatrice. Puoi revocare il tuo consenso all'Informativa sulla privacy di Calcolatrice in qualsiasi momento nelle Impostazioni. Se non accetti la nostra Informativa sulla privacy, non sarai in grado di utilizzare alcune funzionalità di questa app; tuttavia, le sue funzionalità di base saranno comunque disponibili.\" Data:0,846\n      (lt) (styled string) \"Sveiki atvykę į skaičiuotuvo programą!<br/>Šioje programoje pateikiamos toliau nurodytos funkcijos:<br/>• Įprastas skaičiuotuvas<br/>• Mokslinis skaičiuotuvas<br/>• Daugiafunkcinis keitiklis (pvz., valiutos, matavimo vienetai ir kt.)<br/>• Skaičiuotuvo paskolų, investicijų, EPI ir kt. šablonai<br/> Apie tai kaip valdome surinktą informaciją galite sužinoti daugiau mūsų <a href=\"%1$s\">privatumo politikoje</a>. Prieš pradėdami naudoti skaičiuotuvą, susipažinkite ir sutikite su mūsų <a href=\"%2$s\">naudotojo sutartimi</a> ir <a href=\"%3$s\">privatumo politika</a>. Privatumo politikos įgaliojimus galite bet kada atšaukti skaičiuotuvo programos parametruose. Nesutikus su mūsų privatumo politika, neturėsite galimybės naudotis kai kuriomis mūsų programos funkcijomis; tačiau, pagrindinės programos funkcijos ir toliau išliks pasiekiamos.\" Data:0,837\n      (hu) (styled string) \"Üdvözli a Számológép!<br/>Az alkalmazás a következő funkciókat tartalmazza:<br/>• Alapszintű számológép<br/>• Tudományos számológép<br/>• Univerzális konvertáló (pl. pénznem, mértékegység stb.)<br/>•Számítási sablonok, többek között hitelekhez, befektetéshez, EMI-hez<br/>. Az <a href=\"%1$s\">Adatvédelmi Irányelvünkben</a> elolvashatja, hogyan kezeljük a begyűjtött információkat. A Számológép használata előtt olvassa el és fogadja el a <a href=\"%2$s\">Felhasználói szerződésünket</a> és <a href=\"%3$s\">Adatvédelmi Irányelvünket</a>. Bármikor visszavonhatja a Számológép Adatvédelmi irányelvéhez adott hozzájárulását a Beállításokban. Ha nem fogadja el Adatvédelmi irányelvünket, nem fogja tudni az alkalmazás minden funkcióját használni; azonban az alapvető funkcióit továbbra is elérheti.\" Data:0,789\n      (ru) (styled string) \"Добро пожаловать в Калькулятор!<br/>Это приложение предлагает следующие функции:<br/>• Основные функции калькулятора<br/>• Инженерный калькулятор<br/>• Универсальный конвертер (конвертер валют, единиц измерения и др.)<br/>• Шаблоны расчетов для ссуд, инвестиций, ежемесячных платежей и многое другое<br/>Вы можете ознакомиться с тем, как мы обрабатываем собираемую информацию в нашей <a href=\"%1$s\">Политике конфиденциальности</a>. Перед началом использования Калькулятора, ознакомьтесь и согласитесь с нашими <a href=\"%2$s\">Условиями использования</a> и <a href=\"%3$s\">Политикой конфиденциальности</a>. Вы можете в любое время отозвать свое согласие с Политикой конфиденциальности Калькулятора в Настройках. Если вы не согласитесь с нашей Политикой конфиденциальности, то не сможете использовать некоторые функции этого приложения, однако основные функции останутся доступны.\" Data:0,875\n      (lv) (styled string) \"Laipni lūdzam Kalkulatorā!<br/>Šī lietotne satur sekojošas iespējas:<br/>• Parastais kalkulators<br/>• Zinātniskais kalkulators<br/>• Universālais konvertētājs (piem., valūta, mērvienības u.c.)<br/>• Aprēķinu veidnes aizdevumiem, ieguldījumiem, EMI u.c.<br/> Jūs varat uzzināt, kā mēs apstrādājam informāciju, ko apkopojam mūsu <a href=\"%1$s\">Konfidencialitātes politikā</a>. Izlasiet un piekrītiet mūsu <a href=\"%2$s\">Lietotāja līgumam</a> un <a href=\"%3$s\">Konfidencialitātes politikai</a> pirms Kalkulatora izmantošanas. Jebkurā laikā varat atsaukt savu piekrišanu Kalkulatora Konfidencialitātes politikai iestatījumos. Ja nepiekrītat mūsu Konfidencialitātes politikai, nevarēsit izmantot dažus šīs lietotnes iespējas, tomēr jums joprojām būs pieejama tās pamatfunkcionalitāte.\" Data:0,779\n      (sv) (styled string) \"Välkommen till Calculator!<br/>Den här appen innehåller följande funktioner:<br/>• Grundläggande kalkylator<br/>• Vetenskaplig kalkylator<br/>• Universal konverterare (t.ex. valuta, mätenheter, etc.)<br/>• Kalkyleringsmallar för lån, investering, EMI, och mer<br/>Du kan lära dig hur vi hanterar informationen vi samlar in i vår <a href=\"%1$s\">Integritetspolicy</a>. Läs och acceptera vårt <a href=\"%2$s\">Användaravtal</a> och <a href=\"%3$s\">Integritetspolicy</a> innan du använder Calculator. Du kan när som helst dra tillbaka ditt samtycke Integritetspolicyn för Calculator i Inställningar. Om du inte accepterar vår Integritetspolicy, kommer du inte kunna använda vissa funktioner i appen; men dess grundläggande funktionalitet kommer fortfarande vara tillgänglig för dig.\" Data:0,774\n      (sw) (styled string) \"Karibu kwenye Kikokotoo!<br/>Programu hii ina vipengele vifuatavyo:<br/>• Kikokotoo cha msingi <br/>• Kikokotoo cha kisayansi<br/>• Kigeuzi cha jumla (k.m. sarafu , vipimo, n.k.)<br/>• Violezo vya kukokotoa mikopo, uwekezaji, EMI, na zaidi<br/>Unaweza kujifunza jinsi tunavyoshughulikia maelezo tunayokusanya katika <a href=\"%1$s\">Sera yetu ya Faragha</a>. Soma na ukubali <a href=\"%2$s\">Makubaliano ya Mtumiaji</a> na <a href=\"%3$s\">Sera yetu ya Faragha</a> kabla ya kutumia Kikokotoo. Unaweza kuondoa idhini yako ya Sera ya Faragha ya Kikokotoo katika Mipangilio wakati wowote. Ikiwa hukubaliani na Sera yetu ya Faragha, hutaweza kutumia baadhi ya vipengele vya programu hii; hata hivyo, utendakazi wake msingi bado utapatikana kwako.\" Data:0,735\n      (lo-rLA) (styled string) \"ຍິນດີຕ້ອນຮັບສູ່ເຄື່ອງຄິດເລກ!<br/>ແອັບນີ້ມີຄຸນສົມບັດດັ່ງຕໍ່ໄປນີ້:<br/>• ເຄື່ອງຄິດເລກພື້ນຖານ<br/>• ເຄື່ອງຄິດເລກທາງວິທະຍາສາດ<br/>• ຕົວແປງອະເນກປະສົງ (ເຊັ່ນ: ສະກຸນເງິນ, ຫົວໜ່ວຍວັດແທກແລະອື່ນໆ.)<br/>• ໂຄງຮ່າງການຄິດໄລ່ສຳລັບເງິນກູ້, ການລົງທືນ, EMI ແລະອື່ນໆ<br/>ທ່ານສາມາດຮຽນຮູ້ວິທີທີ່ພວກເຮົາຈັດການກັບຂໍ້ມູນທີ່ພວກເຮົາເກັບກຳໃນ <a href=\"%1$s\">ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ</a>. ອ່ານແລະເຫັນດີກັບ <a href=\"%2$s\">ຂໍ້ຕົກລົງຂອງຜູ້ນຳໃຊ້</a> ແລະ <a href=\"%3$s\">ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ</a> ກ່ອນການນຳໃຊ້ເຄື່ອງຄິດເລກ. ທ່ານສາມາດຖອນການຍິນຍອມຂອງທ່ານຕໍ່ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວຂອງເຄື່ອງຄິດເລກໃນການຕັ້ງຄ່າໄດ້ທຸກເວລາ. ຖ້າທ່ານບໍ່ເຫັນດີກັບນະໂຍບາຍຄວາມເປັນສ່ວນຕົວຂອງພວກເຮົາ, ທ່ານບໍ່ສາມາດໃຊ້ບາງຄຸນສົມບັດຂອງແອັບນີ້ໄດ້; ເຖິງຢ່າງໃດກໍ່ຕາມ, ຟັງຊັ່ນພື້ນຖານຍັງຈະສາມາດໃຊ້ງານໄດ້.\" Data:0,725\n      (en-rGB) (styled string) \"Welcome to Calculator!<br/>This app contains the following features:<br/>• Basic calculator<br/>• Scientific calculator<br/>• Universal converter (e.g. currency, units of measurement, etc.)<br/>• Calculation templates for loans, investment, EMI, and more<br/>You can learn how we handle the information we collect in our <a href=\"%1$s\">Privacy Policy</a>. Read and agree to our <a href=\"%2$s\">User Agreement</a> and <a href=\"%3$s\">Privacy Policy</a> before using Calculator. You can withdraw your consent to the Privacy Policy of Calculator in the Settings at any time. If you don't agree to our Privacy Policy, you won't be able to use some features of this app; however, its basic functionality will still be available to you.\" Data:0,727\n      (bn-rBD) (styled string) \"ক্যালকুলেটরে এ স্বাগতম!<br/>এই অ্যাপে এই সব ফিচার রয়েছে:<br/>• বেসিক ক্যালকুলেটর<br/>• সাইনটিফিক ক্যালকুলেটর<br/>• ইউনিভারসাল কনভারটার (যেমন, কারেনসি, মাপের একক, ইত্যাদি।)<br/>• লোনের জন্য ক্যালকুলেশন টেম্পলেট, ইনভেস্টমন্ট, EMI, ও আরও অনেক কিছু<br/>আমরা যে তথ্য সংগ্রহ করি সেটা কি করে ব্যবহার করা হয় সে সম্বন্ধে আমাদের <a href=\"%1$s\">গোপনীয়তা নীতি</a>পড়ুন। ক্যালকুলেটর ব্যবহার করার আগে আমাদের <a href=\"%2$s\">ব্যবহারকারীর চুক্তি</a> ও <a href=\"%3$s\">গোপনীয়তা নীতি</a> পড়ুন ও রাজি হন। আপনি সেটিংস থেকে যে কোনো সময়ে গোপনীয়তা নীতি থেকে সম্মতি প্রত্যাহার করতে পারবেন।এটা করলে আপনি কিছু ফিচার ব্যবহার করতে পারবেন না; যদিও, এর বেসিক ফাংশান এখনও ব্যবহার করতে পারবেন।\" Data:0,659\n      (et-rEE) (styled string) \"Tere tulemast kalkulaatorisse!<br/>See rakendus sisaldab järgmisi funktsioone:<br/>• Põhikalkulaator<br/>• Teaduslik kalkulaator<br/>• Universaalne konverteerija (nt valuuta, mõõtühikud jne)<br/>• Laenude, investeeringute, EMI ja muu arvutusmallid<br/>Selle kohta, kuidas me kogutud teavet käsitleme, leiate meie <a href=\"%1$s\">Privaatsuspoliitikast</a>. Enne kalkulaatori kasutamist lugege läbi meie <a href=\"%2$s\">kasutajaleping</a> ja <a href=\"%3$s\">privaatsuspoliitika</a> ning nõustuge nendega. Kalkulaatori privaatsuspoliitikaga antud nõusoleku saate seadetes igal ajal tagasi võtta. Kui te ei nõustu meie privaatsuspoliitikaga, ei saa te selle rakenduse mõnda funktsiooni kasutada. Selle põhifunktsioonid on siiski teile saadaval.\" Data:0,736\n      (ka-rGE) (styled string) \"მოგესალმებით კალკულატორში!<br/>ეს აპლიკაცია შეიცავს შემდეგ ფუნცქიებს:<br/>• ძირითადი კალკულატორი<br/>•სამეცნიერო კალკულატორი<br/>• უნივერსალური კონვერტერი (მაგ: ვალუტა, საზომი ერთეულები და სხვა)<br/>• კალკულატორის შაბლონები სესხისთვის, ინვესტიცებისთვის, EMI და სხვა<br/> კალკულატორი პერსონალური ინფორმაციის შეგროვებას საჭიროებს ძირითადი მომსახურებების უზრუნველსაყოფად. თქვენ შეგიძლიათ გაიგოთ, თუ როგორ ვუმკლავდებით ჩვენს შეგროვებულ ინფორმაციას ჩვენს ç<a href=\"%1$s\">კონფიდენციალურობის პოლიტიკას</a>. წაიკითხეთ და დაეთანხმეთ ჩვენს <a href=\"%2$s\">სამომხმარებლო შეთანხმებასა</a> და <a href=\"%3$s\">კონფიდენციალურობის პოლიტიკას</a> ამ ფუნქციის გამოყენებამდე. თქვენი თანხმობა შეგიძლიათ ჩამოტვირთოთ კალკულატორის კონფიდენციალურობის პოლიტიკაზე პარამეტრებში ნებისმიერ დროს. თუ არ ეთანხმებით ჩვენს კონფიდენციალურობის პოლიტიკას, თქვენ ვერ შეძლებთ გამოიყენოთ ამ აპლიკაციის ზოგიერთი ფუნქცია; ამასთან, მისი ძირითადი ფუნქციები კვლავ ხელმისაწვდომი იქნება.\" Data:0,937\n      (ha-rNG) (styled string) \"Barka da zuwa Kalkuleta!<br/> Wannan manhaja ɗin yana ƙunshe da waɗannan fasalulluka:<br/>• Kalkuleta na asali<br/>•Kalkuleta na ilimi <br/>• Mai canjin kudi (misali kuɗaɗe, yunitin ma'auni, da dai sauransu) <br/>•Samfuran lissafi don lamuni, saka hannun jari, EMI, da ƙari <br/>. Kuna iya koyon yadda muke kula da bayanan da muke tarawa a cikin <a href=\"%1$s\">Sharuddan Bayanai</a>. Karanta kuma ka yarda da<a href=\"%2$s\">Yarjejeniyar Mai Amfan </a> da <a href=\"%3$s\"> Sharuddan Bayanai </a> kafin amfani da Kalkuleta. Kuna iya janye izinin ku ga Sharuddan Bayanan Kalkuleta a cikin Saittuna kowane lokaci. Idan ba ku yarda da Sharuddan Bayanan mu ba, ba za ku iya amfani da wasu fasalulluka na wannan ƙa'idar ba; duk da haka, aikinsa na asali zai kasance a gare ku. \" Data:0,767\n      (km-rKH) (styled string) \"Welcome to Calculator!<br/>កម្មវិធីនេះមានមុខងារដូចខាងក្រោម៖<br/>• ម៉ាស៊ីនគិតលេខមូលដ្ឋាន Basic calculator<br/>• ម៉ាស៊ីនគិតលេខវិទ្យាសាស្ត្រ Scientific calculator<br/>• កម្មវិធីបម្លែងជាសកល Universal converter (ឧ. ឯកតារង្វាស់។ល។)<br/>• គំរូគណនាសម្រាប់ប្រាក់កម្ចី ការវិនិយោគ EMI និងច្រើនទៀត<br/>អ្នកអាចរៀនពីរបៀបដែលយើងដោះស្រាយព័ត៌មានដែលយើងប្រមូលបាននៅក្នុង <a href=\"%1$s\">គោលការណ៍ឯកជនភាព</a> របស់យើង។ សូមអាន និងយល់ព្រមចំពោះ <a href=\"%2$s\">កិច្ចព្រមព្រៀងអ្នកប្រើប្រាស់</a> និង <a href=\"%3$s\">គោលការណ៍ឯកជនភាព</a> របស់យើង មុនពេលប្រើម៉ាស៊ីនគិតលេខ។ អ្នកអាចដកការយល់ព្រមរបស់អ្នកចំពោះគោលការណ៍ឯកជនភាពនៃម៉ាស៊ីនគិតលេខនៅក្នុងសំណុំកំណត់នៅពេលណាក៏បាន។ ប្រសិនបើអ្នកមិនយល់ព្រមនឹងគោលការណ៍ឯកជនភាពរបស់យើងទេ អ្នកនឹងមិនអាចប្រើមុខងារមួយចំនួនរបស់កម្មវិធីនេះបានទេ។ ទោះយ៉ាងណាក៏ដោយ មុខងារជាមូលដ្ឋានរបស់វានឹងនៅតែអាំចប្រើបានសម្រាប់អ្នក។\" Data:0,799\n      (zh-rHK) (styled string) \"歡迎使用計算機！<br/>本應用程式包含以下功能：<br/>• 基礎計算機<br/>• 科學計算機<br/>• 通用轉換功能（如：匯率轉換、測量單位轉換等)<br/>• 貸款、投資及EMI等計算模板<br/>您可以在我們的<a href=\"%1$s\">私隱政策</a>中了解我們如何處理收集到的資料。需要您閱讀並同意<a href=\"%2$s\">用戶協議</a>和<a href=\"%3$s\">私隱政策</a>方可使用計算機。您可以隨時在設定中對計算機的私隱政策撤回同意。如果您不同意我們的私隱政策，將導致部分功能無法正常使用，但不影響您使用本應用程式的基本功能。\" Data:0,281\n      (si-rLK) (styled string) \"ගණකයට සාදරයෙන් පිළිගනිමු!<br/>මෙම යෙදුමේ පහත විශේෂාංග අඩංගු වේ:<br/>• මූලික ගණකය<br/>• විද්‍යාත්මක ගණකය<br/>• විශ්ව පරිවර්තකය (උදාහරණයක් ලෙස: මුදල්, මිනුම් ඒකක ආදිය)<br/>• ණය, ආයෝජන, EMI සහ තවත් දේ සඳහා ගණනය කිරීමේ සැකිලි<br/>අප විසින් රැස්කර ඇති තොරතුරු හසුරුවන ආකාරය ඔබට අපගේ <a href=\"%1$s\">රහස්‍යතා ප්‍රතිපත්තිය</a> තුළින් ඉගෙනගත හැක. ගණකය භාවිත කිරීමට පෙර, කරුණාකර අපගේ <a href=\"%2$s\">පරිශීලක ගිවිසුම</a> සහ <a href=\"%3$s\">රහස්‍යතා ප්‍රතිපත්තිය</a> කියවා එකඟ වන්න. ඔබට ඕනෑම වේලාවක සැකසුම් තුළ ගණකය හි රහස්‍යතා ප්‍රතිපත්තියට ලබාදුන් ඔබේ කැමැත්ත ඉල්ලා අස් කර ගැනීමට හැකිය. ඔබ අපගේ රහස්‍යතා ප්‍රතිපත්තියට එකඟ නොවන්නේ නම්, ඔබට මෙම යෙදුමේ සමහර විශේෂාංග භාවිත කිරීමට නොහැකි වනු ඇත; එහෙත් එහි මූලික ක්‍රියාකාරිත්වය ඔබට තවදුරටත් ලබා ගත හැක.\" Data:0,735\n      (mk-rMK) (styled string) \"Добре дојдовте во Калкулатор!<br/> Оваа апликација ги содржи следниве функции:<br/>• Основен Калкулатор<br/>• Научен Калкулатор<br/>• Универзален конвертер (на пр. валути, мерки единици итн.)<br/>• Пресметка на заеми, инвестиции, ЕМИ итн.<br/> Калкулатор мора да ги собере личните информации за да ви ги овозможи основните услуги. Можете да дознаете како ги користиме информациите кои ги собираме во нашата <a href=\"%1$s\">Политика за приватност</a>. Прочитајте ги и прифатете ги <a href=\"%2$s\">Корисничкиот договор</a> и <a href=\"%3$s\">Политиката за приватност</a> пред да ја користите апликацијата Калкулатор. Секогаш можете да ја отповикате вашата согласност со Политиката за приватност на Калкулатор во Поставки. Доколку не се согласувате со нашата Политика за приватност, нема да можете да користите некои од функциите на оваа апликација; но, нејзините основни функции сепак ќе ви бидат достапни. \" Data:0,900\n      (ur-rPK) (styled string) \"کیلکولیٹر میں خیر مقدم!<br/>اس ایپ میں مندرجہ ذیل فیچر ہوتے ہیں:<br/>• بنیادی کیلکولیٹر<br/>• سائنسی کیلکولیٹر<br/>• یونیورسل کنورٹر (جیسے کرنسی، پیمائشی اکائیاں، وغیرہ)<br/>• قرض، سرمایہ کاری، EMI اور مزید کے لیے کیلکولیشن ٹمپلیٹ<br/> آپ ہماری<a href=\"%1$s\">رازداری پالیسی</a> میں یہ جان سکتے ہیں کہ ہم آپ کی اکٹھا کردہ معلومات کے ساتھ کیا کرتے ہیں۔ کیلکولیٹر کا استعمال کرنے سے پہلے ہمارے<a href=\"%2$s\">صارف معاہدہ</a> اور <a href=\"%3$s\">رازداری پالیسی</a> کو پڑھیں اور اتفاق کریں۔ آپ کسی بھی وقت ترتیبات میں کیلکولیٹر کی رازداری پالیسی سے اپنی رضامندی واپس لے سکتے ہیں۔ اگر آپ ہماری رازداری پالیسی سے اتفاق نہیں کرتے ہیں، تو آپ اس ایپ کے کچھ فیچر استعمال نہیں کر سکیں گے؛ تاہم، اس کے بنیادی فنکشن آپ کے لیے دستیاب رہیں گے۔\" Data:0,724\n      (sq-rAL) (styled string) \"[Mirësevini në Llogaritësi!<br/>Ky aplikacion përmban veçoritë e mëposhtme:<br/>• Llogaritësi bazë<br/>• Llogaritësi shkencor<br/>• Konvertuesi universal (p.sh. monedha, njësitë e matjes, etj.)<br/>• Shabllonet e llogaritjes për hua, investime, EMI dhe më shumë<br/>Llogaritësi duhet të mbledhë informacionin e nevojshëm personal për t'ju ofruar shërbime themelore. Ju mund të mësoni se si i trajtojmë informacionet që mbledhim në <a href=\"%1$s\">Politikën tonë të Privatësisë</a>. Lexoni dhe bie dakord <a href=\"%2$s\">Marrëveshjen e përdoruesit</a> dhe <a href=\"%3$s\">Politikën e privatësisë</a> para se të përdorni Llogaritësin. Ju mund të tërhiqni pëlqimin tuaj për Politikën e Privatësisë së Llogaritësit në Cilësimet në çdo kohë. Nëse nuk jeni dakord me Politikën tonë të Privatësisë, nuk do të jeni në gjendje të përdorni disa veçori të këtij aplikacioni; megjithatë, funksionaliteti i tij themelor do të jetë akoma i disponueshëm për ju.\" Data:0,942\n      (iw-rIL) (styled string) \"ברוכים הבאים למחשבון!<br/>יישום זה מכיל את המאפיינים הבאים:<br/>• מחשבון בסיסי<br/>• מחשבון מדעי<br/>• ממיר אוניברסלי (למשל מטח, יחידות מדידה וכד')<br/>• תבניות לחישוב החזרי הלוואות, השקעות, EMI ועוד<br/>ניתן למצוא פרטים לגבי אופן הטיפול במידע שאנו אוספים <a href=\"%1$s\">במדיניות הפרטיות</a> שלנו. עליך לקרוא את <a href=\"%2$s\">הסכם המשתמש</a> ואת <a href=\"%3$s\">מדיניות הפרטיות</a> שלנו כדי להשתמש במחשבון. באפשרותך למשוך את הסכמתך למדיניות הפרטיות של המחשבון בכל עת, תחת ההגדרות. אם אינך מסכים/ה למדיניות הפרטיות שלנו, לא ניתן יהיה להשתמש בחלק ממאפייני היישום. עם זאת, הפונקציות הבסיסיות שלו עדיין יהיו נגישות עבורך.\" Data:0,616\n      (hy-rAM) (styled string) \"Բարի գալուստ Հաշվիչ:<br/>Այս հավելվածը պարունակում է հետևյալ հատկանիշները.<br/>• Հիմնական հաշվիչ<br/>• Գիտական հաշվիչ<br/>• Ունիվերսալ փոխարկիչ (օր. արժույթ , չափման միավորներ և այլն)<br/>• Վարկերի, ներդրումների, EMI-ի և այլնի հաշվարկման ձևանմուշներ<br/>Դուք կարող եք իմանալ, թե ինչպես ենք մենք մշակում մեր հավաքած տեղեկատվությունը մեր <a href=\"%1$s\">Գաղտնիության Քաղաքականություն</a>. Կարդացեք և համաձայնեք մեր <a href=\"%2$s\">Օգտագործողի Համաձայնագիր</a> և <a href=\"%3$s\">Գաղտնիության Քաղաքականություն</a> նախքան Հաշվիչը օգտագործելը: Դուք ցանկացած ժամանակ կարող եք հետ կանչել Ձեր համաձայնությունը Հաշվիչի Գաղտնիության Քաղաքականությանը Կարգավորումներում: Եթե համաձայն չեք մեր Գաղտնիության Քաղաքականությանը, դուք չեք կարողանա օգտագործել այս հավելվածի որոշ գործառույթներ, սակայն դրա հիմնական գործառույթները դեռ հասանելի կլինեն ձեզ:\" Data:0,828\n      (my-rMM) (styled string) \"ဂဏန်းပေါင်းစက်မှ ကြိုဆိုပါသည်။<br/>ဤအက်(ပ်)တွင် အောက်ပါအင်္ဂါရပ်များပါဝင်သည် - <br/>• အခြေခံဂဏန်းပေါင်းစက်<br/>• ဆိုင်ယင့်တစ်ဖစ်ဂဏန်းပေါင်းစက်<br/>• ကမ္ဘာသုံးယူနစ်ပြောင်းစနစ် (ဥပမာ - ငွေကြေး၊ အတိုင်းအတာယူနစ်များစသည်)<br/>• ချေးငွေ၊ ရင်းနှီးမြှုပ်နှံမှု၊ EMI နှင့် အခြားအရာများအတွက် တွက်ချက်နည်းပုံစံများ<br/>ကောက်ယူသော အချက်အလက်များကို ကျွန်ုပ်တို့ အသုံးပြုပုံပြုနည်းအကြောင်းကို ကျွန်ုပ်တို့၏ <a href=\"%1$s\">ကိုယ်ရေးအချက်အလက်လုံခြုံမှုမူဝါဒ</a>တွင် လေ့လာနိုင်သည်။ ဂဏန်းပေါင်းစက်ကိုမသုံးမီ ကျွန်ုပ်တို့၏ <a href=\"%2$s\">အသုံးပြုသူ သဘောတူညီချက်</a> နှင့် <a href=\"%3$s\">ကိုယ်ရေးအချက်အလက်လုံခြုံမှုမူဝါဒ</a> တို့ကို ဖတ်ရှုပြီး သဘောတူရပါမည်။ ဂဏန်းပေါင်းစက်၏ ကိုယ်ရေးအချက်အလက်လုံခြုံမှုမူဝါဒဆိုင်ရာ သဘောတူခွင့်ပြုချက်ကို ဆက်တင်တွင် အချိန်မရွေး ရုပ်သိမ်းနိုင်သည်။ ကျွန်ုပ်တို့၏ ကိုယ်ရေးအချက်အလက်လုံခြုံမှုမူဝါဒကို သဘောမတူပါက ဤအက်(ပ်)ရှိ အင်္ဂါရပ်အချို့ကို သုံးမရသော်လည်း အခြေခံလုပ်ဆောင်ချက်များကို သုံးနိုင်ပါသည်။\" Data:0,905\n      (ug-rCN) (styled string) \"ھېسابلىغۇچنى ئىشلىتىشىڭىزنى قارشى ئالىمىز!<br/>مەزكۇر ئەپ تۆۋەندىكى ئىقتىدارلارنى ئۆز ئىچىگە ئالىدۇ：<br/>•ئاساسىي ھېسابلىغۇچ<br/>•ئىلمىي ھېسابلىغۇچ<br/>•ئورتاق ئالماشتۇرۇش ئىقتىدارى(مەسىلەن:پروۋېت ئالماشتۇرۇش،بىرلىك ئالماشتۇرۇش قاتارلىق)<br/>• قەرز پۇل،مەبلەغ سېلىش ھەمدەEMI قاتارلىق ھېسابلاش مودېلى<br/>سىز يەنە بىزنىڭ <a href=\"%1$s\">شەخسىي مەخپىيەتلىك سىياسىتىمىز</a>دىن بىزنىڭ توپلىغان سانلىق مەلۇماتلارنى قانداق بىر تەرەپ قىلىدىغانلىقىمىزنى چۈشەنسىڭىز بولىدۇ.ھەمدە<a href=\"%2$s\"> ئىشلەتكۈچى كېلىشىمى</a>ۋە<a href=\"%3$s\">شەخسىي مەخپىيەتلىك سىياسىتى</a>نى ئوقۇپ قوشۇلسىڭىز كالېندارنى ئىشلىتەلەيسىز. سىز خالىغان چاغدا تەڭشەكتىن كالېندار شەخسىي مەخپىيەتلىك سىياسىتىگە بولغان قوشۇلۇشنى قايتۇرىۋالسىڭىز بولىدۇ. ئەگەر سىز بىزنىڭ شەخسىي مەخپىيەتلىك سىياسىتىمىزگە قوشۇلمىسىڭىز،قىسمەن ئىقتىدارلارنى نورمال ئىشلەتكىلى بولماسلىقنى كەلتۈرۈپ چىقىرىشى مۇمكىن،لېكىن مەزۇر ئەپنىڭ ئاساسىي ئىقتىدارىغا تەسىر قىلمايدۇ.\" Data:0,901\n      (zh-rCN) (styled string) \"欢迎使用计算器！<br/>本应用包含以下功能：<br/>• 基础计算器<br/>• 科学计算器<br/>• 通用转换功能（如：汇率转换、测量单位转换等)<br/>• 贷款、投资及EMI等计算模板<br/>您可以在我们的<a href=\"%1$s\">隐私政策</a>中了解我们如何处理收集到的数据。需要您阅读并同意<a href=\"%2$s\">用户协议</a>和<a href=\"%3$s\">隐私政策</a>方可使用计算器。您可以随时在设置中对计算器的隐私政策撤回同意。如果您不同意我们的隐私政策，将导致部分功能无法正常使用，但不影响您使用本应用的基本功能。\" Data:0,277\n      (bo-rCN) (styled string) \"རྩིས་ཆས་བེད་སྤྱོད་པར་དགའ་བསུ་ཞུ། <br/>ཉེར་སྤྱོད་འདིར་བྱེད་ནུས་འདི་དག་ཡོད།<br/>• གཞི་རྩའི་རྩིས་ཆས།<br/>• ཚན་རིག་རྩིས་ཆས།<br/>• རྒྱུན་སྤྱོད་བརྗེ་སྤོར་གྱི་བྱེད་ནུས（དཔེར་ན། འཛའ་ཐང་བརྗེ་སྤོར་དང་། ཚད་ཞིབ་ཚད་གཞིའི་བརྗེ་སྤོར)<br/>• སྐྱིན་ཚབ་དང་། མ་འཇོག་དང་EMIསོགས་ཀྱི་རྩིས་རྒྱག་ཐབས།<br/>ཁྱེད་ཀྱིས་ང་ཚོའི་<a href=\"%1$s\">གསང་དོན་སྲིད་ཇུས་</a>ནས་ང་ཚོས་ཇི་ལྟར་ཁྱེད་ཀྱི་མི་སྒེར་གྱི་ཆ་འཕྲིན་བསྡུ་རུབབྱེད་པར་ལྟ་དགོས། ཁྱེད་ཀྱིས་<a href=\"%2$s\">སྤྱོད་མཁན་གྲོས་མཐུན་</a>དང་<a href=\"%3$s\">གསང་དོན་སྲིས་ཇུས་</a>བེད་སྤྱོད་བྱས་ནས་རྩིས་ཆས་བེད་སྤྱོད་བྱེད་དགོས། ཁྱེད་རང་གིས་ག་དུས་ཡིན་ནའང་རྩིས་འཁོར་གྱི་གསང་བའི་སྲིད་ཇུས་ཕྱིར་འཐེན་བྱས་ཆོག གལ་ཏེ་ཁྱེད་ང་ཚོའི་གསང་བའི་སྲིད་ཇུས་ལ་འཐད་པ་མ་བྱུང་ཚེ། བྱེད་ནུས་ཁག་ཅིག་རྒྱུན་ལྡན་དུ་བེད་སྤྱོད་བྱེད་མི་ཐུབ་པར་གྱུར་མོད། འོན་ཀྱང་ཁྱོད་ཀྱིས་བཀོལ་སྤྱོད་བྱེད་པའི་གཞི་རྩའི་བྱེད་ནུས་ལ་ཤུགས་རྐྱེན་མི་ཐེབས།\" Data:0,805\n      (pa-rIN) (styled string) \"ਕੈਲਕੁਲੇਟਰ ਵਿੱਚ ਤੁਹਾਡਾ ਜੀ ਆਇਆਂ ਨੂੰ!<br/>ਇਸ ਐਪ ਵਿੱਚ ਅੱਗੇ ਦਿੱਤੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਮੌਜੂਦ ਹਨ:<br/>• ਮੁੱਖ ਕੈਲਕੁਲੇਟਰ<br/>• ਵਿਗਿਆਨਕ ਕੈਲਕੁਲੇਟਰ<br/>• ਯੂਨੀਵਰਸਲ ਕਨਵਰਟਰ (ਜਿਵੇਂ ਕਿ ਮੁਦਰਾ, ਮਾਪ ਦੀਆਂ ਇਕਾਈਆਂ ਆਦਿ)<br/>• ਕਰਜ਼ੇ, ਨਿਵੇਸ਼, ਈਐਮਆਈ ਅਤੇ ਹੋਰ ਬਹੁਤ ਕੁਝ ਦੀ ਗਣਨਾ ਕਰਨ ਲਈ ਟੈਮਪਲੇਟ<br/>ਤੁਸੀਂ ਸਾਡੀ <a href=\"%1$s\">ਪਰਦੇਦਾਰੀ ਨੀਤੀ</a> ਰਾਹੀਂ ਇਹ ਜਾਣ ਸਕੋਗੇ ਕਿ ਅਸੀਂ ਇਕੱਤਰ ਕੀਤੀ ਗਈ ਜਾਣਕਾਰੀ ਦੀ ਸੰਭਾਲ ਕਿਵੇਂ ਕਰਦੇ ਹਾਂ। ਕੈਲਕੁਲੇਟਰ ਦੀ ਵਰਤੋਂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਸਾਡੇ <a href=\"%2$s\">ਵਰਤੋਂਕਾਰ ਸਮਝੌਤਾ</a> ਅਤੇ <a href=\"%3$s\">ਪਰਦੇਦਾਰੀ ਨੀਤੀ</a> ਨੂੰ ਪੜ੍ਹੋ ਅਤੇ ਉਸ ਨਾਲ ਸਹਿਮਤ ਹੋਵੋ। ਤੁਸੀਂ ਕਿਸੇ ਵੇਲੇ ਵੀ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਜਾ ਕੇ ਕੈਲਕੁਲੇਟਰ ਦੀ ਪਰਦੇਦਾਰੀ ਨੀਤੀ ਵਿੱਚੋਂ ਆਪਣੀ ਸਹਿਮਤੀ ਨੂੰ ਰੱਦ ਕਰ ਸਕਦੇ ਹੋ। ਜੇਕਰ ਤੁਸੀਂ ਸਾਡੀ ਪਰਦੇਦਾਰੀ ਨੀਤੀ ਨਾਲ ਸਹਿਮਤ ਨਹੀਂ ਹੁੰਦੇ, ਤਾਂ ਤੁਸੀਂ ਇਸ ਐਪ ਦੀਆਂ ਕੁਝ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਕਰ ਸਕੋਗੇ; ਹਾਲਾਂਕਿ ਇਸਦੀ ਮੁੱਢਲੀ ਕਾਰਜਾਤਮਕਤਾ ਹਾਲੇ ਵੀ ਤੁਹਾਡੇ ਲਈ ਉਪਲਬਧ ਰਹੇਗੀ।\" Data:0,798\n      (ta-rIN) (styled string) \"கணிப்பானுக்கு உங்களை வரவேற்கிறோம்!<br/>இந்த அம்சத்தில் பின்வரும் அம்சங்கள் உள்ளன:<br/>• அடிப்படை கணிப்பான்<br/>• அறிவியல் கணிப்பான்<br/>• யூனிவர்சல் கன்வெர்ட்டர் (எ.கா. நாணயம், அளவீட்டு அலகுகள் போன்றவை.)<br/>• கடன்கள், மாதத்தவணைகள் மற்றும் பலவற்றுக்கான கணக்கீட்டு மாதிரி வடிவங்கள் உள்ளன<br/>நாங்கள் சேகரிக்கும் தகவல்களை எவ்வாறு கையாள்கிறோம் என்பதை நீங்கள், எங்களுடைய <a href=\"%1$s\">தனியுரிமைக் கொள்கையில்</a> அறிந்துக் கொள்ளலாம். கணிப்பானைப் பயன்படுத்த தொடங்குவதற்கு முன்பாக, எங்களுடைய <a href=\"%2$s\">பயனர் ஒப்பந்தம்</a> மற்றும் <a href=\"%3$s\">தனியுரிமைக் கொள்கை</a> ஆகியவற்றைப் படித்து ஏற்றுக்கொள்ளவும். Yஎந்த நேரத்திலும், நீங்கள் கணிப்பானின் தனியுரிமைக் கொள்கைக்கு வழங்கிய ஒப்புதலை, அமைப்புகளில் இருந்து திரும்பப் பெறலாம். எங்கள் தனியுரிமைக் கொள்கையை நீங்கள் ஏற்கவில்லை என்றால், நீங்கள் இந்தச் செயலியின் சில அம்சங்களைப் பயன்படுத்த முடியாது; ஆனாலும் இதன் அடிப்படை செயல்பாடு தொடர்ந்து உங்களுக்குக் கிடைக்கும்.\" Data:0,908\n      (ne-rIN) (styled string) \"क्यालकुलेटर मा स्वागत छ!<br/>यस एपमा निम्न फिचरहरू समावेश छन्:<br/>• आधारभूत क्याल्कुलेटर<br/>• वैज्ञानिक क्याल्कुलेटर<br/>• युनिभर्सन कन्भर्टर (उदा. मुद्रा, मापन इकाइ इत्यादि)<br/>• ऋण, लगानी, इ एम आइ र र थप कुराहरूका लागि गणना टेम्प्लेटहरू<br/>हामीले तपाईंको जानकारी सङ्कलन गरेर कसरी ह्यान्डल गर्छौं भन्ने बारेमा जान्न तपाईंले हाम्रो <a href=\"%1$s\">गोपनीयता नीति</a> मा हेर्न सक्नुहुन्छ। क्यालकुलेटर प्रयोग गर्न अघि तपाईंले हाम्रो <a href=\"%2$s\">प्रयोगकर्ता सम्झौता</a> र <a href=\"%3$s\">गोपनीयता नीति</a> पढ्नुहोस् र यससंग सहमत हुनुहोस्। तपाईं कुनै पनि समयमा सेटिंग्समा क्याल्कुलेटरको गोपनीयता नीतिमा आफ्नो सहमति फिर्ता लिन सक्नुहुन्छ। यदि तपाईं हाम्रो गोपनीयता नीतिमा सहमत हुनुहुन्न भने, तपाईं यस एपका केहीफिचरहरू प्रयोग गर्न सक्षम हुनुहुने छैन; यद्यपि, यसको आधारभूत कार्यक्षमता अझै पनि तपाईंका लागि उपलब्ध हुनेछ।.\" Data:0,816\n      (te-rIN) (styled string) \"కాలిక్యులేటర్ యాప్‌కి స్వాగతం!<br/>ఈ యాప్‌లో ఇక్కడ పేర్కొన్న ఫీచర్‌లు ఉంటాయి:<br/>• ప్రాథమిక కాలిక్యులేటర్<br/>• సైంటిఫిక్ కాలిక్యులేటర్<br/>• యూనివర్సల్ కన్వర్టర్ (ఉదా. కరెన్సీ, కొలత ప్రమాణాలు, తదితరాలు.)<br/>• రుణాలు, పెట్టుబడి, EMI మరియు మరిన్నింటి కోసం లెక్కింపు టెంప్లేట్‌లు<br/>మేము సేకరించే సమాచారాన్ని ఏ విధంగా నిర్వహిస్తామనే దాని గురించి మరింత తెలుసుకునేందుకు మా <a href=\"%1$s\">గోప్యతా విధానాన్ని</a> చూడండి. కాలిక్యులేటర్ యాప్‌ని ఉపయోగించే ముందు మా <a href=\"%2$s\">వినియోగదారు ఒప్పందం</a> మరియు <a href=\"%3$s\">గోప్యతా విధానం</a> రెండింటినీ చదివి అంగీకరించండి. మీరు ఏ సమయంలోనైనా సెట్టింగ్‌లలో కాలిక్యులేటర్ యొక్క గోప్యతా విధానానికి తెలిపిన అంగీకారాన్ని ఉపసంహరించుకోవచ్చు. మీరు గోప్యతా విధానానికి అంగీకరించనట్లయితే, ఈ యాప్ యొక్క కొన్ని ఫీచర్‌లను ఉపయోగించలేరు; అయితే, దీని ప్రాథమిక పనితీరు ఇప్పటికీ మీకు అందుబాటులో ఉంటుంది.\" Data:0,828\n      (ml-rIN) (styled string) \"കാൽക്കുലേറ്ററിലേക്ക് സ്വാഗതം!<br/>ഈ ആപ്പിൽ ഇനിപ്പറയുന്ന ഫീച്ചറുകൾ അടങ്ങിയിരിക്കുന്നു:<br/>• അടിസ്ഥാന കാൽക്കുലേറ്റർ<br/>• ശാസ്ത്രീയ കാൽക്കുലേറ്റർ<br/>• യൂണിവേഴ്സൽ കൺവെർട്ടർ (ഉദാ. കറൻസി, അളവിന്റെ യൂണിറ്റുകൾ മുതലായവ.)<br/>• വായ്പകൾ‌, നിക്ഷേപം, EMI എന്നിവയ്‌ക്കും അതിലേറെ കാര്യങ്ങൾക്കുമായുള്ള കണക്കുകൂട്ടൽ ടെം‌പ്ലേറ്റുകൾ<br/> ഞങ്ങളുടെ <a href=\"%1$s\">സ്വകാര്യതാ നയത്തിൽ</a> ഞങ്ങൾ ശേഖരിക്കുന്ന വിവരങ്ങൾ ഞങ്ങൾ എങ്ങനെ കൈകാര്യം ചെയ്യുന്നുവെന്ന് നിങ്ങൾക്ക് മനസിലാക്കാൻ കഴിയും. കാൽക്കുലേറ്റർ ഉപയോഗിക്കുന്നതിന് മുമ്പ് ഞങ്ങളുടെ <a href=\"%2$s\">ഉപയോക്തൃ ഉടമ്പടി</a>, <a href=\"%3$s\">സ്വകാര്യതാ നയം</a> എന്നിവ വായിക്കുകയും അംഗീകരിക്കുകയും ചെയ്യുക. ക്രമീകരണത്തിൽ കാൽക്കുലേറ്ററിന്റെ സ്വകാര്യതാ നയത്തിനുള്ള സമ്മതം നിങ്ങൾക്ക് എപ്പോൾ വേണമെങ്കിലും പിൻവലിക്കാം. ഞങ്ങളുടെ സ്വകാര്യതാ നയം നിങ്ങൾ അംഗീകരിക്കുന്നില്ലെങ്കിൽ, നിങ്ങൾക്ക് ഈ ആപ്പിന്റെ ചില ഫീച്ചറുകൾ ഉപയോഗിക്കാൻ കഴിയില്ല; എന്നിരുന്നാലും, അതിന്റെ അടിസ്ഥാന പ്രവർത്തനം നിങ്ങൾക്ക് ഇപ്പോഴും ലഭ്യമാകും.\" Data:0,927\n      (bn-rIN) (styled string) \"ক্যালকুলেটরে এ স্বাগতম!<br/>এই অ্যাপে এই সব ফিচার রয়েছে:<br/>• বেসিক ক্যালকুলেটর<br/>• সাইনটিফিক ক্যালকুলেটর<br/>• ইউনিভারসাল কনভারটার (যেমন, কারেনসি, মাপের একক, ইত্যাদি।)<br/>• লোনের জন্য ক্যালকুলেশন টেম্পলেট, ইনভেস্টমন্ট, EMI, ও আরও অনেক কিছু<br/>আমরা যে তথ্য সংগ্রহ করি সেটা কি করে ব্যবহার করা হয় সে সম্বন্ধে আমাদের <a href=\"%1$s\">গোপনীয়তা নীতি</a>পড়ুন। ক্যালকুলেটর ব্যবহার করার আগে আমাদের <a href=\"%2$s\">ব্যবহারকারীর চুক্তি</a> ও <a href=\"%3$s\">গোপনীয়তা নীতি</a> পড়ুন ও রাজি হন। আপনি সেটিংস থেকে যে কোনো সময়ে গোপনীয়তা নীতি থেকে সম্মতি প্রত্যাহার করতে পারবেন।এটা করলে আপনি কিছু ফিচার ব্যবহার করতে পারবেন না; যদিও, এর বেসিক ফাংশান এখনও ব্যবহার করতে পারবেন।\" Data:0,659\n      (en-rIN) (styled string) \"Welcome to Calculator!<br/>This app contains the following features:<br/>• Basic calculator<br/>• Scientific calculator<br/>• Universal converter (e.g. currency, units of measurement, etc.)<br/>• Calculation templates for loans, investment, EMI, and more<br/>You can learn how we handle the information we collect in our <a href=\"%1$s\">Privacy Policy</a>. Read and agree to our <a href=\"%2$s\">User Agreement</a> and <a href=\"%3$s\">Privacy Policy</a> before using Calculator. You can withdraw your consent to the Privacy Policy of Calculator in the Settings at any time. If you don't agree to our Privacy Policy, you won't be able to use some features of this app; however, its basic functionality will still be available to you.\" Data:0,727\n      (kn-rIN) (styled string) \"ಕ್ಯಾಲ್ಕ್ಯುಲೇಟರ್‌ಗೆ ಸುಸ್ವಾಗತ!<br/> ಈ ಆ್ಯಪ್‌ ಈ ಕೆಳಗಿನ ಫೀಚರ್‌ಗಳನ್ನು ಒಳಗೊಂಡಿದೆ:<br/>• ಮೂಲ ಕ್ಯಾಲ್ಕ್ಯುಲೇಟರ್‌<br/>• ಸೈಂಟಿಫಿಕ್‌ ಕ್ಯಾಲ್ಕ್ಯುಲೇಟರ್‌<br/>• ಯುನಿವರ್ಸಲ್‌ ಕನ್ವರ್ಟರ್‌ (ಉದಾ, ಕರೆನ್ಸಿ, ಅಳತೆಯ ಯುನಿಟ್‌ಗಳು ಇತ್ಯಾದಿ)<br/>• ಸಾಲಗಳು, ಹೂಡಿಕೆಗಳು, ಇಎಂಐ ಮತ್ತು ಇತ್ಯಾದಿಗಳಿಗೆ ಕ್ಯಾಲ್ಕ್ಯುಲೇಶನ್‌ನ ಟೆಂಪ್ಲೆಟ್‌ಗಳು<br/>ನಾವು ಸಂಗ್ರಹಿಸುವ ಮಾಹಿತಿಯನ್ನು ನಾವು ಹೇಗೆ ನಿರ್ವಹಿಸುತ್ತೇವೆ ಎಂಬುದನ್ನು<a href=\"%1$s\">ಗೌಪ್ಯತೆ ನೀತಿ</a>ಯಲ್ಲಿ ತಿಳಿದುಕೊಳ್ಳಿ. ಕ್ಯಾಲ್ಕ್ಯುಲೇಟರ್‌ ಬಳಸುವ ಮುನ್ನ ನಮ್ಮ<a href=\"%2$s\">ಬಳಕೆದಾರ ಒಪ್ಪಂದ</a> ಮತ್ತು<a href=\"%3$s\">ಗೌಪ್ಯತೆ ನೀತಿ</a>ಗಳನ್ನು ಓದಿ. ನೀವು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಕ್ಯಾಲ್ಕ್ಯುಲೇಟರ್‌ನ ಗೌಪ್ಯತೆ ನೀತಿಗಳಿಗೆ ನೀಡಿರುವ ಸಮ್ಮತಿಯನ್ನು ಯಾವ ಕ್ಷಣದಲ್ಲಾದರೂ ಹಿಂಪಡೆದುಕೊಳ್ಳಬಹುದು. ನೀವು ನಮ್ಮ ಗೌಪ್ಯತೆ ನೀತಿಗಳಿಗೆ ಸಮ್ಮತಿಸದೇ ಇದ್ದರೆ, ಈ ಆ್ಯಪ್‌ನ ಕೆಲವು ಫೀಚರ್‌ಗಳನ್ನು ಬಳಸಲು ಸಾಧ್ಯವಾಗದೇ ಇರಬಹುದು; ಆದರೂ, ಅದರ ಪ್ರಾಥಮಿಕ ಕಾರ್ಯಗಳು ನಿಮಗೆ ಲಭ್ಯವಿರುತ್ತವೆ.\" Data:0,784\n      (mr-rIN) (styled string) \"कॅल्क्युलेटरमध्ये आपले स्वागत आहे! <br/> या एपमध्ये खालील वैशिष्ट्ये आहेत: <br/>•बेसिक कॅल्क्युलेटर <br/>• वैज्ञानिक कॅल्क्युलेटर<br/>•युनिव्हर्सल कन्व्हर्टर (उदा. चलन, मोजमाप परिमाण आदी.)<br/>• कर्ज, गुंतवणूक, ईएमआय आणि बरेच काहीसाठी कॅल्क्युलेशन टेम्पलेट्स <br/> आमच्या <a href=\"%1$s\"> गोपनीयता धोरण </a> मध्ये आम्ही संकलित केलेली माहिती आम्ही कशी हाताळतो हे आपण शिकू शकता. कॅल्क्युलेटर वापरण्यापूर्वी आमचा <a href=\"%2$s\">वापरकर्ता करार</a> आणि <a href=\"%3$s\">गोपनीयता धोरण</a> वाचा आणि सहमत व्हा. आपण सेटिंग्जमध्ये कॅल्क्युलेटरच्या गोपनीयता धोरणाची आपली संमती कोणत्याही वेळी मागे घेऊ शकता. आपण आमच्या गोपनीयता धोरणावर सहमत नसल्यास आपण या एपची काही वैशिष्ट्ये वापरण्यास सक्षम नसाल; तथापि, त्याची मूलभूत कार्यक्षमता आपल्यासाठी तरीही उपलब्ध असेल.\" Data:0,745\n      (or-rIN) (styled string) \"କାଲୁକୁଲେଟରକୁ ସ୍ୱାଗତ!<br/>ଏହି ଆପରେ ନିମ୍ନଲିଖିତ ଫିଚରଗୁଡ଼ିକ ଅଛି:<br/>• ବେସିକ୍ କାଲକୁଲେଟର୍<br/>• ବୈଜ୍ଞାନିକ କାଲକୁଲେଟର୍<br/>• ୟୁନିଭାର୍ସାଲ କନଭାର୍ଟର (ଉଦା. ମୁଦ୍ରା, ପରିମାପର ଏକକ, ଆଦି)<br/>• ଋଣ, ନିବେଶ, EMI ଏବଂ ଅନେକ କିଛିର କାଲକୁଲେସନ୍ ଟେମ୍ପ୍ଲେଟ୍<br/>ଆମେ ସଂଗ୍ରହ କରୁଥିବା ସୂଚନାକୁ କେମିତି ପରିଚାଳନା କରୁ ସେବିଷୟରେ ଆମର <a href=\"%1$s\">ଗୋପନୀୟତା ନୀତି</a>ରେ ଆପଣ ଜାଣିପାରିବେ। କାଲକୁଲେଟର୍ ବ୍ୟବହାର କରିବା ପୂର୍ବରୁ ଆମର <a href=\"%2$s\">ଉପଭୋକ୍ତା ଚୁକ୍ତି</a> ଏବଂ <a href=\"%3$s\">ଗୋପନୀୟତା ନୀତି</a> ପଢ଼ି ସହମତ ହୁଅନ୍ତୁ। ଆପଣ ଯେ କୌଣସି ସମୟରେ ସେଟିଂସରେ କାଲକୁଲେଟରର ଗୋପନୀୟତା ନୀତିରୁ ଆପଣଙ୍କ ସହମତି ପ୍ରତ୍ୟାହାର କରିପାରିବେ। ଆପଣ ଯଦି ଆମର ଗୋପନୀୟତା ନୀତିରେ ସହମତ ହୁଅନ୍ତି ନାହିଁ, ଆପଣ ଏହି ଆପର କେତେକ ଫିଚର୍ ବ୍ୟବହାର କରିବାକୁ ସକ୍ଷମ ହେବେନାହିଁ; କିନ୍ତୁ ତାର ବେସିକ କାର୍ଯ୍ୟକ୍ଷମତା ଆପଣଙ୍କ ପାଇଁ ଉପଲବ୍ଧ ରହିବ।\" Data:0,721\n      (ur-rIN) (styled string) \"کیلکولیٹر میں خیر مقدم!<br/>اس ایپ میں مندرجہ ذیل فیچر ہوتے ہیں:<br/>• بنیادی کیلکولیٹر<br/>• سائنسی کیلکولیٹر<br/>• یونیورسل کنورٹر (جیسے کرنسی، پیمائشی اکائیاں، وغیرہ)<br/>• قرض، سرمایہ کاری، EMI اور مزید کے لیے کیلکولیشن ٹمپلیٹ<br/> آپ ہماری<a href=\"%1$s\">رازداری پالیسی</a> میں یہ جان سکتے ہیں کہ ہم آپ کی اکٹھا کردہ معلومات کے ساتھ کیا کرتے ہیں۔ کیلکولیٹر کا استعمال کرنے سے پہلے ہمارے<a href=\"%2$s\">صارف معاہدہ</a> اور <a href=\"%3$s\">رازداری پالیسی</a> کو پڑھیں اور اتفاق کریں۔ آپ کسی بھی وقت ترتیبات میں کیلکولیٹر کی رازداری پالیسی سے اپنی رضامندی واپس لے سکتے ہیں۔ اگر آپ ہماری رازداری پالیسی سے اتفاق نہیں کرتے ہیں، تو آپ اس ایپ کے کچھ فیچر استعمال نہیں کر سکیں گے؛ تاہم، اس کے بنیادی فنکشن آپ کے لیے دستیاب رہیں گے۔\" Data:0,724\n      (as-rIN) (styled string) \"কেলকুলেটৰলৈ স্বাগতম!<br/>এই এপে নিম্নলিখিত বৈশিষ্ট্যসমূহ বহন কৰে:<br/>• প্ৰাথমিক কেলকুলেটৰ<br/>• বৈজ্ঞানিক কেলকুলেটৰ<br/>• বিশ্বজনীন ৰূপান্তৰক (যেনে মুদ্ৰা, পৰিমাপৰ এককসমূহ, ইত্যাদি)<br/>• ঋণ, বিনিয়োগ, ইএমআই, আৰু তাতোধিকৰ বাবে গণনা টেমপ্লেট<br/>আমি সংগ্ৰহ কৰা তথ্য কিধৰণে তদাৰক কৰো সেয়া আমাৰ <a href=\"%1$s\">গোপনীয়তাৰ নীতি</a>ত জানিব পাৰে। কেলকুলেটৰ ব্যৱহাৰৰ পূৰ্বে আমাৰ <a href=\"%2$s\">ব্যৱহাৰকাৰীৰ চুক্তি</a> আৰু <a href=\"%3$s\">গোপনীয়তাৰ নীতি</a> পঢ়ক আৰু সন্মত হওক। আপুনি যিকোনো সময়তে ছেটিংছত কেলকুলেটৰৰ গোপনীয়তাৰ নীতিৰ প্ৰতি সন্মতি প্ৰত্যাহাৰ কৰিব পাৰে। আপুনি আমাৰ গোপনীয়তাৰ নীতিত সন্মত নহ'লে এই এপটোৰ কিছুমান বৈশিষ্ট্য ব্যৱহাৰ কৰাত সক্ষম নহ'ব; অৱশ্যে তথাপিও ইয়াৰ সাধাৰণ কাৰ্যক্ষমতা আপোনাৰ বাবে উপলব্ধ হৈ থাকিব।\" Data:0,712\n      (gu-rIN) (styled string) \"કેલ્ક્યુલેટરમાં આપનું સ્વાગત છે!<br/>આ એપમાં નીચેની સુવિધાઓ છે:<br/>• બેસિક કેલ્ક્યુલેટર<br/>• સાઇન્ટિફીક કેલ્ક્યુલેટર<br/>• યુનિવર્સલ કન્વર્ટર (દા.ત. કરંસી, માપની યુનિટ્સ, વગેરે.)<br/>• લોન, રોકાણ, EMI ગણતરી કરવા માટે ટેમ્પ્લેટ<br/>તમને મૂળભૂત સેવાઓ આપવા માટે, કેલ્ક્યુલેટરને જરૂરી અંગત માહિતી એકત્ર કરવાની જરૂર પડે છે. તમે એ જાણી શકો છો કે અમે અમારી <a href=\"%1$s\">પ્રાઇવસી પોલિસી</a> મારફતે એકત્ર કરેલી માહિતી કેવી રીતે હેન્ડલ કરીએ છીએ. કેલ્ક્યુલેટરનો ઉપયોગ કરતા પહેલા, અમારા <a href=\"%2$s\">ઉપયોગકર્તા કરાર</a> અને <a href=\"%3$s\">પ્રાઇવસી પોલિસી</a> વાંચો અને સંમત થાઓ. તમે કોઈપણ સમયે સેટિંગ્સમાં કેલ્ક્યુલેટરની પ્રાઇવસી પોલિસી માટે તમારી સંમતિ પાછી ખેંચી શકો છો. જો તમે અમારી પ્રાઇવસી પોલિસી સાથે સંમત નથી, તો તમે આ એપની કેટલીક સુવિધાઓનો ઉપયોગ કરી શકશો નહીં; જો કે આની મૂળ ફંક્શનાલિટી હજી પણ તમારા માટે ઉપલબ્ધ રહેશે\" Data:0,818\n      (ne-rNP) (styled string) \"क्यालकुलेटर मा स्वागत छ!<br/>यस एपमा निम्न फिचरहरू समावेश छन्:<br/>• आधारभूत क्याल्कुलेटर<br/>• वैज्ञानिक क्याल्कुलेटर<br/>• युनिभर्सन कन्भर्टर (उदा. मुद्रा, मापन इकाइ इत्यादि)<br/>• ऋण, लगानी, इ एम आइ र र थप कुराहरूका लागि गणना टेम्प्लेटहरू<br/>हामीले तपाईंको जानकारी सङ्कलन गरेर कसरी ह्यान्डल गर्छौं भन्ने बारेमा जान्न तपाईंले हाम्रो <a href=\"%1$s\">गोपनीयता नीति</a> मा हेर्न सक्नुहुन्छ। क्यालकुलेटर प्रयोग गर्न अघि तपाईंले हाम्रो <a href=\"%2$s\">प्रयोगकर्ता सम्झौता</a> र <a href=\"%3$s\">गोपनीयता नीति</a> पढ्नुहोस् र यससंग सहमत हुनुहोस्। तपाईं कुनै पनि समयमा सेटिंग्समा क्याल्कुलेटरको गोपनीयता नीतिमा आफ्नो सहमति फिर्ता लिन सक्नुहुन्छ। यदि तपाईं हाम्रो गोपनीयता नीतिमा सहमत हुनुहुन्न भने, तपाईं यस एपका केहीफिचरहरू प्रयोग गर्न सक्षम हुनुहुने छैन; यद्यपि, यसको आधारभूत कार्यक्षमता अझै पनि तपाईंका लागि उपलब्ध हुनेछ।.\" Data:0,816\n      (pt-rBR) (styled string) \"Boas-vindas à Calculadora!<br/>Este app contém os seguintes recursos:<br/>• Calculadora básica<br/>• Calculadora científica<br/>• Conversor universal (ex.: moeda, unidades de medida, etc.)<br/>• Modelos de cálculo para empréstimos, investimentos, IMC, entre outros<br/>Você pode saber mais sobre como lidamos com as informações que coletamos em nossa <a href=\"%1$s\">Política de Privacidade</a>. Leia e aceite o nosso <a href=\"%2$s\">Contrato do Usuário</a> e a <a href=\"%3$s\">Política de Privacidade</a> antes de utilizar a Calculadora. Você pode retirar o seu consentimento à Política de Privacidade da Calculadora a qualquer momento. Se você não concordar com a nossa Política de Privacidade, você não poderá utilizar alguns recursos deste app; no entanto, a sua funcionalidade básica ainda estará disponível para você. \" Data:0,820\n      (fa-rIR) (styled string) \"به ماشین حساب خوش آمدید!<br/>این برنامه حاوی ویژگی‌های زیر است:<br/>• ماشین حساب پایه<br/>• ماشین حساب علمی<br/>• تبدیل‌گر جهانی (مانند: ارز، واحدهای اندازه‌گیری و غیره)<br/>• قالب‌های محاسباتی برای وام، سرمایه‌گذاری، EMI و غیره<br/>شما می‌توانید در <a href=\"%1$s\">سیاست حفظ حریم خصوصی</a> ما از چگونگی به‌کارگیری اطلاعاتی که گردآوری می‌کنیم آگاه شوید. پیش از استفاده از ماشین حساب، <a href=\"%2$s\">توافق‌نامه کاربر</a> و <a href=\"%3$s\">سیاست حفظ حریم خصوصی</a> ما را خوانده و بپذیرید. شما در هر زمانی می‌توانید در تنظیمات رضایت خود را نسبت به سیاست حفظ حریم خصوصی ماشین حساب پس بگیرید. چنانچه سیاست حفظ حریم خصوصی ما را نپذیرید، نمی‌توانید از برخی ویژگی‌های این برنامه استفاده کنید؛ با این وجود، کارایی‌های پایه‌ای همچنان برای شما در دسترس خواهند بود.\" Data:0,750\n      (gl-rES) (styled string) \"Benvido á Calculadora!<br/>Esta aplicación contén as seguintes características:<br/>• Calculadora básica<br/>• Calculadora científica<br/>• Conversor universal (por exemplo, divisas, unidades de medida, etc.)<br/>• Modelos de cálculo para préstamos, investimentos, EMI e máis<br/> Podes informarte sobre como xestionamos a información que recompilamos na nosa <a href=\"%1$s\">Política de privacidade</a>. Le e acepta o noso <a href=\"%2$s\">Acordo do Usuario</a> e a nosa <a href=\"%3$s\">Política de Privacidade</a> antes de usar a Calculadora. Podes retirar o teu consentimento á Política de Privacidade da Calculadora nos Axustes en calquera momento. Se non aceptas a nosa Política de Privacidade, non poderás usar algunhas características desta aplicación; sen embargo, a súa funcionalidade básica aínda seguirá estando dispoñible.\" Data:0,829\n      (eu-rES) (styled string) \"Ongi etorri Kalkulagailua aplikaziora!<br/>Aplikazio hori honako ezaugarri hauek barne hartzen ditu:<br/>• Oinarrizko kalkulagailua<br/>• Kalkulagailu zientifikoa<br/>• Bihurgailu unibertsala (adibidez, dibisak, neurri-unitateak, eta abar).<br/>• Kalkulu txantiloiak maileguetarako, inbertsioetarako, EMIrako eta gehiagorako<br/>Jasotzen dugun informazioa nola kudeatzen dugun irakur dezakezu gure <a href=\"%1$s\">Pribatutasun politikan</a>. Irakurri eta onartu gure <a href=\"%2$s\">Erabiltzailearen akordioa</a> eta <a href=\"%3$s\">Pribatutasun politika</a> Kalkulagailua erabili baino lehen. Kalkulagailua aplikazioaren Pribatutasun politikaren baimena Ezarpenetan kendu dezakezu edozein momentutan. Ez baduzu gure Pribatutasun politika onartzen, ezin izango duzu aplikazio horren ezaugarri batzuk erabili; hala ere, oinarrizko funtzionaltasuna oraindik erabilgarri izango duzu.\" Data:0,876\n      (es-rUS) (styled string) \"¡Bienvenido a Calculadora!<br/>Esta aplicación contiene las siguientes características:<br/>• Calculadora básica<br/>• Calculadora científica<br/>• Conversor universal (por ejemplo, moneda, unidades de medida, etc.)<br/>• Plantillas de cálculo para préstamos, inversiones, EMI y más<br/>Puede aprender cómo manejamos la información que recopilamos en nuestra <a href=\"%1$s\">Política de Privacidad</a>. Lea y acepte nuestro <a href=\"%2$s\">Acuerdo de Usuario</a> y nuestra <a href=\"%3$s\">Política de Privacidad</a> antes de usar Calculadora. Puede retirar su consentimiento a la Política de Privacidad de Calculadora en Configuración en cualquier momento. Si no está de acuerdo con nuestra Política de Privacidad, no podrá usar algunas funciones de esta aplicación; sin embargo, su funcionalidad básica aún estará disponible para usted.\" Data:0,833\n      (mt-rMT) (styled string) \"Merħba f'Kalkulatur!<br/> Dil-app fiha l-faċilitajiet li ġejjin:<br/>• Kalkulatur bażiku<br/>• Kalkulatur xjentifiku<br/>• Konvertitur ġenerali (eż.: muniti, unitajiet tal-qies, eċċ.)<br/>• Mudelli biex taħdem ir-rati tas-self, l-investimenti, il-ħlasijiet ta' kull xahar u ħafna iktar<br/>ista' ssir taf x'nagħmlu bl-informazzjoni li niġbru billi taqra l-<a href=\"%1$s\">Politika tal-Privatezza</a> tagħna. Qabel tuża Kalkulatur, aqra u aqbel mal-<a href=\"%2$s\">Ftehim tal-Utent</a> u mal-<a href=\"%3$s\">Politika tal-Privatezza</a> tagħna. Meta trid tista' tneħħi l-kunsens tiegħek għall-Politika tal-Privatezza ta' Kalkulatur mill-Għażliet. Jekk ma taqbilx mal-Politika tal-Privatezza tagħna, mhux se tkun tista' tuża ċerti faċilitajiet ta' dil-app; biss il-faċilitajiet bażiċi xorta se jibqgħulek disponibbli.\" Data:0,810\n      (pt-rPT) (styled string) \"Boas-vindas à Calculadora!<br/>Esta aplicação contém as seguintes funcionalidades:<br/>• Calculadora básica<br/>• Calculadora científica<br/>• Conversor universal (ex.: moeda, unidades de medida, etc.)<br/>• Modelos de cálculo para empréstimos, investimentos, IMC, entre outros<br/>Pode saber mais sobre como lidamos com as informações que coletamos em nossa <a href=\"%1$s\">Política de Privacidade</a>. Leia e aceite o nosso <a href=\"%2$s\">Contrato do Utilizador</a> e a <a href=\"%3$s\">Política de Privacidade</a> antes de utilizar a Calculadora. Pode retirar o seu consentimento à Política de Privacidade da Calculadora a qualquer altura. Se não concordar com a nossa Política de Privacidade, não poderá utilizar algumas funcionalidades desta aplicação; no entanto, a sua funcionalidade básica ainda estará disponível para si. \" Data:0,827\n      (en-rAU) (styled string) \"Welcome to Calculator!<br/>This app contains the following features:<br/>• Basic calculator<br/>• Scientific calculator<br/>• Universal converter (e.g. currency, units of measurement, etc.)<br/>• Calculation templates for loans, investment, EMI, and more<br/>You can learn how we handle the information we collect in our <a href=\"%1$s\">Privacy Policy</a>. Read and agree to our <a href=\"%2$s\">User Agreement</a> and <a href=\"%3$s\">Privacy Policy</a> before using Calculator. You can withdraw your consent to the Privacy Policy of Calculator in the Settings at any time. If you don't agree to our Privacy Policy, you won't be able to use some features of this app; however, its basic functionality will still be available to you.\" Data:0,727\n      (zh-rTW) (styled string) \"歡迎使用計算機！<br/>本應用程式包含以下功能：<br/>• 基礎計算機<br/>• 科學計算機<br/>• 通用轉換功能（如：匯率轉換、測量單位轉換等)<br/>• 貸款、投資及EMI等計算模板<br/>您可以在我們的<a href=\"%1$s\">隱私政策</a>中了解我們如何處理收集到的資料。需要您閱讀並同意<a href=\"%2$s\">用戶協議</a>和<a href=\"%3$s\">隱私政策</a>方可使用計算機。您可以隨時在設定中對計算機的隱私政策撤回同意。如果您不同意我們的隱私政策，將導致部分功能無法正常使用，但不影響您使用本應用程式的基本功能。\" Data:0,281\n      (ms-rMY) (styled string) \"Selamat Datang ke Kalkulator!<br/>Apl ini mengandungi ciri berikut:<br/>• Kalkulator asas<br/>• Kalkulator saintifik<br/>• Penukar universal (cth mata wang , unit ukuran, dsb.)<br/>• Templat pengiraan untuk pinjaman, pelaburan, EMI dan banyak lagi<br/>Anda boleh mengetahui cara kami mengendalikan maklumat yang kami kumpulkan dalam <a href=\"%1$s\">Dasar Privasi</a> kami. Baca dan bersetuju dengan <a href=\"%2$s\">Perjanjian Pengguna</a> dan <a href=\"%3$s\">Dasar Privasi</a> kami sebelum menggunakan Kalkulator. Anda boleh menarik balik persetujuan anda kepada Dasar Privasi Kalkulator dalam Tetapan pada bila-bila masa. Jika anda tidak bersetuju dengan Dasar Privasi kami, anda tidak akan dapat menggunakan beberapa ciri apl ini; namun, fungsi asasnya masih tersedia untuk anda.\" Data:0,777\n      (az-rAZ) (styled string) \"Hesablayıcıya xoş gəlmisiniz!<br/>Bu tətbiq aşağıdakı funksiyaları ehtiva edir:<br/>• Sadə hesablayıcı<br/>• Elmi hesablayıcı<br/>• Universal çevirici (məs. valyuta, ölçü vahidləri və s.)<br/>• Kreditlər, investisiyalar, EMI və s. üçün hesablama şablonları<br/>Topladığımız məlumatları necə idarə etdiyimizi <a href=\"%1$s\">Gizlilik Siyasəti</a> sazişindən öyrənə bilərsiniz. Hesablayıcını istifadə etməzdən əvvəl <a href=\"%2$s\">İstifadəçi Sazişi</a> və <a href=\"%3$s\">Gizlilik Siyasəti</a> sazişlərimizi oxuyun və qəbul edin. Siz istənilən vaxt Tənzimləmələrdə Hesablayıcının Gizlilik Siyasətinə verdiyiniz razılığı geri çəkə bilərsiniz. Gizlilik Siyasətimizlə razı deyilsinizsə, bu tətbiqin bəzi xüsusiyyətlərindən istifadə edə bilməyəcəksiniz; lakin, onun əsas funksionallığı hələ də sizin üçün mövcud olacaq.\" Data:0,810\n      (kk-rKZ) (styled string) \"Калькулятор қолданбасына қош келдіңіз!<br/>Осы қолданба келесі функцияларды қамтиды:<br/>• Калькулятордың негізгі функциялары<br/>• Ғылыми калькулятор<br/>• Әмбебап конвертер (мысалы валюта, өлшем бірліктері, т.б.)<br/>• Несиелер, инвестициялар, ай сайынғы төлем және т.б. үшін есептеу үлгілері<br/>Сіз жиналатын ақпаратты қалай өңдейтіндігімізді <a href=\"%1$s\">Құпиялылық Cаясатымыздан</a> біле аласыз. Калькуляторды пайдаланбас бұрын біздің <a href=\"%2$s\">Пайдаланушы Келісімімізді</a> және <a href=\"%3$s\">Құпиялылық Саясатымызды</a> оқып, келісіңіз. Сіз кез келген уақытта баптауларда Калькулятордың Құпиялылық Саясатынан келісіміңізді кері ала аласыз. Егер сіз біздің Құпиялылық Саясатымызбен келіспесеңіз, онда сіз осы қолданбаның кейбір мүмкіндіктерін пайдалана алмайсыз; алайда, оның негізгі функциялары сіз үшін қол жетімді болады.\" Data:0,838\n      (uz-rUZ) (styled string) \"Kalkulyatorga xush kelibsiz!<br/>Ushbu ilova quyidagi xususiyatlardan iborat:<br/>• Asosiy kalkulyator<br/>• Ilmiy kalkulyator<br/>• Umumjahon konvertor (e.g. valyuta, o‘lchov birliklari va boshqalar.)<br/>• Kreditlar, investitsiyalar, EMI va boshqalar uchun hisoblash shablonlari<br/>To‘plangan ma’lumotlardan qanday foydalanishimizni <a href=\"%1$s\">Maxfiylik siyosatimiz</a> orqali bilib olishingiz mumkin. Kalkulyatordan foydalanishdan oldin <a href=\"%2$s\">Foydalanuvchi Shartnomasi</a> va <a href=\"%3$s\">Maxfiylik Siyosati</a> bilan tanishib chiqing va rozi bo‘lding. Kalkulyatorning Maxfiylik siyosatiga roziligingizni istalgan vaqtda Sozlamalar orqali qaytarib olishingiz mumkin. Agar siz bizning Maxfiylik Siyosatimizga rozi bo‘lmasangiz, ushbu ilovaning ba’zi xususiyatlaridan foydalana olmaysiz; ammo, uning asosiy funksiyalari siz uchun hali ham mavjud bo‘ladi.\" Data:0,870\n    resource 0x7f11023f string/night\n      () \"Evening",
+      "tr": "Akşam"
+    },
+    "none": {
+      "en": "None",
+      "tr": "Hiçbiri"
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "normal": {
+      "en": "Normal",
+      "tr": "Normal"
+    },
+    "not_set": {
+      "en": "Not set",
+      "tr": "Ayarlanmadı"
+    },
+    "not_supported_due_to_language": {
+      "en": "This feature is only available for the Chinese language",
+      "tr": "Bu özellik yalnızca Çince için geçerlidir"
+    },
+    "ok": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "percentDesc": {
+      "en": "percent",
+      "tr": "yüzde"
+    },
+    "permission_location_desc_miui12": {
+      "en": "For using tax and mortgage rates relevant to your location",
+      "tr": "Bulunduğunuz yerle ilgili vergi ve ipotek oranlarını kullanmak için"
+    },
+    "permission_location_miui12": {
+      "en": "Accessing location",
+      "tr": "Konuma erişme"
+    },
+    "permission_option_desc_miui12": {
+      "en": "These permissions are required when you're using additional features.",
+      "tr": "Ek özellikleri kullandığınızda bu izinler gereklidir."
+    },
+    "permission_option_miui12": {
+      "en": "Optional permissions",
+      "tr": "İsteğe bağlı izinler"
+    },
+    "permission_privacy_link": {
+      "en": "Before using this app, read and agree to our <a href=%1$s>User Agreement</a> and <a href=%2$s>Privacy Policy</a>.\" Data:0,112\n      (ca) (styled string) \"Abans de fer servir aquesta aplicació, llegeix i accepta el nostre <a href=%1$s>Acord d'usuari</a> i la nostra <a href=%2$s>Política de privadesa</a>.\" Data:0,149\n      (da) (styled string) \"Før du bruger denne app, bedes du læse og acceptere vores <a href=%1$s>Brugeraftale</a> og<a href=%2$s>Privatlivspolitik</a>.\" Data:0,124\n      (ja) (styled string) \"このアプリの使用を開始する前に、<a href=%1$s>利用規約</a>と<a href=%2$s>プライバシーポリシー</a>を読んで同意してください。\" Data:0,77\n      (nb) (styled string) \"Før du bruker denne appen må du lese og godta <a href=%1$s>brukeravtalen</a> og <a href=%2$s>personvernerklæringen</a> vår.\" Data:0,122\n      (be) (styled string) \"Перад выкарыстаннем гэтай праграмы вы павінны прачытаць нашы <a href=%1$s>Карыстальніцкае пагадненне</a> і <a href=%2$s>Палітыку прыватнасці</a> і згадзіцца з імі.\" Data:0,162\n      (de) (styled string) \"Bevor du diese App verwendest, musst du unsere <a href=%1$s>Nutzungsbedingungen</a> und <a href=%2$s>Datenschutzrichtlinie</a> lesen und ihnen zustimmen.\" Data:0,152\n      (bg) (styled string) \"Преди да използвате това приложение, трябва да прочетете и да приемете нашето <a href=%1$s>Потребителско споразумение</a> и нашите <a href=%2$s>Правила за поверителност</a>.\" Data:0,172\n      (th) (styled string) \"ก่อนใช้งานแอปนี้ อ่านและยอมรับใน <a href=%1$s>ข้อตกลงการใช้งาน</a> และ <a href=%2$s>นโยบายความเป็นส่วนตัว</a>. ของเรา\" Data:0,109\n      (fi) (styled string) \"Ennen sovelluksen käyttöä, sinun tulee lukea ja hyväksyä meidän <a href=%1$s>Käyttäjäsopimus</a> ja <a href=%2$s>Tietosuojakäytäntö</a>.\" Data:0,135\n      (hi) (styled string) \"इस ऐप्प का इस्तेमाल करने से पहले, आपको हमारे <a href=%1$s>उपयोगकर्ता अनुबंध</a> और <a href=%2$s>गोपनीयता नीति</a> पढ़नी होगी और इनपर अपनी सहमति देनी होगी.\" Data:0,152\n      (vi) (styled string) \"Trước khi sử dụng ứng dụng, đọc và đồng ý với <a href=%1$s>Thỏa thuận Người dùng</a> và <a href=%2$s>Chính sách Riêng tư</a> của chúng tôi.\" Data:0,138\n      (sk) (styled string) \"Pred použitím tejto aplikácie si prečítajte a vyjadrite súhlas s našimi zmluvami <a href=%1$s>Podmienky používania</a> a <a href=%2$s>Zásady ochrany osobných údajov</a>.\" Data:0,168\n      (uk) (styled string) \"Перед використанням програми ви маєте прочитати та погодитися з нашою <a href=%1$s>Угодою користувача</a> та <a href=%2$s>Політикою конфіденційності</a>.\" Data:0,152\n      (el) (styled string) \"Πριν χρησιμοποιήσετε αυτή την εφαρμογή, πρέπει να διαβάσετε και να αποδεχτείτε τη <a href=%1$s>Συμφωνία Χρήστη</a> και την <a href=%2$s>Πολιτική Απορρήτου</a> μας.\" Data:0,162\n      (nl) (styled string) \"Voordat u deze app gebruikt, lees en ga akkoord met onze <a href=%1$s>Gebruikersovereenkomst</a> en <a href=%2$s>Privacybeleid</a>.\" Data:0,130\n      (pl) (styled string) \"Przed rozpoczęciem korzystania z aplikacji, należy przeczytać i zaakceptować naszą <a href=%1$s>Umowę Użytkownika</a>i<a href=%2$s>Politykę Prywatności</a>.\" Data:0,155\n      (sl) (styled string) \"Pred uporabo te aplikacije, preberite in se strinjajte z <a href=%1$s>Uporabniškim dogovorom</a> in <a href=%2$s>Pravilnikom o zasebnosti</a>.\" Data:0,141\n      (am) (styled string) \"ይህን መተግበሪያ ከመጠቀም በፊት የእኛን <a href=%1$s>የተጠቃሚ ስምምነት</a> እና <a href=%2$s>የግላዊነት ፖሊሲ</a> ያንብቡ እና ይስማሙ።\" Data:0,98\n      (om) (styled string) \"Appii kana fayyadamuu dura, <a href=%1$s>Waliigaltee Fayyadamaa</a> fi <a href=%2$s>Imaammata Mateenyaa</a> dubbisiitii waliigaluu qabda.\" Data:0,136\n      (in) (styled string) \"Sebelum menggunakan aplikasi ini, Anda harus membaca dan menyetujui <a href=%1$s>Perjanjian Pengguna</a> dan <a href=%2$s>Kebijakan Privasi</a> kami.\" Data:0,148\n      (ko) (styled string) \"앱을 사용하시기 전, 귀하는 <a href=%1$s>이용자 약관</a> 및 <a href=%2$s>개인 정보 보호 정책</a>을 읽고 동의하셔야 합니다.\" Data:0,84\n      (ro) (styled string) \"Înainte de a utiliza aplicația, citește și acceptați <a href=%1$s>Acordul utilizatorului</a> și <a href=%2$s>Politica de confidențialitate</a>.\" Data:0,142\n      (ar) (styled string) \"قبل استخدام هذا التطبيق، يجب أن تقرأ وتوافق على <a href=%1$s>اتفاقية المستخدم</a> و<a href=%2$s>سياسة الخصوصية</a>.\" Data:0,114\n      (fr) (styled string) \"Avant d'utiliser cette application, lire et accepter notre <a href=%1$s>Accord Utilisateur</a> et <a href=%2$s>Politique de Confidentialité</a>.\" Data:0,143\n      (hr) (styled string) \"Prije upotrebe ove aplikacije, molimo Vas, pažljivo pročitatajte i prihvatite naš <a href=%1$s>Korisnički ugovor</a> i <a href=%2$s>Pravila o privatnosti</a>.\" Data:0,157\n      (sr) (styled string) \"Пре коришћења апликације, прочитајте и прихватите наш <a href=%1$s>Кориснички уговор</a> и <a href=%2$s>Правила о приватности</a>.\" Data:0,129\n      (tr) (styled string) \"Bu uygulamayı kullanmadan önce, <a href=%1$s>Kullanıcı Sözleşmesi</a> ve <a href=%2$s>Gizlilik Politikasını</a> okuyun ve kabul edin.\" Data:0,132\n      (bs) (styled string) \"Prije korištenja aplikacije, pročitajte i pristanite na naš <a href=%1$s>Korisnički sporazum</a> i naše <a href=%2$s>Odredbe o privatnosti</a>.\" Data:0,142\n      (cs) (styled string) \"Před použitím této aplikace si přečtěte a souhlaste s našimi <a href=%1$s>Smluvními podmínkami</a> a <a href=%2$s>Zásadami ochrany osobních údajů</a>.\" Data:0,149\n      (es) (styled string) \"Antes de usar esta aplicación, lee acepta nuestro <a href=%1$s>Acuerdo de Usuario</a> y <a href=%2$s>Política de Privacidad</a>.\" Data:0,127\n      (it) (styled string) \"Prima di utilizzare la app, devi leggere e accettare il nostro <a href=%1$s>Accordo utente</a> e la nostra <a href=%2$s>Informativa sulla privacy</a>.\" Data:0,149\n      (lt) (styled string) \"Prieš pradėdami naudoti šią programą, susipažinkite ir sutikite su mūsų <a href=%1$s>naudotojo sutartimi</a> ir <a href=%2$s>privatumo politika</a>.\" Data:0,147\n      (hu) (styled string) \"Az alkalmazás használata előtt olvassa el és fogadaj el a <a href=%1$s>Felhasználói szerződést</a> és az <a href=%2$s>Adatvédelmi irányelvet</a>.\" Data:0,144\n      (ru) (styled string) \"Перед использованием этого приложения ознакомьтесь и согласитесь с нашими <a href=%1$s>Условиями использования</a> и <a href=%2$s>Политикой конфиденциальности</a>.\" Data:0,162\n      (lv) (styled string) \"Pirms šīs lietotnes izmantošanas, jums jāizlasa un jāpiekrīt mūsu <a href=%1$s>Lietotāja līgumam</a> un <a href=%2$s>Konfidencialitātes politikai</a>.\" Data:0,149\n      (sv) (styled string) \"Innan du använder denna app, läs och acceptera vårt <a href=%1$s>användaravtal</a> och vår <a href=%2$s>integritetspolicy</a>.\" Data:0,125\n      (sw) (styled string) \"Kabla ya kutumia programu hii, soma na ukubali <a href=%1$s>Makubaliano ya Mtumiaji</a> na <a href=%2$s>Sera yetu ya Faragha</a>.\" Data:0,128\n      (lo-rLA) (styled string) \"ກ່ອນທີ່ຈະນຳໃຊ້ແອັບນີ້, ອ່ານແລະເຫັນດີກັບ <a href=%1$s>ຂໍ້ຕົກລົງຂອງຜູ້ນຳໃຊ້</a> ແລະ <a href=%2$s>ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ</a>.\" Data:0,121\n      (en-rGB) (styled string) \"Before using this app, read and agree to our <a href=%1$s>User Agreement</a> and <a href=%2$s>Privacy Policy</a>.\" Data:0,112\n      (bn-rBD) (styled string) \"এই অ্যাপটি, ব্যবহার করার আগে আপনাকে আমাদের <a href=%1$s>ব্যবহারকারীর চুক্তি</a> এবং <a href=%2$s>গোপনীয়তা নীতি</a> পড়তে ও রাজি হতে হবে।\" Data:0,135\n      (et-rEE) (styled string) \"Enne selle rakenduse kasutamist lugege ja nõustuge meie <a href=%1$s>Kasutajalepingu</a> ja <a href=%2$s>Privaatsuspoliitikaga</a>.\" Data:0,130\n      (ka-rGE) (styled string) \"ამ აპლიკაციის გამოყენებამდე, თქვენ აუცილებლად უნდა წაიკითხოთ და დაეთანხმოთ ჩვენს <a href=%1$s>სამომხმარებლო შეთანხმებასა</a> და <a href=%2$s>კონფიდენციალურობის პოლიტიკას</a>.\" Data:0,173\n      (ha-rNG) (styled string) \"Kafin amfani da wannan manhaja, karanta kuma ka amince da <a href=%1$s>Yarjejjeniyar Mai amfanin mu </a> da <a href=%2$s>Sharuddan Bayananmu</a>.\" Data:0,144\n      (km-rKH) (styled string) \"មុនពេលប្រើអ្នកប្រើកម្មវិធីនេះ សូមអ្នកអាន និងយល់ព្រមជាមួយនឹង <a href=%1$s>កិច្ចព្រមព្រៀងអ្នកប្រើប្រាស់</a> និង <a href=%2$s>គោលការណ៍​​ឯកជនភាព</a> របស់ពួកយើងជាមុនសិន។\" Data:0,163\n      (zh-rHK) (styled string) \"請您閱讀並同意<a href=%1$s>《用戶協議》</a>與<a href=%2$s>《私隱政策》</a>。\" Data:0,54\n      (si-rLK) (styled string) \"මෙම යෙදුම භාවිත කිරීමට පෙර, කරුණාකර අපගේ <a href=%1$s>පරිශීලක ගිවිසුම</a> සහ <a href=%2$s>රහස්‍යතා ප්‍රතිපත්තිය</a> කියවා එකඟ වන්න.\" Data:0,130\n      (mk-rMK) (styled string) \"Пред користење на оваа апл, прочитајте ги и согласете со нашите <a href=%1$s>Кориснички Договор</a> and <a href=%2$s>Политика за Приватност</a>.\" Data:0,143\n      (ur-rPK) (styled string) \"اس ایپ کا استعمال کرنے سے پہلے، ہمارے <a href=%1$s>صارف معاہدہ</a> اور <a href=%2$s>رازداری پالیسی</a> سے اتفاق کریں۔\" Data:0,116\n      (sq-rAL) (styled string) \"Përpara se te përdorni këtë aplikacion, lexoni dhe bini dakord me <a href=%1$s>Marrëveshja e Përdoruesit</a> dhe <a href=%2$s>Politika e Privatësisë</a>.\" Data:0,152\n      (iw-rIL) (styled string) \"לפני שימוש באפליקציה זו, עליך לקרוא את <a href=%1$s>הסכם המשתמש</a> ואת <a href=%2$s>מדיניות הפרטיות</a> שלנו ולהסכים אתם.\" Data:0,121\n      (hy-rAM) (styled string) \"Մինչև այս ծրագիրը օգտագործելը, կարդացեք և համաձայնեք մեր <a href=%1$s>Օգտագործողի համաձայնագրին</a> և <a href=%2$s>Գաղտնիության Քաղաքականությանը</a>.\" Data:0,148\n      (my-rMM) (styled string) \"ဤအက်(ပ်)ကို မသုံးမီ ကျွန်ုပ်တို့၏ <a href=%1$s>အသုံးပြုသူသဘောတူညီချက်</a> နှင့် <a href=%2$s>ကိုယ်ရေးအချက်အလက်လုံခြုံမှုမူဝါဒ</a>တို့ကို ဖတ်ရှုပြီး သဘောတူရပါမည်။\" Data:0,160\n      (ug-rCN) (styled string) \" <a href=%1$s> «ئىشلەتكۈچى كېلىشىمى» </a> ۋە <a href=%2$s> «شەخسىي مەخپىيەتلىك سىياسىتى»</a> نى ئوقۇپ قوشۇلۇڭ.\" Data:0,109\n      (zh-rCN) (styled string) \"请您阅读并同意<a href=%1$s>《用户协议》</a>与<a href=%2$s>《隐私政策》</a>。\" Data:0,54\n      (bo-rCN) (styled string) \"ཁྱེད་ཀྱིས་<a href=%1$s>《སྤྱོད་མཁན་གྱི་གྲོས་མཐུན》</a>དང་། <a href=%2$s>《གསང་དོན་སྲིད་ཇུས》</a>གཉིས་བཀླགས་ནས་མོས་མཐུན་བྱེད་དགོས།\" Data:0,124\n      (pa-rIN) (styled string) \"ਇਸ ਐਪ ਦੀ ਵਰਤੋਂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਸਾਡੇ <a href=%1$s>ਵਰਤੋਂਕਾਰ ਸਮਝੌਤਾ</a> ਅਤੇ <a href=%2$s>ਪਰਦੇਦਾਰੀ ਨੀਤੀ</a> ਨੂੰ ਪੜ੍ਹੋ ਅਤੇ ਇਸ ਨਾਲ ਸਹਿਮਤ ਹੋਵੋ।\" Data:0,134\n      (ta-rIN) (styled string) \"இந்தச் செயலியைப் பயன்படுத்துவதற்கு முன்பு, நீங்கள் எங்களுடைய <a href=%1$s>பயனர் ஒப்பந்தம்</a> மற்றும் <a href=%2$s>தனியுரிமைக் கொள்கை</a> ஆகியவற்றைப் படித்து ஏற்றுக் கொள்ள வேண்டும்.\" Data:0,180\n      (ne-rIN) (styled string) \"यो एप प्रयोग गर्न अघि तपाईंले हाम्रो <a href=%1$s>प्रयोगकर्ता सम्झौता</a> र <a href=%2$s>गोपनीयता नीति</a>पढेको र यसमा सहमत हुनुपर्छ\" Data:0,131\n      (te-rIN) (styled string) \"ఈ యాప్‌ని ఉపయోగించే ముందు, మా <a href=%1$s>వినియోగదారు ఒప్పందం</a> మరియు <a href=%2$s>గోప్యతా విధానం</a> రెండింటినీ చదివి అంగీకరించండి.\" Data:0,134\n      (ml-rIN) (styled string) \"ഈ ആപ്പ് ഉപയോഗിക്കുന്നതിന് മുമ്പ്, നിങ്ങൾ ഞങ്ങളുടെ <a href=%1$s>ഉപയോക്തൃ ഉടമ്പടി</a>, <a href=%2$s>സ്വകാര്യതാ നയം</a> എന്നിവ വായിക്കുകയും അംഗീകരിക്കുകയും ചെയ്യുക.\" Data:0,160\n      (bn-rIN) (styled string) \"এই অ্যাপটি, ব্যবহার করার আগে আপনাকে আমাদের <a href=%1$s>ব্যবহারকারীর চুক্তি</a> এবং <a href=%2$s>গোপনীয়তা নীতি</a> পড়তে ও রাজি হতে হবে।\" Data:0,135\n      (en-rIN) (styled string) \"Before using this app, read and agree to our <a href=%1$s>User Agreement</a> and <a href=%2$s>Privacy Policy</a>.\" Data:0,112\n      (kn-rIN) (styled string) \"ಈ ಆ್ಯಪ್‌ ಬಳಸುವ ಮುನ್ನ, ನಮ್ಮ <a href=%1$s>ಬಳಕೆದಾರ ಒಪ್ಪಂದ</a> ಮತ್ತು <a href=%2$s>ಗೌಪ್ಯತೆ ನೀತಿ</a>ಗಳನ್ನು ಓದಿ, ಸಮ್ಮತಿಸಿ.\" Data:0,114\n      (mr-rIN) (styled string) \" वापरण्यापूर्वी, आपण आमचे <a href=%1$s> वापरकर्ता करार </a> आणि <a href=%2$s> गोपनीयता धोरण वाचणे आणि त्यास सहमती देणे आवश्यक आहे</a>.\" Data:0,133\n      (or-rIN) (styled string) \"ଏହି ଆପ୍ ବ୍ୟବହାର କରିବା ପୂର୍ବରୁ, ଆପଣ ଆମର <a href=%1$s>ଉପଭୋକ୍ତା ଚୁକ୍ତି</a> ଏବଂ <a href=%2$s>ଗୋପନୀୟତା ନୀତି</a> ପଢ଼ି ସହମତ ହୁଅନ୍ତୁ।\" Data:0,124\n      (ur-rIN) (styled string) \"اس ایپ کا استعمال کرنے سے پہلے، ہمارے <a href=%1$s>صارف معاہدہ</a> اور <a href=%2$s>رازداری پالیسی</a> سے اتفاق کریں۔\" Data:0,116\n      (as-rIN) (styled string) \"এই এপটো ব্যৱহাৰৰ পূৰ্বে, আমাৰ <a href=%1$s>ব্যৱহাৰকাৰী চুক্তি</a> আৰু <a href=%2$s>গোপনীয়তাৰ নীতি</a> পঢ়ক আৰু সন্মত হওক।\" Data:0,120\n      (gu-rIN) (styled string) \"આ એપનો ઉપયોગ કરતા પહેલાં, અમારો <a href=%1$s>ઉપયોગકર્તા કરાર</a> અને <a href=%2$s>પ્રાઇવસી પોલિસી</a> વાંચી અને તેની સાથે સંમત થાઓ.\" Data:0,130\n      (ne-rNP) (styled string) \"यो एप प्रयोग गर्न अघि तपाईंले हाम्रो <a href=%1$s>प्रयोगकर्ता सम्झौता</a> र <a href=%2$s>गोपनीयता नीति</a>पढेको र यसमा सहमत हुनुपर्छ\" Data:0,131\n      (pt-rBR) (styled string) \"Antes de usar este app, leia e aceite o nosso <a href=%1$s>Contrato do Usuário</a> e a <a href=%2$s>Política de Privacidade</a>.\" Data:0,127\n      (fa-rIR) (styled string) \"پیش از استفاده از این برنامه، <a href=%1$s>توافق‌نامه کاربر</a> و <a href=%2$s>سیاست حفظ حریم خصوصی</a> ما را خوانده و بپذیرید.\" Data:0,126\n      (gl-rES) (styled string) \"Antes de usar esta aplicación, le e acepta o noso <a href=%1$s>Acordo do Usuario</a> e a nosa <a href=%2$s>Política de privacidade</a>.\" Data:0,134\n      (eu-rES) (styled string) \"Aplikazio hau erabili baino lehen, irakurri eta onartu gure <a href=%1$s>Erabiltzailearen akordioa</a> eta <a href=%2$s>Pribatutasun politika</a>.\" Data:0,145\n      (es-rUS) (styled string) \"Antes de usar esta aplicación, lea y acepte nuestro <a href=%1$s> Acuerdo de usuario </a> y nuestra <a href=%2$s> Política de privacidad </a>.\" Data:0,141\n      (mt-rMT) (styled string) \"Qabel tuża din l-app, aqra u aqbel mal-<a href=%1$s>Ftehim tal-Utent</a> ul-<a href=%2$s>Politika tal-Privatezza</a> tagħna.\" Data:0,123\n      (pt-rPT) (styled string) \"Antes de utilizar esta aplicação, leia e aceite o nosso <a href=%1$s>Contrato do Utilizador</a> e a <a href=%2$s>Política de Privacidade</a>.\" Data:0,140\n      (en-rAU) (styled string) \"Before using this app, read and agree to our <a href=%1$s>User Agreement</a> and <a href=%2$s>Privacy Policy</a>.\" Data:0,112\n      (zh-rTW) (styled string) \"請您閱讀並同意<a href=%1$s>《用戶協議》</a>與<a href=%2$s>《隱私政策》</a>。\" Data:0,54\n      (ms-rMY) (styled string) \"Sebelum menggunakan apl ini, baca dan bersetuju dengan <a href=%1$s>Perjanjian Pengguna</a> dan <a href=%2$s>Dasar Privasi</a> kami.\" Data:0,131\n      (az-rAZ) (styled string) \"Bu tətbiqi istifadə etməzdən əvvəl <a href=%1$s>İstifadəçi Sazişi</a> və <a href=%2$s>Gizlilik Siyasəti</a> sazişlərimizi oxuyun və qəbul edin.\" Data:0,142\n      (kk-rKZ) (styled string) \"Осы қолданбаны пайдалану алдында, біздің <a href=%1$s>Пайдаланушы Келісімімізді</a> және <a href=%2$s>Құпиялылық Саясатымызды</a> оқып, келісу керексіз.\" Data:0,151\n      (uz-rUZ) (styled string) \"Ushbu ilovadan foydalanishdan oldin bizning <a href=%1$s>Foydalanuvchi Shartnomasi</a> va <a href=%2$s>Maxfiylik Siyosati</a> bilan tanishib chiqing va unga rozilik bildiring.\" Data:0,174\n    resource 0x7f110251 string/permission_purpose_miui12_system\n      () \"Welcome to Calculator! This app combines the features of a regular calculator with multiple converters and lifestyle features.",
+      "tr": "Hesaplayıcı'ya hoş geldiniz! Bu uygulama birden fazla dönüştürücü ve yaşam tarzı özellikleri ile düzenli hesaplayıcının özelliklerini birleştirir."
+    },
+    "permission_remove_desc_miui12": {
+      "en": "Allow this app to connect to the internet and grant the optional permissions to be able to use all its features.",
+      "tr": "Bu uygulamanın internete bağlanmasına ve tüm özelliklerini kullanabilmesi için isteğe bağlı izinler vermesine izin ver."
+    },
+    "permission_title_miui12": {
+      "en": "Attention",
+      "tr": "Uyarı"
+    },
+    "piDesc": {
+      "en": "pi",
+      "tr": "pi"
+    },
+    "plusDesc": {
+      "en": "plus",
+      "tr": "toplama"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "powerDesc": {
+      "en": "power",
+      "tr": "güç"
+    },
+    "preference_about_calculator": {
+      "en": "About Calculator",
+      "tr": "Hesaplayıcı hakkında"
+    },
+    "preference_alert_follow_qq_group": {
+      "en": "Copy and paste into QQ to feedback",
+      "tr": "Geribildirimde bulunmak için verileri kopyalayın ve QQ uygulamasına yapıştırın"
+    },
+    "preference_alert_follow_wechat": {
+      "en": "Copy and paste into WeChat to follow",
+      "tr": "Takip etmek için kopyalayın ve WeChat'e yapıştırın"
+    },
+    "preference_alert_follow_wechat_button": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "preference_check_update_summary_current_version": {
+      "en": "Current version: %s",
+      "tr": "Mevcut sürüm: %s"
+    },
+    "preference_check_update_summary_new_version": {
+      "en": "Update available: %s",
+      "tr": "Kullanılabilir güncelleme: %s"
+    },
+    "preference_check_update_title": {
+      "en": "Check for updates",
+      "tr": "Güncellemeleri kontrol et"
+    },
+    "preference_copied": {
+      "en": "\"%1$s\" copied to clipboard.",
+      "tr": "\"%1$s\" panoya kopyalandı."
+    },
+    "preference_feedback_title": {
+      "en": "FAQ",
+      "tr": "SSS"
+    },
+    "preference_follow_qq_group": {
+      "en": "QQ Group:523274279",
+      "tr": "QQ Grubu: 523274279"
+    },
+    "preference_get_device_address": {
+      "en": "Access location",
+      "tr": "Konuma eriş"
+    },
+    "preference_get_local_tax_info": {
+      "en": "For providing relevant info about loans and taxes",
+      "tr": "Krediler ve vergilerle ilgili bilgileri sağlamak için"
+    },
+    "preference_has_allowed": {
+      "en": "Granted",
+      "tr": "İzin verildi"
+    },
+    "preference_not_allowance": {
+      "en": "Not granted",
+      "tr": "İzin verilmedi"
+    },
+    "preference_percentage": {
+      "en": "Percent addition and subtraction",
+      "tr": "Yüzde toplama ve çıkarma"
+    },
+    "preference_percentage_numericalvalue": {
+      "en": "By value",
+      "tr": "Değere göre"
+    },
+    "preference_percentage_numericalvalue_comments": {
+      "en": "Convert the percentage to a decimal, then add or subtract",
+      "tr": "Yüzdeliği ondalığa dönüştürün, ardından toplayın veya çıkarın"
+    },
+    "preference_percentage_proportion": {
+      "en": "By ratio",
+      "tr": "Orana göre"
+    },
+    "preference_percentage_proportion_comments": {
+      "en": "Apply the percentage to the previous result first, then add or subtract — perfect for discounts",
+      "tr": "Yüzdeyi önce önceki sonuca uygulayın, sonra ekleyin veya çıkarın — indirimler için mükemmel"
+    },
+    "preference_percentage_proportion_discount_comments": {
+      "en": "Multiply the percentage by the previous result first, then add or subtract — commonly used for discount calculations",
+      "tr": "Yüzdeyi önce önceki sonuca uygulayın, sonra ekleyin veya çıkarın — indirimler için mükemmel"
+    },
+    "preference_permission_info": {
+      "en": "Permissions details",
+      "tr": "İzin ayrıntıları"
+    },
+    "preference_privacy_setting": {
+      "en": "Privacy",
+      "tr": "Gizlilik"
+    },
+    "preference_privacy_title": {
+      "en": "Privacy Policy",
+      "tr": "Gizlilik Politikası"
+    },
+    "preference_settings": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "preference_use_degress_summary": {
+      "en": "Substitute radians with angles in trigonometric functions",
+      "tr": "Trigonometrik fonksiyonlarda radyanları açılarla temsil et"
+    },
+    "preference_use_degress_title": {
+      "en": "Use angles",
+      "tr": "Açıları kullan"
+    },
+    "preference_use_voice_summary": {
+      "en": "Turn on to use speech output during calculations",
+      "tr": "Hesaplamalar sırasında konuşma çıktısını kullanmak için açın"
+    },
+    "preference_use_voice_title": {
+      "en": "Speech output",
+      "tr": "Konuşma çıktısı"
+    },
+    "preference_user_feedback_title": {
+      "en": "Feedback",
+      "tr": "Geribildirim"
+    },
+    "preference_view_privacy_title": {
+      "en": "View Privacy Policy",
+      "tr": "Gizlilik Politikasını görüntüle"
+    },
+    "privacy_dialog_title": {
+      "en": "Privacy",
+      "tr": "Gizlilik"
+    },
+    "privacy_revoke_error": {
+      "en": "Couldn't withdraw. Try again.",
+      "tr": "Geri çekilemedi. Tekrar deneyin."
+    },
+    "privacy_revoke_progress": {
+      "en": "Withdrawing…",
+      "tr": "Geri çekiliyor…"
+    },
+    "privacy_switch": {
+      "en": "Withdrawal of consent",
+      "tr": "İznin geri çekilmesi"
+    },
+    "pull_to_refresh": {
+      "en": "Pull down to view history",
+      "tr": "Geçmişi görüntülemek için aşağı doğru çekin"
+    },
+    "radDesc": {
+      "en": "Radian",
+      "tr": "Radyan"
+    },
+    "rate_number_first_house": {
+      "en": "First property %1$s factor rate (%2$s)",
+      "tr": "İlk emlak %1$s faktör oranı (%2$s)"
+    },
+    "rate_number_second_house": {
+      "en": "Second property %1$s factor rate (%2$s)",
+      "tr": "İkinci emlak %1$s faktör oranı (%2$s)"
+    },
+    "re_compute": {
+      "en": "Recalculate",
+      "tr": "Yeniden hesapla"
+    },
+    "reciprocalDesc": {
+      "en": "Reciprocal",
+      "tr": "Ters"
+    },
+    "relationship": {
+      "en": "Relationship",
+      "tr": "İlişki"
+    },
+    "release_to_refresh": {
+      "en": "Release to view history",
+      "tr": "Geçmişi görüntülemek için bırakın"
+    },
+    "reverceDesc": {
+      "en": "arc",
+      "tr": "kavis"
+    },
+    "rightParenDesc": {
+      "en": "right parenthesis",
+      "tr": "sağ parantez"
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "secondFunctionDesc": {
+      "en": "Switch to the second function",
+      "tr": "İkinci işleve geç"
+    },
+    "send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "settingsDesc": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "sinDesc": {
+      "en": "sine",
+      "tr": "sinüs"
+    },
+    "sqrtDesc": {
+      "en": "square root",
+      "tr": "kare kök"
+    },
+    "statistic_label_balance": {
+      "en": "Balance",
+      "tr": "Bakiye"
+    },
+    "statistic_label_interest": {
+      "en": "Interest",
+      "tr": "Faiz"
+    },
+    "statistic_label_month": {
+      "en": "Month",
+      "tr": "Ay"
+    },
+    "statistic_label_monthly": {
+      "en": "Monthly",
+      "tr": "Aylık"
+    },
+    "statistic_label_yearly": {
+      "en": "Yearly",
+      "tr": "Yıllık"
+    },
+    "statistic_year": {
+      "en": "Year %d",
+      "tr": "Yıl %d"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "suggest_weight": {
+      "en": "Suggested weight (kg)",
+      "tr": "Önerilen ağırlık (kg)"
+    },
+    "summary_collapsed_preference_list": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "super_fat": {
+      "en": "Obese",
+      "tr": "Obez"
+    },
+    "support_elder": {
+      "en": "Support for the elderly",
+      "tr": "Yaşlıya destek"
+    },
+    "switchDesc": {
+      "en": "Switch",
+      "tr": "Değiştir"
+    },
+    "tab_title_calculator": {
+      "en": "Calculator",
+      "tr": "Hesaplayıcı"
+    },
+    "tab_title_convert": {
+      "en": "Converter",
+      "tr": "Dönüştürücü"
+    },
+    "tanDesc": {
+      "en": "tangent",
+      "tr": "tanjant"
+    },
+    "tax_accumulation_fund": {
+      "en": "Accumulation fund",
+      "tr": "Birikim fonu"
+    },
+    "tax_annual_bonus_hint": {
+      "en": "Enter your bonus before tax",
+      "tr": "Vergi öncesi ikramiye miktarınızı girin"
+    },
+    "tax_annual_bonus_number": {
+      "en": "Bonus (CNY)",
+      "tr": "İkramiye (CNY)"
+    },
+    "tax_birth": {
+      "en": "Birth",
+      "tr": "Doğum"
+    },
+    "tax_bonus_error": {
+      "en": "Enter correct bonus amount",
+      "tr": "Doğru ikramiye miktarı girin"
+    },
+    "tax_city_error": {
+      "en": "Enter correct city",
+      "tr": "Doğru şehiri girin"
+    },
+    "tax_city_located": {
+      "en": "Current location",
+      "tr": "Mevcut konum"
+    },
+    "tax_city_picker": {
+      "en": "City",
+      "tr": "Şehir"
+    },
+    "tax_credit_monthly_salary": {
+      "en": "Monthly salary",
+      "tr": "Aylık maaş"
+    },
+    "tax_credit_pretax_income": {
+      "en": "Pretax income (CNY)",
+      "tr": "Vergi öncesi gelir (CNY)"
+    },
+    "tax_detail": {
+      "en": "Tax details",
+      "tr": "Vergi ayrıntıları"
+    },
+    "tax_detail_amount": {
+      "en": "Tax amount",
+      "tr": "Vergi miktarı"
+    },
+    "tax_detail_rate": {
+      "en": "Tax rate",
+      "tr": "Vergi oranı"
+    },
+    "tax_detail_take_off": {
+      "en": "Deduction",
+      "tr": "Kesinti"
+    },
+    "tax_detail_tax_payed": {
+      "en": "Amount paid",
+      "tr": "Ödenen miktar"
+    },
+    "tax_endowment": {
+      "en": "Retirement fund",
+      "tr": "Emeklilik fonu"
+    },
+    "tax_fixed_salary_hint": {
+      "en": "Enter your income before tax",
+      "tr": "Vergi öncesi gelir miktarınızı girin"
+    },
+    "tax_income_annual_bonus_list": {
+      "en": "Annual bonuses",
+      "tr": "Yıllık ikramiyeler"
+    },
+    "tax_income_error": {
+      "en": "Enter correct income amount",
+      "tr": "Doğru gelir miktarı girin"
+    },
+    "tax_income_type_annual_bonus": {
+      "en": "Annual bonus",
+      "tr": "Yıllık ikramiye"
+    },
+    "tax_individual_income_tax_result": {
+      "en": "Results",
+      "tr": "Sonuçlar"
+    },
+    "tax_injury": {
+      "en": "Injury",
+      "tr": "Sakatlık"
+    },
+    "tax_insurance_and_fund": {
+      "en": "Insurance",
+      "tr": "Sigorta"
+    },
+    "tax_insurance_and_fund_detail": {
+      "en": "Insurance details",
+      "tr": "Sigorta ayrıntıları"
+    },
+    "tax_location": {
+      "en": "Location",
+      "tr": "Konum"
+    },
+    "tax_medical": {
+      "en": "Medical",
+      "tr": "Tıp"
+    },
+    "tax_param_error": {
+      "en": "Enter correct insurance rates",
+      "tr": "Doğru sigorta oranları girin"
+    },
+    "tax_payment_period": {
+      "en": "Number of payments",
+      "tr": "Ödeme sayısı"
+    },
+    "tax_rate_provider_east_money": {
+      "en": "Calculated according to the new tax regulations. Data is provided by East Money.",
+      "tr": "Yeni vergi yönetmeliklerine göre hesaplanmıştır. Veriler, East Money tarafından sağlanmıştır."
+    },
+    "tax_result_real_get": {
+      "en": "After tax",
+      "tr": "Vergiden sonra"
+    },
+    "tax_unemployment": {
+      "en": "Unemployment",
+      "tr": "İşsizlik"
+    },
+    "tenure_year_month": {
+      "en": "%1$s and %2$s",
+      "tr": "%1$s ve %2$s"
+    },
+    "the_anniversary_of_lifting_martial_law": {
+      "en": "Anniversary of Lifting Martial Law",
+      "tr": "Sıkıyönetim Kanunun Yıldönümü"
+    },
+    "the_anti_aggression_day": {
+      "en": "Anti-Aggression Day",
+      "tr": "Saldırganlık Karşıtı Günü"
+    },
+    "the_arbor_day": {
+      "en": "Arbor Day",
+      "tr": "Ağaç Dikme Günü"
+    },
+    "the_armed_forces_day": {
+      "en": "Armed Forces Day",
+      "tr": "Silahlı Kuvvetler Günü"
+    },
+    "the_armys_day": {
+      "en": "PLA Day",
+      "tr": "PLA Günü"
+    },
+    "the_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_chinese_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_christmas_day": {
+      "en": "Christmas",
+      "tr": "Noel"
+    },
+    "the_double_ninth_festival": {
+      "en": "Double Ninth Festival",
+      "tr": "Çift Dokuzuncu Festivali"
+    },
+    "the_dragon_boat_festival": {
+      "en": "Dragon Boat Festival",
+      "tr": "Ejderha Botu Festivali"
+    },
+    "the_easter_day": {
+      "en": "Easter",
+      "tr": "Paskalya"
+    },
+    "the_eve_of_the_spring_festival": {
+      "en": "Eve of Chinese New Year",
+      "tr": "Çin Yeni Yılı Arifesi"
+    },
+    "the_fifth_day": {
+      "en": "Fifth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Beşinci Günü"
+    },
+    "the_fools_day": {
+      "en": "April Fool's Day",
+      "tr": "1 Nisan Şaka Günü"
+    },
+    "the_forth_day": {
+      "en": "Fourth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Dördüncü Günü"
+    },
+    "the_hksar_establishment_day": {
+      "en": "Hong Kong SAR Establishment Day",
+      "tr": "Hong Kong SAR Kuruluş Günü"
+    },
+    "the_international_womens_day": {
+      "en": "Women's Day",
+      "tr": "Kadınlar Günü"
+    },
+    "the_laba_festival": {
+      "en": "Laba Festival",
+      "tr": "Laba Festivali"
+    },
+    "the_labour_day": {
+      "en": "Labor Day",
+      "tr": "İşçi Bayramı"
+    },
+    "the_lantern_festival": {
+      "en": "Lantern Festival",
+      "tr": "Fener Festivali"
+    },
+    "the_mid_autumn_festival": {
+      "en": "Mid-Autumn Festival",
+      "tr": "Ay Festivali"
+    },
+    "the_national_day": {
+      "en": "National Day",
+      "tr": "Ulusal Gün"
+    },
+    "the_national_father_day": {
+      "en": "Sun Yat-sen's Birthday",
+      "tr": "Sun Yat-sen'in Doğum Günü"
+    },
+    "the_new_years_day": {
+      "en": "New Year",
+      "tr": "Yeni Yıl"
+    },
+    "the_night_of_sevens": {
+      "en": "Qixi Festival",
+      "tr": "Qixi Festivali"
+    },
+    "the_partys_day": {
+      "en": "CPC Day",
+      "tr": "TBM Günü"
+    },
+    "the_peace_day": {
+      "en": "Remembrance Day",
+      "tr": "Anma Günü"
+    },
+    "the_retrocession_day": {
+      "en": "Retrocession Day",
+      "tr": "Gerileme Günü"
+    },
+    "the_second_day": {
+      "en": "Second day of Chinese New Year",
+      "tr": "Çin Yeni Yılının İkinci Günü"
+    },
+    "the_seventh_day": {
+      "en": "Seventh day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Yedinci Günü"
+    },
+    "the_sixth_day": {
+      "en": "Sixth day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Altıncı Günü"
+    },
+    "the_spirit_festival": {
+      "en": "Ghost Festival",
+      "tr": "Hayalet Festivali"
+    },
+    "the_spring_festival": {
+      "en": "Chinese New Year",
+      "tr": "Çin Yeni Yılı"
+    },
+    "the_teachers_day": {
+      "en": "Teachers' Day",
+      "tr": "Öğretmenler Günü"
+    },
+    "the_third_day": {
+      "en": "Third day of Chinese New Year",
+      "tr": "Çin Yeni Yılının Üçüncü Günü"
+    },
+    "the_tw_childrens_day": {
+      "en": "Children's Day",
+      "tr": "Çocuk Bayramı"
+    },
+    "the_tw_youth_day": {
+      "en": "Youth Day",
+      "tr": "Gençlik Günü"
+    },
+    "the_united_nations_day": {
+      "en": "United Nations Day",
+      "tr": "Birleşmiş Milletler günü"
+    },
+    "the_valentines_day": {
+      "en": "Valentine's Day",
+      "tr": "Sevgililer Günü"
+    },
+    "the_water_lantern_festival": {
+      "en": "Water Lantern Festival",
+      "tr": "Su Feneri Festivali"
+    },
+    "thin": {
+      "en": "Underweight",
+      "tr": "Zayıf"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": "Zamanı ayarla"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "turn_on_location_permission_prompt": {
+      "en": "Location permissions are off",
+      "tr": "Konum izinleri kapalı"
+    },
+    "uninstall_warning_content": {
+      "en": "Calculator is a system app. You won't be able to use its basic functionality, as well as convert currencies and measurement units, calculate mortgage repayments, or use other features after you uninstall it.",
+      "tr": "Hesaplayıcı, bir sistem uygulamasıdır. Kaldırdıktan sonra, para birimlerini ve ölçü birimlerini çevirmek, kredi geri ödemelerini hesaplamak ve diğer özellikleri kullanmak gibi temel işlevleri kullanamayacaksınız."
+    },
+    "uninstall_warning_title": {
+      "en": "Uninstall Calculator?",
+      "tr": "Hesaplayıcı kaldırılsın mı?"
+    },
+    "unit_data_display_area_acre": {
+      "en": "Acre",
+      "tr": "Akre"
+    },
+    "unit_data_display_area_are": {
+      "en": "Are",
+      "tr": "Ar"
+    },
+    "unit_data_display_area_ha": {
+      "en": "Hectare",
+      "tr": "Hektar"
+    },
+    "unit_data_display_area_mu": {
+      "en": "Mu",
+      "tr": "Mu"
+    },
+    "unit_data_display_area_qing": {
+      "en": "Qing",
+      "tr": "Qing"
+    },
+    "unit_data_display_area_sq.chi": {
+      "en": "Square chi",
+      "tr": "Chikare"
+    },
+    "unit_data_display_area_sq.cm": {
+      "en": "Square centimeter",
+      "tr": "Santimetre kare"
+    },
+    "unit_data_display_area_sq.cun": {
+      "en": "Square cun",
+      "tr": "Cun kare"
+    },
+    "unit_data_display_area_sq.dm": {
+      "en": "Square decimeter",
+      "tr": "Desimetre kare"
+    },
+    "unit_data_display_area_sq.ft": {
+      "en": "Square foot",
+      "tr": "Adım kare"
+    },
+    "unit_data_display_area_sq.gongli": {
+      "en": "Square kilometer",
+      "tr": "Kilometre kare"
+    },
+    "unit_data_display_area_sq.in": {
+      "en": "Square inch",
+      "tr": "İnç kare"
+    },
+    "unit_data_display_area_sq.km": {
+      "en": "Square kilometer",
+      "tr": "Kilometre kare"
+    },
+    "unit_data_display_area_sq.m": {
+      "en": "Square meter",
+      "tr": "Metre kare"
+    },
+    "unit_data_display_area_sq.mi": {
+      "en": "Square mile",
+      "tr": "Mil kare"
+    },
+    "unit_data_display_area_sq.mm": {
+      "en": "Square millimeter",
+      "tr": "Milimetre kare"
+    },
+    "unit_data_display_area_sq.rd": {
+      "en": "Square rod",
+      "tr": "Rodkare"
+    },
+    "unit_data_display_area_sq.um": {
+      "en": "Square micron",
+      "tr": "Mikron kare"
+    },
+    "unit_data_display_area_sq.yd": {
+      "en": "Square yard",
+      "tr": "Yard kare"
+    },
+    "unit_data_display_currency_aed": {
+      "en": "United Arab Emirates dirham",
+      "tr": "Birleşik Arap Emirlikleri dirhemi"
+    },
+    "unit_data_display_currency_afn": {
+      "en": "Afghan afghani",
+      "tr": "Afgan Afganisi"
+    },
+    "unit_data_display_currency_ars": {
+      "en": "Argentine peso",
+      "tr": "Arjantin pezosu"
+    },
+    "unit_data_display_currency_aud": {
+      "en": "Australian dollar",
+      "tr": "Avustralya doları"
+    },
+    "unit_data_display_currency_azn": {
+      "en": "Azerbaijani manat",
+      "tr": "Azerbaycan Manatı"
+    },
+    "unit_data_display_currency_bbd": {
+      "en": "Barbadian dollar",
+      "tr": "Barbados Doları"
+    },
+    "unit_data_display_currency_bdt": {
+      "en": "Bangladeshi taka",
+      "tr": "Bangladeş takası"
+    },
+    "unit_data_display_currency_bgn": {
+      "en": "Bulgarian lev",
+      "tr": "Bulgar levası"
+    },
+    "unit_data_display_currency_bhd": {
+      "en": "Bahraini dinar",
+      "tr": "Bahreyn dinarı"
+    },
+    "unit_data_display_currency_bmd": {
+      "en": "Bermudian dollar",
+      "tr": "Bermuda Doları"
+    },
+    "unit_data_display_currency_bnd": {
+      "en": "Brunei dollar",
+      "tr": "Brunei doları"
+    },
+    "unit_data_display_currency_bob": {
+      "en": "Bolivian boliviano",
+      "tr": "Bolivya Bolivianosu"
+    },
+    "unit_data_display_currency_brl": {
+      "en": "Brazilian real",
+      "tr": "Brezilya reali"
+    },
+    "unit_data_display_currency_bsd": {
+      "en": "Bahamian dollar",
+      "tr": "Bahama Doları"
+    },
+    "unit_data_display_currency_btn": {
+      "en": "Bhutanese ngultrum",
+      "tr": "Butan ngultrum"
+    },
+    "unit_data_display_currency_bwp": {
+      "en": "Botswana pula",
+      "tr": "Botsvana Pulası"
+    },
+    "unit_data_display_currency_byn": {
+      "en": "Belarusian ruble",
+      "tr": "Beyaz Rusya rublesi"
+    },
+    "unit_data_display_currency_cad": {
+      "en": "Canadian dollar",
+      "tr": "Kanada doları"
+    },
+    "unit_data_display_currency_cdf": {
+      "en": "Congolese franc",
+      "tr": "Kongo Frangı"
+    },
+    "unit_data_display_currency_chf": {
+      "en": "Swiss franc",
+      "tr": "İsviçre frangı"
+    },
+    "unit_data_display_currency_clp": {
+      "en": "Chilean peso",
+      "tr": "Şili pezosu"
+    },
+    "unit_data_display_currency_cnh": {
+      "en": "Offshore RMB",
+      "tr": "Ofşor RMB"
+    },
+    "unit_data_display_currency_cny": {
+      "en": "Chinese yuan",
+      "tr": "Çin yuanı"
+    },
+    "unit_data_display_currency_cop": {
+      "en": "Colombian peso",
+      "tr": "Kolombiya pezosu"
+    },
+    "unit_data_display_currency_crc": {
+      "en": "Costa Rican colón",
+      "tr": "Kosta Rika kolonu"
+    },
+    "unit_data_display_currency_cup": {
+      "en": "Cuban peso",
+      "tr": "Küba Pezosu"
+    },
+    "unit_data_display_currency_czk": {
+      "en": "Czech koruna",
+      "tr": "Çek korunası"
+    },
+    "unit_data_display_currency_dkk": {
+      "en": "Danish krone",
+      "tr": "Danimarka kronu"
+    },
+    "unit_data_display_currency_dzd": {
+      "en": "Algerian dinar",
+      "tr": "Cezayir dinarı"
+    },
+    "unit_data_display_currency_egp": {
+      "en": "Egyptian pound",
+      "tr": "Mısır poundu"
+    },
+    "unit_data_display_currency_etb": {
+      "en": "Ethiopian birr",
+      "tr": "Etiyopya Birri"
+    },
+    "unit_data_display_currency_eur": {
+      "en": "Euro",
+      "tr": "Avro"
+    },
+    "unit_data_display_currency_fjd": {
+      "en": "Fijian dollar",
+      "tr": "Fiji Doları"
+    },
+    "unit_data_display_currency_gbp": {
+      "en": "British pound",
+      "tr": "İngiliz sterlini"
+    },
+    "unit_data_display_currency_gel": {
+      "en": "Georgian lari",
+      "tr": "Gürcistan Larisi"
+    },
+    "unit_data_display_currency_ghs": {
+      "en": "Ghanaian cedi",
+      "tr": "Gana Cedisi"
+    },
+    "unit_data_display_currency_gnf": {
+      "en": "Guinean franc",
+      "tr": "Gine Frangı"
+    },
+    "unit_data_display_currency_hkd": {
+      "en": "Hong Kong dollar",
+      "tr": "Hong Kong doları"
+    },
+    "unit_data_display_currency_hrk": {
+      "en": "Croatian kuna",
+      "tr": "Hırvat kunası"
+    },
+    "unit_data_display_currency_huf": {
+      "en": "Hungarian forint",
+      "tr": "Macar forinti"
+    },
+    "unit_data_display_currency_idr": {
+      "en": "Indonesian rupiah",
+      "tr": "Endonezya rupisi"
+    },
+    "unit_data_display_currency_ils": {
+      "en": "Israeli new shekel",
+      "tr": "Yeni İsrail şekeli"
+    },
+    "unit_data_display_currency_inr": {
+      "en": "Indian rupee",
+      "tr": "Hint rupisi"
+    },
+    "unit_data_display_currency_iqd": {
+      "en": "Iraqi dinar",
+      "tr": "Irak dinarı"
+    },
+    "unit_data_display_currency_irr": {
+      "en": "Iranian rial",
+      "tr": "İran Riyali"
+    },
+    "unit_data_display_currency_isk": {
+      "en": "Icelandic króna",
+      "tr": "İzlanda kronası"
+    },
+    "unit_data_display_currency_jep": {
+      "en": "Jersey pound",
+      "tr": "Jersey Poundu"
+    },
+    "unit_data_display_currency_jmd": {
+      "en": "Jamaican dollar",
+      "tr": "Jamaika Doları"
+    },
+    "unit_data_display_currency_jod": {
+      "en": "Jordanian dinar",
+      "tr": "Ürdün dinarı"
+    },
+    "unit_data_display_currency_jpy": {
+      "en": "Japanese yen",
+      "tr": "Japon yeni"
+    },
+    "unit_data_display_currency_kes": {
+      "en": "Kenyan shilling",
+      "tr": "Kenya şilini"
+    },
+    "unit_data_display_currency_kgs": {
+      "en": "Kyrgyzstani som",
+      "tr": "Kırgızistan Somu"
+    },
+    "unit_data_display_currency_khr": {
+      "en": "Cambodian riel",
+      "tr": "Kamboçya rieli"
+    },
+    "unit_data_display_currency_kpw": {
+      "en": "North Korean won",
+      "tr": "Kuzey Kore Wonu"
+    },
+    "unit_data_display_currency_krw": {
+      "en": "South Korean won",
+      "tr": "Güney Kore wonu"
+    },
+    "unit_data_display_currency_kwd": {
+      "en": "Kuwaiti dinar",
+      "tr": "Kuveyt dinarı"
+    },
+    "unit_data_display_currency_kzt": {
+      "en": "Kazakhstani tenge",
+      "tr": "Kazakistan Tengesi"
+    },
+    "unit_data_display_currency_lak": {
+      "en": "Lao kip",
+      "tr": "Laos kipi"
+    },
+    "unit_data_display_currency_lbp": {
+      "en": "Lebanese pound",
+      "tr": "Lübnan poundu"
+    },
+    "unit_data_display_currency_lkr": {
+      "en": "Sri Lankan rupee",
+      "tr": "Sri Lanka rupisi"
+    },
+    "unit_data_display_currency_lrd": {
+      "en": "Liberian dollar",
+      "tr": "Liberya doları"
+    },
+    "unit_data_display_currency_lyd": {
+      "en": "Libyan dinar",
+      "tr": "Libya Dinarı"
+    },
+    "unit_data_display_currency_mad": {
+      "en": "Moroccan dirham",
+      "tr": "Fas dirhemi"
+    },
+    "unit_data_display_currency_mdl": {
+      "en": "Moldovan leu",
+      "tr": "Moldova leyi"
+    },
+    "unit_data_display_currency_mmk": {
+      "en": "Burmese kyat",
+      "tr": "Burma kyatı"
+    },
+    "unit_data_display_currency_mnt": {
+      "en": "Mongolian tögrög",
+      "tr": "Moğolistan Tugriki"
+    },
+    "unit_data_display_currency_mop": {
+      "en": "Macanese pataca",
+      "tr": "Macau patakası"
+    },
+    "unit_data_display_currency_mru": {
+      "en": "Mauritanian ouguiya",
+      "tr": "Moritanya Ugiyası"
+    },
+    "unit_data_display_currency_mur": {
+      "en": "Mauritian rupee",
+      "tr": "Mauritis Rupisi"
+    },
+    "unit_data_display_currency_mvr": {
+      "en": "Maldivian rufiyaa",
+      "tr": "Maldiv Rufiyaası"
+    },
+    "unit_data_display_currency_mxn": {
+      "en": "Mexican peso",
+      "tr": "Meksika pezosu"
+    },
+    "unit_data_display_currency_myr": {
+      "en": "Malaysian ringgit",
+      "tr": "Malezya ringgiti"
+    },
+    "unit_data_display_currency_nad": {
+      "en": "Namibian dollar",
+      "tr": "Namibya Doları"
+    },
+    "unit_data_display_currency_ngn": {
+      "en": "Nigerian naira",
+      "tr": "Nijerya Nairası"
+    },
+    "unit_data_display_currency_nok": {
+      "en": "Norwegian krone",
+      "tr": "Norveç kronu"
+    },
+    "unit_data_display_currency_npr": {
+      "en": "Nepalese rupee",
+      "tr": "Nepal Rupisi"
+    },
+    "unit_data_display_currency_nzd": {
+      "en": "New Zealand dollar",
+      "tr": "Yeni Zelanda doları"
+    },
+    "unit_data_display_currency_omr": {
+      "en": "Omani rial",
+      "tr": "Umman riyali"
+    },
+    "unit_data_display_currency_pen": {
+      "en": "Peruvian sol",
+      "tr": "Nuevo Solu"
+    },
+    "unit_data_display_currency_php": {
+      "en": "Philippine peso",
+      "tr": "Filipinler pezosu"
+    },
+    "unit_data_display_currency_pkr": {
+      "en": "Pakistani rupee",
+      "tr": "Pakistan Rupisi"
+    },
+    "unit_data_display_currency_pln": {
+      "en": "Polish złoty",
+      "tr": "Polonya zlotisi"
+    },
+    "unit_data_display_currency_pyg": {
+      "en": "Paraguayan guaraní",
+      "tr": "Paraguay Guaranísi"
+    },
+    "unit_data_display_currency_qar": {
+      "en": "Qatari riyal",
+      "tr": "Katar riyali"
+    },
+    "unit_data_display_currency_ron": {
+      "en": "Romanian leu",
+      "tr": "Romanya leyi"
+    },
+    "unit_data_display_currency_rsd": {
+      "en": "Serbian dinar",
+      "tr": "Sırp dinarı"
+    },
+    "unit_data_display_currency_rub": {
+      "en": "Russian ruble",
+      "tr": "Rus rublesi"
+    },
+    "unit_data_display_currency_sar": {
+      "en": "Saudi riyal",
+      "tr": "Suudi Arabistan riyali"
+    },
+    "unit_data_display_currency_scr": {
+      "en": "Seychellois rupee",
+      "tr": "Seyşeller Rupisi"
+    },
+    "unit_data_display_currency_sdg": {
+      "en": "Sudanese pound",
+      "tr": "Sudan Poundu"
+    },
+    "unit_data_display_currency_sek": {
+      "en": "Swedish krona",
+      "tr": "İsveç kronu"
+    },
+    "unit_data_display_currency_sgd": {
+      "en": "Singapore dollar",
+      "tr": "Singapur doları"
+    },
+    "unit_data_display_currency_syp": {
+      "en": "Syrian pound",
+      "tr": "Suriye lirası"
+    },
+    "unit_data_display_currency_thb": {
+      "en": "Thai baht",
+      "tr": "Tayland bahtı"
+    },
+    "unit_data_display_currency_tmt": {
+      "en": "Turkmenistan manat",
+      "tr": "Turkmenistan Manatı"
+    },
+    "unit_data_display_currency_tnd": {
+      "en": "Tunisian dinar",
+      "tr": "Tunus Dinarı"
+    },
+    "unit_data_display_currency_try": {
+      "en": "Turkish lira",
+      "tr": "Türk lirası"
+    },
+    "unit_data_display_currency_twd": {
+      "en": "New Taiwan dollar",
+      "tr": "Yeni Tayvan doları"
+    },
+    "unit_data_display_currency_tzs": {
+      "en": "Tanzanian shilling",
+      "tr": "Tanzanya şilini"
+    },
+    "unit_data_display_currency_uah": {
+      "en": "Ukrainian hryvnia",
+      "tr": "Ukrayna grivnası"
+    },
+    "unit_data_display_currency_ugx": {
+      "en": "Ugandan shilling",
+      "tr": "Uganda şilini"
+    },
+    "unit_data_display_currency_usd": {
+      "en": "United States dollar",
+      "tr": "Amerikan doları"
+    },
+    "unit_data_display_currency_uyu": {
+      "en": "Uruguayan peso",
+      "tr": "Uruguay Pezosu"
+    },
+    "unit_data_display_currency_uzs": {
+      "en": "Uzbekistani soʻm",
+      "tr": "Özbekistan Somu"
+    },
+    "unit_data_display_currency_ves": {
+      "en": "Venezuelan bolivar",
+      "tr": "Venezuela Bolivarı"
+    },
+    "unit_data_display_currency_vnd": {
+      "en": "Vietnamese đồng",
+      "tr": "Vietnam dongu"
+    },
+    "unit_data_display_currency_yer": {
+      "en": "Yemeni rial",
+      "tr": "Yemen riyali"
+    },
+    "unit_data_display_currency_zar": {
+      "en": "South African rand",
+      "tr": "Güney Afrika randı"
+    },
+    "unit_data_display_currency_zmw": {
+      "en": "Zambian kwacha",
+      "tr": "Zambiya kwachası"
+    },
+    "unit_data_display_length_au": {
+      "en": "Astronomical unit",
+      "tr": "Astoronomik birim"
+    },
+    "unit_data_display_length_chi": {
+      "en": "Chi",
+      "tr": "Chi"
+    },
+    "unit_data_display_length_cm": {
+      "en": "Centimeter",
+      "tr": "Santimetre"
+    },
+    "unit_data_display_length_cun": {
+      "en": "Cun",
+      "tr": "Cun"
+    },
+    "unit_data_display_length_dm": {
+      "en": "Decimeter",
+      "tr": "Desimetre"
+    },
+    "unit_data_display_length_fen": {
+      "en": "Fen",
+      "tr": "Fen"
+    },
+    "unit_data_display_length_fm": {
+      "en": "Fathom",
+      "tr": "Kulaç"
+    },
+    "unit_data_display_length_ft": {
+      "en": "Foot",
+      "tr": "Adım"
+    },
+    "unit_data_display_length_fur": {
+      "en": "Furlong",
+      "tr": "Uzun mesafe"
+    },
+    "unit_data_display_length_gongli": {
+      "en": "Gongli",
+      "tr": "Gongli"
+    },
+    "unit_data_display_length_hao": {
+      "en": "Hao",
+      "tr": "Hao"
+    },
+    "unit_data_display_length_in": {
+      "en": "Inch",
+      "tr": "İnç"
+    },
+    "unit_data_display_length_km": {
+      "en": "Kilometer",
+      "tr": "Kilometre"
+    },
+    "unit_data_display_length_ld": {
+      "en": "Lunar distance",
+      "tr": "Ay uzaklığı"
+    },
+    "unit_data_display_length_li": {
+      "en": "Li",
+      "tr": "Li"
+    },
+    "unit_data_display_length_lii": {
+      "en": "Lii",
+      "tr": "Lii"
+    },
+    "unit_data_display_length_ly": {
+      "en": "Light year",
+      "tr": "Işık yılı"
+    },
+    "unit_data_display_length_m": {
+      "en": "Meter",
+      "tr": "Metre"
+    },
+    "unit_data_display_length_mi": {
+      "en": "Mile",
+      "tr": "Mil"
+    },
+    "unit_data_display_length_mm": {
+      "en": "Millimeter",
+      "tr": "Milimetre"
+    },
+    "unit_data_display_length_nm": {
+      "en": "Nanometer",
+      "tr": "Nanometre"
+    },
+    "unit_data_display_length_nmi": {
+      "en": "Nautical mile",
+      "tr": "Deniz mili"
+    },
+    "unit_data_display_length_pc": {
+      "en": "Parsec",
+      "tr": "Parsek"
+    },
+    "unit_data_display_length_pm": {
+      "en": "Picometer",
+      "tr": "Pikometre"
+    },
+    "unit_data_display_length_um": {
+      "en": "Micrometer",
+      "tr": "Mikrometre"
+    },
+    "unit_data_display_length_yd": {
+      "en": "Yard",
+      "tr": "Yard"
+    },
+    "unit_data_display_length_zhang": {
+      "en": "Zhang",
+      "tr": "Zhang"
+    },
+    "unit_data_display_radix_10": {
+      "en": "Decimal",
+      "tr": "Ondalık"
+    },
+    "unit_data_display_radix_16": {
+      "en": "Hexadecimal",
+      "tr": "Onaltılık"
+    },
+    "unit_data_display_radix_2": {
+      "en": "Binary",
+      "tr": "İkili sayı sistemi"
+    },
+    "unit_data_display_radix_8": {
+      "en": "Octal",
+      "tr": "Sekizli sayı sistemi"
+    },
+    "unit_data_display_temperature_c": {
+      "en": "Celsius",
+      "tr": "Selsius"
+    },
+    "unit_data_display_temperature_f": {
+      "en": "Fahrenheit",
+      "tr": "Fahrenhayt"
+    },
+    "unit_data_display_temperature_k": {
+      "en": "Kelvin",
+      "tr": "Kelvin"
+    },
+    "unit_data_display_temperature_r": {
+      "en": "Rankine",
+      "tr": "Rankin"
+    },
+    "unit_data_display_temperature_re": {
+      "en": "Réaumur",
+      "tr": "Réaumur"
+    },
+    "unit_data_display_time_day": {
+      "en": "Day",
+      "tr": "Gün"
+    },
+    "unit_data_display_time_h": {
+      "en": "Hour",
+      "tr": "Saat"
+    },
+    "unit_data_display_time_min": {
+      "en": "Minute",
+      "tr": "Dakika"
+    },
+    "unit_data_display_time_ms": {
+      "en": "Millisecond",
+      "tr": "Milisaniye"
+    },
+    "unit_data_display_time_ps": {
+      "en": "Picosecond",
+      "tr": "Pikosaniye"
+    },
+    "unit_data_display_time_s": {
+      "en": "Second",
+      "tr": "Saniye"
+    },
+    "unit_data_display_time_us": {
+      "en": "Microsecond",
+      "tr": "Mikrosaniye"
+    },
+    "unit_data_display_time_week": {
+      "en": "Week",
+      "tr": "Hafta"
+    },
+    "unit_data_display_time_yr": {
+      "en": "Year",
+      "tr": "Yıl"
+    },
+    "unit_data_display_velocity_c": {
+      "en": "Lightspeed",
+      "tr": "Işık hızı"
+    },
+    "unit_data_display_velocity_ftps": {
+      "en": "Foot per second",
+      "tr": "Saniye başına adım"
+    },
+    "unit_data_display_velocity_inps": {
+      "en": "Inch per second",
+      "tr": "Saniye başına inç"
+    },
+    "unit_data_display_velocity_kmph": {
+      "en": "Kilometer per hour",
+      "tr": "Saat başına kilometre"
+    },
+    "unit_data_display_velocity_kmps": {
+      "en": "Kilometer per second",
+      "tr": "Kilometre başına saniye"
+    },
+    "unit_data_display_velocity_mach": {
+      "en": "Mach",
+      "tr": "Mach"
+    },
+    "unit_data_display_velocity_mileph": {
+      "en": "Mile per hour",
+      "tr": "Saat başına mil"
+    },
+    "unit_data_display_velocity_mps": {
+      "en": "Meter per second",
+      "tr": "Metre başına saniye"
+    },
+    "unit_data_display_velocity_nmiph": {
+      "en": "Knot",
+      "tr": "Knot"
+    },
+    "unit_data_display_volume_cl": {
+      "en": "Centiliter",
+      "tr": "Santilitre"
+    },
+    "unit_data_display_volume_cu.af": {
+      "en": "Acre-foot",
+      "tr": "Dönüm-adım"
+    },
+    "unit_data_display_volume_cu.cm": {
+      "en": "Cubic centimeter",
+      "tr": "Santimetreküp"
+    },
+    "unit_data_display_volume_cu.dm": {
+      "en": "Cubic decimeter",
+      "tr": "Desimetreküp"
+    },
+    "unit_data_display_volume_cu.ft": {
+      "en": "Cubic foot",
+      "tr": "Adım küp"
+    },
+    "unit_data_display_volume_cu.in": {
+      "en": "Cubic inch",
+      "tr": "İnç küp"
+    },
+    "unit_data_display_volume_cu.m": {
+      "en": "Cubic meter",
+      "tr": "Metreküp"
+    },
+    "unit_data_display_volume_cu.mm": {
+      "en": "Cubic millimeter",
+      "tr": "Milimetreküp"
+    },
+    "unit_data_display_volume_cu.um": {
+      "en": "Cubic micron",
+      "tr": "Mikronküp"
+    },
+    "unit_data_display_volume_cu.yd": {
+      "en": "Cubic yard",
+      "tr": "Yard küp"
+    },
+    "unit_data_display_volume_dl": {
+      "en": "Deciliter",
+      "tr": "Desilitre"
+    },
+    "unit_data_display_volume_hl": {
+      "en": "Hectoliter",
+      "tr": "Hektolitre"
+    },
+    "unit_data_display_volume_l": {
+      "en": "Liter",
+      "tr": "Litre"
+    },
+    "unit_data_display_volume_ml": {
+      "en": "Milliliter",
+      "tr": "Mililitre"
+    },
+    "unit_data_display_weight_ct": {
+      "en": "Carat",
+      "tr": "Karat"
+    },
+    "unit_data_display_weight_dan": {
+      "en": "Dan",
+      "tr": "Dan"
+    },
+    "unit_data_display_weight_dr": {
+      "en": "Dram",
+      "tr": "Dram"
+    },
+    "unit_data_display_weight_g": {
+      "en": "Gram",
+      "tr": "Gram"
+    },
+    "unit_data_display_weight_gr": {
+      "en": "Grain",
+      "tr": "Tanecik"
+    },
+    "unit_data_display_weight_jin": {
+      "en": "Jin",
+      "tr": "Jin"
+    },
+    "unit_data_display_weight_kg": {
+      "en": "Kilogram",
+      "tr": "Kilogram"
+    },
+    "unit_data_display_weight_lb": {
+      "en": "Pound",
+      "tr": "Pound"
+    },
+    "unit_data_display_weight_liang": {
+      "en": "Liang",
+      "tr": "Liang"
+    },
+    "unit_data_display_weight_lt": {
+      "en": "Long ton",
+      "tr": "Uzun ton"
+    },
+    "unit_data_display_weight_mg": {
+      "en": "Milligram",
+      "tr": "Miligram"
+    },
+    "unit_data_display_weight_oz": {
+      "en": "Ounce",
+      "tr": "Ons"
+    },
+    "unit_data_display_weight_q": {
+      "en": "Quintal",
+      "tr": "Kental"
+    },
+    "unit_data_display_weight_qian": {
+      "en": "Qian",
+      "tr": "Qian"
+    },
+    "unit_data_display_weight_st": {
+      "en": "Short ton",
+      "tr": "Kısa ton"
+    },
+    "unit_data_display_weight_t": {
+      "en": "Tonne",
+      "tr": "Ton"
+    },
+    "unit_data_display_weight_taijin": {
+      "en": "Jin (Taiwan)",
+      "tr": "Jin (Tayvan)"
+    },
+    "unit_data_display_weight_ug": {
+      "en": "Microgram",
+      "tr": "Mikrogram"
+    },
+    "unit_data_display_weight_uk.cwt": {
+      "en": "UK hundredweight",
+      "tr": "İngiliz yüzlük ağırlık ölçü birimi"
+    },
+    "unit_data_display_weight_uk.st": {
+      "en": "Stone",
+      "tr": "Stone"
+    },
+    "unit_data_display_weight_us.cwt": {
+      "en": "US hundredweight",
+      "tr": "Amerika yüzlük ağırlık ölçü birimi"
+    },
+    "unit_data_short_area_acre": {
+      "en": "ac",
+      "tr": "ac"
+    },
+    "unit_data_short_area_are": {
+      "en": "a",
+      "tr": "a"
+    },
+    "unit_data_short_area_ha": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "unit_data_short_area_mu": {
+      "en": "mu",
+      "tr": "mu"
+    },
+    "unit_data_short_area_qing": {
+      "en": "qing",
+      "tr": "qing"
+    },
+    "unit_data_short_area_sq.chi": {
+      "en": "chi²",
+      "tr": "chi²"
+    },
+    "unit_data_short_area_sq.cm": {
+      "en": "cm²",
+      "tr": "cm²"
+    },
+    "unit_data_short_area_sq.cun": {
+      "en": "cun²",
+      "tr": "cun²"
+    },
+    "unit_data_short_area_sq.dm": {
+      "en": "dm²",
+      "tr": "dm²"
+    },
+    "unit_data_short_area_sq.ft": {
+      "en": "ft²",
+      "tr": "ft²"
+    },
+    "unit_data_short_area_sq.gongli": {
+      "en": "gongli²",
+      "tr": "gongli²"
+    },
+    "unit_data_short_area_sq.in": {
+      "en": "in²",
+      "tr": "in²"
+    },
+    "unit_data_short_area_sq.km": {
+      "en": "km²",
+      "tr": "km²"
+    },
+    "unit_data_short_area_sq.m": {
+      "en": "m²",
+      "tr": "m²"
+    },
+    "unit_data_short_area_sq.mi": {
+      "en": "mile²",
+      "tr": "mil²"
+    },
+    "unit_data_short_area_sq.mm": {
+      "en": "mm²",
+      "tr": "mm²"
+    },
+    "unit_data_short_area_sq.rd": {
+      "en": "rd²",
+      "tr": "rd²"
+    },
+    "unit_data_short_area_sq.um": {
+      "en": "μm²",
+      "tr": "μm²"
+    },
+    "unit_data_short_area_sq.yd": {
+      "en": "yd²",
+      "tr": "yd²"
+    },
+    "unit_data_short_data_b": {
+      "en": "B",
+      "tr": "B"
+    },
+    "unit_data_short_data_gb": {
+      "en": "GB",
+      "tr": "GB"
+    },
+    "unit_data_short_data_kb": {
+      "en": "KB",
+      "tr": "KB"
+    },
+    "unit_data_short_data_mb": {
+      "en": "MB",
+      "tr": "MB"
+    },
+    "unit_data_short_data_pb": {
+      "en": "PB",
+      "tr": "PB"
+    },
+    "unit_data_short_data_tb": {
+      "en": "TB",
+      "tr": "TB"
+    },
+    "unit_data_short_length_au": {
+      "en": "⊙",
+      "tr": "⊙"
+    },
+    "unit_data_short_length_chi": {
+      "en": "chi",
+      "tr": "chi"
+    },
+    "unit_data_short_length_cm": {
+      "en": "cm",
+      "tr": "cm"
+    },
+    "unit_data_short_length_cun": {
+      "en": "cun",
+      "tr": "cun"
+    },
+    "unit_data_short_length_dm": {
+      "en": "dm",
+      "tr": "dm"
+    },
+    "unit_data_short_length_fen": {
+      "en": "fen",
+      "tr": "fen"
+    },
+    "unit_data_short_length_fm": {
+      "en": "ftm",
+      "tr": "ftm"
+    },
+    "unit_data_short_length_ft": {
+      "en": "ft",
+      "tr": "ft"
+    },
+    "unit_data_short_length_fur": {
+      "en": "fur",
+      "tr": "fur"
+    },
+    "unit_data_short_length_gongli": {
+      "en": "gongli",
+      "tr": "gongli"
+    },
+    "unit_data_short_length_hao": {
+      "en": "hao",
+      "tr": "hao"
+    },
+    "unit_data_short_length_in": {
+      "en": "in",
+      "tr": "in"
+    },
+    "unit_data_short_length_km": {
+      "en": "km",
+      "tr": "km"
+    },
+    "unit_data_short_length_ld": {
+      "en": "ld",
+      "tr": "ld"
+    },
+    "unit_data_short_length_li": {
+      "en": "li",
+      "tr": "li"
+    },
+    "unit_data_short_length_lii": {
+      "en": "lii",
+      "tr": "lii"
+    },
+    "unit_data_short_length_ly": {
+      "en": "ly",
+      "tr": "ly"
+    },
+    "unit_data_short_length_m": {
+      "en": "m",
+      "tr": "m"
+    },
+    "unit_data_short_length_mi": {
+      "en": "mi",
+      "tr": "mi"
+    },
+    "unit_data_short_length_mm": {
+      "en": "mm",
+      "tr": "mm"
+    },
+    "unit_data_short_length_nm": {
+      "en": "nm",
+      "tr": "nm"
+    },
+    "unit_data_short_length_nmi": {
+      "en": "nmi",
+      "tr": "nmi"
+    },
+    "unit_data_short_length_pc": {
+      "en": "pc",
+      "tr": "pc"
+    },
+    "unit_data_short_length_pm": {
+      "en": "pm",
+      "tr": "pm"
+    },
+    "unit_data_short_length_um": {
+      "en": "μm",
+      "tr": "μm"
+    },
+    "unit_data_short_length_yd": {
+      "en": "yd",
+      "tr": "yd"
+    },
+    "unit_data_short_length_zhang": {
+      "en": "zhang",
+      "tr": "zhang"
+    },
+    "unit_data_short_temperature_c": {
+      "en": "°C",
+      "tr": "°C"
+    },
+    "unit_data_short_temperature_f": {
+      "en": "°F",
+      "tr": "°F"
+    },
+    "unit_data_short_temperature_k": {
+      "en": "K",
+      "tr": "K"
+    },
+    "unit_data_short_temperature_r": {
+      "en": "°R",
+      "tr": "°R"
+    },
+    "unit_data_short_temperature_re": {
+      "en": "°Re",
+      "tr": "°Re"
+    },
+    "unit_data_short_time_day": {
+      "en": "d",
+      "tr": "g"
+    },
+    "unit_data_short_time_h": {
+      "en": "hr",
+      "tr": "sa."
+    },
+    "unit_data_short_time_min": {
+      "en": "min",
+      "tr": "dk."
+    },
+    "unit_data_short_time_ms": {
+      "en": "ms",
+      "tr": "ms"
+    },
+    "unit_data_short_time_ps": {
+      "en": "ps",
+      "tr": "ps"
+    },
+    "unit_data_short_time_s": {
+      "en": "s",
+      "tr": "sn."
+    },
+    "unit_data_short_time_us": {
+      "en": "μs",
+      "tr": "μs"
+    },
+    "unit_data_short_time_week": {
+      "en": "wk",
+      "tr": "h"
+    },
+    "unit_data_short_time_yr": {
+      "en": "yr",
+      "tr": "yıl"
+    },
+    "unit_data_short_velocity_c": {
+      "en": "c",
+      "tr": "c"
+    },
+    "unit_data_short_velocity_ftps": {
+      "en": "fps",
+      "tr": "fps"
+    },
+    "unit_data_short_velocity_inps": {
+      "en": "ips",
+      "tr": "ips"
+    },
+    "unit_data_short_velocity_kmph": {
+      "en": "km/h",
+      "tr": "km/sa."
+    },
+    "unit_data_short_velocity_kmps": {
+      "en": "km/s",
+      "tr": "km/s"
+    },
+    "unit_data_short_velocity_mach": {
+      "en": "Ma",
+      "tr": "Ma"
+    },
+    "unit_data_short_velocity_mileph": {
+      "en": "mph",
+      "tr": "mph"
+    },
+    "unit_data_short_velocity_mps": {
+      "en": "m/s",
+      "tr": "m/sn."
+    },
+    "unit_data_short_velocity_nmiph": {
+      "en": "kn",
+      "tr": "kn"
+    },
+    "unit_data_short_volume_cl": {
+      "en": "cl",
+      "tr": "cl"
+    },
+    "unit_data_short_volume_cu.af": {
+      "en": "ac⋅ft",
+      "tr": "ac⋅ft"
+    },
+    "unit_data_short_volume_cu.cm": {
+      "en": "cm³",
+      "tr": "cm³"
+    },
+    "unit_data_short_volume_cu.dm": {
+      "en": "dm³",
+      "tr": "dm³"
+    },
+    "unit_data_short_volume_cu.ft": {
+      "en": "ft³",
+      "tr": "ft³"
+    },
+    "unit_data_short_volume_cu.in": {
+      "en": "in³",
+      "tr": "in³"
+    },
+    "unit_data_short_volume_cu.m": {
+      "en": "m³",
+      "tr": "m³"
+    },
+    "unit_data_short_volume_cu.mm": {
+      "en": "mm³",
+      "tr": "mm³"
+    },
+    "unit_data_short_volume_cu.um": {
+      "en": "μm³",
+      "tr": "μm³"
+    },
+    "unit_data_short_volume_cu.yd": {
+      "en": "yd³",
+      "tr": "yd³"
+    },
+    "unit_data_short_volume_dl": {
+      "en": "dl",
+      "tr": "dl"
+    },
+    "unit_data_short_volume_hl": {
+      "en": "hl",
+      "tr": "hl"
+    },
+    "unit_data_short_volume_l": {
+      "en": "l",
+      "tr": "lt"
+    },
+    "unit_data_short_volume_ml": {
+      "en": "ml",
+      "tr": "ml"
+    },
+    "unit_data_short_weight_ct": {
+      "en": "ct",
+      "tr": "ct"
+    },
+    "unit_data_short_weight_dan": {
+      "en": "dan",
+      "tr": "dan"
+    },
+    "unit_data_short_weight_dr": {
+      "en": "dr",
+      "tr": "dr"
+    },
+    "unit_data_short_weight_g": {
+      "en": "g",
+      "tr": "g"
+    },
+    "unit_data_short_weight_gr": {
+      "en": "gr",
+      "tr": "gr"
+    },
+    "unit_data_short_weight_jin": {
+      "en": "jin",
+      "tr": "jin"
+    },
+    "unit_data_short_weight_kg": {
+      "en": "kg",
+      "tr": "kg"
+    },
+    "unit_data_short_weight_lb": {
+      "en": "lb",
+      "tr": "lb"
+    },
+    "unit_data_short_weight_liang": {
+      "en": "liang",
+      "tr": "liang"
+    },
+    "unit_data_short_weight_lt": {
+      "en": "l.t",
+      "tr": "l.t"
+    },
+    "unit_data_short_weight_mg": {
+      "en": "mg",
+      "tr": "mg"
+    },
+    "unit_data_short_weight_oz": {
+      "en": "oz",
+      "tr": "oz"
+    },
+    "unit_data_short_weight_q": {
+      "en": "q",
+      "tr": "q"
+    },
+    "unit_data_short_weight_qian": {
+      "en": "qian",
+      "tr": "qian"
+    },
+    "unit_data_short_weight_st": {
+      "en": "sh.t",
+      "tr": "sh.t"
+    },
+    "unit_data_short_weight_t": {
+      "en": "t",
+      "tr": "t"
+    },
+    "unit_data_short_weight_taijin": {
+      "en": "jin (Taiwan)",
+      "tr": "jin (Tayvan)"
+    },
+    "unit_data_short_weight_ug": {
+      "en": "μg",
+      "tr": "μg"
+    },
+    "unit_data_short_weight_uk.cwt": {
+      "en": "cwt",
+      "tr": "cwt"
+    },
+    "unit_data_short_weight_uk.st": {
+      "en": "st",
+      "tr": "st"
+    },
+    "unit_data_short_weight_us.cwt": {
+      "en": "cwt",
+      "tr": "cwt"
+    },
+    "unit_myriads": {
+      "en": "×10K",
+      "tr": "×10K"
+    },
+    "unit_year": {
+      "en": "Y",
+      "tr": "Y"
+    },
+    "unit_year_format": {
+      "en": "Year %s",
+      "tr": "Yıl %s"
+    },
+    "unit_yuan": {
+      "en": "CNY",
+      "tr": "CNY"
+    },
+    "v7_preference_off": {
+      "en": "OFF",
+      "tr": "KAPALI"
+    },
+    "v7_preference_on": {
+      "en": "ON",
+      "tr": "AÇIK"
+    },
+    "voice_guide_text": {
+      "en": "You can turn on speech output here",
+      "tr": "Konuşma çıktısını burada etkinleştirebilirsiniz"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "weight": {
+      "en": "Weight (kg)",
+      "tr": "Ağırlık (kg)"
+    },
+    "wf_word_figure": {
+      "en": "Financial characters",
+      "tr": "Finansal karakterler"
+    },
+    "widget_calculator_name": {
+      "en": "Basic",
+      "tr": "Basit"
+    },
+    "widget_currency_name": {
+      "en": "Currency",
+      "tr": "Para birimi"
+    },
+    "withdraw_network_error": {
+      "en": "Your device needs to connect to the network for you to be able to withdraw consent. Check your network settings and try again.",
+      "tr": "İznin geri çekilebilmesi için cihazınızın ağa bağlanması gerekir. Ağ ayarlarınızı kontrol edin ve tekrar deneyin."
+    },
+    "word_figure_big_unit_fen": {
+      "en": "分",
+      "tr": "分"
+    },
+    "word_figure_big_unit_jiao": {
+      "en": "角",
+      "tr": "角"
+    },
+    "word_figure_big_unit_wan": {
+      "en": "万 ",
+      "tr": "万 "
+    },
+    "word_figure_big_unit_yi": {
+      "en": "亿 ",
+      "tr": "亿 "
+    },
+    "word_figure_big_unit_zhao": {
+      "en": "兆 ",
+      "tr": "兆 "
+    },
+    "word_figure_guide_text": {
+      "en": "Press and hold the text to convert between cases.",
+      "tr": "Durumlar arasında dönüştürmek için metine basın ve basılı tutun."
+    },
+    "word_figure_number_0": {
+      "en": "零",
+      "tr": "零"
+    },
+    "word_figure_number_1": {
+      "en": "壹",
+      "tr": "壹"
+    },
+    "word_figure_number_2": {
+      "en": "贰",
+      "tr": "贰"
+    },
+    "word_figure_number_3": {
+      "en": "叁",
+      "tr": "叁"
+    },
+    "word_figure_number_4": {
+      "en": "肆",
+      "tr": "肆"
+    },
+    "word_figure_number_5": {
+      "en": "伍",
+      "tr": "伍"
+    },
+    "word_figure_number_6": {
+      "en": "陆",
+      "tr": "陆"
+    },
+    "word_figure_number_7": {
+      "en": "柒",
+      "tr": "柒"
+    },
+    "word_figure_number_8": {
+      "en": "捌",
+      "tr": "捌"
+    },
+    "word_figure_number_9": {
+      "en": "玖",
+      "tr": "玖"
+    },
+    "word_figure_unit_bai": {
+      "en": "佰",
+      "tr": "佰"
+    },
+    "word_figure_unit_qian": {
+      "en": "仟",
+      "tr": "仟"
+    },
+    "word_figure_unit_shi": {
+      "en": "拾",
+      "tr": "拾"
+    },
+    "word_figure_yuan": {
+      "en": "元",
+      "tr": "元"
+    },
+    "word_figure_zheng": {
+      "en": "整",
+      "tr": "整"
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": "Dün"
+    }
+  },
+  "plurals": {
+    "a_hour_ago": {
+      "en": {
+        "other": "1 hour ago"
+      },
+      "tr": {
+        "one": "1 saat önce",
+        "other": "1 saat önce"
+      }
+    },
+    "abbrev_a_hour_ago": {
+      "en": {
+        "other": "%d hour ago"
+      },
+      "tr": {
+        "one": "%d saat önce",
+        "other": "%d saat önce"
+      }
+    },
+    "abbrev_half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "abbrev_in_a_hour": {
+      "en": {
+        "other": "In %d hour"
+      },
+      "tr": {
+        "one": "%d saat içinde",
+        "other": "%d saat içinde"
+      }
+    },
+    "abbrev_in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "abbrev_in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "abbrev_in_num_minutes": {
+      "en": {
+        "one": "In %d min",
+        "other": "In %d mins"
+      },
+      "tr": {
+        "one": "%d dk. içerisinde",
+        "other": "%d dk. içerisinde"
+      }
+    },
+    "abbrev_less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "abbrev_num_minutes_ago": {
+      "en": {
+        "one": "%d min ago",
+        "other": "%d mins ago"
+      },
+      "tr": {
+        "one": "%d dk. önce",
+        "other": "%d dk. önce"
+      }
+    },
+    "delete_msg": {
+      "en": {
+        "one": "Delete %d item now?",
+        "other": "Delete %d items now?"
+      },
+      "tr": {
+        "one": "%d öge şimdi silinsin mi?",
+        "other": "%d öge şimdi silinsin mi?"
+      }
+    },
+    "entries": {
+      "en": {
+        "one": "%d item",
+        "other": "%d items"
+      },
+      "tr": {
+        "one": "%d öge",
+        "other": "%d öge"
+      }
+    },
+    "half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {
+        "one": "1 dakika içerisinde",
+        "other": "%d dakika içerisinde"
+      }
+    },
+    "less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Şimdi"
+      }
+    },
+    "loan_repayment_detail_unit": {
+      "en": {
+        "one": "Detailed repayment (%d year), CNY",
+        "other": "Detailed repayment (%d years), CNY"
+      },
+      "tr": {
+        "one": "Ayrıntılı ger ödeme (%d yıl), CNY",
+        "other": "Ayrıntılı ger ödeme (%d yıl), CNY"
+      }
+    },
+    "miuix_appcompat_items_selected": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "mortgage_summary_years": {
+      "en": {
+        "one": "%1$d year (%2$d months)",
+        "other": "%1$d years (%2$d months)"
+      },
+      "tr": {
+        "one": "%1$d yıl (%2$d ay)",
+        "other": "%1$d yıl (%2$d ay)"
+      }
+    },
+    "num_minutes_ago": {
+      "en": {
+        "one": "1 minute ago",
+        "other": "%d minutes ago"
+      },
+      "tr": {
+        "one": "1 dakika önce",
+        "other": " %d dakika önce"
+      }
+    },
+    "select_items": {
+      "en": {
+        "one": "Selected %d item",
+        "other": "Selected %d items"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "tenure_months": {
+      "en": {
+        "one": "%d month",
+        "other": "%d months"
+      },
+      "tr": {
+        "one": "%d ay",
+        "other": "%d ay"
+      }
+    },
+    "tenure_years": {
+      "en": {
+        "one": "%d year",
+        "other": "%d years"
+      },
+      "tr": {
+        "one": "%d yıl",
+        "other": "%d yıl"
+      }
+    },
+    "unit_data_display_data_b": {
+      "en": {
+        "one": "Byte",
+        "other": "Bytes"
+      },
+      "tr": {
+        "one": "Bayt",
+        "other": "Bayt"
+      }
+    },
+    "unit_data_display_data_gb": {
+      "en": {
+        "one": "Gigabyte",
+        "other": "Gigabytes"
+      },
+      "tr": {
+        "one": "Gigabayt",
+        "other": "Gigabayt"
+      }
+    },
+    "unit_data_display_data_kb": {
+      "en": {
+        "one": "Kilobyte",
+        "other": "Kilobytes"
+      },
+      "tr": {
+        "one": "Kilobayt",
+        "other": "Kilobayt"
+      }
+    },
+    "unit_data_display_data_mb": {
+      "en": {
+        "one": "Megabyte",
+        "other": "Megabytes"
+      },
+      "tr": {
+        "one": "Megabayt",
+        "other": "Megabayt"
+      }
+    },
+    "unit_data_display_data_pb": {
+      "en": {
+        "one": "Petabyte",
+        "other": "Petabytes"
+      },
+      "tr": {
+        "one": "Petabayt",
+        "other": "Petabayt"
+      }
+    },
+    "unit_data_display_data_tb": {
+      "en": {
+        "one": "Terabyte",
+        "other": "Terabytes"
+      },
+      "tr": {
+        "one": "Terabayt",
+        "other": "Terabayt"
+      }
+    }
+  },
+  "arrays": {
+    "mortgage_repayment": {
+      "en": [
+        "Equal installments",
+        "Decreasing installments"
+      ],
+      "tr": [
+        "Eşit taksitler",
+        "Azalan taksitler"
+      ]
+    },
+    "unit_data_order_currency_": {
+      "en": [
+        "USD",
+        "EUR",
+        "HKD",
+        "JPY",
+        "CNY"
+      ],
+      "tr": [
+        "Amerikan Doları",
+        "EUR",
+        "HKD",
+        "JPY",
+        "CNY"
+      ]
+    }
+  },
+  "special_locales": {},
+  "meta": {
+    "key": "calculator",
+    "phase": "phase3_apps",
+    "label": "Hesap Makinesi (Calculator)",
+    "target_package": "com.miui.calculator",
+    "apk_path": "work/hyperos4_apks/calculator.apk"
+  }
+}

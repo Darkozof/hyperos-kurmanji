@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="cdma_system_select_choices">
+        <item>Tenê mal</item>
+        <item>Xweser</item>
+    </string-array>
+    <string-array name="clir_display_values">
+        <item>Berdesta torê</item>
+        <item>Hejmarê veşêre</item>
+        <item>Hejmarê nîşan bide</item>
+    </string-array>
+    <string-array name="dtmf_tone_entries">
+        <item>Asayî</item>
+        <item>Dirêj</item>
+    </string-array>
+    <string-array name="tty_mode_entries">
+        <item>TTY girtî</item>
+        <item>TTY tijî</item>
+        <item>TTY HCO</item>
+        <item>TTY VCO</item>
+    </string-array>
+</resources>

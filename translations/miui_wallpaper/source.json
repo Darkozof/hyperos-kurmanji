@@ -1,0 +1,839 @@
+{
+  "strings": {
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "earth_position_content_0": {
+      "en": "Cape Kamenjak Nature Park in Croatia is home to arguably most breathtaking views along the Mediterranean coast. Impressive geological formations here turn this place into a diver's paradise. Every summer, the dazzling sun and warm Mediterranean waters attract countless outdoor enthusiasts.",
+      "tr": "Hırvatistan'daki Cape Kamenjak Doğa Parkı, Akdeniz kıyısındaki tartışmasız en nefes kesici manzaralara ev sahipliği yapıyor. Etkileyici jeolojik oluşumlar burayı bir dalgıç cennetine dönüştürüyor. Her yaz, göz kamaştırıcı güneş ve ılık Akdeniz suları sayısız açık hava meraklısını cezbetmektedir."
+    },
+    "earth_position_content_1": {
+      "en": "Terraced fields are the result of human activity, but they also serve as an outstanding nature scenic spot.\n      In China, rice terraces are mainly located to the south of the Yangtze River, where rains are common and mountain ranges are abundant. Longji terraces have been around for more than 700 years, and there are a quite a few historic monuments in the nearby villages.",
+      "tr": "Teraslama alanları insan aktivitesinin sonucudur, ama aynı zamanda olağanüstü bir doğa manzarası noktası sunarlar.\n      Çin'de, pirinç terasları ana olarak yağmurların yaygın olduğu ve dağ sıralarının bol olduğu Yangtze Nehri'nin güneyinde yer alır. Longji terasları 700 yıldan uzun süredir vardır ve yakın köylerde birkaç tarihî eser vardır."
+    },
+    "earth_position_content_2": {
+      "en": "Ilulissat is located in western Greenland, 200 kilometers north of the Arctic Circle. The gorgeous 56-kilometer Ilulissat Icefjord is situated right next to the Jakobshavn Isbræ glacier. Being the largest glacier in the Northern Hemisphere, it produces 2 billion tons of icebergs every year. After a short northbound detour, they turn south and flow into the Atlantic Ocean.",
+      "tr": "Ilulissat, Kuzey Kutup Dairesi'nin 200 km kuzeyinde batı Grönland'ta yer almaktadır. Muhteşem 56 kilometrelik Ilulissat Icefjord, Jakobshavn Isbræ buzulunun hemen yanında yer almaktadır. Kuzey Yarım Küre'deki en geniş buzul olan Ilulissat Icefjord her yıl 2 milyar ton buzdağı üretir. Kuzeye giden kısa bir yolsan sonra güneye döner ve Atlantik Okyanusu'na akar."
+    },
+    "earth_position_content_3": {
+      "en": "Navagio is one of the most beautiful beaches on the coast of Zakynthos, in the Ionian Islands of Greece. It's said to be the home of a famous shipwreck, which is why the beach is also called \"Smugglers Cove\".",
+      "tr": "Navagio, Yunanistan'ın İyon Adaları'nda yer alan Zakynthos kıyılarındaki en güzel kumsallardan biridir. Ünlü bir gemi enkazına ev sahipliği yaptığı söyleniyor, bu yüzden ''Kaçakçıların Koyu'' da deniyor."
+    },
+    "earth_position_content_4": {
+      "en": "The Dolomites are a mountain range located in northeastern Italy. Mount Seceda is truly one of the most picturesque places there.",
+      "tr": "Dolomitler, İtalya'nın kuzeyinde yer alan sıradağlardır. Seceda Dağı, oradaki en güzel yerlerden biridir."
+    },
+    "earth_position_title_0": {
+      "en": "Croatia\n      Cape Kamenjak",
+      "tr": "Hırvatistan\n      Cape Kamenjak"
+    },
+    "earth_position_title_1": {
+      "en": "Guangxi, China\n      Longji Terraced Fields",
+      "tr": "Guangxi, Çin\n      Longji Teraslama Alanları"
+    },
+    "earth_position_title_2": {
+      "en": "Greenland\n      Ilulissat",
+      "tr": "Grönland\n      Ilulissat"
+    },
+    "earth_position_title_3": {
+      "en": "Greece\n      Navagio Beach",
+      "tr": "Yunanistan\n      Navagio Kumsalı"
+    },
+    "earth_position_title_4": {
+      "en": "Italy\n      Dolomites",
+      "tr": "İtalya\n      Dolomitler"
+    },
+    "earth_summary": {
+      "en": "The Earth is the cradle of human civilization",
+      "tr": "Dünya, insan uygarlığının beşiğidir"
+    },
+    "earth_super_wallpaper_label": {
+      "en": "earth",
+      "tr": "earth"
+    },
+    "earth_title": {
+      "en": "Home",
+      "tr": "Ev"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "geometry_summary": {
+      "en": "Shapes, light, and colors",
+      "tr": "Şekiller, ışık ve renkler"
+    },
+    "geometry_super_wallpaper_label": {
+      "en": "Geometry",
+      "tr": "Geometri"
+    },
+    "geometry_title": {
+      "en": "Geometry",
+      "tr": "Geometri"
+    },
+    "mars_position_content_0": {
+      "en": "This region contains cliffs, mesas, and wide flat valleys, which are believed to have been caused by debris-covered glaciers. Clay minerals have also been detected here, which are of great interest in the search for evidence of life on ancient Mars.\n\n      NASA/JPL/University of Arizona",
+      "tr": "Bu bölgede enkaz kaplı buzulların neden olduğuna inanılan uçurumlar, mesalar ve geniş düz vadiler bulunmaktadır. Burada, eski Mars'ta yaşam kanıtı aramaya büyük ilgi duyan duyan kil mineralleri de tespit edilmiştir.\n\n      NASA/JPL/Arizona Üniversitesi"
+    },
+    "mars_position_content_1": {
+      "en": "Taken when the Mars rover Curiosity is exploring the Pahrump Hills in Gale Crater. The region contains sedimentary rocks that scientists believe formed in the presence of water, and the dark areas are sand.\n\n      NASA/JPL/University of Arizona",
+      "tr": "Mars gezgini Merakı, Gale Kriteri'ndeki Pahrump Tepeleri'ni keşfederken alınır. Bölge, bilim insanlarının suyun varlığında oluştuğuna inandıkları ve karanlık alanların kum olduğu tortul kayaçlar içeriyor.\n\n      NASA/JPL/Arizona Üniversitesi"
+    },
+    "mars_position_content_2": {
+      "en": "Mawrth Vallis is an ancient water outflow channel with light-colored clay-rich rocks. Clay minerals easily preserve microscopic life on Earth, so perhaps traces of ancient life may be found at Mawrth.\n\n      NASA/JPL/University of Arizona",
+      "tr": "Mawrth Vallis açık renkli kil bakımından zengin kayalara sahip eski bir su çıkış kanalıdır. Kil minerallari Dünya üzerindeki mikroskobik hayatı kolayca korur, bu yüzden belki de Mawrth'de eski yaşam izleri bulunabilir.\n\n      NASA/JPL/Arizona Üniversitesi"
+    },
+    "mars_position_content_3": {
+      "en": "These images were taken while the Mars rover Curiosity was exploring the Pahrump Hills in Gale Crater. This region contains sedimentary rocks that scientists believe formed in the presence of water. Darker areas are sand.\n\n      NASA/JPL/University of Arizona",
+      "tr": "Bu görüntüler, Mars gezgini Merakı, Gale Kriteri'ndeki Pahrump Tepeleri'ni keşfederken alınmıştır. Bu bölge, bilim insanlarının suyun varlığında oluştuğuna inandıkları tortul kayaçlar içerir.Daha karanlık alanlar kumdur.\n\n      NASA/JPL/Arizona Üniversitesi"
+    },
+    "mars_position_content_4": {
+      "en": "Bahram Vallis is a single trunk river valley, with scalloped walls in some places. The presence of streamlined erosional features on its floor shows that fluid was involved in its formation.\n\n      NASA/JPL/University of Arizona",
+      "tr": "Bahram Vallis, bazı yerlerde taraklı duvarlara sahip tek bit gövde nehir vadisidir. Zemindeki aerodinamik erozyon özelliklerinin varlığı, sıvının formasyona karıştığını gösterir.\n\n      NASA/JPL/Arizona Üniversitesi"
+    },
+    "mars_position_title_0": {
+      "en": "Nilosyrtis\n      Mensae Region",
+      "tr": "Nilosyrtis\n      Mensae Bölgesi"
+    },
+    "mars_position_title_1": {
+      "en": "Gale Crater",
+      "tr": "Gale Krateri"
+    },
+    "mars_position_title_2": {
+      "en": "Crater in\n      Mawrth Vallis",
+      "tr": "Marwrth Vallis'indeki\n      Krater"
+    },
+    "mars_position_title_3": {
+      "en": "Pahrump Hills",
+      "tr": "Pahrump Tepeleri"
+    },
+    "mars_position_title_4": {
+      "en": "Bahram Vallis",
+      "tr": "Bahram Vallis"
+    },
+    "mars_summary": {
+      "en": "Vast deserts of Mars have always kept humanity in awe",
+      "tr": "Mars'ın geniş çölleri insanlığı hep hayrete düşürdü"
+    },
+    "mars_super_wallpaper_label": {
+      "en": "mars",
+      "tr": "mars"
+    },
+    "mars_title": {
+      "en": "The red planet",
+      "tr": "Kırmızı gezegen"
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "moon_summary": {
+      "en": "Humanity's \"one small step\" toward space exploration",
+      "tr": "İnsanlığın uzay araştırmalarına doğru ''küçük bir adım''"
+    },
+    "moon_super_wallpaper_label": {
+      "en": "The Moon",
+      "tr": "Ay"
+    },
+    "moon_title": {
+      "en": "The Moon",
+      "tr": "Ay"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "night": {
+      "en": "Evening",
+      "tr": "Akşam"
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturn_summary": {
+      "en": "The rings of Saturn make the most incredible spectacle in the Solar System",
+      "tr": "Satürn'ün halkaları Güneş Sistemi'ndeki en inanılmaz gösteriyi yapar"
+    },
+    "saturn_super_wallpaper_label": {
+      "en": "saturn",
+      "tr": "saturn"
+    },
+    "saturn_title": {
+      "en": "Faraway rings",
+      "tr": "Uzun halkalar"
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "snowmountain_summary": {
+      "en": "Sunlit mountain slopes of mount Siguniang",
+      "tr": "Siguniang Dağı'nın güneşli dağ yamaçları"
+    },
+    "snowmountain_super_wallpaper_label": {
+      "en": "Snowy peaks",
+      "tr": "Karlı zirveler"
+    },
+    "snowmountain_title": {
+      "en": "Snowy peaks",
+      "tr": "Karlı zirveler"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "super_wallpaper_list_label": {
+      "en": "Super wallpapers",
+      "tr": "Süper duvar kağıtları"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    }
+  },
+  "plurals": {},
+  "arrays": {
+    "settings_search_earth": {
+      "en": [
+        "Home",
+        "Wallpaper/Super wallpapers/Home",
+        "Earth;Super wallpapers;Earth Edition;Wallpaper"
+      ],
+      "tr": [
+        "Ev",
+        "Duvar kağıtları/Süper duvar kağıtları/Ev",
+        "Dünya;Süper duvar kağıtları;Dünya Baskısı;Duvar kağıdı"
+      ]
+    },
+    "settings_search_geometry": {
+      "en": [
+        "Geometry",
+        "Wallpaper/Super wallpapers/Geometry",
+        "Geometry;Abstract;Super wallpaper;Wallpaper"
+      ],
+      "tr": [
+        "Geometri",
+        "Duvar kağıtları/Süper duvar kağıtları/Geometri",
+        "Geometri;Soyut;Süper duvar kağıdı;Duvar kağıdı"
+      ]
+    },
+    "settings_search_mars": {
+      "en": [
+        "The red planet",
+        "Wallpaper/Super wallpapers/The red planet",
+        "Mars;Mars Edition;Super wallpapers;Wallpaper"
+      ],
+      "tr": [
+        "Kırmızı gezegen",
+        "Duvar kağıdı/Süper duvar kağıtları/Kırmızı gezegen",
+        "Mars; Mars Baskısı;Süper duvar kağıtları;Duvar kağıdı"
+      ]
+    },
+    "settings_search_moon": {
+      "en": [
+        "The Moon",
+        "Wallpaper/Super wallpapers/The Moon",
+        "space;Moon;Super wallpapers;wallpaper"
+      ],
+      "tr": [
+        "Ay",
+        "Duvar kağıtları/Süper duvar kağıtları/Ay",
+        "uzay;Ay;Süper duvar kağıtları;duvar kağıdı"
+      ]
+    },
+    "settings_search_saturn": {
+      "en": [
+        "Rings of Saturn",
+        "Wallpaper/Super wallpapers/Rings of Saturn",
+        "Saturn;Rings of Saturn;Super wallpaper;Wallpaper"
+      ],
+      "tr": [
+        "Satürn'ün halkaları",
+        "Duvar kağıdı/Süper duvar kağıtları/Satürn'ün halkaları",
+        "Gezegen;Satürn;Süper duvar kağıdı;Duvar kağıdı"
+      ]
+    },
+    "settings_search_snowmountain": {
+      "en": [
+        "Snowy peaks",
+        "Wallpaper/Super wallpapers/Snowy peaks",
+        "Snowy peaks;Mountains;Super wallpapers;Wallpaper"
+      ],
+      "tr": [
+        "Karlı zirveler",
+        "Duvar kağıtları/Süper duvar kağıtları/Karlı zirveler",
+        "Dünya;Dağlar;Süper duvar kağıdı;Duvar kağıdı"
+      ]
+    },
+    "settings_search_superwp": {
+      "en": [
+        "Super wallpapers",
+        "Wallpaper/Super wallpapers",
+        "Super wallpapers;Wallpaper;Dynamic wallpaper;3D wallpaper"
+      ],
+      "tr": [
+        "Süper duvar kağıtları",
+        "Duvar kağıtları/Süper duvar kağıtları",
+        "Süper duvar kağıtları;Duvar kağıdı;Hareketli duvar kağıdı;3D duvar kağıdı"
+      ]
+    }
+  },
+  "special_locales": {},
+  "meta": {
+    "key": "miui_wallpaper",
+    "phase": "phase2_settings_modules",
+    "label": "Duvar Kağıdı (MiuiWallpaper)",
+    "target_package": "com.miui.miwallpaper",
+    "apk_path": "work/hyperos4_apks/miui_wallpaper.apk"
+  }
+}

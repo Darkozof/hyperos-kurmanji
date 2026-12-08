@@ -1,0 +1,2845 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": ""
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": ""
+    },
+    "abc_action_menu_overflow_description": {
+      "en": "More options",
+      "tr": ""
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": ""
+    },
+    "abc_activity_chooser_view_see_all": {
+      "en": "See all",
+      "tr": ""
+    },
+    "abc_activitychooserview_choose_application": {
+      "en": "Choose an app",
+      "tr": ""
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": ""
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": ""
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": ""
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": ""
+    },
+    "abc_searchview_description_query": {
+      "en": "Search query",
+      "tr": ""
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": ""
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": ""
+    },
+    "abc_shareactionprovider_share_with": {
+      "en": "Share with",
+      "tr": ""
+    },
+    "abc_shareactionprovider_share_with_application": {
+      "en": "Share with %s",
+      "tr": ""
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": ""
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": ""
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": ""
+    },
+    "app_name": {
+      "en": "railway_negative_api",
+      "tr": ""
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": ""
+    },
+    "close": {
+      "en": "Close",
+      "tr": ""
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": ""
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": ""
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": ""
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": ""
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": ""
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": ""
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": ""
+    },
+    "expand_button_title": {
+      "en": "Advanced",
+      "tr": ""
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": ""
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": ""
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M/d",
+      "tr": ""
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M/d/yyyy",
+      "tr": ""
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": ""
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": ""
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": ""
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": ""
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": ""
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": ""
+    },
+    "miuix_appcompat_action_mode_deselect_all": {
+      "en": "Deselect all",
+      "tr": ""
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": ""
+    },
+    "miuix_appcompat_action_mode_title_empty": {
+      "en": "Select items",
+      "tr": ""
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": ""
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_confirm_description": {
+      "en": "Confirm",
+      "tr": ""
+    },
+    "miuix_appcompat_delete_description": {
+      "en": "Delete",
+      "tr": ""
+    },
+    "miuix_appcompat_deselect_all": {
+      "en": "Deselect all",
+      "tr": ""
+    },
+    "miuix_appcompat_deselect_all_description": {
+      "en": "Deselect all",
+      "tr": ""
+    },
+    "miuix_appcompat_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_search_input_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "miuix_appcompat_select_all": {
+      "en": "Select all",
+      "tr": ""
+    },
+    "miuix_appcompat_select_all_description": {
+      "en": "Select all",
+      "tr": ""
+    },
+    "miuix_appcompat_select_item": {
+      "en": "Select items",
+      "tr": ""
+    },
+    "miuix_sbl_tracking_progress_labe_pull_to_refresh": {
+      "en": "Pull down to refresh",
+      "tr": ""
+    },
+    "miuix_sbl_tracking_progress_labe_refreshed": {
+      "en": "Refreshed successfully",
+      "tr": ""
+    },
+    "miuix_sbl_tracking_progress_labe_refreshing": {
+      "en": "Refreshing…",
+      "tr": ""
+    },
+    "miuix_sbl_tracking_progress_labe_release_to_refresh": {
+      "en": "Release to refresh",
+      "tr": ""
+    },
+    "miuix_sbl_tracking_progress_labe_up_nodata": {
+      "en": "That's all for now",
+      "tr": ""
+    },
+    "miuix_sbl_tracking_progress_labe_up_none": {
+      "en": "That's all for now",
+      "tr": ""
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh": {
+      "en": "Just a sec…",
+      "tr": "Bir saniye…"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh_fail": {
+      "en": "Couldn't load items",
+      "tr": ""
+    },
+    "miuix_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_search_history_clear": {
+      "en": "Clear search history",
+      "tr": ""
+    },
+    "miuix_search_history_default_title": {
+      "en": "Search history",
+      "tr": ""
+    },
+    "miuix_search_recommendation_default_title": {
+      "en": "You might be interested in these",
+      "tr": ""
+    },
+    "miuix_search_recommendation_item_del_des": {
+      "en": "Delete",
+      "tr": ""
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": ""
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": ""
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": ""
+    },
+    "month_april": {
+      "en": "April",
+      "tr": ""
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": ""
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": ""
+    },
+    "month_august": {
+      "en": "August",
+      "tr": ""
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": ""
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": ""
+    },
+    "month_december": {
+      "en": "December",
+      "tr": ""
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": ""
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": ""
+    },
+    "month_february": {
+      "en": "February",
+      "tr": ""
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": ""
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": ""
+    },
+    "month_january": {
+      "en": "January",
+      "tr": ""
+    },
+    "month_july": {
+      "en": "July",
+      "tr": ""
+    },
+    "month_june": {
+      "en": "June",
+      "tr": ""
+    },
+    "month_march": {
+      "en": "March",
+      "tr": ""
+    },
+    "month_may": {
+      "en": "May",
+      "tr": ""
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": ""
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": ""
+    },
+    "month_november": {
+      "en": "November",
+      "tr": ""
+    },
+    "month_october": {
+      "en": "October",
+      "tr": ""
+    },
+    "month_september": {
+      "en": "September",
+      "tr": ""
+    },
+    "more": {
+      "en": "More",
+      "tr": ""
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": ""
+    },
+    "mtrl_picker_confirm": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "mtrl_timepicker_confirm": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "night": {
+      "en": "Evening",
+      "tr": ""
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": ""
+    },
+    "not_set": {
+      "en": "Not set",
+      "tr": ""
+    },
+    "pa_accessibility_home_search": {
+      "en": "Search, \n      double tap to start",
+      "tr": ""
+    },
+    "pa_accessibility_home_widget_drag": {
+      "en": "Dragging item",
+      "tr": ""
+    },
+    "pa_accessibility_home_widget_drag_move": {
+      "en": "Move to row %1$d, position %2$d",
+      "tr": ""
+    },
+    "pa_accessibility_home_widget_drop_workspace": {
+      "en": "Moved to row %1$d, position %2$d",
+      "tr": ""
+    },
+    "pa_accessibility_olympic_bronze_medal": {
+      "en": "Bronze medal",
+      "tr": ""
+    },
+    "pa_accessibility_olympic_gold_medal": {
+      "en": "Gold medal",
+      "tr": ""
+    },
+    "pa_accessibility_olympic_info_title": {
+      "en": "More info",
+      "tr": ""
+    },
+    "pa_accessibility_olympic_silver_medal": {
+      "en": "Silver medal",
+      "tr": ""
+    },
+    "pa_accessibility_olympic_the_first": {
+      "en": "First place: %s",
+      "tr": ""
+    },
+    "pa_accessibility_olympic_the_second": {
+      "en": "Second place: %s",
+      "tr": ""
+    },
+    "pa_accessibility_olympic_the_third": {
+      "en": "Third place: %s",
+      "tr": ""
+    },
+    "pa_accessibility_picker_back": {
+      "en": "Go back.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_home_appList_entrance": {
+      "en": "View list of supported widgets",
+      "tr": ""
+    },
+    "pa_accessibility_picker_home_search": {
+      "en": "Search for widgets",
+      "tr": ""
+    },
+    "pa_accessibility_picker_home_title": {
+      "en": "Add widget",
+      "tr": ""
+    },
+    "pa_accessibility_picker_search_cancel": {
+      "en": "Widget search bar. Double tap to cancel.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_search_tips": {
+      "en": "Widget search bar. Double tap to search.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_suit_item_add_to_desktop": {
+      "en": "Widget store. %s selected. Double tap to view details.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_suit_item_add_to_minus_desktop": {
+      "en": "Widget store. %s selected. Double tap to view details.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_suit_item_add_to_third": {
+      "en": "Widget store. %s selected. Double tap to view details.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_widget_app_group_item_add_to_desktop_2": {
+      "en": "%s selected.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_widget_app_group_item_add_to_minus_desktop_2": {
+      "en": "%s selected.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_widget_app_group_item_add_to_third_2": {
+      "en": "%s selected.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_widget_detail_button_add_to_desktop": {
+      "en": "Add this item to the Home screen.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_widget_detail_button_add_to_minus_desktop": {
+      "en": "Add this item to App vault.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_widget_detail_edit": {
+      "en": "Edit",
+      "tr": ""
+    },
+    "pa_accessibility_picker_widget_detail_widget_add_to_desktop": {
+      "en": "Selected widget. Drag to add this item to the Home screen.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_widget_detail_widget_add_to_minus_desktop": {
+      "en": "Selected widget. Drag to add this item to App vault.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_widget_group_all": {
+      "en": "Widget store. Select to view all widgets for %s. Double tap to view all widgets for %s.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_widget_group_item": {
+      "en": "Widget store. %s Selected. Double tap to open widget description. The item contains %s widget.",
+      "tr": ""
+    },
+    "pa_accessibility_picker_widget_maml_detail_edit_add_to_minus_desktop": {
+      "en": "Double tap to edit.",
+      "tr": ""
+    },
+    "pa_app_label": {
+      "en": "App vault",
+      "tr": "Uygulama kasası"
+    },
+    "pa_base_time_just_now": {
+      "en": "Just now",
+      "tr": ""
+    },
+    "pa_base_time_month": {
+      "en": "MM/dd",
+      "tr": ""
+    },
+    "pa_base_time_year": {
+      "en": "MM/dd/yyyy",
+      "tr": ""
+    },
+    "pa_base_year_month_day_all_format_en": {
+      "en": "MM/dd/yyyy HH:mm:ss",
+      "tr": ""
+    },
+    "pa_base_yesterday": {
+      "en": "Yesterday",
+      "tr": ""
+    },
+    "pa_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "pa_clear": {
+      "en": "Clear",
+      "tr": ""
+    },
+    "pa_covid_card_title": {
+      "en": "Daily tools",
+      "tr": ""
+    },
+    "pa_cta_dialog_all_purpose": {
+      "en": "With App vault, you can access a variety of services for work, life, travel, stocks, and more.",
+      "tr": "App Vault'a hoş geldiniz! Bu uygulama iş, yaşam tarzı ve seyahatle ilgili hizmetler için tek durak noktasıdır."
+    },
+    "pa_cta_dialog_desc_location": {
+      "en": "For providing commuting suggestions",
+      "tr": ""
+    },
+    "pa_cta_dialog_desc_phone_state": {
+      "en": "For identifying your device based on IMEI",
+      "tr": ""
+    },
+    "pa_cta_dialog_desc_storage": {
+      "en": "For caching items",
+      "tr": ""
+    },
+    "pa_disclaimer_content": {
+      "en": "This feature is provided by %1$s. %1$s shall bear all responsibility related to the services it provides. You can contact %1$s if you have any questions.",
+      "tr": ""
+    },
+    "pa_disclaimer_title": {
+      "en": "Disclaimer",
+      "tr": ""
+    },
+    "pa_download": {
+      "en": "Download",
+      "tr": "İndir"
+    },
+    "pa_edit": {
+      "en": "Edit",
+      "tr": ""
+    },
+    "pa_edit_apply": {
+      "en": "Apply",
+      "tr": ""
+    },
+    "pa_edit_color": {
+      "en": "Color scheme",
+      "tr": ""
+    },
+    "pa_edit_color_group": {
+      "en": "Color scheme",
+      "tr": ""
+    },
+    "pa_edit_every_month": {
+      "en": "Every month",
+      "tr": ""
+    },
+    "pa_edit_every_week": {
+      "en": "Every week",
+      "tr": ""
+    },
+    "pa_edit_every_year": {
+      "en": "Every year",
+      "tr": ""
+    },
+    "pa_edit_not_repeat": {
+      "en": "Don't repeat",
+      "tr": ""
+    },
+    "pa_edit_repeat": {
+      "en": "Repeat",
+      "tr": ""
+    },
+    "pa_edit_select_image": {
+      "en": "Format",
+      "tr": ""
+    },
+    "pa_edit_set_time": {
+      "en": "Set time",
+      "tr": ""
+    },
+    "pa_edit_state_onoff": {
+      "en": "Control status",
+      "tr": ""
+    },
+    "pa_edit_switch": {
+      "en": "Switch",
+      "tr": ""
+    },
+    "pa_edit_text": {
+      "en": "Displayed item",
+      "tr": ""
+    },
+    "pa_edit_text_align": {
+      "en": "Alignment",
+      "tr": ""
+    },
+    "pa_edit_text_max_length": {
+      "en": "This text is too long",
+      "tr": ""
+    },
+    "pa_edit_text_size": {
+      "en": "Text size",
+      "tr": ""
+    },
+    "pa_express_all": {
+      "en": "All",
+      "tr": "Hepsi"
+    },
+    "pa_express_auth_extra": {
+      "en": "Add phone number",
+      "tr": ""
+    },
+    "pa_express_auth_title": {
+      "en": "Track express delivery",
+      "tr": ""
+    },
+    "pa_express_call": {
+      "en": "Call",
+      "tr": ""
+    },
+    "pa_express_company": {
+      "en": "Courier service",
+      "tr": ""
+    },
+    "pa_express_content_title_2": {
+      "en": "Express delivery",
+      "tr": ""
+    },
+    "pa_express_detail_list_empty_text": {
+      "en": "Items might appear here with a delay.\n      You can also track express delivery on the official websites of courier services.",
+      "tr": ""
+    },
+    "pa_express_detail_more": {
+      "en": "More",
+      "tr": ""
+    },
+    "pa_express_detail_order_number_prefix": {
+      "en": "Order number: %s",
+      "tr": ""
+    },
+    "pa_express_dialog_sign_message": {
+      "en": "Mark this package as delivered? Its status will no longer be updated after that.",
+      "tr": ""
+    },
+    "pa_express_empty_extra": {
+      "en": "Track",
+      "tr": ""
+    },
+    "pa_express_empty_title": {
+      "en": "No delivery info here",
+      "tr": ""
+    },
+    "pa_express_i_known": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "pa_express_input_again": {
+      "en": "Enter again",
+      "tr": ""
+    },
+    "pa_express_inqiury_select_logistics": {
+      "en": "Select courier service",
+      "tr": ""
+    },
+    "pa_express_inquiry": {
+      "en": "Check order",
+      "tr": ""
+    },
+    "pa_express_inquiry_frequently_used_logistics": {
+      "en": "Popular",
+      "tr": ""
+    },
+    "pa_express_inquiry_no_history": {
+      "en": "Nothing here yet",
+      "tr": ""
+    },
+    "pa_express_install_scan_toast": {
+      "en": "Install Scanner to be able to use this feature.",
+      "tr": ""
+    },
+    "pa_express_item_menu_delete": {
+      "en": "Delete",
+      "tr": ""
+    },
+    "pa_express_item_menu_edit": {
+      "en": "Edit",
+      "tr": ""
+    },
+    "pa_express_item_menu_signed": {
+      "en": "Delivered",
+      "tr": ""
+    },
+    "pa_express_main_select": {
+      "en": "Select",
+      "tr": ""
+    },
+    "pa_express_manual_query_hint": {
+      "en": "Enter order number to search",
+      "tr": ""
+    },
+    "pa_express_manual_select_company": {
+      "en": "Select",
+      "tr": ""
+    },
+    "pa_express_manual_select_company_toast": {
+      "en": "Select courier service",
+      "tr": ""
+    },
+    "pa_express_phone_binding_input_verifacation_code": {
+      "en": "Enter code",
+      "tr": ""
+    },
+    "pa_express_phone_binding_next_step": {
+      "en": "Next",
+      "tr": ""
+    },
+    "pa_express_phone_binding_number": {
+      "en": "Phone number",
+      "tr": ""
+    },
+    "pa_express_phone_binding_retry": {
+      "en": "Send again",
+      "tr": ""
+    },
+    "pa_express_phone_binding_send_ok": {
+      "en": "Sent code to %s",
+      "tr": ""
+    },
+    "pa_express_phone_binding_send_verifacation_code": {
+      "en": "Send code",
+      "tr": ""
+    },
+    "pa_express_phone_binding_title": {
+      "en": "Add phone number",
+      "tr": ""
+    },
+    "pa_express_provider_banner": {
+      "en": "Provided by %s",
+      "tr": ""
+    },
+    "pa_express_query_fail_content_input_again": {
+      "en": "Couldn't find info about your express delivery. Check your tracking number and try again.",
+      "tr": ""
+    },
+    "pa_express_query_fail_content_manual_select": {
+      "en": "Couldn't find info about your express delivery. Try manually selecting a delivery company instead.",
+      "tr": ""
+    },
+    "pa_express_query_fail_title": {
+      "en": "Couldn't get info",
+      "tr": ""
+    },
+    "pa_express_query_history": {
+      "en": "Order history",
+      "tr": ""
+    },
+    "pa_express_send": {
+      "en": "Send",
+      "tr": ""
+    },
+    "pa_express_setting": {
+      "en": "Express delivery settings",
+      "tr": ""
+    },
+    "pa_express_setting_authorized_number_limit": {
+      "en": "You can add up to 4 phone numbers",
+      "tr": ""
+    },
+    "pa_express_setting_dialog_delete_failed": {
+      "en": "Couldn't delete phone number",
+      "tr": ""
+    },
+    "pa_express_setting_dialog_delete_success": {
+      "en": "Phone number deleted",
+      "tr": ""
+    },
+    "pa_express_setting_number_already_add": {
+      "en": "This phone number has already been added. Try a different one.",
+      "tr": ""
+    },
+    "pa_express_setting_number_title": {
+      "en": "Add phone number",
+      "tr": ""
+    },
+    "pa_express_setting_request_failed": {
+      "en": "Couldn't send request. Error code: %s.",
+      "tr": ""
+    },
+    "pa_express_setting_service_unavailable": {
+      "en": "An error occurred, wait a minute or two and try again.",
+      "tr": ""
+    },
+    "pa_express_setting_subscribe_phone_failed": {
+      "en": "Couldn't add phone number",
+      "tr": ""
+    },
+    "pa_express_setting_subscribe_phone_success": {
+      "en": "Phone number added",
+      "tr": ""
+    },
+    "pa_express_setting_verification_code_failed": {
+      "en": "Couldn't send SMS",
+      "tr": ""
+    },
+    "pa_express_setting_verify_failed": {
+      "en": "Couldn't verify",
+      "tr": ""
+    },
+    "pa_express_setting_verify_success": {
+      "en": "Verified successfully",
+      "tr": ""
+    },
+    "pa_express_settings_bind_other_phone": {
+      "en": "Add phone number",
+      "tr": ""
+    },
+    "pa_express_settings_dialog_cancel": {
+      "en": "Keep",
+      "tr": ""
+    },
+    "pa_express_settings_dialog_desc": {
+      "en": "You won't be able to track packages associated with this phone number if you remove it.",
+      "tr": ""
+    },
+    "pa_express_settings_dialog_ok": {
+      "en": "Remove",
+      "tr": ""
+    },
+    "pa_express_settings_dialog_title": {
+      "en": "Remove phone number",
+      "tr": ""
+    },
+    "pa_express_settings_disclaimer_desc": {
+      "en": "You can add your phone number to track packages using the following courier services: Guoguo, SF Express (powered by Guoguo), JD, Mi Store, and Youpin.",
+      "tr": ""
+    },
+    "pa_express_settings_disclaimer_ok": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "pa_express_settings_phone_bind": {
+      "en": "Add",
+      "tr": ""
+    },
+    "pa_express_settings_phone_item_desc_2": {
+      "en": "SIM %d (not added)",
+      "tr": ""
+    },
+    "pa_express_settings_phone_unbind": {
+      "en": "Remove",
+      "tr": ""
+    },
+    "pa_express_settings_recommend_item_1": {
+      "en": "Can't find your package?",
+      "tr": ""
+    },
+    "pa_express_settings_recommend_item_2": {
+      "en": "Privacy statement",
+      "tr": ""
+    },
+    "pa_express_settings_recommend_title": {
+      "en": "Learn more",
+      "tr": ""
+    },
+    "pa_express_settings_subtitle": {
+      "en": "Add phone numbers to track express delivery packages",
+      "tr": ""
+    },
+    "pa_express_settings_title_1": {
+      "en": "You haven't added any phone numbers yet.",
+      "tr": ""
+    },
+    "pa_express_shunfeng_verify_dialog_message": {
+      "en": "To ensure the privacy and security of SF Express users, enter the last four digits of the recipient/sender's phone number.",
+      "tr": ""
+    },
+    "pa_express_shunfeng_verify_dialog_ok": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "pa_express_shunfeng_verify_dialog_title": {
+      "en": "Complete verification",
+      "tr": ""
+    },
+    "pa_express_shunfeng_verify_failed": {
+      "en": "Couldn't verify contact info. Check whether the last four digits of the phone number you entered are correct and try again.",
+      "tr": ""
+    },
+    "pa_express_state_abandoned": {
+      "en": "Abandoned",
+      "tr": ""
+    },
+    "pa_express_state_accept": {
+      "en": "Dispatched",
+      "tr": ""
+    },
+    "pa_express_state_agent_sign": {
+      "en": "Waiting for pickup",
+      "tr": ""
+    },
+    "pa_express_state_canceled": {
+      "en": "Canceled",
+      "tr": ""
+    },
+    "pa_express_state_create": {
+      "en": "Ordered",
+      "tr": ""
+    },
+    "pa_express_state_delivering": {
+      "en": "Out for delivery",
+      "tr": ""
+    },
+    "pa_express_state_failed": {
+      "en": "Issues found",
+      "tr": ""
+    },
+    "pa_express_state_reject": {
+      "en": "Rejected",
+      "tr": ""
+    },
+    "pa_express_state_shipped": {
+      "en": "Shipped",
+      "tr": ""
+    },
+    "pa_express_state_sign": {
+      "en": "Delivered",
+      "tr": ""
+    },
+    "pa_express_state_transport": {
+      "en": "In transit",
+      "tr": ""
+    },
+    "pa_express_state_unknown": {
+      "en": "No data yet",
+      "tr": ""
+    },
+    "pa_express_tail_number": {
+      "en": "Order number: %1$s",
+      "tr": ""
+    },
+    "pa_express_title": {
+      "en": "Express delivery",
+      "tr": ""
+    },
+    "pa_express_widget_list_item_desc": {
+      "en": "Tracking number: ",
+      "tr": ""
+    },
+    "pa_express_widget_logout": {
+      "en": "Add a phone number to check delivery info",
+      "tr": ""
+    },
+    "pa_express_widget_order_42": {
+      "en": "Enter tracking number",
+      "tr": ""
+    },
+    "pa_express_widget_post": {
+      "en": "Send package",
+      "tr": ""
+    },
+    "pa_express_widget_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "pa_filter_replace_bt": {
+      "en": "Apply",
+      "tr": ""
+    },
+    "pa_filter_search_title": {
+      "en": "Results for \"%s\"",
+      "tr": ""
+    },
+    "pa_filter_title": {
+      "en": "More widgets",
+      "tr": ""
+    },
+    "pa_finish": {
+      "en": "Done",
+      "tr": ""
+    },
+    "pa_get_installed_app_permission_description": {
+      "en": "For installing apps and adding widgets",
+      "tr": "Uygulamaları yüklemek ve widget eklemek için"
+    },
+    "pa_global_search_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "pa_global_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "pa_guide_dialog_desc": {
+      "en": "Press and hold a widget to rearrange. Tap the plus to add more widgets.",
+      "tr": "Yeniden düzenlemek için bir widget'ı basılı tutun. Daha fazla widget eklemek için artıya dokunun."
+    },
+    "pa_guide_dialog_sure": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "pa_guide_dialog_title": {
+      "en": "Check out our widget store",
+      "tr": "Widget mağazamıza göz atın"
+    },
+    "pa_home_head_time_format": {
+      "en": "%1$s / %2$s",
+      "tr": ""
+    },
+    "pa_horizontal_center": {
+      "en": "Horizontal layout. Center aligned.",
+      "tr": ""
+    },
+    "pa_horizontal_left": {
+      "en": "Horizontal layout. Left aligned.",
+      "tr": ""
+    },
+    "pa_horizontal_right": {
+      "en": "Horizontal layout. Right aligned.",
+      "tr": ""
+    },
+    "pa_install": {
+      "en": "Install",
+      "tr": ""
+    },
+    "pa_lite_cell_layout_empty": {
+      "en": "No widgets here yet",
+      "tr": ""
+    },
+    "pa_lite_setting_others": {
+      "en": "Additional settings",
+      "tr": ""
+    },
+    "pa_lite_setting_private_auth": {
+      "en": "Allow analyzing app usage",
+      "tr": ""
+    },
+    "pa_lite_setting_private_auth_summary": {
+      "en": "App suggestions will be based on your usage data",
+      "tr": ""
+    },
+    "pa_lite_setting_private_policy": {
+      "en": "Privacy Policy",
+      "tr": "Gizlilik politikası"
+    },
+    "pa_lite_setting_service_covid": {
+      "en": "Daily tools",
+      "tr": ""
+    },
+    "pa_lite_setting_service_covid_summry": {
+      "en": "The features you use daily, all in one place",
+      "tr": ""
+    },
+    "pa_lite_setting_service_express": {
+      "en": "Express delivery",
+      "tr": ""
+    },
+    "pa_lite_setting_service_express_summry": {
+      "en": "Track your express delivery packages",
+      "tr": ""
+    },
+    "pa_lite_setting_service_management": {
+      "en": "Manage services",
+      "tr": ""
+    },
+    "pa_lite_setting_service_memory": {
+      "en": "Boost speed",
+      "tr": "Hızı artır"
+    },
+    "pa_lite_setting_service_memory_summary": {
+      "en": "Clear memory in a single tap",
+      "tr": ""
+    },
+    "pa_lite_setting_service_my_schedule": {
+      "en": "Schedule",
+      "tr": ""
+    },
+    "pa_lite_setting_service_my_schedule_summary": {
+      "en": "View upcoming events",
+      "tr": ""
+    },
+    "pa_lite_setting_service_note": {
+      "en": "Notes (4×2)",
+      "tr": "Notlar"
+    },
+    "pa_lite_setting_service_note_summary": {
+      "en": "View your notes",
+      "tr": ""
+    },
+    "pa_lite_setting_service_quick_func": {
+      "en": "Shortcuts",
+      "tr": "Kısayollar"
+    },
+    "pa_lite_setting_service_quick_func_summary": {
+      "en": "Open frequently used apps and services",
+      "tr": ""
+    },
+    "pa_lite_setting_service_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "pa_lite_setting_service_search_summary": {
+      "en": "Search the web and this device",
+      "tr": ""
+    },
+    "pa_lite_setting_service_sports_summary": {
+      "en": "Latest info on the teams you follow",
+      "tr": ""
+    },
+    "pa_lite_setting_service_stock": {
+      "en": "Stocks",
+      "tr": ""
+    },
+    "pa_lite_setting_service_stock_summary": {
+      "en": "Latest updates on the companies you follow",
+      "tr": ""
+    },
+    "pa_lite_setting_service_timetable": {
+      "en": "Class schedule",
+      "tr": ""
+    },
+    "pa_lite_setting_service_timetable_summary": {
+      "en": "View upcoming classes",
+      "tr": ""
+    },
+    "pa_lite_setting_service_weather": {
+      "en": "Weather",
+      "tr": "Hava durumu"
+    },
+    "pa_lite_setting_service_weather_summary": {
+      "en": "View weather info",
+      "tr": ""
+    },
+    "pa_login_before_use": {
+      "en": "Sign in first",
+      "tr": ""
+    },
+    "pa_login_dialog_negative": {
+      "en": "No thanks",
+      "tr": ""
+    },
+    "pa_login_dialog_positive": {
+      "en": "Sign in",
+      "tr": ""
+    },
+    "pa_login_ok": {
+      "en": "Sign in",
+      "tr": ""
+    },
+    "pa_more": {
+      "en": "More",
+      "tr": ""
+    },
+    "pa_net_unavailable": {
+      "en": "Couldn't connect to the network",
+      "tr": "Ağa bağlanılamadı"
+    },
+    "pa_notification_chanel_name_widget_offline": {
+      "en": "Cloud notifications",
+      "tr": ""
+    },
+    "pa_notification_chanel_name_widget_offline_des": {
+      "en": "Notifications about cloud-related actions",
+      "tr": ""
+    },
+    "pa_olympic_country_name": {
+      "en": "Team",
+      "tr": ""
+    },
+    "pa_olympic_info_content": {
+      "en": "This data is provided by a third party and might be updated with a delay",
+      "tr": ""
+    },
+    "pa_olympic_label": {
+      "en": "Medals",
+      "tr": ""
+    },
+    "pa_olympic_medal_count": {
+      "en": "Total medals",
+      "tr": ""
+    },
+    "pa_olympic_medals_description": {
+      "en": "Check Olympic medal rankings",
+      "tr": ""
+    },
+    "pa_operation_switch_summary": {
+      "en": "View recent popular widgets",
+      "tr": ""
+    },
+    "pa_operation_switch_title": {
+      "en": "Popular promotions",
+      "tr": ""
+    },
+    "pa_pad_privacy_text": {
+      "en": "Home screen widgets",
+      "tr": ""
+    },
+    "pa_pad_setting_privacy_logout_summary": {
+      "en": "Cancel Home screen widgets services",
+      "tr": ""
+    },
+    "pa_pad_setting_privacy_revoke_cta_summary": {
+      "en": "Withdraw your consent to the Privacy Policy of Home screen widgets",
+      "tr": ""
+    },
+    "pa_picker_accessibility_fab_description": {
+      "en": "Return to top of the page",
+      "tr": ""
+    },
+    "pa_picker_classic_widget": {
+      "en": "Android widgets",
+      "tr": "Android widgetlar"
+    },
+    "pa_picker_detail_add_maml_net_unavailable": {
+      "en": "Couldn't connect to the network. Check your network settings and try again.",
+      "tr": ""
+    },
+    "pa_picker_detail_add_to_home": {
+      "en": "Add to Home screen",
+      "tr": "Ana ekrana ekle"
+    },
+    "pa_picker_detail_add_to_minus": {
+      "en": "Add to App vault",
+      "tr": "Uygulama Kasasına Ekle"
+    },
+    "pa_picker_detail_add_widget_success": {
+      "en": "Added successfully",
+      "tr": "Başarıyla eklendi"
+    },
+    "pa_picker_detail_app_not_in_market": {
+      "en": "This app doesn't provide any widgets now",
+      "tr": ""
+    },
+    "pa_picker_detail_app_not_off_shelf": {
+      "en": "This app's widgets are no longer available",
+      "tr": ""
+    },
+    "pa_picker_detail_app_widget_in_dev": {
+      "en": "This widget isn't available yet. You can check out other widgets instead.",
+      "tr": "Bu widget henüz mevcut değil. Bunun yerine diğer widget'ları kontrol edebilirsiniz."
+    },
+    "pa_picker_detail_bottom_bt_source_home": {
+      "en": "Home screen",
+      "tr": "Ana ekran"
+    },
+    "pa_picker_detail_bottom_bt_source_minus": {
+      "en": "App vault",
+      "tr": "Uygulama kasası"
+    },
+    "pa_picker_detail_bottom_bt_text_to_home": {
+      "en": "Add to Home screen",
+      "tr": "Ana ekrana ekle"
+    },
+    "pa_picker_detail_bottom_bt_text_to_minus": {
+      "en": "Add to App vault",
+      "tr": "Uygulama Kasasına Ekle"
+    },
+    "pa_picker_detail_bottom_bt_text_un_install": {
+      "en": "Install the app to use its widgets",
+      "tr": ""
+    },
+    "pa_picker_detail_bottom_bt_text_upgrade": {
+      "en": "Update the app to use its widgets",
+      "tr": ""
+    },
+    "pa_picker_detail_bottom_download_app_and_add_widget": {
+      "en": "Install app",
+      "tr": ""
+    },
+    "pa_picker_detail_bottom_update_app_and_add_widget": {
+      "en": "Update app",
+      "tr": ""
+    },
+    "pa_picker_detail_bt_loading": {
+      "en": "Just a sec…",
+      "tr": "Bir saniye…"
+    },
+    "pa_picker_detail_dialog_open_pa_in_setting_message": {
+      "en": "Open App vault to add widgets from there.",
+      "tr": ""
+    },
+    "pa_picker_detail_dialog_open_pa_in_setting_title": {
+      "en": "Use App vault",
+      "tr": ""
+    },
+    "pa_picker_detail_download_app_dialog_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "pa_picker_detail_download_app_dialog_confirm": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "pa_picker_detail_download_app_dialog_message_install_prefix": {
+      "en": "Install",
+      "tr": ""
+    },
+    "pa_picker_detail_download_app_dialog_message_install_suffix": {
+      "en": "Added",
+      "tr": ""
+    },
+    "pa_picker_detail_download_app_dialog_message_upgrade_prefix": {
+      "en": "Update",
+      "tr": ""
+    },
+    "pa_picker_detail_download_maml_dialog_cancel": {
+      "en": "Wait for Wi-Fi",
+      "tr": "Wi-Fi'yi bekle"
+    },
+    "pa_picker_detail_download_maml_dialog_checkbox_text": {
+      "en": "Don't show again for %d minutes",
+      "tr": "%d dakika daha gösterme"
+    },
+    "pa_picker_detail_download_maml_dialog_confirm": {
+      "en": "Download",
+      "tr": "İndir"
+    },
+    "pa_picker_detail_download_maml_dialog_message": {
+      "en": "%s of mobile data is required to download this widget now. Download anyway?",
+      "tr": "Bu widget'ı şimdi indirmek için %s mobil veri gereklidir. yine de indir?"
+    },
+    "pa_picker_detail_download_maml_dialog_title": {
+      "en": "Data usage warning",
+      "tr": "Veri Kullanımı Uyarısı"
+    },
+    "pa_picker_detail_edit_maml_net_unavailable": {
+      "en": "Couldn't connect to the network. Check your network settings and try again.",
+      "tr": ""
+    },
+    "pa_picker_detail_install_tip_un_install": {
+      "en": "Install the app first",
+      "tr": ""
+    },
+    "pa_picker_detail_install_tip_un_upgrade": {
+      "en": "Update the app first",
+      "tr": ""
+    },
+    "pa_picker_detail_launcher_screen_lock": {
+      "en": "Your Home screen layout is locked. Can't add widgets.",
+      "tr": ""
+    },
+    "pa_picker_detail_maml_download_error": {
+      "en": "Couldn't download",
+      "tr": ""
+    },
+    "pa_picker_detail_maml_downloading": {
+      "en": "Downloading items…",
+      "tr": ""
+    },
+    "pa_picker_detail_modify_maml": {
+      "en": "Edit",
+      "tr": ""
+    },
+    "pa_picker_detail_net_error": {
+      "en": "Network error. Tap to try again.",
+      "tr": ""
+    },
+    "pa_picker_detail_preview_load_fail_can_not_add_widget": {
+      "en": "Just a sec…",
+      "tr": "Bir saniye…"
+    },
+    "pa_picker_detail_state_error_retry": {
+      "en": "Something went wrong. Try again.",
+      "tr": ""
+    },
+    "pa_picker_detail_suit_price_already_bought": {
+      "en": "Purchased",
+      "tr": ""
+    },
+    "pa_picker_detail_theme_app_cta": {
+      "en": "Settings",
+      "tr": ""
+    },
+    "pa_picker_detail_theme_app_cta_pre": {
+      "en": "To be able to use this widget, allow Themes to connect to the internet first. ",
+      "tr": "Bu widget'ı kullanabilmek için öncelikle Temaların internete bağlanmasına izin verin. "
+    },
+    "pa_picker_detail_theme_app_need_login": {
+      "en": "Sign in",
+      "tr": ""
+    },
+    "pa_picker_detail_theme_app_need_login_pre": {
+      "en": "Sign in to your Xiaomi Account first. ",
+      "tr": ""
+    },
+    "pa_picker_detail_vp2_indicator": {
+      "en": "Selected page %1$d of %2$d",
+      "tr": ""
+    },
+    "pa_picker_detail_wait_wifi_download_maml": {
+      "en": "This item will be downloaded via Wi-Fi",
+      "tr": ""
+    },
+    "pa_picker_empty": {
+      "en": "Widgets aren't available in this version of the app. \n      Stay tuned!",
+      "tr": ""
+    },
+    "pa_picker_home_app_group_title": {
+      "en": "Supported widgets",
+      "tr": ""
+    },
+    "pa_picker_home_group_more": {
+      "en": "All",
+      "tr": "Hepsi"
+    },
+    "pa_picker_home_request_failed": {
+      "en": "Network error",
+      "tr": "Ağ hatası"
+    },
+    "pa_picker_home_search_hint": {
+      "en": "Search for widgets",
+      "tr": ""
+    },
+    "pa_picker_home_title": {
+      "en": "Add widgets",
+      "tr": "Widget ekle"
+    },
+    "pa_picker_image_text_share": {
+      "en": "Share",
+      "tr": ""
+    },
+    "pa_picker_image_text_share_copy_url": {
+      "en": "Copy URL",
+      "tr": ""
+    },
+    "pa_picker_image_text_share_more": {
+      "en": "More",
+      "tr": ""
+    },
+    "pa_picker_image_text_share_wechat_favourite": {
+      "en": "WeChat Favorites",
+      "tr": ""
+    },
+    "pa_picker_image_text_share_wechat_timeline": {
+      "en": "WeChat Moments",
+      "tr": ""
+    },
+    "pa_picker_item_retry": {
+      "en": "Couldn't load items. Try again.",
+      "tr": ""
+    },
+    "pa_picker_list_app_footer_classic_widget": {
+      "en": "Android widgets",
+      "tr": "Android widgetlar"
+    },
+    "pa_picker_list_app_title": {
+      "en": "Apps with widgets",
+      "tr": "Widget'lı uygulamalar"
+    },
+    "pa_picker_list_load_complete": {
+      "en": "Tap to load more",
+      "tr": ""
+    },
+    "pa_picker_list_load_end": {
+      "en": "No more items to show",
+      "tr": ""
+    },
+    "pa_picker_list_load_failed": {
+      "en": "Couldn't load items. Try again.",
+      "tr": ""
+    },
+    "pa_picker_list_loading": {
+      "en": "Just a sec…",
+      "tr": "Bir saniye…"
+    },
+    "pa_picker_list_recommend": {
+      "en": "Recommended",
+      "tr": "Önerilen"
+    },
+    "pa_picker_loading": {
+      "en": "Just a sec…",
+      "tr": "Bir saniye…"
+    },
+    "pa_picker_maml_list_activity_title": {
+      "en": "Add widgets",
+      "tr": "Widget ekle"
+    },
+    "pa_picker_no_relevant_content": {
+      "en": "Couldn't find results",
+      "tr": ""
+    },
+    "pa_picker_order_go_to_allow_cta": {
+      "en": "Allow",
+      "tr": ""
+    },
+    "pa_picker_order_go_to_login": {
+      "en": "Sign in",
+      "tr": ""
+    },
+    "pa_picker_order_login_xiaomi_account": {
+      "en": "Sign in to your Xiaomi Account to be able to use this feature.",
+      "tr": ""
+    },
+    "pa_picker_order_theme_app_cta_pre": {
+      "en": "Allow this app to connect to the internet to be able to use this feature.",
+      "tr": ""
+    },
+    "pa_picker_permission_denied": {
+      "en": "App vault needs to access installation status\n      to show widgets.",
+      "tr": ""
+    },
+    "pa_picker_purchase_order": {
+      "en": "Purchased",
+      "tr": ""
+    },
+    "pa_picker_recommend_add_limit_toast": {
+      "en": "Can't add more widgets",
+      "tr": ""
+    },
+    "pa_picker_recommend_bottom_button_add": {
+      "en": "Add widget",
+      "tr": ""
+    },
+    "pa_picker_recommend_bottom_button_download_and_add": {
+      "en": "Add widget",
+      "tr": ""
+    },
+    "pa_picker_recommend_download_tip": {
+      "en": "When you add a widget, the associated app will be downloaded automatically",
+      "tr": ""
+    },
+    "pa_picker_recommend_title": {
+      "en": "Recommended for you",
+      "tr": ""
+    },
+    "pa_picker_request": {
+      "en": "Settings",
+      "tr": ""
+    },
+    "pa_picker_retry": {
+      "en": "Try again",
+      "tr": "Tekrar deneyin"
+    },
+    "pa_picker_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "pa_picker_search_card_header_accessibility_filter_icon": {
+      "en": "Filter",
+      "tr": ""
+    },
+    "pa_picker_search_card_more_all_applications": {
+      "en": "More apps",
+      "tr": ""
+    },
+    "pa_picker_search_card_more_all_suits": {
+      "en": "More widget sets",
+      "tr": ""
+    },
+    "pa_picker_search_empty": {
+      "en": "Couldn't find results",
+      "tr": ""
+    },
+    "pa_picker_search_error": {
+      "en": "Couldn't connect to the network",
+      "tr": "Ağa bağlanılamadı"
+    },
+    "pa_picker_search_layout_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "pa_picker_search_recommendation_title": {
+      "en": "Recommended",
+      "tr": "Önerilen"
+    },
+    "pa_picker_search_result_empty": {
+      "en": "Couldn't find results",
+      "tr": ""
+    },
+    "pa_picker_search_result_type_application": {
+      "en": "Apps",
+      "tr": ""
+    },
+    "pa_picker_search_result_type_recommend": {
+      "en": "Recommended",
+      "tr": "Önerilen"
+    },
+    "pa_picker_search_result_type_suit": {
+      "en": "Widget sets",
+      "tr": ""
+    },
+    "pa_picker_suit_list_activity_title": {
+      "en": "Personalization packages",
+      "tr": ""
+    },
+    "pa_picker_tab_title_category": {
+      "en": "Categories",
+      "tr": "Kategoriler"
+    },
+    "pa_picker_tab_title_recommend": {
+      "en": "Featured",
+      "tr": ""
+    },
+    "pa_picker_theme_app_version_error": {
+      "en": "An error occurred",
+      "tr": ""
+    },
+    "pa_picker_tips_count_limit_forbidden": {
+      "en": "Can't add more widgets. Delete older widgets to add new ones.",
+      "tr": ""
+    },
+    "pa_picker_toast_add_successfully": {
+      "en": "Added successfully",
+      "tr": "Başarıyla eklendi"
+    },
+    "pa_picker_toast_count_limit_forbidden": {
+      "en": "Can't add more widgets",
+      "tr": ""
+    },
+    "pa_picker_toast_count_limit_forbidden_for_type": {
+      "en": "Can't add more widgets of this type",
+      "tr": ""
+    },
+    "pa_picker_toast_count_limit_warning": {
+      "en": "Added successfully. Remember that placing too many widgets on your Home screen may slow down your device.",
+      "tr": ""
+    },
+    "pa_picker_toast_screen_cell_locked": {
+      "en": "Your Home screen layout is locked. Can't add widgets.",
+      "tr": ""
+    },
+    "pa_picker_widget_select_uninstall_description": {
+      "en": "%1$s, not installed",
+      "tr": ""
+    },
+    "pa_picker_widget_select_upgrade_description": {
+      "en": "%1$s, update available",
+      "tr": ""
+    },
+    "pa_privacy_text": {
+      "en": "Privacy",
+      "tr": "Gizlilik"
+    },
+    "pa_read_storage_permission_description": {
+      "en": "For displaying your Home screen wallpaper as the app background",
+      "tr": ""
+    },
+    "pa_recommend_add_btn": {
+      "en": "Start",
+      "tr": ""
+    },
+    "pa_recommend_add_msg": {
+      "en": "Add",
+      "tr": ""
+    },
+    "pa_recommend_card": {
+      "en": "Recommendations",
+      "tr": ""
+    },
+    "pa_recommend_card_add_des": {
+      "en": "Add this widget to App vault",
+      "tr": ""
+    },
+    "pa_recommend_card_image_content_des": {
+      "en": "This is a widget. Open our widget store to learn more.",
+      "tr": ""
+    },
+    "pa_recommend_card_image_text_null_des": {
+      "en": "No data",
+      "tr": ""
+    },
+    "pa_recommend_card_summary": {
+      "en": "Widget recommendations",
+      "tr": ""
+    },
+    "pa_recommend_card_text_des": {
+      "en": "%s. Open our widget store to learn more.",
+      "tr": ""
+    },
+    "pa_recommend_card_title": {
+      "en": "Recommended",
+      "tr": "Önerilen"
+    },
+    "pa_recommend_no_network": {
+      "en": "Download the app first",
+      "tr": ""
+    },
+    "pa_rtk_card_title": {
+      "en": "Dashboard",
+      "tr": "Gösterge Paneli"
+    },
+    "pa_rtk_place_holder_text": {
+      "en": "This widget was moved to your dashboard for now",
+      "tr": ""
+    },
+    "pa_rtk_unlike_text": {
+      "en": "Unpin",
+      "tr": ""
+    },
+    "pa_rts_summary": {
+      "en": "Place most frequently used widgets on the dashboard",
+      "tr": "En sık kullanılan widget'ları panoya yerleştirin"
+    },
+    "pa_rts_text": {
+      "en": "Dashboard",
+      "tr": "Gösterge Paneli"
+    },
+    "pa_scan": {
+      "en": "Scan",
+      "tr": ""
+    },
+    "pa_search_hint": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "pa_search_summary": {
+      "en": "Display the search bar",
+      "tr": "Arama çubuğunu görüntüle"
+    },
+    "pa_search_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "pa_setting": {
+      "en": "Settings",
+      "tr": ""
+    },
+    "pa_setting_app_usage_auth_close_auth": {
+      "en": "Turn off",
+      "tr": ""
+    },
+    "pa_setting_app_usage_auth_dialog_message": {
+      "en": "You won't be able to use the \"App suggestions\" widget after you turn this feature off. Turn off anyway?",
+      "tr": ""
+    },
+    "pa_setting_bugreport": {
+      "en": "Feedback",
+      "tr": ""
+    },
+    "pa_setting_new_simplify_title_bar": {
+      "en": "App vault",
+      "tr": "Uygulama kasası"
+    },
+    "pa_setting_personalized_recommenddation_swicth_summary": {
+      "en": "Get widget recommendations based on your interests",
+      "tr": "İlgi Alanlarınıza göre Widget önerileri alın"
+    },
+    "pa_setting_personalized_recommenddation_swicth_title": {
+      "en": "Personalized recommendations",
+      "tr": "Kişiselleştirilmiş Öneriler"
+    },
+    "pa_setting_privacy_auth": {
+      "en": "Allow analyzing app usage",
+      "tr": ""
+    },
+    "pa_setting_privacy_auth_summary": {
+      "en": "You'll receive suggestions based on your usage habits",
+      "tr": ""
+    },
+    "pa_setting_privacy_category_perm": {
+      "en": "Permissions",
+      "tr": "İzinler"
+    },
+    "pa_setting_privacy_category_priv": {
+      "en": "Privacy Policy",
+      "tr": "Gizlilik politikası"
+    },
+    "pa_setting_privacy_category_revoke": {
+      "en": "Withdrawal of consent and service cancelation",
+      "tr": "Rızanın geri çekilmesi ve hizmet iptali"
+    },
+    "pa_setting_privacy_logout": {
+      "en": "Cancel services",
+      "tr": "Hizmetleri iptal et"
+    },
+    "pa_setting_privacy_logout_dialog_message": {
+      "en": "If you continue, you'll cancel App vault services. After that, you won't be able to see or use App vault widgets. The personal information already collected and retained will be deleted within the specific period in accordance with applicable laws and regulations. Cancel services anyway?",
+      "tr": "Devam ederseniz, App Kasası hizmetlerini iptal edersiniz. Bundan sonra, App Vault widget'larını göremez veya kullanamazsınız. Halihazırda toplanan ve saklanan kişisel bilgiler, yürürlükteki yasa ve yönetmeliklere uygun olarak belirli bir süre içinde silinecektir. Yine de hizmetleri iptal et?"
+    },
+    "pa_setting_privacy_logout_dialog_title": {
+      "en": "Cancel App vault services",
+      "tr": "Uygulama Kasası Hizmetlerini İptal Et"
+    },
+    "pa_setting_privacy_logout_summary": {
+      "en": "Cancel App vault services",
+      "tr": "Uygulama Kasası Hizmetlerini İptal Et"
+    },
+    "pa_setting_privacy_perm_desc": {
+      "en": "Permissions details",
+      "tr": "İzin detayları"
+    },
+    "pa_setting_privacy_perm_granted": {
+      "en": "Granted",
+      "tr": "Verildi"
+    },
+    "pa_setting_privacy_perm_install_app": {
+      "en": "Access the list of apps installed on this device",
+      "tr": "Bu cihazda yüklü uygulamaların listesine erişin"
+    },
+    "pa_setting_privacy_perm_install_app_desc": {
+      "en": "For providing app suggestions",
+      "tr": ""
+    },
+    "pa_setting_privacy_perm_location": {
+      "en": "Access location",
+      "tr": ""
+    },
+    "pa_setting_privacy_perm_location_desc": {
+      "en": "For calculating your Super slopes regional leaderboard ranking",
+      "tr": ""
+    },
+    "pa_setting_privacy_perm_not_granted": {
+      "en": "Not granted",
+      "tr": ""
+    },
+    "pa_setting_privacy_perm_storage": {
+      "en": "Access storage",
+      "tr": ""
+    },
+    "pa_setting_privacy_policy": {
+      "en": "Privacy Policy",
+      "tr": "Gizlilik politikası"
+    },
+    "pa_setting_privacy_policy_update_again_message": {
+      "en": "You won't be able to keep using our services unless you agree to the new version of %s. Agree to the updated Privacy policy now?",
+      "tr": ""
+    },
+    "pa_setting_privacy_policy_update_agree": {
+      "en": "Agree",
+      "tr": ""
+    },
+    "pa_setting_privacy_policy_update_exit": {
+      "en": "Exit",
+      "tr": ""
+    },
+    "pa_setting_privacy_policy_update_link": {
+      "en": "Privacy Policy",
+      "tr": "Gizlilik politikası"
+    },
+    "pa_setting_privacy_policy_update_message": {
+      "en": "App vault Privacy Policy was updated:\n      %sRead and agree to the new version of %s before you continue.",
+      "tr": ""
+    },
+    "pa_setting_privacy_policy_update_title": {
+      "en": "Updated Privacy Policy",
+      "tr": ""
+    },
+    "pa_setting_privacy_revoke_cta": {
+      "en": "Withdrawal of consent",
+      "tr": "Rızanın geri çekilmesi"
+    },
+    "pa_setting_privacy_revoke_cta_message": {
+      "en": "If you continue, you'll withdraw your consent to the Privacy Policy of App vault. The personal information already collected and retained will be deleted within the specific period in accordance with applicable laws and regulations unless required otherwise. As App vault provides its services based on the collection of the necessary personal information, your withdrawal of consent will be held as refusing to accept App vault services. Withdraw consent now?",
+      "tr": "Devam ederseniz, App Vault'un gizlilik politikasına onayınızı geri çekersiniz. Halihazırda toplanan ve saklanan kişisel bilgiler, aksi gerekmedikçe, yürürlükteki yasa ve yönetmeliklere uygun olarak belirli bir süre içinde silinecektir. App Vault, gerekli kişisel bilgilerin toplanmasına dayalı olarak hizmetlerini sağladığından, onayınızı geri çekmeniz, App Kasası hizmetlerini kabul etmeyi reddediyor olarak kabul edilecektir. şimdi rıza geri çekilmek mi?"
+    },
+    "pa_setting_privacy_revoke_cta_positive": {
+      "en": "Withdraw",
+      "tr": "Geri çek"
+    },
+    "pa_setting_privacy_revoke_cta_progress": {
+      "en": "Withdraw (%ds)",
+      "tr": "Geri çek (%ds)"
+    },
+    "pa_setting_privacy_revoke_cta_summary": {
+      "en": "Withdraw consent to the Privacy Policy of App vault",
+      "tr": "App Vault'un gizlilik politikasına onay geri alın"
+    },
+    "pa_setting_privacy_revoke_error_message": {
+      "en": "A server error occurred. Wait a minute or two and try again.",
+      "tr": ""
+    },
+    "pa_setting_privacy_revoke_error_title": {
+      "en": "Couldn't withdraw consent",
+      "tr": ""
+    },
+    "pa_setting_privacy_revoke_no_net_message": {
+      "en": "Your device needs to connect to the network for you to be able to withdraw consent. Check your network settings and try again.",
+      "tr": ""
+    },
+    "pa_setting_privacy_revoke_no_net_title": {
+      "en": "Couldn't connect to the network",
+      "tr": "Ağa bağlanılamadı"
+    },
+    "pa_setting_privacy_revoke_positive": {
+      "en": "Got it",
+      "tr": "Anladım"
+    },
+    "pa_setting_privacy_third_parties": {
+      "en": "Statement on sharing data with third parties",
+      "tr": "Üçüncü şahıslarla veri paylaşımına ilişkin açıklama"
+    },
+    "pa_setting_privacy_view_priv": {
+      "en": "View Privacy Policy",
+      "tr": "Gizlilik politikasını göster"
+    },
+    "pa_setting_simplify_title_bar": {
+      "en": "App vault",
+      "tr": "Uygulama kasası"
+    },
+    "pa_setting_version": {
+      "en": "Version：%1$s",
+      "tr": ""
+    },
+    "pa_shopping_dialog_privacy_authorize_message": {
+      "en": "Welcome to Shopping! You can use this widget to get discounts and shopping offers. Read and agree to our Statement on Third-Party Services and Privacy Policy before you continue.",
+      "tr": ""
+    },
+    "pa_shopping_dialog_privacy_authorize_title": {
+      "en": "Terms and conditions",
+      "tr": ""
+    },
+    "pa_shopping_dialog_privacy_desc": {
+      "en": "Privacy Policy",
+      "tr": "Gizlilik politikası"
+    },
+    "pa_shopping_dialog_privacy_withdraw_message": {
+      "en": "If you continue, you'll withdraw your consent to the Privacy Policy of Shopping. We will cease to collect your personal information. The personal information already collected and retained will be deleted within the specific period in accordance with applicable laws and regulations unless required otherwise. As Shopping provides its services based on the collection of necessary personal information, your withdrawal of consent will be held as a refusal to accept these services.",
+      "tr": "Devam ederseniz, alışverişin gizlilik politikasına onayınızı geri çekersiniz. Kişisel bilgilerinizi toplamayı bırakacağız. Halihazırda toplanan ve saklanan kişisel bilgiler, aksi gerekmedikçe, yürürlükteki yasa ve yönetmeliklere uygun olarak belirli bir süre içinde silinecektir. Alışveriş, gerekli kişisel bilgilerin toplanmasına dayalı olarak hizmetlerini sağladığından, onayınızı geri çekmeniz bu hizmetleri kabul etmeyi reddetme olarak kabul edilecektir."
+    },
+    "pa_shopping_dialog_privacy_withdraw_title": {
+      "en": "Withdrawal of consent",
+      "tr": "Rızanın geri çekilmesi"
+    },
+    "pa_shopping_dialog_statement_desc": {
+      "en": "Statement on Third-Party Services",
+      "tr": ""
+    },
+    "pa_shopping_page_product_action_bar_title": {
+      "en": "All products",
+      "tr": ""
+    },
+    "pa_shopping_page_product_delete_bar_desc": {
+      "en": "Delete products",
+      "tr": ""
+    },
+    "pa_shopping_page_product_delete_error": {
+      "en": "An error occurred. Check your network settings and try again.",
+      "tr": ""
+    },
+    "pa_shopping_page_product_jump_setting_error": {
+      "en": "An error occurred. Check your network settings and try again.",
+      "tr": ""
+    },
+    "pa_shopping_page_setting_source_desc": {
+      "en": "Get discounts and deals on products",
+      "tr": ""
+    },
+    "pa_shopping_page_setting_statement": {
+      "en": "Disclaimer",
+      "tr": ""
+    },
+    "pa_shopping_page_setting_update_channel_failure": {
+      "en": "An error occurred. Check your network settings and try again.",
+      "tr": ""
+    },
+    "pa_shopping_page_setting_widthdraw_desc": {
+      "en": "Withdraw your consent to the Shopping Privacy Policy",
+      "tr": ""
+    },
+    "pa_shopping_page_setting_withdraw": {
+      "en": "Withdrawal of consent",
+      "tr": "Rızanın geri çekilmesi"
+    },
+    "pa_shopping_widget_empty_content_click_desc": {
+      "en": "Nothing here yet",
+      "tr": ""
+    },
+    "pa_shopping_widget_empty_content_desc": {
+      "en": "Nothing here yet",
+      "tr": ""
+    },
+    "pa_shopping_widget_full_bottom_desc": {
+      "en": "All products",
+      "tr": ""
+    },
+    "pa_shopping_widget_no_cta_content_desc": {
+      "en": "Tap to give permissions to use Shopping",
+      "tr": ""
+    },
+    "pa_shopping_widget_no_network_content_desc": {
+      "en": "Couldn't connect to the network",
+      "tr": "Ağa bağlanılamadı"
+    },
+    "pa_shopping_widget_no_privacy_content_desc": {
+      "en": "Agree to the Shopping Privacy Policy to be able to use this feature. Tap to view.",
+      "tr": ""
+    },
+    "pa_shopping_widget_no_setting_content_desc": {
+      "en": "Settings",
+      "tr": ""
+    },
+    "pa_shortcut_accessibility_description": {
+      "en": "App vault provides shortcuts for selected third party apps. These shortcuts won't work if you turn the feature off.",
+      "tr": ""
+    },
+    "pa_shortcut_accessibility_service": {
+      "en": "App vault",
+      "tr": "Uygulama kasası"
+    },
+    "pa_shortcut_add_limit": {
+      "en": "You can add up to %1$d shortcuts",
+      "tr": ""
+    },
+    "pa_shortcut_apps": {
+      "en": "Apps",
+      "tr": ""
+    },
+    "pa_shortcut_desc_add_button": {
+      "en": "Add %1$s to start page",
+      "tr": ""
+    },
+    "pa_shortcut_desc_add_button_install": {
+      "en": "To be able to use \"%2$s\", install %1$s first.",
+      "tr": ""
+    },
+    "pa_shortcut_desc_delete_button": {
+      "en": "Remove %1$s from start page",
+      "tr": ""
+    },
+    "pa_shortcut_desc_more_button": {
+      "en": "View all shortcuts",
+      "tr": ""
+    },
+    "pa_shortcut_download_tip": {
+      "en": "To be able to use \"%2$s\", install %1$s first.",
+      "tr": ""
+    },
+    "pa_shortcut_empty": {
+      "en": "Not added",
+      "tr": ""
+    },
+    "pa_shortcut_group_title_start_page": {
+      "en": "Start page",
+      "tr": ""
+    },
+    "pa_shortcut_memory_clean_nothing": {
+      "en": "Nothing to clear in cache",
+      "tr": ""
+    },
+    "pa_shortcut_memory_clean_result": {
+      "en": "%1$sB cleared",
+      "tr": ""
+    },
+    "pa_shortcut_setting_activity_subtitle": {
+      "en": "Drag items to rearrange",
+      "tr": ""
+    },
+    "pa_shortcut_setting_activity_title": {
+      "en": "Added shortcuts",
+      "tr": ""
+    },
+    "pa_shortcut_setting_select_other_applications": {
+      "en": "Select other apps",
+      "tr": ""
+    },
+    "pa_shortcut_widget_label": {
+      "en": "Quick access",
+      "tr": ""
+    },
+    "pa_shortcut_widget_label_4x2": {
+      "en": "Shortcuts",
+      "tr": ""
+    },
+    "pa_ski_foreground_service_noitification_name": {
+      "en": "Location access",
+      "tr": ""
+    },
+    "pa_ski_foreground_service_title": {
+      "en": "App vault is trying to access your location",
+      "tr": ""
+    },
+    "pa_smart_shortcut_widget_label": {
+      "en": "App suggestions",
+      "tr": ""
+    },
+    "pa_sports_action_live": {
+      "en": "Live",
+      "tr": ""
+    },
+    "pa_sports_action_preview": {
+      "en": "Preview",
+      "tr": ""
+    },
+    "pa_sports_action_review": {
+      "en": "Replay",
+      "tr": ""
+    },
+    "pa_sports_add_followed": {
+      "en": "Add teams",
+      "tr": ""
+    },
+    "pa_sports_add_shown": {
+      "en": "Add to shown",
+      "tr": ""
+    },
+    "pa_sports_all_club": {
+      "en": "Teams",
+      "tr": ""
+    },
+    "pa_sports_all_league": {
+      "en": "Events",
+      "tr": ""
+    },
+    "pa_sports_all_match": {
+      "en": "View all",
+      "tr": ""
+    },
+    "pa_sports_all_title": {
+      "en": "Add teams and events",
+      "tr": ""
+    },
+    "pa_sports_cancel_followed": {
+      "en": "Unfollow",
+      "tr": ""
+    },
+    "pa_sports_cancel_shown": {
+      "en": "Remove from shown",
+      "tr": ""
+    },
+    "pa_sports_concern_club": {
+      "en": "Add",
+      "tr": ""
+    },
+    "pa_sports_download_douyu_tip": {
+      "en": "Install Douyu to view the info about sporting events.",
+      "tr": ""
+    },
+    "pa_sports_download_hupu_tip": {
+      "en": "Install Hupu to view the info about sporting events.",
+      "tr": ""
+    },
+    "pa_sports_fav_add": {
+      "en": "Add",
+      "tr": ""
+    },
+    "pa_sports_fav_cancel_club": {
+      "en": "Hide this team?",
+      "tr": ""
+    },
+    "pa_sports_fav_cancel_league": {
+      "en": "Hide this events?",
+      "tr": ""
+    },
+    "pa_sports_fav_club": {
+      "en": "My teams",
+      "tr": ""
+    },
+    "pa_sports_fav_league": {
+      "en": "My events",
+      "tr": ""
+    },
+    "pa_sports_fav_title": {
+      "en": "My teams",
+      "tr": ""
+    },
+    "pa_sports_followed": {
+      "en": "Following",
+      "tr": ""
+    },
+    "pa_sports_league_detail_download_douyu": {
+      "en": "Download Douyu to view",
+      "tr": ""
+    },
+    "pa_sports_league_detail_download_hupu": {
+      "en": "Download Hupu to view",
+      "tr": ""
+    },
+    "pa_sports_league_detail_view": {
+      "en": "View",
+      "tr": ""
+    },
+    "pa_sports_match_league_title": {
+      "en": "All events",
+      "tr": ""
+    },
+    "pa_sports_match_match_title": {
+      "en": "Forthcoming events",
+      "tr": ""
+    },
+    "pa_sports_match_title": {
+      "en": "Sporting events",
+      "tr": ""
+    },
+    "pa_sports_not_followed": {
+      "en": "Not following",
+      "tr": ""
+    },
+    "pa_sports_not_shown": {
+      "en": "Not shown",
+      "tr": ""
+    },
+    "pa_sports_shown": {
+      "en": "Shown",
+      "tr": ""
+    },
+    "pa_sports_unstalled_tip_douyu": {
+      "en": "Install Douyu first",
+      "tr": ""
+    },
+    "pa_sports_unstalled_tip_hupu": {
+      "en": "Install Hupu first",
+      "tr": ""
+    },
+    "pa_sports_widget_empty_basketball": {
+      "en": "Basketball",
+      "tr": ""
+    },
+    "pa_sports_widget_empty_recommend": {
+      "en": "Recommended",
+      "tr": "Önerilen"
+    },
+    "pa_stack_summary": {
+      "en": "Move widgets with new information towards the top",
+      "tr": "Yeni bilgiler içeren widget'ları en üste taşı"
+    },
+    "pa_stack_text": {
+      "en": "Move updated items up",
+      "tr": "Güncellenen öğeleri yukarı taşı"
+    },
+    "pa_stock_add_stock_button": {
+      "en": "Add",
+      "tr": ""
+    },
+    "pa_stock_change_cp_code_alert": {
+      "en": "This operation may cause the data to fail to display properly",
+      "tr": ""
+    },
+    "pa_stock_change_cp_code_error": {
+      "en": "Couldn't switch data source",
+      "tr": ""
+    },
+    "pa_stock_change_cp_code_progress_msg": {
+      "en": "Syncing data…",
+      "tr": ""
+    },
+    "pa_stock_color_scheme_label": {
+      "en": "Color scheme",
+      "tr": ""
+    },
+    "pa_stock_data_source_label": {
+      "en": "Select data source",
+      "tr": ""
+    },
+    "pa_stock_delisted": {
+      "en": "(Delisted)",
+      "tr": ""
+    },
+    "pa_stock_desc_add_stock": {
+      "en": "Add %1$s",
+      "tr": ""
+    },
+    "pa_stock_desc_add_success": {
+      "en": "Added successfully",
+      "tr": "Başarıyla eklendi"
+    },
+    "pa_stock_desc_cancel_pin": {
+      "en": "Unpin",
+      "tr": ""
+    },
+    "pa_stock_desc_delete_stock": {
+      "en": "Delete %1$s",
+      "tr": ""
+    },
+    "pa_stock_desc_move_stock": {
+      "en": "Press and hold to move stock",
+      "tr": ""
+    },
+    "pa_stock_desc_pin_stock": {
+      "en": "Pin to start page",
+      "tr": ""
+    },
+    "pa_stock_display_limit_alert": {
+      "en": "Can't add more companies",
+      "tr": ""
+    },
+    "pa_stock_empty_display_list": {
+      "en": "No items here yet. Tap \"Add\" to add items.",
+      "tr": ""
+    },
+    "pa_stock_empty_follow_list": {
+      "en": "No items here yet",
+      "tr": ""
+    },
+    "pa_stock_follow_limit_alert": {
+      "en": "You can add up to %1$d companies",
+      "tr": ""
+    },
+    "pa_stock_follow_list_label": {
+      "en": "My companies",
+      "tr": ""
+    },
+    "pa_stock_green_grow": {
+      "en": "Green - up, red - down",
+      "tr": ""
+    },
+    "pa_stock_init_toast": {
+      "en": "Initializing widgets…",
+      "tr": ""
+    },
+    "pa_stock_label_stock": {
+      "en": "Stocks",
+      "tr": ""
+    },
+    "pa_stock_load_data_failure": {
+      "en": "Couldn't load info",
+      "tr": ""
+    },
+    "pa_stock_network_unavailable": {
+      "en": "Couldn't connect to the network",
+      "tr": "Ağa bağlanılamadı"
+    },
+    "pa_stock_not_found_related_items": {
+      "en": "Couldn't find results",
+      "tr": ""
+    },
+    "pa_stock_red_grow": {
+      "en": "Red - up, green - down",
+      "tr": ""
+    },
+    "pa_stock_search_failure": {
+      "en": "Couldn't find results",
+      "tr": ""
+    },
+    "pa_stock_search_input_hint": {
+      "en": "Enter stock name or code",
+      "tr": ""
+    },
+    "pa_stock_search_loading": {
+      "en": "Just a sec…",
+      "tr": "Bir saniye…"
+    },
+    "pa_stock_szzs": {
+      "en": "SSE",
+      "tr": ""
+    },
+    "pa_stock_update_limitation_tip": {
+      "en": "The information about the US and Hong Kong stock markets is updated with a 15-minute delay.",
+      "tr": ""
+    },
+    "pa_stock_webview_bottom_button": {
+      "en": "Download",
+      "tr": "İndir"
+    },
+    "pa_stock_webview_bottom_text": {
+      "en": "Open the client to view more info",
+      "tr": ""
+    },
+    "pa_stock_widget_button_add_stock": {
+      "en": "Add",
+      "tr": ""
+    },
+    "pa_stock_widget_empty": {
+      "en": "No items here yet",
+      "tr": ""
+    },
+    "pa_stock_widget_name": {
+      "en": "Stocks",
+      "tr": ""
+    },
+    "pa_sure": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "pa_toast_home_layout_locked": {
+      "en": "Home screen layout is locked",
+      "tr": ""
+    },
+    "pa_toast_message_not_support_size": {
+      "en": "Widgets of this size aren't supported by App vault",
+      "tr": "Bu boyuttaki widget'lar Uygulama kasası tarafından desteklenmiyor"
+    },
+    "pa_vertical_center": {
+      "en": "Vertical layout. Center aligned.",
+      "tr": ""
+    },
+    "pa_vertical_left": {
+      "en": "Vertical layout. Left aligned.",
+      "tr": ""
+    },
+    "pa_vertical_right": {
+      "en": "Vertical layout. Right aligned.",
+      "tr": ""
+    },
+    "pa_widget_advert_loading_dialog_message": {
+      "en": "Just a sec…",
+      "tr": "Bir saniye…"
+    },
+    "pa_widget_menu_edit": {
+      "en": "Edit",
+      "tr": ""
+    },
+    "pa_widget_menu_remove": {
+      "en": "Remove",
+      "tr": ""
+    },
+    "pa_widget_menu_replace": {
+      "en": "Replace",
+      "tr": ""
+    },
+    "pa_widget_need_download_dialog_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "pa_widget_need_download_dialog_confirm": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "pa_widget_need_download_dialog_message_install": {
+      "en": "To be able to use widgets, install \"%s\" first.",
+      "tr": ""
+    },
+    "pa_widget_need_download_dialog_message_load": {
+      "en": "To be able to use widgets, load \"%s\" first.",
+      "tr": ""
+    },
+    "pa_widget_need_download_dialog_message_upgrade": {
+      "en": "To be able to use widgets, update \"%s\" first.",
+      "tr": ""
+    },
+    "pa_widget_need_download_permission": {
+      "en": "Permissions",
+      "tr": "İzinler"
+    },
+    "pa_widget_need_download_privacy": {
+      "en": "Privacy",
+      "tr": "Gizlilik"
+    },
+    "pa_world_cup_widget_request_retry": {
+      "en": "Try again",
+      "tr": "Tekrar deneyin"
+    },
+    "preference_copied": {
+      "en": "\"%1$s\" copied to clipboard.",
+      "tr": ""
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": ""
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": ""
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": ""
+    },
+    "search_menu_title": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "send": {
+      "en": "Send",
+      "tr": ""
+    },
+    "solar_term_autumn_begins": {
+      "en": "Autumn begins",
+      "tr": ""
+    },
+    "solar_term_autumn_equinox": {
+      "en": "Autumn equinox",
+      "tr": ""
+    },
+    "solar_term_clear_and_bright": {
+      "en": "Clear and bright",
+      "tr": ""
+    },
+    "solar_term_cold_dews": {
+      "en": "Cold dews",
+      "tr": ""
+    },
+    "solar_term_grain_buds": {
+      "en": "Creatures plenish",
+      "tr": ""
+    },
+    "solar_term_grain_in_ear": {
+      "en": "Seeding millet",
+      "tr": ""
+    },
+    "solar_term_grain_rain": {
+      "en": "Wheat rain",
+      "tr": ""
+    },
+    "solar_term_great_cold": {
+      "en": "Severe cold",
+      "tr": ""
+    },
+    "solar_term_great_heat": {
+      "en": "Great heat",
+      "tr": ""
+    },
+    "solar_term_heavy_snow": {
+      "en": "Heavy snow",
+      "tr": ""
+    },
+    "solar_term_hoar_frost_falls": {
+      "en": "Frost",
+      "tr": ""
+    },
+    "solar_term_insects_awaken": {
+      "en": "Insects waken",
+      "tr": ""
+    },
+    "solar_term_light_snow": {
+      "en": "Light snow",
+      "tr": ""
+    },
+    "solar_term_slight_cold": {
+      "en": "Moderate cold",
+      "tr": ""
+    },
+    "solar_term_slight_heat": {
+      "en": "Moderate heat",
+      "tr": ""
+    },
+    "solar_term_spring_begins": {
+      "en": "Spring begins",
+      "tr": ""
+    },
+    "solar_term_stopping_the_heat": {
+      "en": "Heat withdraws",
+      "tr": ""
+    },
+    "solar_term_summer_begins": {
+      "en": "Summer begins",
+      "tr": ""
+    },
+    "solar_term_summer_solstice": {
+      "en": "Summer solstice",
+      "tr": ""
+    },
+    "solar_term_the_rains": {
+      "en": "Spring showers",
+      "tr": ""
+    },
+    "solar_term_vernal_equinox": {
+      "en": "Vernal equinox",
+      "tr": ""
+    },
+    "solar_term_white_dews": {
+      "en": "Dews",
+      "tr": ""
+    },
+    "solar_term_winter_begins": {
+      "en": "Winter begins",
+      "tr": ""
+    },
+    "solar_term_winter_solstice": {
+      "en": "Winter solstice",
+      "tr": ""
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": ""
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": ""
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": ""
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": ""
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": ""
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": ""
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": ""
+    },
+    "today": {
+      "en": "Today",
+      "tr": ""
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": ""
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": ""
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": ""
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": ""
+    },
+    "v7_preference_off": {
+      "en": "OFF",
+      "tr": ""
+    },
+    "v7_preference_on": {
+      "en": "ON",
+      "tr": ""
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": ""
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": ""
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": ""
+    },
+    "xiaomi_market_sdk_update_dialog_cancel": {
+      "en": "Not now",
+      "tr": ""
+    },
+    "xiaomi_market_sdk_update_dialog_ok": {
+      "en": "Update",
+      "tr": ""
+    },
+    "xiaomi_market_sdk_update_dialog_title": {
+      "en": "An update is available",
+      "tr": ""
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": ""
+    }
+  },
+  "plurals": {
+    "a_hour_ago": {
+      "en": {
+        "other": "1 hour ago"
+      },
+      "tr": {}
+    },
+    "abbrev_a_hour_ago": {
+      "en": {
+        "other": "%d hour ago"
+      },
+      "tr": {}
+    },
+    "abbrev_half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {}
+    },
+    "abbrev_in_a_hour": {
+      "en": {
+        "other": "In %d hour"
+      },
+      "tr": {}
+    },
+    "abbrev_in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {}
+    },
+    "abbrev_in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {}
+    },
+    "abbrev_in_num_minutes": {
+      "en": {
+        "one": "In %d min",
+        "other": "In %d mins"
+      },
+      "tr": {}
+    },
+    "abbrev_less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {}
+    },
+    "abbrev_num_minutes_ago": {
+      "en": {
+        "one": "%d min ago",
+        "other": "%d mins ago"
+      },
+      "tr": {}
+    },
+    "half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {}
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {}
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {}
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {}
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {}
+    },
+    "less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {}
+    },
+    "miuix_appcompat_items_selected": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {}
+    },
+    "num_minutes_ago": {
+      "en": {
+        "one": "1 minute ago",
+        "other": "%d minutes ago"
+      },
+      "tr": {}
+    },
+    "pa_accessibility_olympic_bronze_medal_count": {
+      "en": {
+        "one": "%d bronze medal",
+        "other": "%d bronze medals"
+      },
+      "tr": {}
+    },
+    "pa_accessibility_olympic_gold_medal_count": {
+      "en": {
+        "one": "%d gold medal",
+        "other": "%d gold medals"
+      },
+      "tr": {}
+    },
+    "pa_express_main_mul_choice_title": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {}
+    }
+  },
+  "arrays": {
+    "pa_covid_items_default": {
+      "en": [
+        "COVID-19",
+        "Health code",
+        "PCR",
+        "High-risk areas"
+      ],
+      "tr": []
+    },
+    "pa_home_week_days": {
+      "en": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "tr": []
+    },
+    "pa_stock_color_schema_value_array": {
+      "en": [
+        "Red - up, green - down",
+        "Green - up, red - down"
+      ],
+      "tr": []
+    }
+  },
+  "special_locales": {},
+  "meta": {
+    "key": "personal_assistant",
+    "phase": "phase2_settings_modules",
+    "label": "Uygulama Kasası / Sol Ekran (PersonalAssistant)",
+    "target_package": "com.miui.personalassistant",
+    "apk_path": "product_a/priv-app/PersonalAssistant/PersonalAssistant.apk"
+  }
+}

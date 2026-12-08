@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Berî %d saetê</item>
+        <item quantity="other">Berî %d saetan</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Berî nîv saetê</item>
+        <item quantity="other">Berî nîv saetê</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Di nav %d saetê de</item>
+        <item quantity="other">Di nav %d saetan de</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Di nav nîv saetê de</item>
+        <item quantity="other">Di nav nîv saetê de</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Tavilê</item>
+        <item quantity="other">Tavilê</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Di nav %d dq. de</item>
+        <item quantity="other">Di nav %d dq. de</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Niha</item>
+        <item quantity="other">Niha</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d dq. berê</item>
+        <item quantity="other">%d dq. berê</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">Tu dikarî herî zêde %d peldankê lê zêde bikî</item>
+        <item quantity="other">Tu dikarî herî zêde %d peldankan lê zêde bikî</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">%1$s roj li pey hev hat kontrolkirin, bidomîne!</item>
+        <item quantity="other">%1$s rojan li pey hev hat kontrolkirin, bidomîne!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">%1$s roj li pey hev hat kontrolkirin</item>
+        <item quantity="other">%1$s rojan li pey hev hat kontrolkirin</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">Te &lt;font color=#faea47&gt;&lt;b&gt;%d&lt;/b&gt;&lt;/font&gt; xal bi dest xist</item>
+        <item quantity="other">Te &lt;font color=#faea47&gt;&lt;b&gt;%d&lt;/b&gt;&lt;/font&gt; xal bi dest xistin</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d roj berê</item>
+        <item quantity="other">%1$d roj berê</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">%1$d hêmana hilbijartî ji hemû cîhazan, ewrê û Xiaomi SmartStorage were jêbirin? Tu yê bikaribî hêmanên ku di demên dawî de hatine jêbirin di sepana Xiaomi Cloud û Xiaomi SmartStorage de vegerînî.</item>
+        <item quantity="other">%1$d hêmanên hilbijartî ji hemû cîhazan, ewrê û Xiaomi SmartStorage werin jêbirin? Tu yê bikaribî hêmanên ku di demên dawî de hatine jêbirin di sepana Xiaomi Cloud û Xiaomi SmartStorage de vegerînî.</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">%1$d pel ji hemû cîhazên te û ewrê were jêbirin? Pelên Mi Drive dikarin ji hêmanên te yên ku di demên dawî de hatine jêbirin werin vegerandin.</item>
+        <item quantity="other">%1$d pel ji hemû cîhazên te û ewrê werin jêbirin? Pelên Mi Drive dikarin ji hêmanên te yên ku di demên dawî de hatine jêbirin werin vegerandin.</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">%1$d pelî jê bibe?</item>
+        <item quantity="other">%1$d pelan jê bibe?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">%1$d pelî</item>
+        <item quantity="other">%1$d pelan</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">%1$d peldankê jê bibe?</item>
+        <item quantity="other">%1$d peldankan jê bibe?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">û %1$d peldankê jê bibe?</item>
+        <item quantity="other">û %1$d peldankan jê bibe?</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">Hêmanên jêbirî dê %1$d rojê di \"Hêmanên nû jêbirî\" de werin parastin</item>
+        <item quantity="other">Hêmanên jêbirî dê %1$d rojan di \"Hêmanên nû jêbirî\" de werin parastin</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">Pelên jêbirî dê %1$d rojê di \"Hêmanên nû jêbirî\" de werin parastin</item>
+        <item quantity="other">Pelên jêbirî dê %1$d rojan di \"Hêmanên nû jêbirî\" de werin parastin</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">Peldankên jêbirî dê %1$d rojê di \"Hêmanên nû jêbirî\" de werin parastin</item>
+        <item quantity="other">Peldankên jêbirî dê %1$d rojan di \"Hêmanên nû jêbirî\" de werin parastin</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">Di hêmanên hilbijartî de pelên sîstemê hene. Ew ê werin veguhastin bo Hêmanên nû jêbirî û dikarin di nav %1$d rojê de werin vegerandin.</item>
+        <item quantity="other">Di hêmanên hilbijartî de pelên sîstemê hene. Ew ê werin veguhastin bo Hêmanên nû jêbirî û dikarin di nav %1$d rojan de werin vegerandin.</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">%1$d hêmana hilbijartî ji hemû cîhazan û Xiaomi SmartStorage were jêbirin? Tu yê bikaribî hêmanên ku di demên dawî de hatine jêbirin di sepana Xiaomi SmartStorage de vegerînî.</item>
+        <item quantity="other">%1$d hêmanên hilbijartî ji hemû cîhazan û Xiaomi SmartStorage werin jêbirin? Tu yê bikaribî hêmanên ku di demên dawî de hatine jêbirin di sepana Xiaomi SmartStorage de vegerînî.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">%2$d pel niha ji %1$s bi awayekî mayînde were jêbirin?</item>
+        <item quantity="other">%2$d pel niha ji %1$s bi awayekî mayînde werin jêbirin?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">%1$d hêman were jêbirin?</item>
+        <item quantity="other">%1$d hêman werin jêbirin?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">%1$d pel were jêbirin?</item>
+        <item quantity="other">%1$d pel werin jêbirin?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">%1$d peldank were jêbirin?</item>
+        <item quantity="other">%1$d peldank werin jêbirin?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d hêman</item>
+        <item quantity="other">%d hêman</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%1$d hêman</item>
+        <item quantity="other">%1$d hêman</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">%s hêman nehat veguhastin</item>
+        <item quantity="other">%s hêman nehatin veguhastin</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d pel, %1$s jî tê de</item>
+        <item quantity="other">%2$d pel, %1$s jî tê de</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">%s hêman hat veguhastin</item>
+        <item quantity="other">%s hêman hatin veguhastin</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">%1$d pelê nû hat dîtin</item>
+        <item quantity="other">%1$d pelên nû hatin dîtin</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s cewher</item>
+        <item quantity="other">%1$s cewher</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Di nav 1 saetê de</item>
+        <item quantity="other">Di nav 1 saetê de</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Di nav nîv saetê de</item>
+        <item quantity="other">Di nav nîv saetê de</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Tavilê</item>
+        <item quantity="other">Tavilê</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">di nav %d deqîqeyan de</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one">(%1$d hêman)</item>
+        <item quantity="other">(%1$d hêman)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Niha</item>
+        <item quantity="other">Niha</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d deqîqe berê</item>
+        <item quantity="other">%1$d deqîqe berê</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d hêman hat hilbijartin</item>
+        <item quantity="other">%d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">Ji bo beşdarî pişka şensî bibî &lt;font color=#fc7050&gt;&lt;b&gt;%d&lt;/b&gt;&lt;/font&gt; cewherê din berhev bike.</item>
+        <item quantity="other">Ji bo beşdarî pişka şensî bibî &lt;font color=#fc7050&gt;&lt;b&gt;%d&lt;/b&gt;&lt;/font&gt; cewherên din berhev bike.</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">%1$s pel nehat hevdemkirin</item>
+        <item quantity="other">%1$s pel nehatin hevdemkirin</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">%1$s pel hat hevdemkirin |</item>
+        <item quantity="other">%1$s pel hatin hevdemkirin |</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">Li benda girêdana torê ye. %1$s pel ma.</item>
+        <item quantity="other">Li benda girêdana torê ye. %1$s pel man.</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">%1$d hêman hat hilbijartin</item>
+        <item quantity="other">%1$d hêman hatin hilbijartin</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">%d deqîqe berê</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s şîrove</item>
+        <item quantity="other">%1$s şîrove</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d pel</item>
+        <item quantity="other">%1$d pel</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d peldank</item>
+        <item quantity="other">%1$d peldank</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">• &lt;font color=#fc7050&gt;%1$d&lt;/font&gt; roj</item>
+        <item quantity="other">• &lt;font color=#fc7050&gt;%1$d&lt;/font&gt; roj</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">• &lt;font color=#fc7050&gt;%1$s&lt;/font&gt; şopînerê te heye!</item>
+        <item quantity="other">• &lt;font color=#fc7050&gt;%1$s&lt;/font&gt; şopînerên te hene!</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">• Te &lt;font color=#fc7050&gt;%1$s&lt;/font&gt; vîdyo bar kir.</item>
+        <item quantity="other">• Te &lt;font color=#fc7050&gt;%1$s&lt;/font&gt; vîdyo bar kirin.</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">Te &lt;font color=#fc7050&gt;%1$s&lt;/font&gt; kes kêfxweş kir!</item>
+        <item quantity="other">Te &lt;font color=#fc7050&gt;%1$s&lt;/font&gt; kes kêfxweş kirin!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">Ji %1$s hêmanê zêdetir nayê hilbijartin</item>
+        <item quantity="other">Ji %1$s hêmanan zêdetir nayên hilbijartin</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">Pêşdîtin (%1$s/%2$s)</item>
+        <item quantity="other">Pêşdîtin (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">Paşve bikişîne (%d)</item>
+        <item quantity="other">Paşve bikişîne (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">%1$s vîdyoya nû hat dîtin</item>
+        <item quantity="other">%1$s vîdyoyên nû hatin dîtin</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">Encam (%1$d hêman)</item>
+        <item quantity="other">Encam (%1$d hêman)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">Pelên girêdayî sepana %1$s (%2$d hêman)</item>
+        <item quantity="other">Pelên girêdayî sepana %1$s (%2$d hêman)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">Pelên ku \"%1$s\" dihewînin (%2$d hêman)</item>
+        <item quantity="other">Pelên ku \"%1$s\" dihewînin (%2$d hêman)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">Pelên têkildarî %1$s etîket bike (%2$d hêman)</item>
+        <item quantity="other">Pelên têkildarî %1$s etîket bike (%2$d hêman)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">Nehat şandin. Ji %d hêmanê zêdetir hat hilbijartin.</item>
+        <item quantity="other">Nehat şandin. Ji %d hêmanan zêdetir hat hilbijartin.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d hêman</item>
+        <item quantity="other">%d hêman</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s mijar</item>
+        <item quantity="other">%1$s mijar</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s kes</item>
+        <item quantity="other">%1$s kes</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">%1$s pel dê bi herdemî were jêbirin. Niha were jêbirin?</item>
+        <item quantity="other">%1$s pel dê bi herdemî werin jêbirin. Niha werin jêbirin?</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d roj</item>
+        <item quantity="other">%1$d roj</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">Pel dê %1$d rojê werin parastin û paşê bi herdemî werin jêbirin</item>
+        <item quantity="other">Pel dê %1$d rojan werin parastin û paşê bi herdemî werin jêbirin</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">Ger tu peldanka %1$s jê bibî, hemû pelên sîstemê dê werin veguhastin bo Hêmanên nû jêbirî û dikarin di nav %2$d rojê de werin vegerandin. Niha were jêbirin?</item>
+        <item quantity="other">Ger tu peldanka %1$s jê bibî, hemû pelên sîstemê dê werin veguhastin bo Hêmanên nû jêbirî û dikarin di nav %2$d rojan de werin vegerandin. Niha were jêbirin?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">Ger tu peldanka %1$s jê bibî, hemû hêmanên Galeriyê dê werin veguhastin bo Hêmanên nû jêbirî û dikarin di nav %2$d rojê de werin vegerandin. Niha were jêbirin?</item>
+        <item quantity="other">Ger tu peldanka %1$s jê bibî, hemû pelên Galeriyê dê werin veguhastin bo Hêmanên nû jêbirî û dikarin di nav %2$d rojan de werin vegerandin. Niha were jêbirin?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">Ger tu peldanka %1$s jê bibî, hemû pelên sepanên sîstemê dê werin veguhastin bo Hêmanên nû jêbirî û dikarin di nav %2$d rojê de werin vegerandin. Niha were jêbirin?</item>
+        <item quantity="other">Ger tu peldanka %1$s jê bibî, hemû pelên sepanên sîstemê dê werin veguhastin bo Hêmanên nû jêbirî û dikarin di nav %2$d rojan de werin vegerandin. Niha were jêbirin?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">Ger tu peldanka %1$s jê bibî, pelên wê dê werin veguhastin bo Hêmanên nû jêbirî û dikarin di nav %2$d rojê de werin vegerandin. Niha were jêbirin?</item>
+        <item quantity="other">Ger tu peldanka %1$s jê bibî, pelên wê dê werin veguhastin bo Hêmanên nû jêbirî û dikarin di nav %2$d rojan de werin vegerandin. Niha were jêbirin?</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">Peldank ne berdest e. %1$d pel nehat vegerandin.</item>
+        <item quantity="other">Peldank ne berdest e. %1$d pel nehatin vegerandin.</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">Hûn dikarin %d karakterî binivîsin</item>
+        <item quantity="other">Hûn dikarin %d karakteran binivîsin</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one">Daxistin</item>
+        <item quantity="other">Daxistin</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050&gt;%d&lt;/font&gt; vîdyo</item>
+        <item quantity="other">&lt;font color=#fc7050&gt;%d&lt;/font&gt; vîdyo</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one">%1$d hêman</item>
+        <item quantity="other">%1$d hêman</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s dîtin</item>
+        <item quantity="other">%1$s dîtin</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">Ji bo bilindkirina rewşa xwe %1$d şopînerê din bi dest bixe</item>
+        <item quantity="other">Ji bo bilindkirina rewşa xwe %1$d şopînerên din bi dest bixe</item>
+    </plurals>
+</resources>

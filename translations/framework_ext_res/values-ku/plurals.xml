@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="battery_authentic_failed_message">
+        <item quantity="one">Wisa xuya dike ku girêdana pîlê qut bûye. Cîhaza we dê di nava %d çirkeyê de bê temirandin. Ji bo çareserkirina vê pirsgirêkê bi piştgiriya xerîdaran re têkilî daynin.</item>
+        <item quantity="other">Wisa xuya dike ku girêdana pîlê qut bûye. Cîhaza we dê di nava %d çirkeyan de bê temirandin. Ji bo çareserkirina vê pirsgirêkê bi piştgiriya xerîdaran re têkilî daynin.</item>
+    </plurals>
+    <plurals name="file_type_detail_count">
+        <item quantity="one">%1$d pel</item>
+        <item quantity="other">%1$d pel</item>
+    </plurals>
+    <plurals name="softap_notification_multi_device_connected_message">
+        <item quantity="one">%1$s cîhaz girêdayî ye</item>
+        <item quantity="other">%1$s cîhaz girêdayî ne</item>
+    </plurals>
+    <plurals name="softap_notification_multi_device_message">
+        <item quantity="one">%1$s cîhaz</item>
+        <item quantity="other">%1$s cîhaz</item>
+    </plurals>
+    <plurals name="tethered_notification_multi_device_message">
+        <item quantity="one">%1$s cîhaz girêdayî ye. Dibe ku cîhaza we germ bibe û hêzeke zêdetir xerc bike.</item>
+        <item quantity="other">%1$s cîhaz girêdayî ne. Dibe ku cîhaza we germ bibe û hêzeke zêdetir xerc bike.</item>
+    </plurals>
+</resources>

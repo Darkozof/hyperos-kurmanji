@@ -1,0 +1,48 @@
+{
+  "phase1_core": [
+    {
+      "key": "framework_res",
+      "label": "Android Framework (framework-res)",
+      "target_package": "android",
+      "apk_path": "system_a/system/framework/framework-res.apk",
+      "inject_special_locale_framework": true
+    },
+    {
+      "key": "framework_ext_res",
+      "label": "HyperOS Framework (framework-ext-res)",
+      "target_package": "com.miui.rom",
+      "apk_path": "system_ext_a/framework/framework-ext-res/framework-ext-res.apk"
+    },
+    {
+      "key": "miuisystem",
+      "label": "HyperOS System SDK (miuisystem)",
+      "target_package": "com.miui.system",
+      "apk_path": "system_ext_a/app/miuisystem/miuisystem.apk"
+    },
+    {
+      "key": "systemui",
+      "label": "SystemUI (Status bar, Lock screen, Notifications)",
+      "target_package": "com.android.systemui",
+      "apk_path": "system_ext_a/priv-app/MiuiSystemUI/MiuiSystemUI.apk"
+    },
+    {
+      "key": "systemui_plugin",
+      "label": "HyperOS SystemUI Plugin (Control Center, Volume)",
+      "target_package": "miui.systemui.plugin",
+      "apk_path": "product_a/app/MiuiSystemUIPlugin/MiuiSystemUIPlugin.apk"
+    },
+    {
+      "key": "miui_home",
+      "label": "HyperOS Launcher (MiuiHome)",
+      "target_package": "com.miui.home",
+      "apk_path": "product_a/priv-app/MiuiHome/MiuiHome.apk"
+    },
+    {
+      "key": "settings",
+      "label": "Settings (Ayarlar / Sazkarî)",
+      "target_package": "com.android.settings",
+      "apk_path": "system_ext_a/priv-app/Settings/Settings.apk",
+      "inject_special_locale_settings": true
+    }
+  ]
+}

@@ -1,0 +1,2007 @@
+{
+  "strings": {
+    "android_ringtone_silent": {
+      "en": "None",
+      "tr": "Hiçbiri"
+    },
+    "android_ringtone_unknown": {
+      "en": "Unknown ringtone",
+      "tr": "Bilinmeyen zil sesi"
+    },
+    "presentation_payphone": {
+      "en": "Payphone",
+      "tr": "Ankesörlü telefon"
+    },
+    "presentation_private": {
+      "en": "Private number",
+      "tr": "Özel numara"
+    },
+    "presentation_unknown": {
+      "en": "Unknown number",
+      "tr": "Bilinmeyen numara"
+    },
+    "yellow_page_module_sms_sent": {
+      "en": "SMS sent",
+      "tr": "Gönderilen SMS"
+    },
+    "yellow_page_sms_disabled_in_privacy_mode": {
+      "en": "Can't send messages in Guest mode",
+      "tr": "Misafir modunda mesaj gönderilemiyor"
+    },
+    "yellow_page_sms_send_failed": {
+      "en": "Couldn't send SMS",
+      "tr": "SMS gönderilemedi"
+    },
+    "yellow_page_sms_sending": {
+      "en": "Sending…",
+      "tr": "Gönderiliyor…"
+    },
+    "yellow_page_unable_send_sms": {
+      "en": "Can't send SMS",
+      "tr": "SMS gönderilemiyor"
+    },
+    "device_hongmi": {
+      "en": "Redmi",
+      "tr": "Redmi"
+    },
+    "device_pad": {
+      "en": "Mi Pad",
+      "tr": "Mi Pad"
+    },
+    "device_xiaomi": {
+      "en": "Mi Phone",
+      "tr": "Mi Telefon"
+    },
+    "notice_audition": {
+      "en": "Nature sounds",
+      "tr": "Doğa sesleri"
+    },
+    "acousticguitar": {
+      "en": "Acoustic guitar",
+      "tr": "Akustik gitar"
+    },
+    "afternoon": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "alarmclock": {
+      "en": "Alarm clock",
+      "tr": "Alarm"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "miui_lock_screen_date": {
+      "en": "EEEE MM/dd",
+      "tr": "dd/MM, EEEE"
+    },
+    "miui_lock_screen_date_12": {
+      "en": "EEEE MM/dd",
+      "tr": "dd/MM, EEEE"
+    },
+    "miui_lock_screen_large_date": {
+      "en": "EEE\n      MM/dd",
+      "tr": "dd/MM\n      EEE"
+    },
+    "miui_lock_screen_large_date_12": {
+      "en": "EEE\n      MM/dd",
+      "tr": "dd/MM\n      EEE"
+    },
+    "miui_lock_screen_date_two_lines": {
+      "en": "EEEE\n      MM/dd",
+      "tr": "dd/MM\n      EEEE"
+    },
+    "miui_lock_screen_date_two_lines_12": {
+      "en": "EEEE\n      MM/dd",
+      "tr": "dd/MM\n      EEEE"
+    },
+    "miui_vertical_time_format_24": {
+      "en": "HH\n      mm",
+      "tr": "HH\n      mm"
+    },
+    "miui_vertical_time_format_12": {
+      "en": "hh\n      mm",
+      "tr": "hh\n      mm"
+    },
+    "miui_clock_city_name_local": {
+      "en": "Local",
+      "tr": "Yerel"
+    },
+    "android_ringtone_default_with_actual": {
+      "en": "Default ringtone (%1$s)",
+      "tr": "Varsayılan zil sesi (%1$s)"
+    },
+    "anniversary_of_lifting_martial_law": {
+      "en": "解嚴紀念",
+      "tr": "解嚴紀念"
+    },
+    "anti_aggression_day": {
+      "en": "反侵略日",
+      "tr": "反侵略日"
+    },
+    "arbor_day": {
+      "en": "植树节",
+      "tr": "植树节"
+    },
+    "armed_forces_day": {
+      "en": "軍人節",
+      "tr": "軍人節"
+    },
+    "miui_clock_city_name_second": {
+      "en": "Second clock",
+      "tr": "İkinci saat"
+    },
+    "asend": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "atlantis": {
+      "en": "Atlantis (stereo)",
+      "tr": "Atlantis (stereo)"
+    },
+    "autumn_begins": {
+      "en": "立秋",
+      "tr": "立秋"
+    },
+    "autumn_equinox": {
+      "en": "秋分",
+      "tr": "秋分"
+    },
+    "beep": {
+      "en": "Beep",
+      "tr": "Bip"
+    },
+    "bells": {
+      "en": "Bells",
+      "tr": "Ziller"
+    },
+    "birdcicada_preview": {
+      "en": "Nature - Birds & fireflies",
+      "tr": "Kuşlar & ateş böcekleri"
+    },
+    "blues": {
+      "en": "Blues",
+      "tr": "Blues"
+    },
+    "bottle": {
+      "en": "Bottle",
+      "tr": "Şişe"
+    },
+    "breeze": {
+      "en": "Breeze",
+      "tr": "Esinti"
+    },
+    "bubble": {
+      "en": "Bubble",
+      "tr": "Balon"
+    },
+    "bullfrog": {
+      "en": "Bullfrog",
+      "tr": "Su kurbağası"
+    },
+    "burst": {
+      "en": "Burst",
+      "tr": "İnfilak"
+    },
+    "candy": {
+      "en": "Candy",
+      "tr": "Şeker"
+    },
+    "carousel": {
+      "en": "Carousel",
+      "tr": "Atlı karınca"
+    },
+    "celesta": {
+      "en": "Celesta",
+      "tr": "Celesta"
+    },
+    "child": {
+      "en": "Childhood",
+      "tr": "Çocukluk"
+    },
+    "childhood": {
+      "en": "Childhood",
+      "tr": "Çocukluk"
+    },
+    "childrens_day": {
+      "en": "儿童节",
+      "tr": "Çin Çocuk Bayramı"
+    },
+    "chimes": {
+      "en": "Chimes",
+      "tr": "Ziller"
+    },
+    "chinese_day_1": {
+      "en": "初一",
+      "tr": "初一"
+    },
+    "chinese_day_10": {
+      "en": "初十",
+      "tr": "初十"
+    },
+    "chinese_day_11": {
+      "en": "十一",
+      "tr": "十一"
+    },
+    "chinese_day_12": {
+      "en": "十二",
+      "tr": "十二"
+    },
+    "chinese_day_13": {
+      "en": "十三",
+      "tr": "十三"
+    },
+    "chinese_day_14": {
+      "en": "十四",
+      "tr": "十四"
+    },
+    "chinese_day_15": {
+      "en": "十五",
+      "tr": "十五"
+    },
+    "chinese_day_16": {
+      "en": "十六",
+      "tr": "十六"
+    },
+    "chinese_day_17": {
+      "en": "十七",
+      "tr": "十七"
+    },
+    "chinese_day_18": {
+      "en": "十八",
+      "tr": "十八"
+    },
+    "chinese_day_19": {
+      "en": "十九",
+      "tr": "十九"
+    },
+    "chinese_day_2": {
+      "en": "初二",
+      "tr": "初二"
+    },
+    "chinese_day_20": {
+      "en": "二十",
+      "tr": "二十"
+    },
+    "chinese_day_21": {
+      "en": "廿一",
+      "tr": "廿一"
+    },
+    "chinese_day_22": {
+      "en": "廿二",
+      "tr": "廿二"
+    },
+    "chinese_day_23": {
+      "en": "廿三",
+      "tr": "廿三"
+    },
+    "chinese_day_24": {
+      "en": "廿四",
+      "tr": "廿四"
+    },
+    "chinese_day_25": {
+      "en": "廿五",
+      "tr": "廿五"
+    },
+    "chinese_day_26": {
+      "en": "廿六",
+      "tr": "廿六"
+    },
+    "chinese_day_27": {
+      "en": "廿七",
+      "tr": "廿七"
+    },
+    "chinese_day_28": {
+      "en": "廿八",
+      "tr": "廿八"
+    },
+    "chinese_day_29": {
+      "en": "廿九",
+      "tr": "廿九"
+    },
+    "chinese_day_3": {
+      "en": "初三",
+      "tr": "初三"
+    },
+    "chinese_day_30": {
+      "en": "三十",
+      "tr": "三十"
+    },
+    "chinese_day_4": {
+      "en": "初四",
+      "tr": "初四"
+    },
+    "chinese_day_5": {
+      "en": "初五",
+      "tr": "初五"
+    },
+    "chinese_day_6": {
+      "en": "初六",
+      "tr": "初六"
+    },
+    "chinese_day_7": {
+      "en": "初七",
+      "tr": "初七"
+    },
+    "chinese_day_8": {
+      "en": "初八",
+      "tr": "初八"
+    },
+    "chinese_day_9": {
+      "en": "初九",
+      "tr": "初九"
+    },
+    "chinese_day_elementary": {
+      "en": "初",
+      "tr": "初"
+    },
+    "chinese_digit_eight": {
+      "en": "八",
+      "tr": "八"
+    },
+    "chinese_digit_five": {
+      "en": "五",
+      "tr": "五"
+    },
+    "chinese_digit_four": {
+      "en": "四",
+      "tr": "四"
+    },
+    "chinese_digit_nine": {
+      "en": "九",
+      "tr": "九"
+    },
+    "chinese_digit_one": {
+      "en": "一",
+      "tr": "一"
+    },
+    "chinese_digit_seven": {
+      "en": "七",
+      "tr": "七"
+    },
+    "chinese_digit_six": {
+      "en": "六",
+      "tr": "六"
+    },
+    "chinese_digit_ten": {
+      "en": "十",
+      "tr": "十"
+    },
+    "chinese_digit_thirty": {
+      "en": "卅",
+      "tr": "卅"
+    },
+    "chinese_digit_three": {
+      "en": "三",
+      "tr": "三"
+    },
+    "chinese_digit_twenty": {
+      "en": "廿",
+      "tr": "廿"
+    },
+    "chinese_digit_two": {
+      "en": "二",
+      "tr": "二"
+    },
+    "chinese_digit_zero": {
+      "en": "〇",
+      "tr": "〇"
+    },
+    "chinese_leap": {
+      "en": "闰",
+      "tr": "闰"
+    },
+    "chinese_month": {
+      "en": "月",
+      "tr": "月"
+    },
+    "chinese_month_april": {
+      "en": "四",
+      "tr": "四"
+    },
+    "chinese_month_august": {
+      "en": "八",
+      "tr": "八"
+    },
+    "chinese_month_december": {
+      "en": "腊",
+      "tr": "腊"
+    },
+    "chinese_month_february": {
+      "en": "二",
+      "tr": "二"
+    },
+    "chinese_month_january": {
+      "en": "正",
+      "tr": "正"
+    },
+    "chinese_month_july": {
+      "en": "七",
+      "tr": "七"
+    },
+    "chinese_month_june": {
+      "en": "六",
+      "tr": "六"
+    },
+    "chinese_month_march": {
+      "en": "三",
+      "tr": "三"
+    },
+    "chinese_month_may": {
+      "en": "五",
+      "tr": "五"
+    },
+    "chinese_month_november": {
+      "en": "冬",
+      "tr": "冬"
+    },
+    "chinese_month_october": {
+      "en": "十",
+      "tr": "十"
+    },
+    "chinese_month_september": {
+      "en": "九",
+      "tr": "九"
+    },
+    "chinese_symbol_animals_chicken": {
+      "en": "鸡",
+      "tr": "鸡"
+    },
+    "chinese_symbol_animals_cow": {
+      "en": "牛",
+      "tr": "牛"
+    },
+    "chinese_symbol_animals_dog": {
+      "en": "狗",
+      "tr": "狗"
+    },
+    "chinese_symbol_animals_dragon": {
+      "en": "龙",
+      "tr": "龙"
+    },
+    "chinese_symbol_animals_horse": {
+      "en": "马",
+      "tr": "马"
+    },
+    "chinese_symbol_animals_monkey": {
+      "en": "猴",
+      "tr": "猴"
+    },
+    "chinese_symbol_animals_mouse": {
+      "en": "鼠",
+      "tr": "鼠"
+    },
+    "chinese_symbol_animals_pig": {
+      "en": "猪",
+      "tr": "猪"
+    },
+    "chinese_symbol_animals_rabbit": {
+      "en": "兔",
+      "tr": "兔"
+    },
+    "chinese_symbol_animals_sheep": {
+      "en": "羊",
+      "tr": "羊"
+    },
+    "chinese_symbol_animals_snake": {
+      "en": "蛇",
+      "tr": "蛇"
+    },
+    "chinese_symbol_animals_tiger": {
+      "en": "虎",
+      "tr": "虎"
+    },
+    "chinese_youth_day": {
+      "en": "青年节",
+      "tr": "青年节"
+    },
+    "chirp": {
+      "en": "Chirp",
+      "tr": "Cıvıltı"
+    },
+    "chord": {
+      "en": "Chord",
+      "tr": "Akort"
+    },
+    "christmas_day": {
+      "en": "圣诞节",
+      "tr": "Noel"
+    },
+    "citylight": {
+      "en": "City lights",
+      "tr": "Şehir ışıkları"
+    },
+    "clank": {
+      "en": "Clank",
+      "tr": "Şıkırtı"
+    },
+    "clear_and_bright": {
+      "en": "清明",
+      "tr": "清明"
+    },
+    "cloud_state_disabled": {
+      "en": "Sync with the cloud is off",
+      "tr": "Cloud ile senkronizasyon kapalı"
+    },
+    "cloud_state_finished": {
+      "en": "Synced with the cloud",
+      "tr": "Cloud ile senkronize edildi"
+    },
+    "cloud_state_syncing": {
+      "en": "Syncing with the cloud",
+      "tr": "Cloud ile senkronize ediliyor"
+    },
+    "cold_dews": {
+      "en": "寒露",
+      "tr": "寒露"
+    },
+    "country": {
+      "en": "Country",
+      "tr": "Yerel"
+    },
+    "countryside": {
+      "en": "Countryside",
+      "tr": "Kırsal"
+    },
+    "cowboy": {
+      "en": "Cowboy",
+      "tr": "Kovboy"
+    },
+    "crystal": {
+      "en": "Crystal",
+      "tr": "Kristal"
+    },
+    "cta_button_continue": {
+      "en": "Agree",
+      "tr": "Kabul et"
+    },
+    "cta_button_quit": {
+      "en": "Exit",
+      "tr": "Çık"
+    },
+    "cta_check_reminder": {
+      "en": "Don't show again",
+      "tr": "Tekrar gösterme"
+    },
+    "cta_message_license": {
+      "en": "By using this product, you agree to the terms stated in our Terms of Service and Privacy Policy.",
+      "tr": "Bu ürünü kullanarak, Hizmet Şartları ve Gizlilik Politikası sözleşmelerimizdeki şartları kabul etmiş sayılıyorsunuz."
+    },
+    "cta_message_permission": {
+      "en": "This app needs to %2$s to work normally.",
+      "tr": "Bu uygulama normal olarak çalışabilmek için %2$s iznine ihtiyaç duymaktadır."
+    },
+    "cta_permission_and": {
+      "en": " and ",
+      "tr": " ve "
+    },
+    "cta_permission_delimiter": {
+      "en": ", ",
+      "tr": ", "
+    },
+    "cta_title": {
+      "en": "Terms of Use",
+      "tr": "Kullanım Şartları"
+    },
+    "dance": {
+      "en": "Dance",
+      "tr": "Dans"
+    },
+    "day_following_good_friday": {
+      "en": "耶穌受難節翌日",
+      "tr": "耶穌受難節翌日"
+    },
+    "daydream": {
+      "en": "Daydream",
+      "tr": "Hayâl"
+    },
+    "device_poco_global": {
+      "en": "POCOPHONE",
+      "tr": "POCOPHONE"
+    },
+    "device_poco_india": {
+      "en": "POCO PHONE",
+      "tr": "POCO PHONE"
+    },
+    "dewdrops": {
+      "en": "Morning dew",
+      "tr": "Sabah çiği"
+    },
+    "digitaluniverse": {
+      "en": "Digital universe (stereo)",
+      "tr": "Dijital evren (stereo)"
+    },
+    "double_seventh_day": {
+      "en": "七夕",
+      "tr": "七夕"
+    },
+    "early_morning": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "earthly_branches_chen": {
+      "en": "辰",
+      "tr": "辰"
+    },
+    "earthly_branches_chou": {
+      "en": "丑",
+      "tr": "丑"
+    },
+    "earthly_branches_hai": {
+      "en": "亥",
+      "tr": "亥"
+    },
+    "earthly_branches_mao": {
+      "en": "卯",
+      "tr": "卯"
+    },
+    "earthly_branches_shen": {
+      "en": "申",
+      "tr": "申"
+    },
+    "earthly_branches_si": {
+      "en": "巳",
+      "tr": "巳"
+    },
+    "earthly_branches_wei": {
+      "en": "未",
+      "tr": "未"
+    },
+    "earthly_branches_wu": {
+      "en": "午",
+      "tr": "午"
+    },
+    "earthly_branches_xu": {
+      "en": "戌",
+      "tr": "戌"
+    },
+    "earthly_branches_yin": {
+      "en": "寅",
+      "tr": "寅"
+    },
+    "earthly_branches_you": {
+      "en": "酉",
+      "tr": "酉"
+    },
+    "earthly_branches_zi": {
+      "en": "子",
+      "tr": "子"
+    },
+    "easter": {
+      "en": "復活節",
+      "tr": "復活節"
+    },
+    "echo": {
+      "en": "Echo",
+      "tr": "Ekho"
+    },
+    "eras_ad": {
+      "en": "AD",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BC",
+      "tr": "M.Ö."
+    },
+    "evening": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "expect": {
+      "en": "Excitement",
+      "tr": "Heyecan"
+    },
+    "fadein": {
+      "en": "Fade in",
+      "tr": "Artan"
+    },
+    "fadeout": {
+      "en": "Fade out",
+      "tr": "Azalan"
+    },
+    "fairyland": {
+      "en": "Fairyland",
+      "tr": "Periler ülkesi"
+    },
+    "fantasy": {
+      "en": "Fantasy",
+      "tr": "Fantezi"
+    },
+    "fieldtrip": {
+      "en": "Field trip",
+      "tr": "Okul gezisi"
+    },
+    "fireflies": {
+      "en": "Fireflies",
+      "tr": "Havai fişekler"
+    },
+    "flute": {
+      "en": "Flute",
+      "tr": "Flüt"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "g"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "A"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "M-d-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "h 'o''clock'"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'min'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'min' s's'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'min' s.S's'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s's'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S's'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "fools_day": {
+      "en": "愚人节",
+      "tr": "愚人节"
+    },
+    "frenchchic": {
+      "en": "Chic",
+      "tr": "Chic"
+    },
+    "fresh": {
+      "en": "Fresh",
+      "tr": "Taze"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "F",
+      "tr": "C"
+    },
+    "frog": {
+      "en": "Frog",
+      "tr": "Kurbağa"
+    },
+    "game": {
+      "en": "Game",
+      "tr": "Oyun"
+    },
+    "glee": {
+      "en": "Glee",
+      "tr": "Neşe"
+    },
+    "glockenspiel": {
+      "en": "Glockenspiel",
+      "tr": "Çan"
+    },
+    "glorious": {
+      "en": "Glory",
+      "tr": "İhtişam"
+    },
+    "good_friday": {
+      "en": "耶穌受難節",
+      "tr": "耶穌受難節"
+    },
+    "grain_buds": {
+      "en": "小满",
+      "tr": "小满"
+    },
+    "grain_in_ear": {
+      "en": "芒种",
+      "tr": "芒种"
+    },
+    "grain_rain": {
+      "en": "谷雨",
+      "tr": "谷雨"
+    },
+    "great_cold": {
+      "en": "大寒",
+      "tr": "大寒"
+    },
+    "great_heat": {
+      "en": "大暑",
+      "tr": "大暑"
+    },
+    "greenandblue": {
+      "en": "Rainbow",
+      "tr": "Gökkuşağı"
+    },
+    "group_name_contacts": {
+      "en": "Contacts",
+      "tr": "Kişiler"
+    },
+    "group_name_coworkers": {
+      "en": "Colleagues",
+      "tr": "İş arkadaşları"
+    },
+    "group_name_family": {
+      "en": "Family",
+      "tr": "Aile"
+    },
+    "group_name_friends": {
+      "en": "Friends",
+      "tr": "Arkadaşlar"
+    },
+    "guitar": {
+      "en": "Guitar",
+      "tr": "Gitar"
+    },
+    "hallofmemories": {
+      "en": "Memories",
+      "tr": "Anılar"
+    },
+    "harp": {
+      "en": "Harp",
+      "tr": "Harp"
+    },
+    "hawaii": {
+      "en": "Hawaii",
+      "tr": "Hawaii"
+    },
+    "heavenly_stems_bing": {
+      "en": "丙",
+      "tr": "丙"
+    },
+    "heavenly_stems_ding": {
+      "en": "丁",
+      "tr": "丁"
+    },
+    "heavenly_stems_geng": {
+      "en": "庚",
+      "tr": "庚"
+    },
+    "heavenly_stems_gui": {
+      "en": "癸",
+      "tr": "癸"
+    },
+    "heavenly_stems_ji": {
+      "en": "己",
+      "tr": "己"
+    },
+    "heavenly_stems_jia": {
+      "en": "甲",
+      "tr": "甲"
+    },
+    "heavenly_stems_ren": {
+      "en": "壬",
+      "tr": "壬"
+    },
+    "heavenly_stems_wu": {
+      "en": "戊",
+      "tr": "戊"
+    },
+    "heavenly_stems_xin": {
+      "en": "辛",
+      "tr": "辛"
+    },
+    "heavenly_stems_yi": {
+      "en": "乙",
+      "tr": "乙"
+    },
+    "heavy_snow": {
+      "en": "大雪",
+      "tr": "大雪"
+    },
+    "hksar_establishment_day": {
+      "en": "行政區成立",
+      "tr": "行政區成立"
+    },
+    "hoar_frost_falls": {
+      "en": "霜降",
+      "tr": "霜降"
+    },
+    "icelatte": {
+      "en": "Ice latte",
+      "tr": "Buzlu latte"
+    },
+    "incomingmessage": {
+      "en": "Incoming message",
+      "tr": "Gelen mesaj"
+    },
+    "insects_awaken": {
+      "en": "惊蛰",
+      "tr": "惊蛰"
+    },
+    "international_womens_day": {
+      "en": "妇女节",
+      "tr": "妇女节"
+    },
+    "kungfu": {
+      "en": "Kung fu",
+      "tr": "Kung fu"
+    },
+    "labour_day": {
+      "en": "劳动节",
+      "tr": "İşçi bayramı"
+    },
+    "lantern_festival": {
+      "en": "元宵节",
+      "tr": "元宵节"
+    },
+    "leisure": {
+      "en": "Leisure",
+      "tr": "Rahat"
+    },
+    "light_snow": {
+      "en": "小雪",
+      "tr": "小雪"
+    },
+    "lollipop": {
+      "en": "Lollipop",
+      "tr": "Lolipop"
+    },
+    "lunar_ba": {
+      "en": "八",
+      "tr": "八"
+    },
+    "lunar_calendar": {
+      "en": "农历",
+      "tr": "Ay Takvimi"
+    },
+    "lunar_chu": {
+      "en": "初",
+      "tr": "初"
+    },
+    "lunar_chu_shi": {
+      "en": "初十",
+      "tr": "初十"
+    },
+    "lunar_er": {
+      "en": "二",
+      "tr": "二"
+    },
+    "lunar_er_shi": {
+      "en": "二十",
+      "tr": "二十"
+    },
+    "lunar_jiu": {
+      "en": "九",
+      "tr": "九"
+    },
+    "lunar_leap": {
+      "en": "闰",
+      "tr": "闰"
+    },
+    "lunar_ling": {
+      "en": "O",
+      "tr": "O"
+    },
+    "lunar_liu": {
+      "en": "六",
+      "tr": "六"
+    },
+    "lunar_nian": {
+      "en": "廿",
+      "tr": "廿"
+    },
+    "lunar_qi": {
+      "en": "七",
+      "tr": "七"
+    },
+    "lunar_san": {
+      "en": "三",
+      "tr": "三"
+    },
+    "lunar_san_shi": {
+      "en": "三十",
+      "tr": "三十"
+    },
+    "lunar_shi": {
+      "en": "十",
+      "tr": "十"
+    },
+    "lunar_shi_er": {
+      "en": "腊",
+      "tr": "腊"
+    },
+    "lunar_shi_yi": {
+      "en": "冬",
+      "tr": "冬"
+    },
+    "lunar_si": {
+      "en": "四",
+      "tr": "四"
+    },
+    "lunar_wu": {
+      "en": "五",
+      "tr": "五"
+    },
+    "lunar_year": {
+      "en": "年",
+      "tr": "年"
+    },
+    "lunar_yi": {
+      "en": "一",
+      "tr": "一"
+    },
+    "lunar_yue": {
+      "en": "月",
+      "tr": "月"
+    },
+    "lunar_zheng": {
+      "en": "正",
+      "tr": "正"
+    },
+    "makewishes": {
+      "en": "Birthday wish",
+      "tr": "Doğum günü dileği"
+    },
+    "martix": {
+      "en": "Matrix",
+      "tr": "Matris"
+    },
+    "messagesent": {
+      "en": "Message sent",
+      "tr": "Giden mesaj"
+    },
+    "mi": {
+      "en": "Mi",
+      "tr": "Mi"
+    },
+    "midnight": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "mihouse": {
+      "en": "Mi Electronic",
+      "tr": "Mi Elektronik"
+    },
+    "mijazz": {
+      "en": "Mi Jazz",
+      "tr": "Mi Jazz"
+    },
+    "miremix": {
+      "en": "Mi (Remix)",
+      "tr": "Mi (Remix)"
+    },
+    "mix": {
+      "en": "MIX",
+      "tr": "MIX"
+    },
+    "moment": {
+      "en": "Moment",
+      "tr": "An"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "M",
+      "tr": "P"
+    },
+    "monet": {
+      "en": "Lily pond",
+      "tr": "Zambak gölet"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "A",
+      "tr": "N"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "A",
+      "tr": "A"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "D",
+      "tr": "A"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "F",
+      "tr": "Ş"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "J",
+      "tr": "O"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "J",
+      "tr": "T"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "J",
+      "tr": "H"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "M",
+      "tr": "M"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "M",
+      "tr": "M"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "N",
+      "tr": "K"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "O",
+      "tr": "E"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "S",
+      "tr": "E"
+    },
+    "morning": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "mountainspring": {
+      "en": "Mountain spring",
+      "tr": "Dağ baharı"
+    },
+    "national_day": {
+      "en": "国庆节",
+      "tr": "Çin Milli bayramı"
+    },
+    "national_father_day": {
+      "en": "國父誕辰",
+      "tr": "國父誕辰"
+    },
+    "new_years_day": {
+      "en": "元旦",
+      "tr": "元旦"
+    },
+    "night": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "no_notification_tips": {
+      "en": "No notifications.",
+      "tr": "Bildirim yok."
+    },
+    "noon": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "notificationxylophone": {
+      "en": "Notification (Xylophone)",
+      "tr": "Bildirim (Ksilofon)"
+    },
+    "orange": {
+      "en": "Orange",
+      "tr": "Turuncu"
+    },
+    "partys_day": {
+      "en": "建党节",
+      "tr": "建党节"
+    },
+    "passionflower": {
+      "en": "Passion",
+      "tr": "Tutku"
+    },
+    "peace_day": {
+      "en": "和平紀念",
+      "tr": "和平紀念"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "potion": {
+      "en": "Potion",
+      "tr": "İksir"
+    },
+    "radar": {
+      "en": "Radar",
+      "tr": "Radar"
+    },
+    "raindrops": {
+      "en": "Raindrops",
+      "tr": "Yağmur damlaları"
+    },
+    "retrocession_day": {
+      "en": "光復節",
+      "tr": "光復節"
+    },
+    "reveries": {
+      "en": "Reveries (stereo)",
+      "tr": "Hayaller (stereo)"
+    },
+    "robot": {
+      "en": "Robot",
+      "tr": "Robot"
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "S",
+      "tr": "C"
+    },
+    "secretgarden": {
+      "en": "Secret garden",
+      "tr": "Gizli bahçe"
+    },
+    "slight_cold": {
+      "en": "小寒",
+      "tr": "小寒"
+    },
+    "slight_heat": {
+      "en": "小暑",
+      "tr": "小暑"
+    },
+    "solar_calendar": {
+      "en": "公历",
+      "tr": "公历"
+    },
+    "solar_term_autumn_begins": {
+      "en": "Autumn Begins",
+      "tr": "Sonbahar başlıyor"
+    },
+    "solar_term_autumn_equinox": {
+      "en": "Autumn Equinox",
+      "tr": "Sonbahar ekinoksu"
+    },
+    "solar_term_clear_and_bright": {
+      "en": "Clear and Bright",
+      "tr": "Açık ve parlak"
+    },
+    "solar_term_cold_dews": {
+      "en": "Cold Dews",
+      "tr": "Soğuk çiğ"
+    },
+    "solar_term_grain_buds": {
+      "en": "Grain Buds",
+      "tr": "Tahıl tomurcukları"
+    },
+    "solar_term_grain_in_ear": {
+      "en": "Grain in Ear",
+      "tr": "Tahıl tomurcukları"
+    },
+    "solar_term_grain_rain": {
+      "en": "Grain Rain",
+      "tr": "Tahıl yağmurları"
+    },
+    "solar_term_great_cold": {
+      "en": "Great Cold",
+      "tr": "Çok soğuk"
+    },
+    "solar_term_great_heat": {
+      "en": "Great Heat",
+      "tr": "Aşırı sıcaklar"
+    },
+    "solar_term_heavy_snow": {
+      "en": "Heavy Snow",
+      "tr": "Yoğun kar"
+    },
+    "solar_term_hoar_frost_falls": {
+      "en": "Hoar Frost Falls",
+      "tr": "Kırağı"
+    },
+    "solar_term_insects_awaken": {
+      "en": "Insects Awaken",
+      "tr": "Böcekler uyandı"
+    },
+    "solar_term_light_snow": {
+      "en": "Light Snow",
+      "tr": "Hafif Kar"
+    },
+    "solar_term_slight_cold": {
+      "en": "Slight Cold",
+      "tr": "Hafif soğuk"
+    },
+    "solar_term_slight_heat": {
+      "en": "Slight Heat",
+      "tr": "Hafif sıcaklar"
+    },
+    "solar_term_spring_begins": {
+      "en": "Spring Begins",
+      "tr": "Bahar başlıyor"
+    },
+    "solar_term_stopping_the_heat": {
+      "en": "Stopping the Heat",
+      "tr": "Sıcakların sonu"
+    },
+    "solar_term_summer_begins": {
+      "en": "Summer Begins",
+      "tr": "Yaz başlıyor"
+    },
+    "solar_term_summer_solstice": {
+      "en": "Summer Solstice",
+      "tr": "Yaz gündönümü"
+    },
+    "solar_term_the_rains": {
+      "en": "The Rains",
+      "tr": "Yağmurlar"
+    },
+    "solar_term_vernal_equinox": {
+      "en": "Vernal Equinox",
+      "tr": "İlkbahar ekinoksu"
+    },
+    "solar_term_white_dews": {
+      "en": "White Dews",
+      "tr": "Çiğ"
+    },
+    "solar_term_winter_begins": {
+      "en": "Winter Begins",
+      "tr": "Kış başlıyor"
+    },
+    "solar_term_winter_solstice": {
+      "en": "Winter Solstice",
+      "tr": "Kış gündönümü"
+    },
+    "spaceage": {
+      "en": "Space age",
+      "tr": "Uzay çağı"
+    },
+    "spring": {
+      "en": "Spring",
+      "tr": "Yaylı"
+    },
+    "spring_begins": {
+      "en": "立春",
+      "tr": "立春"
+    },
+    "stopping_the_heat": {
+      "en": "处暑",
+      "tr": "处暑"
+    },
+    "summer_begins": {
+      "en": "立夏",
+      "tr": "立夏"
+    },
+    "summer_solstice": {
+      "en": "夏至",
+      "tr": "夏至"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "S",
+      "tr": "Pzr"
+    },
+    "sunrise": {
+      "en": "Sunrise",
+      "tr": "Gündoğumu"
+    },
+    "surprise": {
+      "en": "Surprise",
+      "tr": "Sürpriz"
+    },
+    "swoosh": {
+      "en": "Swoosh",
+      "tr": "Hava akımı"
+    },
+    "teachers_day": {
+      "en": "教师节",
+      "tr": "Çin Öğretmenler Günü"
+    },
+    "the_armys_day": {
+      "en": "建军节",
+      "tr": "建军节"
+    },
+    "the_double_ninth_festival": {
+      "en": "重阳节",
+      "tr": "重阳节"
+    },
+    "the_dragon_boat_festival": {
+      "en": "端午节",
+      "tr": "端午节"
+    },
+    "the_first_weekday_after_christmas": {
+      "en": "聖誕節後第一個周日",
+      "tr": "聖誕節後第一個周日"
+    },
+    "the_laba_rice_porridge_festival": {
+      "en": "腊八",
+      "tr": "腊八"
+    },
+    "the_mid_autumn_festival": {
+      "en": "中秋节",
+      "tr": "中秋节"
+    },
+    "the_rains": {
+      "en": "雨水",
+      "tr": "雨水"
+    },
+    "the_spring_festival": {
+      "en": "春节",
+      "tr": "Çin yeni yılı"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "T",
+      "tr": "P"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "toyrobot": {
+      "en": "Toy robot",
+      "tr": "Oyuncak robot"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "T",
+      "tr": "S"
+    },
+    "tw_childrens_day": {
+      "en": "兒童節",
+      "tr": "兒童節"
+    },
+    "tw_youth_day": {
+      "en": "青年節",
+      "tr": "青年節"
+    },
+    "united_nations_day": {
+      "en": "聯合國日",
+      "tr": "聯合國日"
+    },
+    "valentines_day": {
+      "en": "情人节",
+      "tr": "Çin Sevgililer Günü"
+    },
+    "vernal_equinox": {
+      "en": "春分",
+      "tr": "春分"
+    },
+    "vigor": {
+      "en": "Vigor",
+      "tr": "Zindelik"
+    },
+    "wallpaper_group_black_white_title": {
+      "en": "Black and white",
+      "tr": "Siyah ve beyaz"
+    },
+    "wallpaper_group_dynamic_nebula_subtitle": {
+      "en": "Teun van der Zalm",
+      "tr": "Teun van der Zalm"
+    },
+    "wallpaper_group_dynamic_nebula_title": {
+      "en": "Dynamic nebula",
+      "tr": "Dinamik nebula"
+    },
+    "wallpaper_group_geometric_subtitle": {
+      "en": "Rutger Paulusse",
+      "tr": "Rutger Paulusse"
+    },
+    "wallpaper_group_geometric_title": {
+      "en": "Geometry",
+      "tr": "Geometri"
+    },
+    "wallpaper_group_minimalist_scenery_title": {
+      "en": "Minimalism",
+      "tr": "Minimalizm"
+    },
+    "wallpaper_group_more_system_wallpaper_title": {
+      "en": "More system wallpapers",
+      "tr": "Daha fazla sistem duvar kağıtları"
+    },
+    "wallpaper_group_natural_texture_subtitle": {
+      "en": "Tom Hegen and others",
+      "tr": "Tom Hegen ve diğerleri"
+    },
+    "wallpaper_group_natural_texture_title": {
+      "en": "Nature patterns",
+      "tr": "Doğa desenleri"
+    },
+    "wallpaper_group_red_mars_subtitle": {
+      "en": "NASA, JPL, the University of Arizona",
+      "tr": "NASA, JPL, Arizona Üniversitesi"
+    },
+    "wallpaper_group_red_mars_title": {
+      "en": "Mars",
+      "tr": "Mars"
+    },
+    "waterdrop_preview": {
+      "en": "Nature - Droplets",
+      "tr": "Damlacıklar"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "W",
+      "tr": "Ç"
+    },
+    "white_dews": {
+      "en": "白露",
+      "tr": "白露"
+    },
+    "windchime": {
+      "en": "Wind chimes",
+      "tr": "Rüzgar çanları"
+    },
+    "winter_begins": {
+      "en": "立冬",
+      "tr": "立冬"
+    },
+    "winter_solstice": {
+      "en": "冬至",
+      "tr": "冬至"
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": "Dün"
+    }
+  },
+  "plurals": {
+    "a_hour_ago": {
+      "en": {
+        "other": "1 hour ago"
+      },
+      "tr": {
+        "one": "1 saat önce",
+        "other": "1 saat önce"
+      }
+    },
+    "abbrev_a_hour_ago": {
+      "en": {
+        "other": "1 hour ago"
+      },
+      "tr": {
+        "one": "1 saat önce",
+        "other": "1 saat önce"
+      }
+    },
+    "abbrev_half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "abbrev_in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "abbrev_in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "abbrev_in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Bir kaç dakika önce",
+        "other": "Bir kaç dakika önce"
+      }
+    },
+    "abbrev_in_num_minutes": {
+      "en": {
+        "one": "in 1 min",
+        "other": "in %d mins"
+      },
+      "tr": {
+        "one": "1 dk. içerisinde",
+        "other": "%d dk. içerisinde"
+      }
+    },
+    "abbrev_less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Az önce"
+      }
+    },
+    "abbrev_num_minutes_ago": {
+      "en": {
+        "one": "1 min ago",
+        "other": "%d mins ago"
+      },
+      "tr": {
+        "one": "1 dk. önce",
+        "other": "%d dk. önce"
+      }
+    },
+    "half_hour_ago": {
+      "en": {
+        "other": "Half an hour ago"
+      },
+      "tr": {
+        "one": "Yarım saat önce",
+        "other": "Yarım saat önce"
+      }
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Bir kaç dakika önce",
+        "other": "Bir kaç dakika önce"
+      }
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {
+        "one": "1 dakika içerisinde",
+        "other": "%d dakika içerisinde"
+      }
+    },
+    "less_than_one_minute_ago": {
+      "en": {
+        "other": "Just now"
+      },
+      "tr": {
+        "one": "Şimdi",
+        "other": "Az önce"
+      }
+    },
+    "num_minutes_ago": {
+      "en": {
+        "one": "1 minute ago",
+        "other": "%d minutes ago"
+      },
+      "tr": {
+        "one": "1 dakika önce",
+        "other": "%d dakika önce"
+      }
+    }
+  },
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "miuisystem",
+    "phase": "phase1_core",
+    "label": "HyperOS Sistem SDK (miuisystem)",
+    "target_package": "com.miui.system",
+    "apk_path": "work/hyperos4_apks/miuisystem.apk"
+  }
+}

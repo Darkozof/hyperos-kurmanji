@@ -1,0 +1,125 @@
+{
+  "strings": {
+    "active_classify": {
+      "en": "Sort by activity status",
+      "tr": "Etkinlik durumuna göre sırala"
+    },
+    "app_name": {
+      "en": "Battery and performance",
+      "tr": "Pil ve performans"
+    },
+    "base_info": {
+      "en": "Base info",
+      "tr": "Temel bilgi"
+    },
+    "cloud_addr_info": {
+      "en": "Cloud info",
+      "tr": "Bulut bilgileri"
+    },
+    "confirm": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "enable_sleep_mode": {
+      "en": "Turn on Sleep mode to optimize battery usage at night",
+      "tr": "Geceleri kullanılan pil miktarını optimize etmek için Uyku modunu açın"
+    },
+    "failure": {
+      "en": "Error",
+      "tr": "Hata"
+    },
+    "high_temp_benchmark_state": {
+      "en": "Overheating",
+      "tr": "Aşırı ısınıyor"
+    },
+    "high_temp_benchmark_state_message": {
+      "en": "Looks like this device is too hot now. Use this app after the device cools down: ",
+      "tr": "Cihazınız şu an çok sıcak gibi görünüyor. Bu uygulamayı cihazınız soğuduktan sonra kullanın: "
+    },
+    "high_temp_state": {
+      "en": "Overheating",
+      "tr": "Aşırı ısınıyor"
+    },
+    "high_temp_state_message": {
+      "en": "Your device is overheating. Mobile data, Wi-Fi hotspots, GPS, and camera will be restricted.",
+      "tr": "Cihazınız aşırı ısınıyor. Mobil veri, Wi-Fi bağlantı noktaları, GPS, ve kamera kısıtlanacak."
+    },
+    "high_temp_state_message_orange_es": {
+      "en": "To improve device performance, some apps have been temporarily disabled.",
+      "tr": "Cihaz performansını iyileştirmek için bazı uygulamalar geçici olarak devre dışı bırakıldı."
+    },
+    "kill_all_back_pro_toast_message": {
+      "en": "Your device is overheated. Closed all apps running in the background for now.",
+      "tr": "Cihazınız aşırı ısınmış. Arka planda çalışan tüm uygulamalar kapatıldı."
+    },
+    "kill_pkg_toast_message": {
+      "en": "Can't use apps due to device overheating",
+      "tr": "Cihaz aşırı ısındığı için uygulamalar kullanılmıyor"
+    },
+    "kill_some_back_pro_toast_message": {
+      "en": "Your device is overheated. Closed some apps running in the background for now.",
+      "tr": "Cihazınız aşırı ısınmış. Arka planda çalışan bazı uygulamalar kapatıldı."
+    },
+    "lasttime_applist_cloud": {
+      "en": "Updated apps:",
+      "tr": "Güncellenen uygulamalar:"
+    },
+    "lasttime_feature_cloud": {
+      "en": "Updated features:",
+      "tr": "Güncellenen özellikler:"
+    },
+    "power_consume_abnormal_night": {
+      "en": "Battery is drained at night",
+      "tr": "Pil gece tüketildi"
+    },
+    "privacy": {
+      "en": "Privacy Policy",
+      "tr": "Gizlilik Politikası"
+    },
+    "search_input_txt_na": {
+      "en": "<font color='#ff0000'>%s</font>",
+      "tr": "<font color='#ff0000'>%s</font>"
+    },
+    "search_result_text": {
+      "en": "Couldn't find any apps",
+      "tr": "Uygulama bulunamadı"
+    },
+    "softbank_high_temp_toast_time_10min": {
+      "en": "Turned off flashlight to avoid overheating",
+      "tr": "Aşırı ısınmadan kaçınmak için el feneri kapatıldı"
+    },
+    "softbank_high_temp_toast_time_4min": {
+      "en": "Turned off flash to avoid overheating",
+      "tr": "Aşırı ısınmadan kaçınmak için flaş kapatıldı"
+    },
+    "stricter_high_temp_state_message": {
+      "en": "Looks like this device is overheated. You'll only be able to use Phone and Contacts for now.",
+      "tr": "Cihazınızı aşırı ısınmış gibi görünüyor. Şimdilik yalnızca Telefon ve Kişiler'i kullanabileceksiniz."
+    },
+    "sucess": {
+      "en": "Done",
+      "tr": "Tamamlandı"
+    }
+  },
+  "plurals": {
+    "search_app_count_txt_na": {
+      "en": {
+        "one": "Search %d app",
+        "other": "Search %d apps"
+      },
+      "tr": {
+        "one": "%d uygulamayı ara",
+        "other": "%d uygulamayı ara"
+      }
+    }
+  },
+  "arrays": {},
+  "special_locales": {},
+  "meta": {
+    "key": "power_keeper",
+    "phase": "phase2_settings_modules",
+    "label": "Pil Tasarrufu & Arka Plan (PowerKeeper)",
+    "target_package": "com.miui.powerkeeper",
+    "apk_path": "work/hyperos4_apks/power_keeper.apk"
+  }
+}

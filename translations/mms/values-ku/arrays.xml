@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="contact_entries">
+        <item>Nav</item>
+        <item>Bernavk</item>
+        <item>Telefon</item>
+        <item>E-peyam</item>
+        <item>Sazî</item>
+        <item>IM</item>
+        <item>Telefona SIP</item>
+        <item>Rojbûn</item>
+        <item>Malper</item>
+        <item>Navnîşan</item>
+        <item>Têbînî</item>
+        <item>Peywendî</item>
+    </string-array>
+    <string-array name="dialog_choice_specific_correct_as_normal">
+        <item>Peyamên promosyonê ji %s</item>
+        <item>Peyamên xizmeta operatorê ji %s</item>
+        <item>Peyamên darayî ji %s</item>
+    </string-array>
+    <string-array name="entries_mms_validity_period">
+        <item>Herî zêde</item>
+        <item>2 roj</item>
+    </string-array>
+    <string-array name="entries_sms_validity_period">
+        <item>Ne mîhengkirî</item>
+        <item>1 saet</item>
+        <item>6 saet</item>
+        <item>12 saet</item>
+        <item>1 roj</item>
+        <item>Herî zêde</item>
+    </string-array>
+    <string-array name="resent_via_entries_mms">
+        <item>SMS</item>
+        <item>Peyama Mi</item>
+    </string-array>
+    <string-array name="resent_via_entries_sms">
+        <item>SMS</item>
+        <item>Peyama Mi</item>
+    </string-array>
+    <string-array name="switch_sdk">
+        <item>Peyama Mi</item>
+        <item>SMSya Jîr a CMCC</item>
+    </string-array>
+</resources>

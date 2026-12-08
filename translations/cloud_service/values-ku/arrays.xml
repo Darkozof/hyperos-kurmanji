@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="korea_permission_groups_descriptions">
+        <item>Ji bo diyarkirina hêmanên hevdemkirî</item>
+        <item>Ji bo hevdemkirina peyaman</item>
+        <item>Ji bo hevdemkirina kesan</item>
+        <item>Ji bo hevdemkirina bûyerên salnameyê</item>
+        <item>Ji bo hevdemkirina hêmanan bi xizmetên ku depoyê bi kar tînin re</item>
+    </string-array>
+    <string-array name="korea_permission_groups_names">
+        <item>Telefon</item>
+        <item>SMS</item>
+        <item>Kes</item>
+        <item>Salname</item>
+        <item>Depo</item>
+    </string-array>
+    <string-array name="micloud_entrance_subtitleArray">
+        <item>Kes, peyam, nîşe, salname û zêdetirên xwe hevdem bike</item>
+        <item>Sepanan, rêzkirina Dîmendera sereke û wêneyê rûerdê paşgir bike</item>
+        <item>Mîhengên girîng, tevî Wi-Fi û dîmenderê paşgir bike</item>
+        <item>Ger cîhaza te winda bibe, wê ji dûr ve kilît bike</item>
+    </string-array>
+    <string-array name="micloud_entrance_subtitleArray_china">
+        <item>Kes, peyam, nîşe, salname û zêdetirên xwe hevdem bike</item>
+        <item>Sepanan, rêzkirina Dîmendera sereke û wêneyê rûerdê paşgir bike</item>
+        <item>Mîhengên girîng, tevî Wi-Fi û dîmenderê paşgir bike</item>
+        <item>Ger cîhaza te winda bibe, wê ji dûr ve kilît bike</item>
+    </string-array>
+    <string-array name="micloud_entrance_subtitleArray_china_v2">
+        <item>Kes, peyam, nîşe, salname û zêdetirên xwe hevdem bike</item>
+        <item>Sepanan, rêzkirina Dîmendera sereke û wêneyê rûerdê paşgir bike</item>
+        <item>Mîhengên girîng, tevî Wi-Fi û dîmenderê paşgir bike</item>
+        <item>Ger cîhaza te winda bibe, wê ji dûr ve kilît bike</item>
+    </string-array>
+    <string-array name="micloud_entrance_subtitleArray_pad">
+        <item>Wêne, nîşe, tomar û zêdetirên xwe hevdem bike</item>
+        <item>Ger cîhaza te winda bibe, wê ji dûr ve kilît bike</item>
+    </string-array>
+    <string-array name="micloud_entrance_subtitleArray_v2">
+        <item>Kes, peyam, nîşe, salname û zêdetirên xwe hevdem bike</item>
+        <item>Sepanan, rêzkirina Dîmendera sereke û wêneyê rûerdê paşgir bike</item>
+        <item>Mîhengên girîng, tevî Wi-Fi û dîmenderê paşgir bike</item>
+        <item>Ger cîhaza te winda bibe, wê ji dûr ve kilît bike</item>
+    </string-array>
+    <string-array name="micloud_entrance_titleArray">
+        <item>Daneyên sepanan hevdem bike</item>
+        <item>Rêzkirina Dîmendera sereke paşgir bike</item>
+        <item>Mîhengên sîstemê paşgir bike</item>
+        <item>Cîhazê bibîne</item>
+    </string-array>
+    <string-array name="micloud_entrance_titleArray_pad">
+        <item>Daneyên sepanan hevdem bike</item>
+        <item>Cîhazê bibîne</item>
+    </string-array>
+    <string-array name="settings_search_backup_manage">
+        <item>Paşgir</item>
+        <item>Hêmanên paşgirkirî</item>
+        <item>Cloud;Paşgir bike;Paşgir;Xizmetên Cloud;Xiaomi Cloud;Dîmendera sereke;Rêzkirin;Sepan;Paşgiran rêve bibe;Vegerîne</item>
+    </string-array>
+    <string-array name="settings_search_backup_setting">
+        <item>Dîmendera sereke li Xiaomi Cloudê paşgir bike</item>
+        <item>Rêzkirina Dîmendera sereke, lîsteya sepanên sazkirî û mîhengên sîstemê paşgir bike</item>
+        <item>Cloud;Paşgir bike;Paşgir;Xizmetên Cloud;Xiaomi Cloud;Dîmendera sereke;Rêzkirin;Sepan;Mîheng;Rêjeya paşgirkirinê;Paşgiran rêve bibe;Vegerîne</item>
+    </string-array>
+    <string-array name="settings_search_browser">
+        <item>Gerokê bi Xiaomi Cloudê re hevdem bike</item>
+        <item>Hevdemkirinê veke</item>
+        <item>Gerok;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_calendar">
+        <item>Salnameyê bi Xiaomi Cloudê re hevdem bike</item>
+        <item>Hevdemkirinê veke</item>
+        <item>Salname;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_contacts">
+        <item>Kesan bi Xiaomi Cloudê re hevdem bike</item>
+        <item>Hevdemkirinê veke/saz bike</item>
+        <item>Kes;Dîroka bangan;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_dial">
+        <item>Dîroka bangan bi Xiaomi Cloudê re hevdem bike</item>
+        <item>Hevdemkirinê veke/saz bike</item>
+        <item>Dîroka bangan;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_find_pad">
+        <item>Cîhazê bibîne</item>
+        <item>Ger cîhaza te winda bibe, daneyan jê bibe û cîhaza xwe kilît bike</item>
+        <item>Cîhazê bibîne;Winda;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_find_phone">
+        <item>Cîhazê bibîne</item>
+        <item>Ger cîhaza te winda bibe, daneyan jê bibe û cîhaza xwe kilît bike</item>
+        <item>Cîhazê bibîne;Winda;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_gallery">
+        <item>Galeriyê bi Xiaomi Cloudê re hevdem bike</item>
+        <item>Hevdemkirinê veke/saz bike</item>
+        <item>Galerî;Wêne;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_notes">
+        <item>Nîşeyan bi Xiaomi Cloudê re hevdem bike</item>
+        <item>Hevdemkirinê veke</item>
+        <item>Nîşe;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_notes_v2">
+        <item>Nîşeyan bi Xiaomi Cloudê re hevdem bike</item>
+        <item>Hevdemkirinê veke</item>
+        <item>Nîşe;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_personal_assistant">
+        <item>Kasa sepanan bi Xiaomi Cloudê re hevdem bike</item>
+        <item>Hevdemkirinê veke</item>
+        <item>Kasa sepanan;Kart;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_phrase">
+        <item>Bersivên bilez hevdem bike</item>
+        <item>Hevdemkirinê veke</item>
+        <item>Bersivên bilez;Pano;Serrastker;Cloud;Hevdemkirin;Xizmetên Cloud</item>
+    </string-array>
+    <string-array name="settings_search_recorder">
+        <item>Tomaran bi Xiaomi Cloudê re hevdem bike</item>
+        <item>Hevdemkirinê veke/saz bike</item>
+        <item>Tomarker;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_recycle_bin">
+        <item>Hêmanên jêbirî yên di Xiaomi Cloudê de</item>
+        <item>Kes, wêne, peyam û zêdetir vegerîne</item>
+        <item>Çop;Hêmanên jêbirî;Qutiya çopê;Vegerîne;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_recycle_bin_pad">
+        <item>Hêmanên jêbirî yên di Xiaomi Cloudê de</item>
+        <item>Wêne, nîşe û zêdetir vegerîne</item>
+        <item>Çop;Hêmanên jêbirî;Qutiya çopê;Vegerîne;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_restore_device">
+        <item>Hêmanan ji Xiaomi Cloudê vegerîne</item>
+        <item>Hêmanên paşgirkirî daxe cîhaza xwe</item>
+        <item>Cloud;Paşgir bike;Paşgir;Vegerîne;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_security">
+        <item>Hevdemkirina cloudê ya ewlehiyê</item>
+        <item>Hevdemkirinê veke</item>
+        <item>Ewlehî;Cloud;Xiaomi Cloud;Hevdemkirin;Xizmetên Cloud</item>
+    </string-array>
+    <string-array name="settings_search_security_pad">
+        <item>Hevdemkirina cloudê ya ewlehiyê</item>
+        <item>Hevdemkirinê veke</item>
+        <item>Ewlehî;Cloud;Xiaomi Cloud;Hevdemkirin;Xizmetên Cloud</item>
+    </string-array>
+    <string-array name="settings_search_sms">
+        <item>Peyaman bi Xiaomi Cloudê re hevdem bike</item>
+        <item>Hevdemkirinê veke/saz bike</item>
+        <item>Peyam;SMS;MMS;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_subscribe_vip">
+        <item>Endamtiya Xiaomi Cloud</item>
+        <item>Endamtiya xwe bilind bike, qada depoyê ya zêdetir bi dest bixe û daneyên xwe ewle bike</item>
+        <item>Depo têrê nake;Endamtî;Depo;Qada depoyê;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud;Mega;Ultra;VIP;Paşgir bigire;Paşgir;Vegerîne;Çop;Hêmanên jêbirî;Qutiya çopê</item>
+    </string-array>
+    <string-array name="settings_search_sync_manage">
+        <item>Xiaomi Cloud. Hemû xizmetên Mi li cihekî.</item>
+        <item>Ji her cihî bigihîje wêne, kes, peyam û cîhazên xwe</item>
+        <item>Depo têrê nake;Endamtî;Depo;Qada depoyê;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud;Çop;Hêmanên jêbirî;Ewlehî</item>
+    </string-array>
+    <string-array name="settings_search_sync_manage_pad">
+        <item>Xiaomi Cloud. Hemû xizmetên Mi li cihekî.</item>
+        <item>Ji her cihî bigihîje wêne, nîşe û cîhazên xwe</item>
+        <item>Depo têrê nake;Endamtî;Depo;Qada depoyê;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud;Çop;Hêmanên jêbirî;Ewlehî</item>
+    </string-array>
+    <string-array name="settings_search_sync_manage_pad_v2">
+        <item>Xiaomi Cloud. Hemû xizmetên Xiaomi li cihekî.</item>
+        <item>Ji her cihî bigihîje wêne û nîşeyên xwe</item>
+        <item>Depo têrê nake;Endamtî;Depo;Qada depoyê;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud;Çop;Hêmanên jêbirî;Ewlehî</item>
+    </string-array>
+    <string-array name="settings_search_sync_manage_v2">
+        <item>Xiaomi Cloud. Hemû xizmetên Xiaomi li cihekî.</item>
+        <item>Ji her cihî bigihîje wêne, kes û peyamên xwe</item>
+        <item>Depo têrê nake;Endamtî;Depo;Qada depoyê;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud;Çop;Hêmanên jêbirî;Ewlehî</item>
+    </string-array>
+    <string-array name="settings_search_wlan">
+        <item>Mîhengên Wi-Fi bi Xiaomi Cloud re hevdem bike</item>
+        <item>Hevdemkirinê veke</item>
+        <item>Wi-Fi;wifi;Wi-Fi;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+    <string-array name="settings_search_wlan_china">
+        <item>Mîhengên Wi-Fi bi Xiaomi Cloud re hevdem bike</item>
+        <item>Hevdemkirinê veke</item>
+        <item>Wi-Fi;wifi;Wi-Fi;Cloud;Hevdemkirin;Xizmetên Cloud;Xiaomi Cloud</item>
+    </string-array>
+</resources>

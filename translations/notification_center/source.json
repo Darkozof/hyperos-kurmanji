@@ -1,0 +1,1589 @@
+{
+  "strings": {
+    "abc_action_bar_home_description": {
+      "en": "Navigate home",
+      "tr": "Eve gidiş yolunu göster"
+    },
+    "abc_action_bar_up_description": {
+      "en": "Navigate up",
+      "tr": "Yukarı git"
+    },
+    "abc_action_mode_done": {
+      "en": "Done",
+      "tr": "Bitti"
+    },
+    "abc_capital_off": {
+      "en": "OFF",
+      "tr": "KAPAT"
+    },
+    "abc_capital_on": {
+      "en": "ON",
+      "tr": "AÇ"
+    },
+    "abc_menu_alt_shortcut_label": {
+      "en": "Alt+",
+      "tr": "Alt+"
+    },
+    "abc_menu_ctrl_shortcut_label": {
+      "en": "Ctrl+",
+      "tr": "Ctrl+"
+    },
+    "abc_menu_delete_shortcut_label": {
+      "en": "delete",
+      "tr": "sil"
+    },
+    "abc_menu_enter_shortcut_label": {
+      "en": "enter",
+      "tr": "enter"
+    },
+    "abc_menu_function_shortcut_label": {
+      "en": "Function+",
+      "tr": "Function+"
+    },
+    "abc_menu_meta_shortcut_label": {
+      "en": "Meta+",
+      "tr": "Meta+"
+    },
+    "abc_menu_shift_shortcut_label": {
+      "en": "Shift+",
+      "tr": "Üst Karakter+"
+    },
+    "abc_menu_space_shortcut_label": {
+      "en": "space",
+      "tr": "boşluk"
+    },
+    "abc_menu_sym_shortcut_label": {
+      "en": "Sym+",
+      "tr": "Sym+"
+    },
+    "abc_prepend_shortcut_label": {
+      "en": "Menu+",
+      "tr": "Menü+"
+    },
+    "abc_search_hint": {
+      "en": "Search…",
+      "tr": "Ara…"
+    },
+    "abc_searchview_description_clear": {
+      "en": "Clear query",
+      "tr": "Sorguyu temizle"
+    },
+    "abc_searchview_description_search": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "abc_searchview_description_submit": {
+      "en": "Submit query",
+      "tr": "Sorguyu gönder"
+    },
+    "abc_searchview_description_voice": {
+      "en": "Voice search",
+      "tr": "Sesli arama"
+    },
+    "abc_toolbar_collapse_description": {
+      "en": "Collapse",
+      "tr": "Daralt"
+    },
+    "accessibility_sliding_button_state_description_off": {
+      "en": "Turned off",
+      "tr": "Kapatıldı"
+    },
+    "accessibility_sliding_button_state_description_on": {
+      "en": "Turned on",
+      "tr": "Açıldı"
+    },
+    "accessibility_tab_state_description_unselect": {
+      "en": "Not selected",
+      "tr": "Seçilmedi"
+    },
+    "actionbar_button_up_description": {
+      "en": "Back",
+      "tr": "Geri"
+    },
+    "afternoon": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "ai_dialog_negative_button_text": {
+      "en": "Don't allow",
+      "tr": "İzin verme"
+    },
+    "ai_dialog_postive_button_text": {
+      "en": "Allow",
+      "tr": "İzin ver"
+    },
+    "ai_dialog_text": {
+      "en": "AI Notification Summary provides smart summaries of key information from notifications. Xiaomi needs to access and process notification content to provide this feature, but Xiaomi won't store this information.",
+      "tr": "AI Bildirim Özeti, bildirimlerden ana bilgilerin akıllı özetlerini sunar. Xiaomi'nin bu özelliği sağlamak için bildirim içeriğine (özel bilgileri de içerebilir) erişmesi ve bunları işlemesi gerekir ancak Xiaomi, bu bilgileri depolamayacaktır."
+    },
+    "ai_dialog_title": {
+      "en": "Allow notification access",
+      "tr": "Bildirim erişimine izin ver"
+    },
+    "ai_enhanced_summary": {
+      "en": "Get smart summaries of notifications and messages",
+      "tr": "Bildirim ve mesajların akıllı özetlerini alın"
+    },
+    "ai_enhanced_summary_pad": {
+      "en": "Get summaries of notifications' most important information",
+      "tr": "Bildirimlerin en önemli bilgilerinin özetini alın"
+    },
+    "ai_enhanced_title": {
+      "en": "AI Briefing",
+      "tr": "AI Briefing"
+    },
+    "ai_notification_illustrate_text": {
+      "en": "AI briefing picks out the most important information in notifications and messages and displays them in the preview list.\n      Xiaomi will process the content of notifications and messages (including any private data therein), but we won't store this data.",
+      "tr": "AI Briefing, bildirim ve mesajlardaki en önemli bilgileri seçerek bunları ön izleme listesinde gösterir.\n      Xiaomi, bildirim ve mesajların içeriğini (buradaki her türlü özel veri dâhil) işler, ama bu verileri saklamayız."
+    },
+    "ai_notification_illustrate_text_pad": {
+      "en": "Get smart summaries for notifications displayed in the preview list for easy reference.\n      Summary content, including any private information therein, will be processed by Xiaomi, but we won't store this data.",
+      "tr": "Kolay referans için önizleme listesinde gösterilen bildirimler için akıllı özetler alın.\n      Özet içerik, içerisinde yer alan özel bilgiler de dahil olmak üzere Xiaomi tarafından işlenecektir ancak bu veriler saklanmayacaktır."
+    },
+    "ai_notification_summary": {
+      "en": "AI notification summary provides smart summaries of key information from notifications. This feature will slightly increase power consumption.",
+      "tr": "AI bildirim özeti, bildirimlerden ana bilgilerin akıllı özetlerini sunar. Bu özellik güç tüketimini biraz arttıracaktır."
+    },
+    "ai_notification_title": {
+      "en": "AI Notification Summary",
+      "tr": "AI Bildirim Özeti"
+    },
+    "ai_public_link": {
+      "en": "Registration number: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,128\n      (ca) (styled string) \"Número de registre: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (da) (styled string) \"Registreringsnummer: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,128\n      (ja) (styled string) \"登録番号: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,113\n      (nb) (styled string) \"Registreringsnummer: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,128\n      (be) (styled string) \"Рэгістрацыйны нумар: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,128\n      (de) (styled string) \"Registrierungsnummer: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,129\n      (bg) (styled string) \"Регистрационен номер: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,129\n      (th) (styled string) \"หมายเลขลงทะเบียน: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,125\n      (fi) (styled string) \"Rekisterinumero: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,124\n      (hi) (styled string) \"रजिस्ट्रेशन नंबर: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,125\n      (vi) (styled string) \"Số đăng ký: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,119\n      (sk) (styled string) \"Registračné číslo: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,126\n      (uk) (styled string) \"Реєстраційний номер: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,128\n      (el) (styled string) \"Αριθμός εγγραφής: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,125\n      (nl) (styled string) \"Registratienummer: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,126\n      (pl) (styled string) \"Numer rejestracyjny: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,128\n      (sl) (styled string) \"Registracijska številka: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Peking-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,131\n      (am) (styled string) \"የምዝገባ ቁጥር፦ <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,118\n      (om) (styled string) \"Lakkoofsa galmee: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beejiing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,126\n      (in) (styled string) \"Nomor pendaftaran: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,126\n      (ko) (styled string) \"등록 번호: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,114\n      (ro) (styled string) \"Număr de înregistrare: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,130\n      (ar) (styled string) \"رقم التسجيل: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,120\n      (fr) (styled string) \"Numéro d'enregistrement : <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,133\n      (hr) (styled string) \"Broj registracija: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,126\n      (sr) (styled string) \"Регистрациони број: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (tr) (styled string) \"Kayıt numarası: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,123\n      (bs) (styled string) \"Broj registracija: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,126\n      (cs) (styled string) \"Registrační číslo: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,126\n      (es) (styled string) \"Número de registro: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (it) (styled string) \"Numero di registrazione: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,132\n      (lt) (styled string) \"Registracijos numeris: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,130\n      (hu) (styled string) \"Regisztrációs szám: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (ru) (styled string) \"Регистрационный номер: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,130\n      (lv) (styled string) \"Reģistrācijas numurs: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,129\n      (sv) (styled string) \"Registreringsnummer: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,128\n      (sw) (styled string) \"Nambari ya usajili: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (lo-rLA) (styled string) \"ໝາຍເລກລົງທະບຽນ: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,123\n      (en-rGB) (styled string) \"Registration number: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,128\n      (bn-rBD) (styled string) \"রেজিস্ট্রেশন নম্বর: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (et-rEE) (styled string) \"Registreerimisnumber: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,129\n      (ka-rGE) (styled string) \"რეგისტრაციის ნომერი: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,128\n      (ha-rNG) (styled string) \"Lambar rajista: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,123\n      (km-rKH) (styled string) \"លេខចុះបញ្ជី៖ <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,120\n      (zh-rHK) (styled string) \"備案號：<a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,111\n      (si-rLK) (styled string) \"ලියාපදිංචි අංකය: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,124\n      (mk-rMK) (styled string) \"Број на регистрација: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,129\n      (ur-rPK) (styled string) \"رجسٹریشن نمبر: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,122\n      (sq-rAL) (styled string) \"Numri i regjistrimit: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,129\n      (iw-rIL) (styled string) \"מספר הרישום: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,120\n      (hy-rAM) (styled string) \"Գրանցման համար։ <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Պեկին֊XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,121\n      (my-rMM) (styled string) \"မှတ်ပုံတင်နံပါတ် - <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,126\n      (ug-rCN) (styled string) \"ئەنگە ئالدۇرۇش نومۇرى: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,130\n      (zh-rCN) (styled string) \"备案号：<a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,111\n      (bo-rCN) (styled string) \"ཐོ་འགོད་ཨང་གྲངས་།：<a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,125\n      (pa-rIN) (styled string) \"ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਨੰਬਰ: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,124\n      (ta-rIN) (styled string) \"பதிவெண்: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,116\n      (ne-rIN) (styled string) \"दर्ता नम्बर: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,120\n      (te-rIN) (styled string) \"నమోదు సంఖ్య: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,120\n      (ml-rIN) (styled string) \"രജിസ്ട്രേഷൻ നമ്പർ: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,126\n      (bn-rIN) (styled string) \"রেজিস্ট্রেশন নম্বর: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (en-rIN) (styled string) \"Registration number: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,128\n      (kn-rIN) (styled string) \"ರಿಜಿಸ್ಟ್ರೇಶನ್‌ ಸಂಖ್ಯೆ: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,130\n      (mr-rIN) (styled string) \"रजिस्ट्रेशन नंबर: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,125\n      (or-rIN) (styled string) \"ରେଜିଷ୍ଟ୍ରେସନ ନମ୍ବର: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (ur-rIN) (styled string) \"رجسٹریشن نمبر: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,122\n      (as-rIN) (styled string) \"পঞ্জীয়ন নম্বৰ: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,123\n      (gu-rIN) (styled string) \"નોંધણીનો નંબર: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,122\n      (ne-rNP) (styled string) \"दर्ता नम्बर: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,120\n      (pt-rBR) (styled string) \"Número de registro: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (fa-rIR) (styled string) \"شماره ثبت: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,118\n      (gl-rES) (styled string) \"Número de rexistro: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (eu-rES) (styled string) \"Erregistro-zenbakia:<a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (es-rUS) (styled string) \"Número de registro: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (mt-rMT) (styled string) \"In-numru tar-reġistrazzjoni: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,136\n      (pt-rPT) (styled string) \"Número de registo: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,126\n      (en-rAU) (styled string) \"Registration number: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,128\n      (zh-rTW) (styled string) \"備案號：<a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,111\n      (ms-rMY) (styled string) \"Nombor pendaftaran: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,127\n      (az-rAZ) (styled string) \"Qeydiyyat nömrəsi: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,126\n      (kk-rKZ) (styled string) \"Тіркеу нөмірі: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,122\n      (uz-rUZ) (styled string) \"Ro‘yxatdan o‘tish raqami: <a href=https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm>Beijing-XiaoMiDuanCeWenBen-202412100047</a>\" Data:0,133\n    resource 0x7f100036 string/ai_public_name\n      () \"Model name: Xiaomi on-device text",
+      "tr": "Model adı: Xiaomi cihaz üzerinde metin"
+    },
+    "ai_public_title": {
+      "en": "Public notice",
+      "tr": "Kamu bildirimi"
+    },
+    "am": {
+      "en": "AM",
+      "tr": "ÖÖ"
+    },
+    "aon_message": {
+      "en": "In order to tell whether multiple people are looking at the screen, this feature will access the front camera when a floating notification is displayed. The collected images are only used for on-device analysis of the number of people looking at the screen. When multiple people are detected, notification content will be hidden by default.",
+      "tr": "Bu özellik, birden fazla kişinin ekrana bakıp bakmadığını anlamak için kayan bir bildirim görüntülendiğinde kameraya erişecek. Toplanan görüntüler yalnızca ekrana bakan kişi sayısınının cihaz üzerinde analizi için kullanılır. Birden fazla kişi tespit edildiğinde bildirim içeriği varsayılan olarak gizlenecek."
+    },
+    "aon_message_owner": {
+      "en": "When this feature is on, the front camera will check who's looking at the screen when a notification arrives. If the phone detects that you're not the only one viewing the screen, it will automatically hide the notification content. All image and face data is processed locally on your device and never uploaded to the cloud.",
+      "tr": "Bu özellik açık olduğunda ön kamera bildirim geldiği zaman ekrana kimin baktığını kontol edecek. Eğer telefon, ekrana bakanın siz olmadığını algılarsa bildirim içeriğini otomatik olarak gizleyecektir. Tüm görüntüler ve yüz verileri cihazınızda yerel olarak işlenecek ve asla cloud'a yüklenmeyecek."
+    },
+    "aon_message_owner_comment": {
+      "en": "Camera access is required to verify if you're looking at the screen.",
+      "tr": "Ekrana bakıp bakmadığınızı doğrulamak için kamera erişimi gereklidir."
+    },
+    "aon_need_set_face_cancel": {
+      "en": "Cancel",
+      "tr": " İptal"
+    },
+    "aon_need_set_face_message": {
+      "en": "To be able to use this feature, set up Face unlock first.",
+      "tr": "Bu özelliği kullanabilmek için önce Yüz ile kilit açma özelliğini ayarlayın."
+    },
+    "aon_need_set_face_title": {
+      "en": "Face unlock required",
+      "tr": "Yüz ile kilit açma gerekli"
+    },
+    "aon_need_set_face_to_settings": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "aon_on_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "aon_on_confirm_time_out": {
+      "en": "OK",
+      "tr": "Tamam"
+    },
+    "aon_title": {
+      "en": "Disclaimer",
+      "tr": "Sorumluluk reddi"
+    },
+    "app_name": {
+      "en": "Notifications",
+      "tr": "Bildirimler"
+    },
+    "calendar_date_picker_a11y_next_month": {
+      "en": "Change to next month",
+      "tr": "Sonraki aya değiştir"
+    },
+    "calendar_date_picker_a11y_prev_month": {
+      "en": "Change to previous month",
+      "tr": "Önceki aya değiştir"
+    },
+    "channel_keyguard_hide_content": {
+      "en": "Show all notifications but hide contents",
+      "tr": "Tüm bildirimleri göster fakat içerikleri gizle"
+    },
+    "channel_keyguard_show_content": {
+      "en": "Show all notifications and their contents",
+      "tr": "Tüm bildirim ve bildirim içeriklerini göster"
+    },
+    "channel_keyguard_show_nothing": {
+      "en": "Don't show notification at all",
+      "tr": "Bildirimleri hiç gösterme"
+    },
+    "clearable_edittext_clear_description": {
+      "en": "Clear",
+      "tr": "Temizle"
+    },
+    "close": {
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    "copy": {
+      "en": "Copy",
+      "tr": "Kopyala"
+    },
+    "date_picker_lunar": {
+      "en": "Chinese Traditional Calendar",
+      "tr": "Çin Geleneksel Takvimi"
+    },
+    "date_time_picker_dialog_title": {
+      "en": "Set date and time",
+      "tr": "Tarih ve saati ayarla"
+    },
+    "default_keyguard_notif_state_list": {
+      "en": "List",
+      "tr": "Liste"
+    },
+    "default_keyguard_notif_state_number": {
+      "en": "Number",
+      "tr": "Numara"
+    },
+    "default_keyguard_notif_state_stack": {
+      "en": "Stack",
+      "tr": "Yığın"
+    },
+    "default_list_type": {
+      "en": "Sort by time received",
+      "tr": "Alınma zamanına göre sırala"
+    },
+    "dialog_privacy_text_with_link": {
+      "en": "Read and agree to our <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing User Agreement</a> and <a href=https://privacy.mi.com/AISummary/zh_CN/>AI Briefing Privacy Policy</a> before using this feature.\" Data:0,116 Data:117,226\n      (ca) (styled string) \"Llegiu i accepteu la nostra <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Acord d'usuari de Resum amb IA</a> i la <a href=https://privacy.mi.com/AISummary/zh_CN/>Política de privadesa de Resum amb IA</a> abans d'utilitzar aquesta funció.\" Data:0,126 Data:127,255\n      (da) (styled string) \"Læs og accepter vores <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>brugeraftale for AI-briefing</a> og <a href=https://privacy.mi.com/AISummary/zh_CN/>privatlivspolitik for AI-briefing</a>, før du bruger denne funktion.\" Data:0,118 Data:119,238\n      (ja) (styled string) \"この機能を使用する前に、<a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ブリーフィング 利用規約</a>と<a href=https://privacy.mi.com/AISummary/zh_CN/>AI ブリーフィング プライバシーポリシー</a>を読んで同意してください。\" Data:0,95 Data:96,182\n      (nb) (styled string) \"Les og godta <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>brukeravtalen for KI-briefing</a> og <a href=https://privacy.mi.com/AISummary/zh_CN/>personvernerklæringen for KI-briefing</a> før du bruker denne funksjonen.\" Data:0,110 Data:111,235\n      (be) (styled string) \"Перад выкарыстаннем гэтай функцыі азнаёмцеся з нашай <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Палітыкай прыватнасці функцыі AI-брыфінг</a> і нашым <a href=https://privacy.mi.com/AISummary/zh_CN/>Карыстальніцкім пагадненнем функцыі AI-брыфінг</a> і пагадзіцеся з імі.\" Data:0,161 Data:162,289\n      (de) (styled string) \"Lies unsere <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>KI-Briefing-Nutzervereinbarung</a> und <a href=https://privacy.mi.com/AISummary/zh_CN/>KI-Briefing-Datenschutzerklärung</a> und stimme diesen zu, bevor du diese Funktion nutzt.\" Data:0,110 Data:111,252\n      (bg) (styled string) \"Прочетете и приемете нашето <a href=https://privacy.mi.com/AISummary/zh_CN/>Потребителско споразумение за AI Брифинг</a> и <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Правила за поверителност на AI Брифинг</a>, преди да използвате тази функция.\" Data:0,119 Data:120,264\n      (th) (styled string) \"อ่านและยอมรับ<a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>ข้อตกลงการใช้งานของ AI Briefing</a> และ <a href=https://privacy.mi.com/AISummary/zh_CN/>นโยบายความเป็นส่วนตัวของ AI Briefing</a> ก่อนใช้ฟีเจอร์นี้\" Data:0,112 Data:113,223\n      (fi) (styled string) \"Lue ja hyväksy meidän <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing -käyttäjäsopimus</a> ja <a href=https://privacy.mi.com/AISummary/zh_CN/>AI Briefing -tietosuojakäytäntö</a> ennen tämän ominaisuuden käyttöä.\" Data:0,118 Data:119,239\n      (hi) (styled string) \"इस फ़ीचर का उपयोग करने से पहले हमारे <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI सार उपयोगकर्ता अनुबंध</a> और <a href=https://privacy.mi.com/AISummary/zh_CN/>AI सार गोपनीयता नीति</a> पढ़ें और इनसे सहमत हो.\" Data:0,128 Data:129,226\n      (vi) (styled string) \"Đọc và đồng ý với <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Thỏa thuận Người dùng Tóm lược AI</a> và <a href=https://privacy.mi.com/AISummary/zh_CN/>Chính sách Riêng tư Tóm lược AI</a> trước khi sử dụng tính năng này.\" Data:0,119 Data:120,239\n      (sk) (styled string) \"Pred použitím tejto funkcie si prečítajte a vyjadrite súhlas s našimi zmluvami <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Podmienky používania Brífing AI</a> a <a href=https://privacy.mi.com/AISummary/zh_CN/>Zásady ochrany osobných údajov Brífing AI</a>.\" Data:0,178 Data:179,275\n      (uk) (styled string) \"Перед використанням цієї функції ознайомтеся з нашою <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Політикою конфіденційності функції ШI-брифінг</a> та <a href=https://privacy.mi.com/AISummary/zh_CN/>Угодою користувача функції ШI-брифінг</a>.\" Data:0,166 Data:167,260\n      (el) (styled string) \"Διαβάστε και αποδεχτείτε τη <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Συμφωνία Χρήστη Ενημέρωσης AI</a> και την <<a href=https://privacy.mi.com/AISummary/zh_CN/>Πολιτική Απορρήτου Ενημέρωσης AI</a> μας πριν χρησιμοποιήσετε αυτήν τη λειτουργία.\" Data:0,125 Data:126,265\n      (nl) (styled string) \"Lees en ga akkoord met ons <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI-briefing Gebruikersovereenkomst</a> en <a href=https://privacy.mi.com/AISummary/zh_CN/>AI-briefing Privacybeleid</a> voordat u deze functie gebruikt.\" Data:0,129 Data:130,243\n      (pl) (styled string) \"Aby skorzystać z funkcji, przeczytaj i zaakceptuj <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Politykę Prywatności funkcji Podsumowanie SI</a> oraz <a href=https://privacy.mi.com/AISummary/zh_CN/>Umowę Użytkownika funkcji Podsumowanie SI</a>.\" Data:0,162 Data:163,262\n      (sl) (styled string) \"Preberite in se strinjajte z našim <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Uporabniškim dogovorom za AI poročanje</a> in <a href=https://privacy.mi.com/AISummary/zh_CN/>Pravilnikom o zasebnosti za AI poročanje</a> pred uporabo te funkcije.\" Data:0,141 Data:142,263\n      (am) (styled string) \"ያንብቡ እና ይስማሙ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI አጭር መግለጫ የተጠቃሚ ስምምነት</a> እና <a href=https://privacy.mi.com/AISummary/zh_CN/>AI አጭር መግለጫ የግላዊነት ፖሊሲ</a> ከዚህ ባህሪ ከመጠቀምዎ በፊት።\" Data:0,104 Data:105,202\n      (om) (styled string) \"Amala kana fayyadamuudhaan dura <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Waliigaltee Fayyadamaa Ibsa AI</a> fi <a href=https://privacy.mi.com/AISummary/zh_CN/>Imaammata Mateenyaa Ibsa AI</a> dubbisuudhaan itti waliigalaa.\" Data:0,130 Data:131,244\n      (in) (styled string) \"Baca dan setujui <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Perjanjian Pengguna Rangkuman AI</a> dan <a href=https://privacy.mi.com/AISummary/zh_CN/>Kebijakan Privasi Rangkuman AI</a> kami sebelum menggunakan fitur ini.\" Data:0,117 Data:118,240\n      (ko) (styled string) \"이 기능을 사용하시기 전, 저희의 <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI 브리핑 이용자 약관</a> 및 <a href=https://privacy.mi.com/AISummary/zh_CN/>AI 브리핑 개인 정보 보호 정책</a>을 읽고 동의하세요.\" Data:0,100 Data:101,184\n      (ro) (styled string) \"Citiți și acceptați <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Acordul utilizatorului a Informare IA</a> și <a href=https://privacy.mi.com/AISummary/zh_CN/>Politica de confidențialitate a Informare IA</a> înainte de a utiliza această caracteristică.\" Data:0,125 Data:126,270\n      (ar) (styled string) \"يرجى قراءة والموافقة على <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>اتفاقية استخدام موجز AI</a> <a href=https://privacy.mi.com/AISummary/zh_CN/>وسياسة خصوصية موجز AI</a> قبل استخدام هذه الميزة.\" Data:0,116 Data:117,214\n      (fr) (styled string) \"Lisez et acceptez notre <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Accord Utilisateur de Séance d'information IA</a> et <a href=https://privacy.mi.com/AISummary/zh_CN/>la Politique de Confidentialité de Séance d'information IA</a> avant d'utiliser cette fonctionnalité.\" Data:0,137 Data:138,290\n      (hr) (styled string) \"Trebate pročitati i pristati na naša <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI brifing Korisnički ugovor</a> i <a href=https://privacy.mi.com/AISummary/zh_CN/>AI brifing Pravila o privatnosti</a> prije korištenja ove značajke.\" Data:0,133 Data:134,251\n      (sr) (styled string) \"Прочитајте и прихватите наш <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Кориснички уговор за AI брифинг</a> и <a href=https://privacy.mi.com/AISummary/zh_CN/>Правила о приватности за AI брифинг</a> пре коришћења ове функције.\" Data:0,127 Data:128,245\n      (tr) (styled string) \"Bu özelliği kullanmadan önce <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing Gizlilik Politikamızı</a> ve <a href=https://privacy.mi.com/AISummary/zh_CN/>AI Briefing Kullanıcı Sözleşmemizi</a> okuyun ve kabul edin.\" Data:0,130 Data:131,242\n      (bs) (styled string) \"Trebate pročitati i pristati na naše <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI brifing Korisnički ugovor</a> i <a href=https://privacy.mi.com/AISummary/zh_CN/>AI brifing Odredbe o privatnosti</a> prije korištenja ove funkcije.\" Data:0,133 Data:134,251\n      (cs) (styled string) \"Než začnete používat tuto funkci, přečtěte si naše <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Zásady ochrany osobních údajů pro AI souhrn zpráv</a> a <a href=https://privacy.mi.com/AISummary/zh_CN/>Smluvní podmínky pro AI souhrn zpráv</a>.\" Data:0,168 Data:169,260\n      (es) (styled string) \"Lee y acepta nuestro <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Acuerdo de Usuario de Resumir con IA</a> y nuestra <a href=https://privacy.mi.com/AISummary/zh_CN/>Política de Privacidad de Resumir con IA</a> antes de usar esta función.\" Data:0,125 Data:126,256\n      (it) (styled string) \"Leggi e accetta il nostro <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Accordo utente di Briefing AI</a> e la nostra <a href=https://privacy.mi.com/AISummary/zh_CN/>Informativa sulla privacy di Briefing AI</a> prima di utilizzare questa funzionalità.\" Data:0,123 Data:124,269\n      (lt) (styled string) \"Prieš naudodamiesi funkcija, perskaitykite ir sutikite su mūsų <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>DI suvestinės naudotojo sutartimi</a> ir <a href=https://privacy.mi.com/AISummary/zh_CN/>DI suvestinės privatumo politika</a>.\" Data:0,164 Data:165,253\n      (hu) (styled string) \"A funkció használata előtt olvassa el és fogadja el az <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI feljegyzés Felhasználói szerződését</a> és az <a href=https://privacy.mi.com/AISummary/zh_CN/>AI feljegyzés Adatvédelmi irányelveit</a>.\" Data:0,161 Data:162,258\n      (ru) (styled string) \"Перед использованием этой функции ознакомьтесь с нашей <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Политикой конфиденциальности функции AI-брифинг</a> и <a href=https://privacy.mi.com/AISummary/zh_CN/>Условиями использования функции AI-брифинг</a>.\" Data:0,170 Data:171,268\n      (lv) (styled string) \"Izlasiet un piekrītiet <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing Lietotāja līgumu</a> un <a href=https://privacy.mi.com/AISummary/zh_CN/> AI Briefing Konfidencialitātes politiku</a> pirms šīs funkcijas izmantošanas.\" Data:0,119 Data:120,249\n      (sv) (styled string) \"Läs och godkänn vår <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Integritetspolicy för AI-genomgång</a> och <a href=https://privacy.mi.com/AISummary/zh_CN/>användaravtalet för AI-genomgång</a> innan du använder den här funktionen.\" Data:0,122 Data:123,249\n      (sw) (styled string) \"Soma na ukubali <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Makubaliano ya Mtumiaji ya Muhtasari wa AI</a> na <a href=https://privacy.mi.com/AISummary/zh_CN/>Sera ya Faragha ya Muhtasari wa AI</a> kabla ya kutumia kipengele hiki.\" Data:0,126 Data:127,249\n      (lo-rLA) (styled string) \"ອ່ານແລະເຫັນດີກັບ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>ຂໍ້ຕົກລົງຂອງຜູ້ນຳໃຊ້ການບັນຍາຍສະຫຼຸບ AI</a> ແລະ <a href=https://privacy.mi.com/AISummary/zh_CN/>ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວການບັນຍາຍສະຫຼຸບ AI</a> ກ່ອນການນໍາໃຊ້ຄຸນສົມບັດນີ້.\" Data:0,123 Data:124,247\n      (en-rGB) (styled string) \"Read and agree to our <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing User Agreement</a> and <a href=https://privacy.mi.com/AISummary/zh_CN/>AI Briefing Privacy Policy</a> before using this feature.\" Data:0,116 Data:117,226\n      (bn-rBD) (styled string) \"এই ফিচার ব্যবহার করার আগে আমাদের <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ব্রিফিং ব্যবহারকারীর চুক্তি</a> ও <a href=https://privacy.mi.com/AISummary/zh_CN/>AI ব্রিফিং গোপনীয়তা নীতি</a> পড়ুন ও রাজি হন ।\" Data:0,131 Data:132,228\n      (et-rEE) (styled string) \"Lugege ja nõustuge meie <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ülevaatefunktsiooni kasutajalepinguga</a> ja <a href=https://privacy.mi.com/AISummary/zh_CN/>AI lühikokkuvõtete privaatsuspoliitikaga</a> enne selle funktsiooni kasutamist.\" Data:0,132 Data:133,263\n      (ka-rGE) (styled string) \"წაიკითხეთ და დაეთანხმეთ ჩვენს <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>>AI შეტყობინების შემაჯამებელი კონფიდენციალურობის პოლიტიკა</a> და <a href=https://privacy.mi.com/AISummary/zh_CN/>AI შეტყობინების შემაჯამებელ სამომხარებლო შეთანხმებას</a> ამ ფუნქციის გამოყენებამდე.\" Data:0,155 Data:156,290\n      (ha-rNG) (styled string) \"Karanta ka amince da <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AYarjejjeniyar Mai amfanin Taƙaitaccen bayanin AI</a> da <a href=https://privacy.mi.com/AISummary/zh_CN/>Sharuddan Bayanai naTaƙaitaccen bayanin AI din mu</a> kafin amfani da wannan fasalin .\" Data:0,138 Data:139,276\n      (km-rKH) (styled string) \"អាននិងយល់ព្រមចំពោះ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>កិច្ចព្រមព្រៀងអ្នកប្រើប្រាស់នៃការសង្ខេបដោយ AI</a> និង <a href=https://privacy.mi.com/AISummary/zh_CN/>គោលការណ៍​​ឯកជនភាពនៃការសង្ខេបដោយ AI</a> មុនពេលបន្តប្រើមុខងារនេះ\" Data:0,132 Data:133,247\n      (zh-rHK) (styled string) \"請您閱讀並同意我們的<a href=https://terms.miui.com/doc/AiListSummary.html?lang=zh_CN>AI清單總結用戶協議</a>與<a href=https://privacy.mi.com/AISummary/zh_CN/>AI清單總結私隱政策</a>\" Data:0,88 Data:89,151\n      (si-rLK) (styled string) \"මෙම වි‍ශේෂාංගය භාවිත කිරීමට පෙර අපගේ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI සංක්‍ෂේපණ පරිශීලක ගිවිසුම</a> හා <a href=https://privacy.mi.com/AISummary/zh_CN/>AI සංක්‍ෂේපණ රහස්‍යතා ප්‍රතිපත්තිය</a> කියවා එකඟ වන්න.\" Data:0,133 Data:134,239\n      (mk-rMK) (styled string) \"Прочитајте ги и согласете со <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Корисничкиот договор на AI брифинг</a> и <a href=https://privacy.mi.com/AISummary/zh_CN/>Политиката за приватност на AI брифинг</a> пред да ја користите оваа функција.\" Data:0,131 Data:132,260\n      (ur-rPK) (styled string) \"اس فیچر کا استعمال کرنے سے پہلے ہمارے <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI بریفنگ صارف معاہدہ</a> اور <a href=https://privacy.mi.com/AISummary/zh_CN/>AI بریفنگ رازداری پالیسی</a> پڑھیں۔\" Data:0,127 Data:128,215\n      (sq-rAL) (styled string) \"Lexoni dhe bini dakord <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Udhëzime AI Marrëveshja e përdoruesit</a> dhe <a href=https://privacy.mi.com/AISummary/zh_CN/>Udhëzime AI Politika e Privatësisë</a> përpara se të përdorni këtë veçori.\" Data:0,128 Data:129,255\n      (iw-rIL) (styled string) \"יש לקרוא את <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>הסכם המשתמש של תדרוך AI</a> ואת <a href=https://privacy.mi.com/AISummary/zh_CN/>מדיניות הפרטיות של תדרוך AI</a> ולהסכים להם כדי להשתמש במאפיין זה.\" Data:0,103 Data:104,222\n      (hy-rAM) (styled string) \"Կարդացեք և համաձայնեք մեր <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>ԱԲ Ճեպազրույցի մասին համաձայնագրին</a> և <a href=https://privacy.mi.com/AISummary/zh_CN/>ԱԲ Ճեպազրույցի գաղտնիության քաղաքականություն</a> նախքան այս հատկությունն օգտագործելը:\" Data:0,128 Data:129,264\n      (my-rMM) (styled string) \"ဤအင်္ဂါရပ်ကိုမသုံးမီ ကျွန်ုပ်တို့၏ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI အတိုချုံး အသုံးပြုသူသဘောတူညီချက်</a> နှင့် <a href=https://privacy.mi.com/AISummary/zh_CN/>AI အတိုချုံး ကိုယ်ရေးအချက်အလက်လုံခြုံမှုမူဝါဒ</a> ကို ဖတ်ရှုပြီး သဘောတူပါ။\" Data:0,138 Data:139,267\n      (ug-rCN) (styled string) \" بىزنىڭ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=zh_CN>AI جەدۋەل خۇلاسىلەش ئىشلەتكۈچى كېلىشىمى</a>  ۋە <a href=https://privacy.mi.com/AISummary/zh_CN/>AI جەدۋەل خۇلاسىلەش شەخسىىي مەخپىيەتلىك سىياسىتى</a> نى ئوقۇپ قوشۇلۇڭ\" Data:0,115 Data:117,220\n      (zh-rCN) (styled string) \"请您阅读并同意我们的<a href=https://terms.miui.com/doc/AiListSummary.html?lang=zh_CN>AI列表总结用户协议</a>与<a href=https://privacy.mi.com/AISummary/zh_CN/>AI列表总结隐私政策</a>\" Data:0,88 Data:89,151\n      (bo-rCN) (styled string) \"ཁྱེད་ནས་ང་ཚོའི་<a href=https://terms.miui.com/doc/AiListSummary.html?lang=zh_CN>AI ཐོ་གཞུང་ཕྱོགས་བསྡོམས་ཀྱི་སྤྱོད་མཁན་གྱི་གྲོས་མཐུན་</a> དང་<a href=https://privacy.mi.com/AISummary/zh_CN/>AI ཐོ་གཞུང་ཕྱོགས་བསྡོམས་ཀྱི་གསང་དོན་སྲིད་ཇུས་</a>ཀློག་སྟེ་མོས་མཐུན་གནང་དགོས།\" Data:0,135 Data:137,236\n      (pa-rIN) (styled string) \"ਇਸ ਸਹੂਲਤ ਦੀ ਵਰਤੋਂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਸਾਡੇ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ਸਾਰ ਵਰਤੋਂਕਾਰ ਸਮਝੌਤਾ</a> ਅਤੇ <a href=https://privacy.mi.com/AISummary/zh_CN/>AI ਸਾਰ ਪਰਦੇਦਾਰੀ ਨੀਤੀ</a> ਨੂੰ ਪੜ੍ਹੋ ਅਤੇ ਉਸ ਨਾਲ ਸਹਿਮਤ ਹੋਵੋ।\" Data:0,128 Data:129,238\n      (ta-rIN) (styled string) \"இந்த அம்சத்தைப் பயன்படுத்த தொடங்குவதற்கு முன்பு <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI சுருக்கம் பயனர் ஒப்பந்தத்தம்</a> மற்றும் <a href=https://privacy.mi.com/AISummary/zh_CN/>AI சுருக்கம் தனியுரிமைக் கொள்கை</a> ஆகியவற்றைப் படித்து ஏற்றுக்கொள்ளவும்.\" Data:0,147 Data:148,277\n      (ne-rIN) (styled string) \"यो फिचर प्रयोग गर्न अघि हाम्रो <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ब्रिफिङ प्रयोगकर्ता सम्झौता</a> र <a href=https://privacy.mi.com/AISummary/zh_CN/>AI ब्रिफिङ गोपनीयता नीति</a> पढ्नुहोस् र यससँग सहमत हुनुहोस्।\" Data:0,129 Data:130,241\n      (te-rIN) (styled string) \"ఈ ఫీచర్ ఉపయోగించడానికి ముందు మా <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI క్లుప్తమైన సారాంశం వినియోగదారు ఒప్పందం</a> మరియు <a href=https://privacy.mi.com/AISummary/zh_CN/>AI క్లుప్తమైన సారాంశం గోప్యతా విధానం</a> చదివి, అంగీకరించండి.\" Data:0,141 Data:142,257\n      (ml-rIN) (styled string) \"ഈ ഫീച്ചർ ഉപയോഗിക്കുന്നതിന് മുമ്പ് ഞങ്ങളുടെ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ചുരുക്കം ഉപയോക്തൃ ഉടമ്പടി</a> <a href=https://privacy.mi.com/AISummary/zh_CN/>AI ചുരുക്കം സ്വകാര്യതാ നയം</a> എന്നിവ വായിച്ച് അംഗീകരിക്കുക.\" Data:0,139 Data:140,248\n      (bn-rIN) (styled string) \"এই ফিচার ব্যবহার করার আগে আমাদের <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ব্রিফিং ব্যবহারকারীর চুক্তি</a> ও <a href=https://privacy.mi.com/AISummary/zh_CN/>AI ব্রিফিং গোপনীয়তা নীতি</a> পড়ুন ও রাজি হন ।\" Data:0,131 Data:132,228\n      (en-rIN) (styled string) \"Read and agree to our <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing User Agreement</a> and <a href=https://privacy.mi.com/AISummary/zh_CN/>AI Briefing Privacy Policy</a> before using this feature.\" Data:0,116 Data:117,226\n      (kn-rIN) (styled string) \"ಈ ಫೀಚರ್‌ ಬಳಸುವ ಮುನ್ನ ನಮ್ಮ<a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ಸಾರಾಂಶಗೊಳಿಸುವಿಕೆ ಬಳಕೆದಾರ ಒಪ್ಪಂದ</a> ಮತ್ತು <a href=https://privacy.mi.com/AISummary/zh_CN/>AI ಸಾರಾಂಶಗೊಳಿಸುವಿಕೆ ಗೌಪ್ಯತೆ ನೀತಿ</a> ಅನ್ನು ಓದಿ ಹಾಗೂ ಅದಕ್ಕೆ ಸಮ್ಮತಿಸಿ.\" Data:0,127 Data:128,250\n      (mr-rIN) (styled string) \"वाचा आणि सहमत व्हा आमच्या <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ब्रिफींग वापरकर्ता करारशी</a> आणि <a href=https://privacy.mi.com/AISummary/zh_CN/>AI ब्रिफींग गोपनीयता धोरणाशी</a> before using this feature.\" Data:0,122 Data:123,234\n      (or-rIN) (styled string) \"ଏହି ଫିଚର ବ୍ୟବହାର କରିବା ପୂର୍ବରୁ ଆମର <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ସଂକ୍ଷିପ୍ତକରଣ ଉପଭୋକ୍ତା ଚୁକ୍ତି</a> ଏବଂ <a href=https://privacy.mi.com/AISummary/zh_CN/>AI ସଂକ୍ଷିପ୍ତକରଣ ଗୋପନୀୟତା ନୀତି</a> ପଢ଼ି ସହମତ ହୁଅନ୍ତୁ।\" Data:0,134 Data:135,239\n      (ur-rIN) (styled string) \"اس فیچر کا استعمال کرنے سے پہلے ہمارے <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI بریفنگ صارف معاہدہ</a> اور <a href=https://privacy.mi.com/AISummary/zh_CN/>AI بریفنگ رازداری پالیسی</a> پڑھیں۔\" Data:0,127 Data:128,215\n      (as-rIN) (styled string) \"এই বৈশিষ্ট্যটো ব্যৱহাৰৰ পূৰ্বে আমাৰ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ব্ৰিফিঙৰ ব্যৱহাৰকাৰীৰ চুক্তি</a> আৰু <a href=https://privacy.mi.com/AISummary/zh_CN/>AI ব্ৰিফিঙৰ গোপনীয়তাৰ নীতি</a> পঢ়ক আৰু সন্মত হওক।\" Data:0,135 Data:136,238\n      (gu-rIN) (styled string) \"આ સુવિધાનો ઉપયોગ કરતા પહેલાઅમારી <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI બ્રીફિંગ ઉપયોગકર્તા કરાર</a>  અને <a href=https://privacy.mi.com/AISummary/zh_CN/>AI બ્રીફિંગ પ્રાઇવસી પોલિસી</a> વાંચો અને તેનાથી સંમત થાઓ.\" Data:27,128 Data:130,240\n      (ne-rNP) (styled string) \"यो फिचर प्रयोग गर्न अघि हाम्रो <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ब्रिफिङ प्रयोगकर्ता सम्झौता</a> र <a href=https://privacy.mi.com/AISummary/zh_CN/>AI ब्रिफिङ गोपनीयता नीति</a> पढ्नुहोस् र यससँग सहमत हुनुहोस्।\" Data:0,129 Data:130,241\n      (pt-rBR) (styled string) \"Leia e concorde com nosso <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Contrato do Usuário do Briefing por IA</a> e a <a href=https://privacy.mi.com/AISummary/zh_CN/>Política de Privacidade do Briefing por IA</a> antes de usar esse recurso.\" Data:0,132 Data:133,259\n      (fa-rIR) (styled string) \"پیش از استفاده از این ویژگی، <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>توافق‌نامه کاربر خلاصه AI</a> و <a href=https://privacy.mi.com/AISummary/zh_CN/>سیاست حفظ حریم خصوصی خلاصه AI</a> ما را خوانده و بپذیرید.\" Data:0,122 Data:123,230\n      (gl-rES) (styled string) \"Le e acepta o noso <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Acordo do usuario de Resumo con IA</a> e a <a href=https://privacy.mi.com/AISummary/zh_CN/>Política de privacidade de Resumo con IA</a> antes de utilizar esta característica.\" Data:0,121 Data:122,257\n      (eu-rES) (styled string) \"Irakurri eta onartu gure <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AA laburpenaren Erabiltzailearen akordioa</a> eta <a href=https://privacy.mi.com/AISummary/zh_CN/>AA Laburpenaren Pribatutasun politika</a> funtzio hau erabili aurretik.\" Data:0,134 Data:135,258\n      (es-rUS) (styled string) \"Lea y acepte nuestro <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Acuerdo de Usuario de Resumir con IA</a> y nuestra <a href=https://privacy.mi.com/AISummary/zh_CN/>Política de Privacidad de Resumir con IA</a> antes de usar esta función.\" Data:0,125 Data:126,256\n      (mt-rMT) (styled string) \"Aqra u aqbel mal- <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Ftehim tal-Utent tat-Tagħrif IA</a> u <a href=https://privacy.mi.com/AISummary/zh_CN/>l-Politika tal-Privatezza tat-Tagħrif IA</a> qabel tibda tuża din il-karatteristika.\" Data:0,117 Data:118,252\n      (pt-rPT) (styled string) \"Leia e aceite o nosso <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Contrato do Utilizador do Briefing por IA</a> e a <a href=https://privacy.mi.com/AISummary/zh_CN/>Política de Privacidade do Briefing por IA</a> antes de utilizar esta funcionalidade.\" Data:0,131 Data:132,269\n      (en-rAU) (styled string) \"Read and agree to our <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing User Agreement</a> and <a href=https://privacy.mi.com/AISummary/zh_CN/>AI Briefing Privacy Policy</a> before using this feature.\" Data:0,116 Data:117,226\n      (zh-rTW) (styled string) \"請您閱讀並同意我們的<a href=https://terms.miui.com/doc/AiListSummary.html?lang=zh_CN>AI清單總結用戶協議</a>與<a href=https://privacy.mi.com/AISummary/zh_CN/>AI清單總結隱私政策</a>\" Data:0,88 Data:89,151\n      (ms-rMY) (styled string) \"Baca dan bersetuju dengan <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Perjanjian Pengguna Taklimat AI</a> dan <a href=https://privacy.mi.com/AISummary/zh_CN/>Dasar Privasi Taklimat AI</a> kami sebelum menggunakan ciri ini.\" Data:0,125 Data:126,242\n      (az-rAZ) (styled string) \"Bu funksiyadan istifadə etməzdən əvvəl bizim <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US> Si İcmal İstifadəçi Razılaşmasıi</a> və <a href=https://privacy.mi.com/AISummary/zh_CN/>Sİ İcmal Gizlilik Siyasətini</a> oxuyun və razılaşın.\" Data:0,146 Data:147,251\n      (kk-rKZ) (styled string) \"Бұл мүмкіндікті пайдаланбас бұрын, біздің <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Қорытындылау Пайдаланушы Келісімін</a> және <a href=https://privacy.mi.com/AISummary/zh_CN/>AI Қорытындылау Құпиялылық Саясатын</a> оқып, келісіңіз.\" Data:0,147 Data:148,257\n      (uz-rUZ) (styled string) \"Ushbu xususiyatdan foydalanishdan oldin <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing Foydalanuvchi Shartnomasi</a> va <a href=https://privacy.mi.com/AISummary/zh_CN/>AI Brifing Maxfiylik Siyosati</a> bilan tanishib chiqing va ularga rozilik bildiring.\" Data:0,145 Data:146,282\n    resource 0x7f1000a6 string/disable_description_content\n      () \"Notifications is a system app. If you disable it, you won't be able to manage app notifications. Disable anyway?",
+      "tr": "Bildirimler, bir sistem uygulamasıdır. Devre dışı bırakırsanız, uygulama bildirimlerini yönetemeyeceksiniz. Yine de devre dışı bırakılsın mı?"
+    },
+    "disable_description_title": {
+      "en": "Disable system app?",
+      "tr": "Sistem uygulaması devre dışı bırakılsın mı?"
+    },
+    "disable_float_notification": {
+      "en": "Floating notifications aren't allowed",
+      "tr": "Kayan bildirimlere izin verilmedi"
+    },
+    "disable_lockscreen_notification": {
+      "en": "Lock screen notifications aren't allowed",
+      "tr": "Kilit ekranı bildirimleri izinli değil"
+    },
+    "disable_show_badge_notification": {
+      "en": "Notification badges aren't allowed",
+      "tr": "Uygulama bildirimlerine izin verilmedi"
+    },
+    "early_morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "enable_float_notification": {
+      "en": "Floating notifications are allowed",
+      "tr": "Kayan bildirimlere izin verildi"
+    },
+    "enable_focus_notification": {
+      "en": "App notifications",
+      "tr": "Uygulama bildirimleri"
+    },
+    "enable_lockscreen_notification": {
+      "en": "Lock screen notifications are allowed",
+      "tr": "Kilit ekranı bildirimleri izinli"
+    },
+    "enable_notification_dialog_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "enable_notification_dialog_message": {
+      "en": "Allow app notifications to be able to use Xiaomi HyperIsland. Allow now?",
+      "tr": "Xiaomi HyperIsland'ı kullanabilmek için uygulama bildirimlerine izin verin. Şimdi izin verilsin mi?"
+    },
+    "enable_notification_dialog_submit": {
+      "en": "Allow",
+      "tr": "İzin ver"
+    },
+    "enable_notification_dialog_title": {
+      "en": "Allow notifications for \"%1$s\"",
+      "tr": "''%1$s'' için bildirimlere izin ver"
+    },
+    "enable_show_badge_notification": {
+      "en": "Notification badges are allowed",
+      "tr": "Uygulama bildirimlerine izin verildi"
+    },
+    "eras_ad": {
+      "en": "CE",
+      "tr": "M.S."
+    },
+    "eras_bc": {
+      "en": "BCE",
+      "tr": "M.Ö."
+    },
+    "evening": {
+      "en": "Afternoon",
+      "tr": "Öğleden sonra"
+    },
+    "expand_button_title": {
+      "en": "Advanced",
+      "tr": "Gelişmiş"
+    },
+    "feedback": {
+      "en": "Feedback",
+      "tr": "Geri bildirim"
+    },
+    "float_notification_snooze_strategy": {
+      "en": "Hide temporarily",
+      "tr": "Geçici olarak gizle"
+    },
+    "float_notification_snooze_summary_1_min": {
+      "en": "Swipe up on a floating notification to hide upcoming ones for %d minute",
+      "tr": "%d dakikalığına gelen bildirimleri gizlemek için kayan bir bildirimde yukarı kaydırın"
+    },
+    "float_notification_snooze_summary_always_float": {
+      "en": "Always show floating notifications",
+      "tr": "Kayan bildirimleri daima göster"
+    },
+    "float_notification_snooze_summary_until_unlock": {
+      "en": "Swipe up on a floating notification to hide upcoming ones until device is locked",
+      "tr": "Cihaz kilitlenene kadar gelen bildirimleri gizlemek için kayan bir bildirimde yukarı kaydırın"
+    },
+    "float_notifications": {
+      "en": "Floating notifications",
+      "tr": "Kayan bildirimler"
+    },
+    "float_notifications_short": {
+      "en": "Floating",
+      "tr": "Yüzen"
+    },
+    "fmt_chinese_date": {
+      "en": "N月e",
+      "tr": "N月e"
+    },
+    "fmt_date": {
+      "en": "D",
+      "tr": "D"
+    },
+    "fmt_date_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_long_month": {
+      "en": "MMMM",
+      "tr": "MMMM"
+    },
+    "fmt_date_long_month_day": {
+      "en": "MMMM d",
+      "tr": "d MMMM"
+    },
+    "fmt_date_long_year_month": {
+      "en": "MMMM yyyy",
+      "tr": "MMMM yyyy"
+    },
+    "fmt_date_long_year_month_day": {
+      "en": "MMMM d, yyyy",
+      "tr": "d MMMM, yyyy"
+    },
+    "fmt_date_numeric_day": {
+      "en": "d",
+      "tr": "d"
+    },
+    "fmt_date_numeric_month": {
+      "en": "M",
+      "tr": "M"
+    },
+    "fmt_date_numeric_month_day": {
+      "en": "M-d",
+      "tr": "d-M"
+    },
+    "fmt_date_numeric_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_date_numeric_year_month": {
+      "en": "M-yyyy",
+      "tr": "M-yyyy"
+    },
+    "fmt_date_numeric_year_month_day": {
+      "en": "M-d-yyyy",
+      "tr": "d-M-yyyy"
+    },
+    "fmt_date_short_month": {
+      "en": "MMM",
+      "tr": "MMM"
+    },
+    "fmt_date_short_month_day": {
+      "en": "MMM d",
+      "tr": "d MMM"
+    },
+    "fmt_date_short_year_month": {
+      "en": "MMM yyyy",
+      "tr": "MMM yyyy"
+    },
+    "fmt_date_short_year_month_day": {
+      "en": "MMM d, yyyy",
+      "tr": "d MMM, yyyy"
+    },
+    "fmt_date_time": {
+      "en": "D T",
+      "tr": "D T"
+    },
+    "fmt_date_time_timezone": {
+      "en": "D T z",
+      "tr": "D T z"
+    },
+    "fmt_date_timezone": {
+      "en": "D z",
+      "tr": "D z"
+    },
+    "fmt_date_year": {
+      "en": "yyyy",
+      "tr": "yyyy"
+    },
+    "fmt_time": {
+      "en": "T",
+      "tr": "T"
+    },
+    "fmt_time_12hour": {
+      "en": "h 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_12hour_minute": {
+      "en": "h:mm",
+      "tr": "h:mm"
+    },
+    "fmt_time_12hour_minute_pm": {
+      "en": "h:mm a",
+      "tr": "h:mm a"
+    },
+    "fmt_time_12hour_minute_second": {
+      "en": "h:mm:ms",
+      "tr": "h:mm:ms"
+    },
+    "fmt_time_12hour_minute_second_millis": {
+      "en": "h:mm:ss.S",
+      "tr": "h:mm:ss.S"
+    },
+    "fmt_time_12hour_minute_second_millis_pm": {
+      "en": "h:mm:ss.S a",
+      "tr": "h:mm:ss.S a"
+    },
+    "fmt_time_12hour_minute_second_pm": {
+      "en": "h:mm:ss a",
+      "tr": "h:mm:ss a"
+    },
+    "fmt_time_12hour_pm": {
+      "en": "ha",
+      "tr": "ha"
+    },
+    "fmt_time_24hour": {
+      "en": "H 'o''clock'",
+      "tr": "'saat H"
+    },
+    "fmt_time_24hour_minute": {
+      "en": "H:mm",
+      "tr": "H:mm"
+    },
+    "fmt_time_24hour_minute_second": {
+      "en": "H:mm:ss",
+      "tr": "H:mm:ss"
+    },
+    "fmt_time_24hour_minute_second_millis": {
+      "en": "H:mm:ss.S",
+      "tr": "H:mm:ss.S"
+    },
+    "fmt_time_millis": {
+      "en": "S'ms'",
+      "tr": "S'ms'"
+    },
+    "fmt_time_minute": {
+      "en": "m'min'",
+      "tr": "m'dk'"
+    },
+    "fmt_time_minute_second": {
+      "en": "m'min' s's'",
+      "tr": "m'dk' s'sn'"
+    },
+    "fmt_time_minute_second_millis": {
+      "en": "m'min' s.S's'",
+      "tr": "m'dk' s.S'sn'"
+    },
+    "fmt_time_second": {
+      "en": "s's'",
+      "tr": "s'sn'"
+    },
+    "fmt_time_second_millis": {
+      "en": "s.S's'",
+      "tr": "s.S'sn'"
+    },
+    "fmt_time_timezone": {
+      "en": "T z",
+      "tr": "T z"
+    },
+    "fmt_timezone": {
+      "en": "z",
+      "tr": "z"
+    },
+    "fmt_weekday": {
+      "en": "W",
+      "tr": "W"
+    },
+    "fmt_weekday_date": {
+      "en": "W, D",
+      "tr": "W, D"
+    },
+    "fmt_weekday_date_time": {
+      "en": "W, D T",
+      "tr": "W, D T"
+    },
+    "fmt_weekday_date_time_timezone": {
+      "en": "W, D T z",
+      "tr": "W, D T z"
+    },
+    "fmt_weekday_date_timezone": {
+      "en": "W, D z",
+      "tr": "W, D z"
+    },
+    "fmt_weekday_long": {
+      "en": "EEEE",
+      "tr": "EEEE"
+    },
+    "fmt_weekday_short": {
+      "en": "E",
+      "tr": "E"
+    },
+    "fmt_weekday_time": {
+      "en": "W T",
+      "tr": "W T"
+    },
+    "fmt_weekday_time_timezone": {
+      "en": "W T z",
+      "tr": "W T z"
+    },
+    "fmt_weekday_timezone": {
+      "en": "W z",
+      "tr": "W z"
+    },
+    "focus_display_callkit": {
+      "en": "Voice and video calls",
+      "tr": "Sesli ve görüntülü aramalar"
+    },
+    "focus_display_media": {
+      "en": "Media playback",
+      "tr": "Medya oynatma"
+    },
+    "focus_display_no_applications": {
+      "en": "Nothing here yet",
+      "tr": "Burada henüz hiçbir şey yok"
+    },
+    "focus_display_travel_assistant": {
+      "en": "Travel assistant",
+      "tr": "Seyahat yardımcısı"
+    },
+    "focus_notifications": {
+      "en": "Xiaomi HyperIsland",
+      "tr": "Xiaomi HyperIsland"
+    },
+    "fold_importance_default": {
+      "en": "Recommended",
+      "tr": "Önerilen"
+    },
+    "fold_importance_important": {
+      "en": "Important",
+      "tr": "Önemli"
+    },
+    "fold_importance_unimportant": {
+      "en": "Unimportant",
+      "tr": "Önemsiz"
+    },
+    "fold_title": {
+      "en": "Rules for grouped notifications",
+      "tr": "Gruplandırılmış bildirimler için kurallar"
+    },
+    "friday": {
+      "en": "Friday",
+      "tr": "Cuma"
+    },
+    "friday_short": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "friday_shortest": {
+      "en": "Fri",
+      "tr": "Cum"
+    },
+    "function_description": {
+      "en": "About this feature",
+      "tr": "Bu özellik hakkında"
+    },
+    "hint_search_all": {
+      "en": "Search for apps",
+      "tr": "Uygulama ara"
+    },
+    "hint_search_in_disabled_apps": {
+      "en": "Search for apps that can't show notifications",
+      "tr": "Bildirimleri gösteremeyen uygulamaları ara"
+    },
+    "hint_search_in_enabled_apps": {
+      "en": "Search for apps that can show notifications",
+      "tr": "Bildirimleri gösterebilen uygulamaları ara"
+    },
+    "last_sent_time_second": {
+      "en": "Just now",
+      "tr": "Şimdi"
+    },
+    "list_title_disable_notification": {
+      "en": "Notifications aren't allowed",
+      "tr": "Bildirimlere izin verilmedi"
+    },
+    "loading": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "lock_screen_display_rules": {
+      "en": "Format",
+      "tr": "Biçim"
+    },
+    "lock_screen_tip_toast": {
+      "en": "Allow Lock screen notifications in \"Format\"",
+      "tr": "\"Biçim\" menüsünde Kilit ekranı bildirimlerine izin verin"
+    },
+    "lockscreen_notifications": {
+      "en": "Lock screen notifications",
+      "tr": "Kilit ekranı bildirimleri"
+    },
+    "lockscreen_notifications_short": {
+      "en": "Lock screen",
+      "tr": "Kilit ekranı"
+    },
+    "mi_account_login_dialog_button_text": {
+      "en": "Sign in",
+      "tr": "Oturum aç"
+    },
+    "mi_account_login_dialog_text": {
+      "en": "Due to applicable laws and regulations, ID verification is required to use AI-related features. Sign in with Xiaomi Account to be able to use this feature.",
+      "tr": "Yürürlükteki yasa ve düzenlemelerden dolayı AI ile ilgili özellikleri kullanmak için kimlik doğrulaması gerekir. Bu özelliği kullanabilmek için Xiaomi Hesabınız ile oturum açın."
+    },
+    "mi_account_login_dialog_title": {
+      "en": "Sign in with Xiaomi Account",
+      "tr": "Xiaomi Hesabı ile oturum aç"
+    },
+    "midnight": {
+      "en": "Night",
+      "tr": "Gece"
+    },
+    "miui_snooze_always_float": {
+      "en": "Don't hide",
+      "tr": "Gizleme"
+    },
+    "miui_snooze_default_time": {
+      "en": "For %d minute",
+      "tr": "%d dakika"
+    },
+    "miui_snooze_default_time_one_min": {
+      "en": "1 min",
+      "tr": "1 dk."
+    },
+    "miui_snooze_until_unlock_screen": {
+      "en": "Until locked",
+      "tr": "Kilitlenene kadar"
+    },
+    "miuix_access_state_desc": {
+      "en": "Selected",
+      "tr": "Seçili"
+    },
+    "miuix_accessibility_title": {
+      "en": "Title",
+      "tr": "Başlık"
+    },
+    "miuix_appcompat_accessibility_collapse_state": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_appcompat_accessibility_expand_state": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "miuix_appcompat_accessibility_finish_edit_action_mode": {
+      "en": "Exit editing mode",
+      "tr": "Düzenleme modundan çık"
+    },
+    "miuix_appcompat_accessibility_new_message": {
+      "en": "New notification",
+      "tr": "Yeni bildirim"
+    },
+    "miuix_appcompat_accessibility_start_edit_action_mode": {
+      "en": "Enter editing mode",
+      "tr": "Düzenleme moduna gir"
+    },
+    "miuix_appcompat_action_mode_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_action_mode_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_action_mode_title_empty": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_action_sheet_default_message": {
+      "en": "Select",
+      "tr": "Seç"
+    },
+    "miuix_appcompat_actionbar_immersion_button_more_description": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "miuix_appcompat_cancel_description": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_confirm_description": {
+      "en": "Confirm",
+      "tr": "Onayla"
+    },
+    "miuix_appcompat_delete_description": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "miuix_appcompat_deselect_all": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_deselect_all_description": {
+      "en": "Deselect all",
+      "tr": "Tüm seçimleri kaldır"
+    },
+    "miuix_appcompat_edit": {
+      "en": "Edit",
+      "tr": "Düzenle"
+    },
+    "miuix_appcompat_search_action_mode_cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "miuix_appcompat_search_input_description": {
+      "en": "Search",
+      "tr": "Ara"
+    },
+    "miuix_appcompat_select_all": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_all_description": {
+      "en": "Select all",
+      "tr": "Tümünü seç"
+    },
+    "miuix_appcompat_select_item": {
+      "en": "Select items",
+      "tr": "Ögeleri seç"
+    },
+    "miuix_appcompat_show_dialog_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_popup_show_description": {
+      "en": "Pop-up window",
+      "tr": "Açılır pencere"
+    },
+    "miuix_progressbar_loading": {
+      "en": "Just a sec…",
+      "tr": "Yükleniyor"
+    },
+    "miuix_sbl_tracking_progress_labe_pull_to_refresh": {
+      "en": "Pull down to refresh",
+      "tr": "Yenilemek için aşağı çekin"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshed": {
+      "en": "Refreshed successfully",
+      "tr": "Başarıyla yenilendi"
+    },
+    "miuix_sbl_tracking_progress_labe_refreshing": {
+      "en": "Refreshing…",
+      "tr": "Yenileniyor…"
+    },
+    "miuix_sbl_tracking_progress_labe_release_to_refresh": {
+      "en": "Release to refresh",
+      "tr": "Yenilemek için bırakın"
+    },
+    "miuix_sbl_tracking_progress_labe_up_nodata": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_none": {
+      "en": "That's all for now",
+      "tr": "Şimdilik bu kadar"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh": {
+      "en": "Just a sec…",
+      "tr": "Yalnızca bir sn…"
+    },
+    "miuix_sbl_tracking_progress_labe_up_refresh_fail": {
+      "en": "Couldn't load items",
+      "tr": "Ögeler yüklenemedi"
+    },
+    "miuix_show_password": {
+      "en": "Show password",
+      "tr": "Şifreyi göster"
+    },
+    "miuix_stretchablewidget_collapsed": {
+      "en": "Collapsed",
+      "tr": "Daraltılmış"
+    },
+    "miuix_stretchablewidget_expanded": {
+      "en": "Expanded",
+      "tr": "Genişletilmiş"
+    },
+    "monday": {
+      "en": "Monday",
+      "tr": "Pazartesi"
+    },
+    "monday_short": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "monday_shortest": {
+      "en": "Mon",
+      "tr": "Pzt"
+    },
+    "month_april": {
+      "en": "April",
+      "tr": "Nisan"
+    },
+    "month_april_short": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_april_shortest": {
+      "en": "Apr",
+      "tr": "Nis"
+    },
+    "month_august": {
+      "en": "August",
+      "tr": "Ağustos"
+    },
+    "month_august_short": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_august_shortest": {
+      "en": "Aug",
+      "tr": "Ağu"
+    },
+    "month_december": {
+      "en": "December",
+      "tr": "Aralık"
+    },
+    "month_december_short": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_december_shortest": {
+      "en": "Dec",
+      "tr": "Ara"
+    },
+    "month_february": {
+      "en": "February",
+      "tr": "Şubat"
+    },
+    "month_february_short": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_february_shortest": {
+      "en": "Feb",
+      "tr": "Şub"
+    },
+    "month_january": {
+      "en": "January",
+      "tr": "Ocak"
+    },
+    "month_january_short": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_january_shortest": {
+      "en": "Jan",
+      "tr": "Oca"
+    },
+    "month_july": {
+      "en": "July",
+      "tr": "Temmuz"
+    },
+    "month_july_short": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_july_shortest": {
+      "en": "Jul",
+      "tr": "Tem"
+    },
+    "month_june": {
+      "en": "June",
+      "tr": "Haziran"
+    },
+    "month_june_short": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_june_shortest": {
+      "en": "Jun",
+      "tr": "Haz"
+    },
+    "month_march": {
+      "en": "March",
+      "tr": "Mart"
+    },
+    "month_march_short": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_march_shortest": {
+      "en": "Mar",
+      "tr": "Mar"
+    },
+    "month_may": {
+      "en": "May",
+      "tr": "Mayıs"
+    },
+    "month_may_short": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_may_shortest": {
+      "en": "May",
+      "tr": "May"
+    },
+    "month_november": {
+      "en": "November",
+      "tr": "Kasım"
+    },
+    "month_november_short": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_november_shortest": {
+      "en": "Nov",
+      "tr": "Kas"
+    },
+    "month_october": {
+      "en": "October",
+      "tr": "Ekim"
+    },
+    "month_october_short": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_october_shortest": {
+      "en": "Oct",
+      "tr": "Eki"
+    },
+    "month_september": {
+      "en": "September",
+      "tr": "Eylül"
+    },
+    "month_september_short": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "month_september_shortest": {
+      "en": "Sep",
+      "tr": "Eyl"
+    },
+    "more": {
+      "en": "More",
+      "tr": "Daha fazla"
+    },
+    "morning": {
+      "en": "Morning",
+      "tr": "Sabah"
+    },
+    "night": {
+      "en": "Evening",
+      "tr": "Akşam"
+    },
+    "noon": {
+      "en": "Midday",
+      "tr": "Gün ortası"
+    },
+    "not_sent_recently": {
+      "en": "Not recently",
+      "tr": "Yakınlarda değil"
+    },
+    "not_set": {
+      "en": "Not set",
+      "tr": "Ayarlanmadı"
+    },
+    "notch_and_status_bar_setting": {
+      "en": "Control center & status bar",
+      "tr": "Kontrol merkezi & durum çubuğu"
+    },
+    "notification_aon_land_support_dev_message": {
+      "en": "In order to tell whether multiple people are looking at the screen, this feature will access the front camera when a floating notification is displayed. The collected images are only used for on-device analysis of the number of people looking at the screen. For better accuracy, this feature is only supported in landscape mode. Notification content will be hidden by default in portrait mode.",
+      "tr": "Bu özellik, birden fazla kişinin ekrana bakıp bakmadığını anlamak için kayan bir bildirim görüntülendiğinde ön kameraya erişecek. Toplanan görüntüler yalnızca ekrana bakan kişi sayısınının cihaz üzerinde analizi için kullanılır. Daha iyi doğruluk için bu özellik yalnızca manzara modunda (yatay mod) desteklenir. Bildirim içeriği portre modunda (dikey mod) varsayılan olarak gizlenecektir."
+    },
+    "notification_aon_land_support_dev_summary": {
+      "en": "This model only supports this feature in landscape mode. Notification content will be hidden in portrait mode.",
+      "tr": "Bu model bu özelliği yalnızca manzara modunda (yatay mod) destekler. Bildirim içeriği portre modunda (dikey mod) varsayılan olarak gizlenecektir."
+    },
+    "notification_aon_summary": {
+      "en": "Hide notification content when multiple people are looking at your device",
+      "tr": "Birden fazla kişi cihazınıza baktığında bildirim içeriğini gizle"
+    },
+    "notification_aon_summary_owner": {
+      "en": "Notification content will only be shown when the device owner is looking at the screen",
+      "tr": "Bildirim içeriği yalnızca cihaz sahibi ekrana bakarken gösterilecek"
+    },
+    "notification_aon_title": {
+      "en": "Floating notification smart display",
+      "tr": "Kayan bildirim akıllı ekranı"
+    },
+    "notification_aon_title_aon": {
+      "en": "AON notifications",
+      "tr": "AON bildirimleri"
+    },
+    "notification_aon_title_hide": {
+      "en": "Hide notifications",
+      "tr": "Bildirimleri gizle"
+    },
+    "notification_display_setting": {
+      "en": "Notification shade",
+      "tr": "Bildirim çubuğu"
+    },
+    "notification_display_style": {
+      "en": "Notification style",
+      "tr": "Bildirim türü"
+    },
+    "notification_fold_description1": {
+      "en": "Notifications folder allows you to filter unimportant notifications and place them into a separate folder.",
+      "tr": "Bildirimler klasörü önemsiz bildirimleri filtrelemenizi ve bu bildirimleri ayrı bir klasöre yerleştirmenizi sağlar."
+    },
+    "notification_fold_description2": {
+      "en": "MIUI will remember which notifications you tap, and then use multiple criteria to determine whether they are important.",
+      "tr": "MIUI, dokunduğunuz bildirimleri hatırlar ve bu bildirimlerin önemli olup olmadığını belirlemek için birkaç kriter kullanır."
+    },
+    "notification_fold_description3": {
+      "en": "If the notifications you consider important still go into the Notifications folder, make sure that you report such issues to us. We'd appreciate your feedback.",
+      "tr": "Önemli olduğunu düşündüğünüz bir bildirim halen Bildirim klasörüne gidiyorsa, bu tarz sorunları bize bildirdiğinizden emin olun. Geri bildiriminiz bizim için önemlidir."
+    },
+    "notification_fold_footer_icon_summary": {
+      "en": "Show app icons when unimportant notifications are grouped",
+      "tr": "Önemsiz uygulamalar gruplandığında uygulama simgelerini göster"
+    },
+    "notification_fold_footer_icon_title": {
+      "en": "Show app icons",
+      "tr": "Uygulama simgelerini göster"
+    },
+    "notification_fold_summary": {
+      "en": "Group unimportant notifications automatically",
+      "tr": "Önemsiz bildirimleri otomatik olarak gruplandır"
+    },
+    "notification_fold_title": {
+      "en": "Group notifications",
+      "tr": "Bildirimleri gruplandır"
+    },
+    "notification_keyguard_hide_content": {
+      "en": "Show notifications but hide content",
+      "tr": "Bildirimleri göster fakat içeriği gizle"
+    },
+    "notification_keyguard_show_content": {
+      "en": "Show notification and content",
+      "tr": "Bildirim ve içeriği göster"
+    },
+    "notification_keyguard_show_nothing": {
+      "en": "Don't show Lock screen notifications",
+      "tr": "Kilit ekranı bildirimlerini gösterme"
+    },
+    "notification_permanent": {
+      "en": "permanent notifications",
+      "tr": "permanent notifications"
+    },
+    "notification_show_notification": {
+      "en": "show notification",
+      "tr": "show notification"
+    },
+    "notification_sound": {
+      "en": "sound",
+      "tr": "sound"
+    },
+    "notification_status_bar": {
+      "en": "Notifications & status bar",
+      "tr": "Notifications & status bar"
+    },
+    "notification_style_android": {
+      "en": "Android",
+      "tr": "Android"
+    },
+    "notification_style_miui": {
+      "en": "Classic",
+      "tr": "Klasik"
+    },
+    "notification_vibration": {
+      "en": "vibration",
+      "tr": "vibration"
+    },
+    "notifications_app_list_entry_description": {
+      "en": "Settings for managing whether each app can send notifications, covering per-app control, sorting by time received, and access to each app notification settings page.",
+      "tr": "Settings for managing whether each app can send notifications, covering per-app control, sorting by time received, and access to each app notification settings page."
+    },
+    "notifications_app_list_itemization_metadata_hint_text": {
+      "en": "List of Applications.",
+      "tr": "List of Applications."
+    },
+    "notifications_app_notification_settings_description": {
+      "en": "Settings for a specific app notifications, covering whether it can send notifications, Xiaomi HyperIsland, badges, floating and lock screen notifications, sound, vibration, and permanent notifications.",
+      "tr": "Settings for a specific app notifications, covering whether it can send notifications, Xiaomi HyperIsland, badges, floating and lock screen notifications, sound, vibration, and permanent notifications."
+    },
+    "notifications_badges_description": {
+      "en": "Settings page for notification badges, where users can manage on a per-app basis whether notification badges are allowed.",
+      "tr": "Settings page for notification badges, where users can manage on a per-app basis whether notification badges are allowed."
+    },
+    "notifications_badges_hint_text": {
+      "en": "App notification badge permission switch. JSON object where keys are app package names and values are true (enabled) or false (disabled). This permission depends on app notification permission being enabled.",
+      "tr": "App notification badge permission switch. JSON object where keys are app package names and values are true (enabled) or false (disabled). This permission depends on app notification permission being enabled."
+    },
+    "notifications_badges_metadata_hint_text": {
+      "en": "App notification badge switch. Requires app notification permission to be enabled before modification.",
+      "tr": "App notification badge switch. Requires app notification permission to be enabled before modification."
+    },
+    "notifications_floating_description": {
+      "en": "Settings for floating notifications, covering the Hide temporarily rule and per-app control over whether floating notifications are allowed.",
+      "tr": "Settings for floating notifications, covering the Hide temporarily rule and per-app control over whether floating notifications are allowed."
+    },
+    "notifications_floating_hint_text": {
+      "en": "App floating notification permission switch. JSON object where keys are app package names and values are true (enabled) or false (disabled). This permission depends on app notification permission being enabled.",
+      "tr": "App floating notification permission switch. JSON object where keys are app package names and values are true (enabled) or false (disabled). This permission depends on app notification permission being enabled."
+    },
+    "notifications_floating_metadata_hint_text": {
+      "en": "App floating notification switch. Requires app notification permission to be enabled before modification.",
+      "tr": "App floating notification switch. Requires app notification permission to be enabled before modification."
+    },
+    "notifications_lock_screen_hint_text": {
+      "en": "App lock screen notification permission switch. JSON object where keys are app package names and values are true (enabled) or false (disabled). This permission depends on app notification permission being enabled.",
+      "tr": "App lock screen notification permission switch. JSON object where keys are app package names and values are true (enabled) or false (disabled). This permission depends on app notification permission being enabled."
+    },
+    "notifications_lock_screen_metadata_hint_text": {
+      "en": "App lock screen notification switch. Requires app notification permission to be enabled before modification.",
+      "tr": "App lock screen notification switch. Requires app notification permission to be enabled before modification."
+    },
+    "notifications_lockscreen_description": {
+      "en": "Settings for lock screen notifications, covering the display style (List, Stack, or Number), format, and per-app control over whether lock screen notifications are allowed.",
+      "tr": "Settings for lock screen notifications, covering the display style (List, Stack, or Number), format, and per-app control over whether lock screen notifications are allowed."
+    },
+    "notifications_permanent_hint_text": {
+      "en": "App permanent notification permission switch. JSON object where keys are app package names and values are true (enabled) or false (disabled). This permission depends on app notification permission being enabled.",
+      "tr": "App permanent notification permission switch. JSON object where keys are app package names and values are true (enabled) or false (disabled). This permission depends on app notification permission being enabled."
+    },
+    "notifications_permanent_metadata_hint_text": {
+      "en": "App persistent notification switch. Requires app notification permission to be enabled before modification.",
+      "tr": "App persistent notification switch. Requires app notification permission to be enabled before modification."
+    },
+    "notifications_show_notification_hint_text": {
+      "en": "App notification permission switch. JSON object where keys are app package names and values are true (allow notifications) or false (block notifications).",
+      "tr": "App notification permission switch. JSON object where keys are app package names and values are true (allow notifications) or false (block notifications)."
+    },
+    "notifications_show_notification_metadata_hint_text": {
+      "en": "App notification permission switch. Not writable on international builds due to privacy policy restrictions; writable on domestic builds.Only one app can be modified at a time.",
+      "tr": "App notification permission switch. Not writable on international builds due to privacy policy restrictions; writable on domestic builds.Only one app can be modified at a time."
+    },
+    "notifications_sound_hint_text": {
+      "en": "App notification sound permission switch. JSON object where keys are app package names and values are true (enabled) or false (disabled). This permission depends on app notification permission being enabled.",
+      "tr": "App notification sound permission switch. JSON object where keys are app package names and values are true (enabled) or false (disabled). This permission depends on app notification permission being enabled."
+    },
+    "notifications_sound_metadata_hint_text": {
+      "en": "App notification sound switch. Requires app notification permission to be enabled before modification.",
+      "tr": "App notification sound switch. Requires app notification permission to be enabled before modification."
+    },
+    "notifications_spotlight_hint_text": {
+      "en": "App Xiaomi HyperIsland permission switch. JSON object where keys are app package names and values are true (enabled), false (disabled), or not_supported (does not support Xiaomi HyperIsland). This permission depends on app notification permission being enabled.",
+      "tr": "App Xiaomi HyperIsland permission switch. JSON object where keys are app package names and values are true (enabled), false (disabled), or not_supported (does not support Xiaomi HyperIsland). This permission depends on app notification permission being enabled."
+    },
+    "notifications_spotlight_metadata_hint_text": {
+      "en": "App notification Xiaomi HyperIsland switch. Requires app notification permission to be enabled before modification.",
+      "tr": "App notification Xiaomi HyperIsland switch. Requires app notification permission to be enabled before modification."
+    },
+    "notifications_status_bar_description": {
+      "en": "Global settings for notifications, status bar, and control center, covering Xiaomi HyperIsland, lock screen and floating notifications, badges, app notifications, carrier display, and battery indicator.",
+      "tr": "Global settings for notifications, status bar, and control center, covering Xiaomi HyperIsland, lock screen and floating notifications, badges, app notifications, carrier display, and battery indicator."
+    },
+    "notifications_vibration_hint_text": {
+      "en": "App notification vibration permission switch. JSON object where keys are app package names and values are true (enabled) or false (disabled). This permission depends on app notification permission being enabled.",
+      "tr": "App notification vibration permission switch. JSON object where keys are app package names and values are true (enabled) or false (disabled). This permission depends on app notification permission being enabled."
+    },
+    "notifications_vibration_metadata_hint_text": {
+      "en": "App notification vibration switch. Requires app notification permission to be enabled before modification.",
+      "tr": "App notification vibration switch. Requires app notification permission to be enabled before modification."
+    },
+    "off": {
+      "en": "Off",
+      "tr": "Kapat"
+    },
+    "on": {
+      "en": "On",
+      "tr": "Aç"
+    },
+    "pm": {
+      "en": "PM",
+      "tr": "ÖS"
+    },
+    "preference_copied": {
+      "en": "\"%1$s\" copied to clipboard.",
+      "tr": "\"%1$s\" panoya kopyalandı."
+    },
+    "privacy_text": {
+      "en": "Xiaomi needs to access and process notification content (which might include private information) to provide this feature, but Xiaomi won't store this information.",
+      "tr": "Xiaomi'nin bu özelliği sağlamak için bildirim içeriğine (özel bilgileri de içerebilir) erişmesi ve bunları işlemesi gerekir ancak Xiaomi, bu bilgileri depolamayacaktır."
+    },
+    "privacy_text_with_link": {
+      "en": "Read our <a href=https://privacy.mi.com/AISummary/en_US/>AI Briefing Privacy Policy</a> to understand how we manage your data. For more information on this service, refer to our <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing User Agreement</a>.\" Data:0,86 Data:87,273\n      (ca) (styled string) \"Llegiu la nostra <a href=https://privacy.mi.com/AISummary/en_US/>Política de privadesa de Resum amb IA</a> per entendre com gestionem les vostres dades. Per obtenir més informació sobre aquest servei, consulteu el nostre <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Acord d'usuari de Resum amb IA</a>.\" Data:0,105 Data:106,320\n      (da) (styled string) \"Læs vores <a href=https://privacy.mi.com/AISummary/en_US/>privatlivspolitik for AI-briefing</a> for at forstå, hvordan vi håndterer dine data. For flere oplysninger om denne tjeneste skal du se vores <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>brugeraftale for AI-briefing</a>.\" Data:0,94 Data:95,297\n      (ja) (styled string) \"当社によるご利用者のデータの管理方法を理解するには、<a href=https://privacy.mi.com/AISummary/en_US/>AI ブリーフィング プライバシーポリシー</a>をお読みください。このサービスの詳細については、 <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ブリーフィング 利用規約</a>を参照してください。<!\" Data:0,98 Data:99,217\n      (nb) (styled string) \"Les <a href=https://privacy.mi.com/AISummary/en_US/>personvernerklæringen for AI Briefing</a> for å forstå hvordan vi administerer dataene dine. Du finner ytterligere informasjon om denne tjenesten i <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>brukeravtalen for AI Briefing</a>.\" Data:0,92 Data:93,298\n      (be) (styled string) \"Прачытайце нашу <a href=https://privacy.mi.com/AISummary/en_US/>Палітыку прыватнасці AI-зводкі апавяшчэнняў</a> для разумення таго, што мы апрацоўваем вашыя дадзеныя. Для атрымання дадатковай інфармацыі пра гэтую паслугу азнаёмцеся з нашым <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Карыстальніцкім пагадненнем AI-зводкі апавяшчэнняў</a>.\" Data:0,110 Data:111,359\n      (de) (styled string) \"Lies unsere <a href=https://privacy.mi.com/AISummary/en_US/>KI-Briefing-Datenschutzerklärung</a>, um zu verstehen, wie wir deine Daten verwalten. Weitere Informationen zu diesem Dienst findest du in unserer <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>KI-Briefing-Nutzervereinbarung</a>.\" Data:0,96 Data:97,306\n      (bg) (styled string) \"Прочетете нашите <a href=https://privacy.mi.com/AISummary/en_US/>Правила за поверителност на AI Брифинг</a>, за да разберете как управляваме Вашите данни. За повече информация за тази услуга можете да прегледате нашето <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Потребителско споразумение на AI Брифинг</a>.\" Data:0,106 Data:107,328\n      (th) (styled string) \"อ่าน<a href=https://privacy.mi.com/AISummary/en_US/>นโยบายความเป็นส่วนตัวของ AI Briefing</a> เพื่อทำความเข้าใจว่าเราจัดการข้อมูลของคุณอย่างไร สำหรับข้อมูลเพิ่มเติมเกี่ยวกับบริการนี้ โปรดดู<a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>ข้อตกลงการใช้งาน AI Briefing</a> ของเรา\" Data:0,91 Data:92,291\n      (fi) (styled string) \"Lue meidän <a href=https://privacy.mi.com/AISummary/en_US/>AI Briefing -tietosuojakäytäntö</a> ymmärtääksesi, kuinka hallita tietojasi. Lisätietoja tästä palvelusta löytyy meidän <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing -käyttäjäsopimuksesta.</a>.\" Data:0,93 Data:94,282\n      (hi) (styled string) \"यह समझने के लिए कि हम कैसे आपके डेटा को प्रबंधित करते हैं, <a href=https://privacy.mi.com/AISummary/en_US/>AI सार गोपनीयता नीति</a> को पढ़ें. इस सेवा के बारे में अधिक जानकारी के लिए, <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI सार उपयोगकर्ता अनुबंध</a> पढ़ें.\" Data:0,130 Data:131,280\n      (vi) (styled string) \"Đọc <a href=https://privacy.mi.com/AISummary/en_US/>Chính sách Riêng tư Tóm lược AI</a> để hiểu cách chúng tôi quản lý dữ liệu của bạn. Để biết thêm thông tin về dịch vụ này, tham khảo <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Thỏa thuận Người dùng Tóm lược AI</a>.\" Data:0,86 Data:87,287\n      (sk) (styled string) \"Prečítajte si náš dokument <a href=https://privacy.mi.com/AISummary/en_US/>Zásady ochrany osobných údajov Brífing AI</a> aby ste pochopili, ako spracúvame vaše údaje. Viac informácií o tejto službe nájdete v našom dokumente <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Podmienky používania Brífing AI</a>.\" Data:0,119 Data:120,324\n      (uk) (styled string) \"Прочитайте нашу <a href=https://privacy.mi.com/AISummary/en_US/>Політику конфіденційності ШI-брифінгу</a>для розуміння того, як ми обробляємо ваші дані. Для отримання додаткової інформації про цю послугу ознайомтеся з нашою <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Угодою користувача ШI-брифінгу</a>.\" Data:0,104 Data:105,323\n      (el) (styled string) \"Διαβάστε την <a href=https://privacy.mi.com/AISummary/en_US/>Πολιτική Απορρήτου Ενημέρωσης AI</a> μας για να κατανοήσετε πώς διαχειριζόμαστε τα δεδομένα σας. Για περισσότερες πληροφορίες σχετικά με αυτήν την υπηρεσία, ανατρέξτε στη <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Συμφωνία Χρήστη Ενημέρωσης AI</a> μας.\" Data:0,96 Data:97,334\n      (nl) (styled string) \"Lees ons <a href=https://privacy.mi.com/AISummary/en_US/>AI-briefing Privacybeleid</a> om te begrijpen hoe wij uw gegevens beheren. Raadpleeg voor meer informatie over deze service onze <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI-briefing Gebruikersovereenkomst</a>.\" Data:0,85 Data:86,289\n      (pl) (styled string) \"Zapoznaj się z treścią naszej <a href=https://privacy.mi.com/AISummary/en_US/>Polityki Prywatności funkcji Podsumowanie SI</a>, by dowiedzieć się, w jaki sposób przetwarzamy dane Użytkownika. Więcej informacji na temat usługi znajdziesz w <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Umowie Użytkownika funkcji Podsumowanie SI</a>.\" Data:0,125 Data:126,350\n      (sl) (styled string) \"Preberite naš<a href=https://privacy.mi.com/AISummary/en_US/>Pravilnik o zasebnosti za AI poročanje</a> da bi razumeli, kako upravljamo vaše podatke. Za več informacij o tej storitvi si oglejte naš <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Uporabniški dogovor za AI poročanje</a>.\" Data:0,102 Data:103,302\n      (am) (styled string) \"የእኛን <a href=https://privacy.mi.com/AISummary/en_US/>የAI አጭር መግለጫ የግላዊነት ፖሊሲ</a> ያንብቡ የእርስዎን ዳታ እንዴት እንደምናስተዳድር ለመረዳት። ይህን አገልግሎት ስለሚመለከተው ተጨማሪ መረጃ ለማግኘት የእኛን <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI አጭር መግለጫ የተጠቃሚ ስምምነት</a> ይመልከቱ።\" Data:0,79 Data:80,257\n      (om) (styled string) \"Akkaataa itti daataa keessan bulchinu hubachuuf <a href=https://privacy.mi.com/AISummary/en_US/>Ibsa Imaammata Mateenyaa AI</a> dubbisaa. Tajaajila kana ilaalchisee odeeffannoo dabalata argachuuf, <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Waliigaltee Fayyadamaa Ibsa AI</a> keenya ilaalaa.\" Data:0,126 Data:127,311\n      (in) (styled string) \"Baca <a href=https://privacy.mi.com/AISummary/en_US/>Kebijakan Privasi Rangkuman AI</a> kami untuk memahami cara kami mengelola data Anda. Untuk informasi lebih lanjut tentang layanan ini, lihat <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Perjanjian Pengguna Rangkuman AI</a> kami.\" Data:0,91 Data:92,301\n      (ko) (styled string) \"저희의 데이터 관리 방법에 대해 알아보시려면 <a href=https://privacy.mi.com/AISummary/en_US/>AI 브리핑 개인 정보 보호 정책</a>을 읽어보세요. 해당 서비스의 더 자세한 정보는 <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI 브리핑 이용자 약관</a>을 읽어보세요.\" Data:0,102 Data:104,211\n      (ro) (styled string) \"Citiți <a href=https://privacy.mi.com/AISummary/en_US/>Politica de confidențialitate a Informare IA</a> pentru a înțelege cum vă gestionăm datele. Pentru mai multe informații despre acest serviciu, consultați site-ul nostru <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Acordul utilizatorului a Informare IA</a>.\" Data:0,102 Data:103,330\n      (ar) (styled string) \"يرجى قراءة <a href=https://privacy.mi.com/AISummary/en_US/>سياسة خصوصية موجز AI</a> لفهم كيفية إدارة بياناتك. لمزيد من المعلومات حول هذه الخدمة، يرجى قراءة <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>اتفاقية مستخدم موجز AI</a>.\" Data:0,82 Data:83,247\n      (fr) (styled string) \"Lisez notre <a href=https://privacy.mi.com/AISummary/en_US/>Politique de confidentialité de Séance d’information IA</a> pour comprendre comment nous gérons vos données. Pour plus d’information sur ce service, veuillez consulter notre <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Accord Utilisateur de Séance d’information IA</a>.\" Data:0,118 Data:119,348\n      (hr) (styled string) \"Pročitajte naša <a href=https://privacy.mi.com/AISummary/en_US/>AI brifing Pravila o privatnosti</a> da bi razumjeli kako mi upravljamo vašim podacima. Za više informacija o ovoj usluzi, upućujemo vas na naš <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI brifing Korisnički ugovor</a>.\" Data:0,99 Data:100,305\n      (sr) (styled string) \"Прочитајте наша <a href=https://privacy.mi.com/AISummary/en_US/>Правила о приватности за AI брифинг</a> да бисте разумели како управљамо вашим подацима. За више информација о овој услузи погледајте наш <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Кориснички уговор за AI брифинг</a>.\" Data:0,102 Data:103,302\n      (tr) (styled string) \"Verilerinizi nasıl yönettiğimizi anlamak için <a href=https://privacy.mi.com/AISummary/en_US/>AI Briefing Gizlilik Politikası'nı</a> okuyun. Bu hizmete dair daha fazla bilgi için <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing Kullanıcı Sözleşmesi'ne</a> bakınız.\" Data:0,131 Data:132,291\n      (bs) (styled string) \"Pročitajte naše <a href=https://privacy.mi.com/AISummary/en_US/>AI brifing Odredbe o privatnosti</a> da bi razumjeli kako mi upravljamo vašim podacima. Za više informacija o ovoj usluzi, referirajte se na naš <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI brifing Korisnički ugovor</a>.\" Data:0,99 Data:100,306\n      (cs) (styled string) \"Přečtěte si naše <a href=https://privacy.mi.com/AISummary/en_US/>Zásady ochrany osobních údajů pro AI souhrn zpráv</a>, abyste porozuměli tomu, jak spravujeme vaše údaje. Další informace o této služby naleznete ve <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Smluvních podmínkách pro AI souhrn zpráv</a>.\" Data:0,117 Data:118,323\n      (es) (styled string) \"Lee nuestra <a href=https://privacy.mi.com/AISummary/en_US/>Política de Privacidad de Resumir con IA</a> para comprender cómo gestionamos tus datos. Para obtener más información sobre este servicio, consulta nuestro <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Acuerdo de Usuario de Resumir con IA</a>.\" Data:0,103 Data:104,321\n      (it) (styled string) \"Leggi la nostra <a href=https://privacy.mi.com/AISummary/en_US/>Informativa sulla privacy di Briefing AI</a> per capire come gestiamo i tuoi dati. Per ulteriori informazioni su questo servizio, consulta il nostro <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Accordo utente di Briefing AI</a>.\" Data:0,107 Data:108,311\n      (lt) (styled string) \"Perskaitykite mūsų <a href=https://privacy.mi.com/AISummary/en_US/>DI suvestinių privatumo politiką</a>, kad suprastumėte, kaip valdome jūsų duomenis. Norėdami gauti daugiau informacijos apie šią paslaugą, žiūrėkite <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>DI suvestinių naudotojo sutartį</a>.\" Data:0,102 Data:103,316\n      (hu) (styled string) \"Olvassa el az <a href=https://privacy.mi.com/AISummary/en_US/>AI feljegyzés Adatvédelmi irányelveit</a>, hogy megismerje, hogyan kezeljük az adatait. A szolgáltatással kapcsolatos további információkért olvassa el az <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI feljegyzés Felhasználói szerződését</a>.\" Data:0,102 Data:103,324\n      (ru) (styled string) \"Ознакомьтесь с <a href=https://privacy.mi.com/AISummary/en_US/>Политикой конфиденцильности AI-брифинга</a> для понимания того, как мы обрабатываем ваши данные. Для получения дополнительной информации об этой службе ознакомьтесь с <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Условиями использования AI-брифинга</a>.\" Data:0,105 Data:106,334\n      (lv) (styled string) \"Izlasiet<a href=https://privacy.mi.com/AISummary/en_US/>AI Briefing Konfidencialitātes politiku,</a> lai saprastu, kā mēs pārvaldām jūsu datus. Lai iegūtu vairāk informācijas par šo pakalpojumu, skatiet mūsu <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing Lietotāja līgums</a>.\" Data:0,99 Data:100,305\n      (sv) (styled string) \"Läs vår <a href=https://privacy.mi.com/AISummary/en_US/>Integritetspolicy för AI-genomgång</a> för att förstå hur vi hanterar din data. För mer information om den här tjänsten, läs i våra <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Användaravtal för AI-genomgång</a>.\" Data:0,93 Data:94,287\n      (sw) (styled string) \"Soma <a href=https://privacy.mi.com/AISummary/en_US/>Sera yetu ya Faragha ya Muhtasari wa AI</a> ili kuelewa jinsi tunavyodhibiti data yako. Kwa maelezo zaidi kuhusu huduma hii, rejelea <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Makubaliano yetu ya Mtumiaji ya Muhtasari wa AI</a>.\" Data:0,95 Data:96,302\n      (lo-rLA) (styled string) \"ອ່ານ <a href=https://privacy.mi.com/AISummary/en_US/>ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວການບັນຍາຍສະຫຼຸບ AI</a> ຂອງພວກເຮົາເພື່ອເຂົ້າໃຈວິທີທີ່ພວກເຮົາຈັດການຂໍ້ມູນຂອງທ່ານ. ສໍາລັບຂໍ້ມູນເພີ່ມເຕີມກ່ຽວກັບການບໍລິການນີ້, ເບິ່ງ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>ຂໍ້ຕົກລົງຂອງຜູ້ນຳໃຊ້ການບັນຍາຍສະຫຼຸບ AI</a>.\" Data:0,96 Data:97,311\n      (en-rGB) (styled string) \"Read our <a href=https://privacy.mi.com/AISummary/en_US/>AI Briefing Privacy Policy</a> to understand how we manage your data. For more information on this service, refer to our <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing User Agreement</a>.\" Data:0,86 Data:87,273\n      (bn-rBD) (styled string) \" আমরা আপনার ডেটা কীভাবে ম্যানেজ করি সেটা জানতে আমাদের<a href=https://privacy.mi.com/AISummary/en_US/>AI ব্রিফিং গোপনীয়তা নীতি </a> পড়ুনএই সার্ভিস সম্বন্ধে আরও তথ্য জানতে আমাদের, <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ব্রিফিং ব্যবহারকারীর চুক্তি</a> পড়ুন।\" Data:0,135 Data:136,284\n      (et-rEE) (styled string) \"Lugege meie <a href=https://privacy.mi.com/AISummary/en_US/>AI ülevatefunktsiooni privaatsuspoliitikat</a>, et mõista, kuidas me teie andmeid haldame. Selle teenuse kohta lisateabe saamiseks lugege <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ülevaatefunktsiooni kasutajalepingut</a>.\" Data:0,105 Data:106,306\n      (ka-rGE) (styled string) \"წაიკითხეთ ჩვენი <a href=https://privacy.mi.com/AISummary/en_US/>AI შეტყობინების შემაჯამებელი კონფიდენციალურობის პოლიტიკა</a>, რათა გაიგოთ, როგორ ვმართავთ თქვენს მონაცემებს. ამ სერვისის შესახებ დამატებითი ინფორმაციისთვის წაიკითხეთ ჩვენი <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI შეტყობინების შემაჯამებელი სამომხმარებლო შეთანხმება</a>.\" Data:0,123 Data:124,358\n      (ha-rNG) (styled string) \"Karanta <a href=https://privacy.mi.com/AISummary/en_US/>Sharuddan Bayanan Taƙaitaccen bayanin AI dinmu </a>don fahimtar yadda muke sarrafa bayanan ku. Don ƙarin bayani kan wannan sabis ɗin, koma zuwa <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Yarjejjeniyar Mai amfani na Taƙaitaccen bayanin AI</a>.\" Data:0,106 Data:107,319\n      (km-rKH) (styled string) \"អាន <a href=https://privacy.mi.com/AISummary/en_US/>គោលការណ៍​​ឯកជនភាពនៃការសង្ខេបដោយ AI</a> របស់យើងខ្ញុំ ដើម្បីយល់ពីរបៀបដែលយើងគ្រប់គ្រងទិន្នន័យរបស់អ្នក។ សម្រាប់ព័ត៌មានបន្ថែមអំពីសេវាកម្មនេះ សូមចូលទៅកាន់ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>កិច្ចព្រមព្រៀងអ្នកប្រើប្រាស់នៃការសង្ខេបដោយ AI របស់យើងខ្ញុំ</a> ។\" Data:0,89 Data:90,329\n      (zh-rHK) (styled string) \"請查看我們的<a href=https://privacy.mi.com/AISummary/zh_CN/>AI清單總結私隱政策</a>，瞭解我們如何管理您的資料。有關智能服務的更多資訊，請參閱<a href=https://terms.miui.com/doc/AiListSummary.html?lang=zh_CN>AI清單總結用戶協議</a>\" Data:0,68 Data:69,175\n      (si-rLK) (styled string) \"අප ඔබේ දත්ත කළමනාකරණය කරන ආකාරය තේරුම් ගැනීම සඳහා අපගේ <a href=https://privacy.mi.com/AISummary/en_US/>AI සංක්‍ෂේපණ රහස්‍යතා ප්‍රතිපත්තිය</a> කියවන්න. මෙම සේවාව පිළිබඳ තවත් තොරතුරු සඳහා, අපගේ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>කෘත්‍රිම බුද්ධි AI සංක්‍ෂේපණ පරිශීලක ගිවිසුම</a> වෙත යොමු වන්න.\" Data:0,140 Data:141,319\n      (mk-rMK) (styled string) \"Прочитајте ја <a href=https://privacy.mi.com/AISummary/en_US/>Политиката за приватност на AI брифинг</a> за да разберете како управуваме со вашите податоци. За повеќе информации за оваа услуга, осврнете се на нашиот <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Кориснички договор на AI брифинг</a>.\" Data:0,103 Data:104,317\n      (ur-rPK) (styled string) \"یہ سمجھنے کے لیے کہ ہم آپ کے ڈیٹا کا نظم کیسے کرتے ہیں ہماری <a href=https://privacy.mi.com/AISummary/en_US/>AI بریفنگ رازداری پالیسی</a> پڑھیں۔ اس سروس سے متعلق مزید معلومات کے لیے ہمارے <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI بریفنگ صارف معاہدہ</a> سے رجوع کریں۔\" Data:0,136 Data:137,291\n      (sq-rAL) (styled string) \"Lexoni <a href=https://privacy.mi.com/AISummary/en_US/>Udhëzime Al Politika e Privatësisë</a> për të kuptuar se si ne menaxhoni të dhënat tuaja. Për më shumë informacion mbi këtë shërbim, referojuni tonë <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Udhëzime AI Marrëveshja e përdoruesit</a>.\" Data:0,92 Data:93,310\n      (iw-rIL) (styled string) \"יש לקרוא את <a href=https://privacy.mi.com/AISummary/en_US/>מדיניות הפרטיות של תקציר AI</a> כדי להבין איך אנו מטפלים בנתונים שלכם. למידע נוסף על שירות זה, עיינו <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>בהסכם המשתמש של תקציר AI</a>.\" Data:0,90 Data:91,254\n      (hy-rAM) (styled string) \"Կարդացեք մեր <a href=https://privacy.mi.com/AISummary/en_US/>AI ճեպազրույցի գաղտնիության քաղաքականությունը</a> հասկանալու համար, թե ինչպես ենք մենք կառավարում ձեր տվյալները: Այս ծառայության մասին լրացուցիչ տեղեկությունների համար այցելեք մեր <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>ԱԲ Ճեպազրույցի օգտատիրոջ համաձայնագիրը</a>.\" Data:0,109 Data:110,348\n      (my-rMM) (styled string) \"သင့်ဒေတာများကို ကျွန်ုပ်တို့ စီမံခန့်ခွဲပုံအား နားလည်နိုင်ရန် <a href=https://privacy.mi.com/AISummary/en_US/>AI အတိုချုံး ကိုယ်ရေးအချက်အလက်လုံခြုံမှုမူဝါဒ</a>ကို ဖတ်ပါ။ ဤဝန်ဆောင်မှုအကြောင်း အခြားအချက်အလက်များအတွက် <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI အတိုချုံး အသုံးပြုသူသဘောတူညီချက်</a>ကို ဖတ်ပါ။\" Data:0,158 Data:159,328\n      (ug-rCN) (styled string) \" بىزنىڭ <a href=https://privacy.mi.com/AISummary/zh_CN/>AI جەدۋەل خۇلاسىلەش شەخسىىي مەخپىيەتلىك سىياسىتى</a> نى كۆرۈپ، سانلىق مەلۇماتىڭىزنى قانداق باشقۇرىدىغانلىقىمىزنى چۈشىنىڭ.ئەقلىي مۇلازىمەتكە ئالاقىدار باشقا ئۇچۇرلارنى،<a href=https://terms.miui.com/doc/AiListSummary.html?lang=zh_CN>AI جەدۋەل خۇلاسىلەش ئىشلەتكۈچى كېلىشىمى</a>دىن كۆرۈڭ\" Data:0,117 Data:119,339\n      (zh-rCN) (styled string) \"请查看我们的<a href=https://privacy.mi.com/AISummary/zh_CN/>AI列表总结隐私政策</a>，了解我们如何管理您的数据。有关智能服务的更多信息，请参阅<a href=https://terms.miui.com/doc/AiListSummary.html?lang=zh_CN>AI列表总结用户协议</a>\" Data:0,68 Data:69,175\n      (bo-rCN) (styled string) \"ང་ཚོའི་<a href=https://privacy.mi.com/AISummary/zh_CN/>AIAI ཐོ་གཞུང་ཕྱོགས་བསྡོམས་ཀྱི་གསང་དོན་སྲིད་ཇུས་</a>ལ་གཟིགས་སྟེ་ ང་ཚོས་ཇི་ལྟར་ཁྱེད་ཀྱི་གཞི་གྲངས་ལ་དོ་དམ་བྱེད་ཀྱི་ཡོད་ཚུལ་རྒྱུས་ལོན་བྱོས།རིག་ནུས་ཞབས་ཞུའི་འབྲེལ་ཡོད་ཆ་འཕྲིན་དེ་ལས་མང་བ་<a href=https://terms.miui.com/doc/AiListSummary.html?lang=zh_CN>AI ཐོ་གཞུང་ཕྱོགས་བསྡོམས་ཀྱི་སྤྱོད་མཁན་གྱི་གྲོས་མཐུན་</a>ཞེས་པར་གཟིགས་རོགས།\" Data:0,117 Data:119,374\n      (pa-rIN) (styled string) \"ਇਹ ਸਮਝਣ ਲਈ ਕਿ ਅਸੀਂ ਤੁਹਾਡੇ ਡਾਟੇ ਦਾ ਕਿਵੇਂ ਪ੍ਰਬੰਧਨ ਕਰਦੇ ਹਾਂ, ਸਾਡੀ <a href=https://privacy.mi.com/AISummary/en_US/>AI ਸਾਰ ਪਰਦੇਦਾਰੀ ਨੀਤੀ</a> ਨੂੰ ਪੜ੍ਹੋ। ਇਸ ਸੇਵਾ ਬਾਰੇ ਹੋਰ ਜਾਣਕਾਰੀ ਲਈ, ਸਾਡੇ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ਸਾਰ ਵਰਤੋਂਕਾਰ ਸਮਝੌਤਾ</a> ਦਾ ਹਵਾਲਾ ਲਓ।\" Data:0,134 Data:135,284\n      (ta-rIN) (styled string) \"உங்கள் தரவை நாங்கள் எவ்வாறு நிர்வகிக்கிறோம் என்பதைப் புரிந்துகொள்ள <a href=https://privacy.mi.com/AISummary/en_US/>AI சுருக்கம் தனியுரிமைக் கொள்கையைப்</a> படிக்கவும். இந்தச் சேவையைப் பற்றிய கூடுதல் தகவலுக்கு, எங்களுடைய <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI சுருக்கம் பயனர் ஒப்பந்தத்தைப்</a> பார்க்கவும்.\" Data:0,153 Data:154,332\n      (ne-rIN) (styled string) \"हामीले तपाईँको डेटा कसरी प्रबन्धन गर्छौँ सो बारेमा जान्न हाम्रो <a href=https://privacy.mi.com/AISummary/en_US/>AI ब्रिफिङ गोपनीयता नीति</a> पढ्नुहोस्। यस सेवाको बारेमा थप जानकारीको लागि, हाम्रो <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ब्रिफिङ प्रयोगकर्ता सम्झौता</a> हेर्नुहोस्।\" Data:0,139 Data:140,305\n      (te-rIN) (styled string) \"మా <a href=https://privacy.mi.com/AISummary/en_US/>AI కుప్తమైన సారాంశం గోప్యతా విధానం</a> చదివి, మీ డేటాను మేము ఎలా నిర్వహిస్తామో తెలుసుకోండి. ఈ సేవ గురించి మరింత సమాచారం కోసం, మా <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI క్లుప్తమైన సారాంశం వినియోగదారు ఒప్పందాన్ని</a> చూడండి.\" Data:0,88 Data:89,301\n      (ml-rIN) (styled string) \"നിങ്ങളുടെ ഡാറ്റ ഞങ്ങൾ എങ്ങനെ മാനേജ് ചെയ്യുന്നു എന്ന് മനസ്സിലാക്കാൻ <a href=https://privacy.mi.com/AISummary/en_US/>AI ചുരുക്കം സ്വകാര്യതാ നയം</a> വായിക്കുക. ഈ സേവനത്തെക്കുറിച്ചുള്ള കൂടുതൽ വിവരങ്ങൾക്ക്, ഞങ്ങളുടെ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ചുരുക്കം ഉപയോക്തൃ ഉടമ്പടി</a> പരിശോധിക്കുക.\" Data:0,144 Data:145,321\n      (bn-rIN) (styled string) \" আমরা আপনার ডেটা কীভাবে ম্যানেজ করি সেটা জানতে আমাদের<a href=https://privacy.mi.com/AISummary/en_US/>AI ব্রিফিং গোপনীয়তা নীতি </a> পড়ুনএই সার্ভিস সম্বন্ধে আরও তথ্য জানতে আমাদের, <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ব্রিফিং ব্যবহারকারীর চুক্তি</a> পড়ুন।\" Data:0,135 Data:136,284\n      (en-rIN) (styled string) \"Read our <a href=https://privacy.mi.com/AISummary/en_US/>AI Briefing Privacy Policy</a> to understand how we manage your data. For more information on this service, refer to our <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing User Agreement</a>.\" Data:0,86 Data:87,273\n      (kn-rIN) (styled string) \"ನಾವು ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಹೇಗೆ ನಿರ್ವಹಿಸುತ್ತೇವೆ ಎಂಬುದನ್ನು ಅರ್ಥ ಮಾಡಿಕೊಳ್ಳಲು ನಮ್ಮ<a href=https://privacy.mi.com/AISummary/en_US/>AI ಸಾರಾಂಶ ಗೌಪ್ಯತೆ ನೀತಿ</a> ಅನ್ನು ಓದಿ. ಈ ಸೇವೆಗೆ ಸಂಬಂಧಿಸಿದ ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ, ನಮ್ಮ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ಸಾರಾಂಶ ಬಳಕೆದಾರ ಒಪ್ಪಂದ</a> ಅನ್ನು ರೆಫರ್‌ ಮಾಡಿ.\" Data:0,146 Data:147,314\n      (mr-rIN) (styled string) \"वाचा आमचे <a href=https://privacy.mi.com/AISummary/en_US/>AI ब्रिफींग गोपनीयता धोरण</a> आम्ही तुमचा डेटा कसा मॅनेज करतो हे समजून घेण्यासाठी. या सेवेबद्दल अधिक माहितीसाठी, संदर्भ घ्या आमच्या <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ब्रिफींग वापरकर्ता करारचा</a>.\" Data:0,86 Data:87,287\n      (or-rIN) (styled string) \"ଆମେ ଆପଣଙ୍କ ଡାଟାକୁ କେମିତି ପରିଚାଳନା କରୁ ତାହା ବୁଝିବାକୁ ଆମର <a href=https://privacy.mi.com/AISummary/en_US/>AI ସଂକ୍ଷିପ୍ତକରଣ ଗୋପନୀୟତା ନୀତି</a> ପଢ଼ନ୍ତୁ। ଏହି ସେବା ବିଷୟରେ ଅଧିକ ସୂଚନା ପାଇଁ ଆମର <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ସଂକ୍ଷିପ୍ତକରଣ ଉପଭୋକ୍ତା ଚୁକ୍ତି</a> ଦେଖନ୍ତୁ।\" Data:0,136 Data:137,291\n      (ur-rIN) (styled string) \"یہ سمجھنے کے لیے کہ ہم آپ کے ڈیٹا کا نظم کیسے کرتے ہیں ہماری <a href=https://privacy.mi.com/AISummary/en_US/>AI بریفنگ رازداری پالیسی</a> پڑھیں۔ اس سروس سے متعلق مزید معلومات کے لیے ہمارے <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI بریفنگ صارف معاہدہ</a> سے رجوع کریں۔\" Data:0,136 Data:137,291\n      (as-rIN) (styled string) \"আমি আপোনাৰ ডাটা কিদৰে ব্যৱস্থিত কৰো সেয়া বুজিবলৈ আমাৰ <a href=https://privacy.mi.com/AISummary/en_US/>AI ব্ৰিফিঙৰ গোপনীয়তাৰ নীতি</a> পঢ়ক। এই সেৱাৰ বিষয়ে অধিক তথ্যৰ বাবে, আমাৰ <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ব্ৰিফিঙৰ ব্যৱহাৰকাৰীৰ চুক্তি</a> চাওক।\" Data:0,131 Data:132,281\n      (gu-rIN) (styled string) \"અમે તમારા ડેટાનું સંચાલન કેવી રીતે કરીએ છીએ તે સમજવા માટે <a href=https://privacy.mi.com/AISummary/en_US/> AI બ્રીફિંગ સારાંશ પ્રાઇવસી પોલિસી</a> વાંચો. આ સેવા વિશે વધુ માહિતી માટે, <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US> AI બ્રીફિંગ ઉપયોગકર્તા કરારનો સંદર્ભ લો</a>.\" Data:0,144 Data:145,291\n      (ne-rNP) (styled string) \"हामीले तपाईँको डेटा कसरी प्रबन्धन गर्छौँ सो बारेमा जान्न हाम्रो <a href=https://privacy.mi.com/AISummary/en_US/>AI ब्रिफिङ गोपनीयता नीति</a> पढ्नुहोस्। यस सेवाको बारेमा थप जानकारीको लागि, हाम्रो <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI ब्रिफिङ प्रयोगकर्ता सम्झौता</a> हेर्नुहोस्।\" Data:0,139 Data:140,305\n      (pt-rBR) (styled string) \"Leia a nossa<a href=https://privacy.mi.com/AISummary/en_US/>Política de Privacidade do Briefing por IA</a> para entender como nós gerenciamos os seus dados. Para mais informações sobre este serviço, consulte o nosso <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Contrato do Usuário do Briefing por IA</a>.\" Data:0,105 Data:106,323\n      (fa-rIR) (styled string) \"برای درک اینکه چگونه داده‌های شما را مدیریت می‌کنیم، <a href=https://privacy.mi.com/AISummary/en_US/>سیاست حفظ حریم خصوصی خلاصه‌سازی AI</a> ما را بخوانید.برای اطلاعات بیشتر درباره این خدمات، به <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>توافق‌نامه کاربر خلاصه‌سازی AI</a> مراجعه کنید.\" Data:0,153 Data:154,305\n      (gl-rES) (styled string) \"Le a nosa <a href=https://privacy.mi.com/AISummary/en_US/>Política de privacidade de Resumo con IA</a> para comprender como xestionamos os teus datos. Para obter máis información sobre este servizo, consulta o noso <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Acordo do usuario de Resumo con IA</a>.\" Data:0,101 Data:102,318\n      (eu-rES) (styled string) \"Irakurri gure <a href=https://privacy.mi.com/AISummary/en_US/>AA Laburpenaren Pribatutasun Politika</a> zure datuak nola erabiltzen ditugun jakiteko. Zerbitzu honi buruz informazio gehiago jasotzeko, <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AA Laburpenaren Erabiltzailearen akordioa</a> irakurri.\" Data:0,102 Data:103,319\n      (es-rUS) (styled string) \"Lea nuestra <a href=https://privacy.mi.com/AISummary/en_US/>Política de Privacidad de Resumir con IA</a> para comprender cómo gestionamos Tus datos. Para obtener más información sobre este servicio, consulte nuestro <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Acuerdo de Usuario de Resumir con IA</a>.\" Data:0,103 Data:104,321\n      (mt-rMT) (styled string) \"Biex tifhem kif nieħdu ħsieb id-dejta tiegħek, aqra l-<a href=https://privacy.mi.com/AISummary/en_US/>Politika tal-Privatezza tat-Tagħrif bl-IA</a> tagħna. Għal iktar dettalji dwar das-servizz, aqra l-<a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Ftehim tal-Utent ta' Tagħrif bl-IA</a> tagħna.\" Data:0,146 Data:147,311\n      (pt-rPT) (styled string) \"Leia a nossa<a href=https://privacy.mi.com/AISummary/en_US/>Política de Privacidade do Briefing por IA</a> para entender como nós gerimos os seus dados. Para mais informações sobre este serviço, consulte o nosso <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Contrato do Utilizador do Briefing por IA</a>.\" Data:0,105 Data:106,322\n      (en-rAU) (styled string) \"Read our <a href=https://privacy.mi.com/AISummary/en_US/>AI Briefing Privacy Policy</a> to understand how we manage your data. For more information on this service, refer to our <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Briefing User Agreement</a>.\" Data:0,86 Data:87,273\n      (zh-rTW) (styled string) \"請查看我們的<a href=https://privacy.mi.com/AISummary/zh_CN/>AI清單總結隱私政策</a>，瞭解我們如何管理您的資料。有關智慧服務的更多資訊，請參閱<a href=https://terms.miui.com/doc/AiListSummary.html?lang=zh_CN>AI清單總結用戶協議</a>\" Data:0,68 Data:69,175\n      (ms-rMY) (styled string) \"Baca <a href=https://privacy.mi.com/AISummary/en_US/>Dasar Privasi Taklimat AI</a> kami untuk memahami cara kami mengurus data anda. Untuk mendapatkan maklumat lanjut tentang perkhidmatan ini, rujuk <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>Perjanjian Pengguna Taklimat AI</a> kami.\" Data:0,81 Data:82,304\n      (az-rAZ) (styled string) \"Məlumatınızı necə idarə etdiyimizi başa düşmək üçün <a href=https://privacy.mi.com/AISummary/en_US/> Sİ Mesaj Xülasəsi Gizlilik Siyasətini </a>oxu. Bu xidmət haqqında daha ətraflı məlumat üçün <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US> Sİ Mesaj Xülasəsi İstifadəçi Sazişini</a> oxu.\" Data:0,142 Data:143,304\n      (kk-rKZ) (styled string) \"Сіздің деректеріңізді қалай басқаратынымызды түсінуіңіз үшін, біздің <a href=https://privacy.mi.com/AISummary/en_US/>AI Қорытындылау Құпиялылық Саясатымызды</a> оқыңыз. Бұл қызмет туралы қосымша ақпарат алу үшін, біздің <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Қорытындылау Пайдаланушы Келісімімізді</a> қараңыз.\" Data:0,159 Data:160,338\n      (uz-rUZ) (styled string) \"Maʼlumotlaringizni qanday boshqarishimizni tushunish uchun <a href=https://privacy.mi.com/AISummary/en_US/>AI Brifing Maxfiylik Siyosati</a> bilan tanishib chiqing. Ushbu xizmat haqida ko‘proq ma‘lumot olish uchun bizning <a href=https://terms.miui.com/doc/AiListSummary.html?lang=en_US>AI Brifing Foydalanuvchi Shartnomasi</a> bilan tanishib chiqing.\" Data:0,139 Data:140,350\n    resource 0x7f1001dd string/privacy_title\n      () \"Terms and conditions",
+      "tr": "Şartlar ve koşullar"
+    },
+    "rule_keyguard_display": {
+      "en": "%s preferences",
+      "tr": "%s tercihleri"
+    },
+    "saturday": {
+      "en": "Saturday",
+      "tr": "Cumartesi"
+    },
+    "saturday_short": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "saturday_shortest": {
+      "en": "Sat",
+      "tr": "Cts"
+    },
+    "send": {
+      "en": "Send",
+      "tr": "Gönder"
+    },
+    "settings_guide_title": {
+      "en": "Need other settings?",
+      "tr": "Diğer ayarlara mı ihtiyacınız var?"
+    },
+    "show_badge_notifications": {
+      "en": "Notification badges",
+      "tr": "Bildirim rozetleri"
+    },
+    "show_badge_notifications_short": {
+      "en": "Badges",
+      "tr": "Rozetler"
+    },
+    "status_bar_notification_info_overflow": {
+      "en": "999+",
+      "tr": "999+"
+    },
+    "status_bar_setting": {
+      "en": "Status bar",
+      "tr": "Durum çubuğu"
+    },
+    "summary_collapsed_preference_list": {
+      "en": "%1$s, %2$s",
+      "tr": "%1$s, %2$s"
+    },
+    "summary_disable_float_notification": {
+      "en": "Floating notifications aren't allowed",
+      "tr": "Kayan bildirimlere izin verilmedi"
+    },
+    "summary_disable_lockscreen_notification": {
+      "en": "Lock screen notifications aren't allowed",
+      "tr": "Kilit ekranı bildirimleri izinli değil"
+    },
+    "summary_disable_show_badge_notification": {
+      "en": "Notification badges aren't allowed",
+      "tr": "Uygulama bildirimlerine izin verilmedi"
+    },
+    "summary_enable_float_notification": {
+      "en": "Floating notifications are allowed",
+      "tr": "Kayan bildirimlere izin verildi"
+    },
+    "summary_enable_lockscreen_notification": {
+      "en": "Lock screen notifications are allowed",
+      "tr": "Kilit ekranı bildirimleri izinli"
+    },
+    "summary_enable_show_badge_notification": {
+      "en": "Notification badges are allowed",
+      "tr": "Uygulama bildirimlerine izin verildi"
+    },
+    "summary_fold_importance_default": {
+      "en": "MIUI will decide which notifications should appear directly",
+      "tr": "MIUI hangi bildirimlerin doğrudan görüntülenmesi gerektiğine karar verir"
+    },
+    "summary_fold_importance_important": {
+      "en": "Notification will appear in the Notification shade",
+      "tr": "Bildirim, bildirim çubuğunda görüntülenir"
+    },
+    "summary_fold_importance_unimportant": {
+      "en": "Notification will appear in a separate folder",
+      "tr": "Bildirim ayrı bir klasörde görüntülenir"
+    },
+    "summary_lock_notification_style": {
+      "en": "Display",
+      "tr": "Görünüm"
+    },
+    "sunday": {
+      "en": "Sunday",
+      "tr": "Pazar"
+    },
+    "sunday_short": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "sunday_shortest": {
+      "en": "Sun",
+      "tr": "Paz"
+    },
+    "thursday": {
+      "en": "Thursday",
+      "tr": "Perşembe"
+    },
+    "thursday_short": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "thursday_shortest": {
+      "en": "Thu",
+      "tr": "Prş"
+    },
+    "time_picker_dialog_title": {
+      "en": "Set time",
+      "tr": "Zamanı ayarla"
+    },
+    "time_picker_label_hour": {
+      "en": "H",
+      "tr": "S"
+    },
+    "time_picker_label_minute": {
+      "en": "M",
+      "tr": "D"
+    },
+    "today": {
+      "en": "Today",
+      "tr": "Bugün"
+    },
+    "tomorrow": {
+      "en": "Tomorrow",
+      "tr": "Yarın"
+    },
+    "tuesday": {
+      "en": "Tuesday",
+      "tr": "Salı"
+    },
+    "tuesday_short": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "tuesday_shortest": {
+      "en": "Tue",
+      "tr": "Sal"
+    },
+    "v7_preference_off": {
+      "en": "OFF",
+      "tr": "KAPALI"
+    },
+    "v7_preference_on": {
+      "en": "ON",
+      "tr": "AÇIK"
+    },
+    "wednesday": {
+      "en": "Wednesday",
+      "tr": "Çarşamba"
+    },
+    "wednesday_short": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "wednesday_shortest": {
+      "en": "Wed",
+      "tr": "Çrş"
+    },
+    "yesterday": {
+      "en": "Yesterday",
+      "tr": "Dün"
+    }
+  },
+  "plurals": {
+    "aon_on_confirm": {
+      "en": {
+        "one": "OK (%ds)",
+        "other": "OK (%ds)"
+      },
+      "tr": {
+        "one": "Tamam (%d sn.)",
+        "other": "Tamam (%d sn.)"
+      }
+    },
+    "in_a_hour": {
+      "en": {
+        "other": "In 1 hour"
+      },
+      "tr": {
+        "one": "1 saat içerisinde",
+        "other": "1 saat içerisinde"
+      }
+    },
+    "in_half_hour": {
+      "en": {
+        "other": "In half an hour"
+      },
+      "tr": {
+        "one": "Yarım saat içerisinde",
+        "other": "Yarım saat içerisinde"
+      }
+    },
+    "in_less_than_one_minute": {
+      "en": {
+        "other": "Immediately"
+      },
+      "tr": {
+        "one": "Hemen",
+        "other": "Hemen"
+      }
+    },
+    "in_num_minutes": {
+      "en": {
+        "one": "in 1 minute",
+        "other": "in %d minutes"
+      },
+      "tr": {
+        "one": "1 dakika içerisinde",
+        "other": "%d dakika içerisinde"
+      }
+    },
+    "last_sent_time_day": {
+      "en": {
+        "one": "%d day ago",
+        "other": "%d days ago"
+      },
+      "tr": {
+        "one": "%d gün önce",
+        "other": "%d gün önce"
+      }
+    },
+    "last_sent_time_hour": {
+      "en": {
+        "one": "%d hour ago",
+        "other": "%d hours ago"
+      },
+      "tr": {
+        "one": "%d saat önce",
+        "other": "%d saat önce"
+      }
+    },
+    "last_sent_time_minute": {
+      "en": {
+        "one": "%d minute ago",
+        "other": "%d minutes ago"
+      },
+      "tr": {
+        "one": "%d dakika önce",
+        "other": "%d dakika önce"
+      }
+    },
+    "last_sent_time_month": {
+      "en": {
+        "one": "%d month ago",
+        "other": "%d months ago"
+      },
+      "tr": {
+        "one": "%d ay önce",
+        "other": "%d ay önce"
+      }
+    },
+    "last_sent_time_week": {
+      "en": {
+        "one": "%d week ago",
+        "other": "%d weeks ago"
+      },
+      "tr": {
+        "one": "%d hafta önce",
+        "other": "%d hafta önce"
+      }
+    },
+    "miuix_appcompat_items_selected": {
+      "en": {
+        "one": "%d item selected",
+        "other": "%d items selected"
+      },
+      "tr": {
+        "one": "%d öge seçildi",
+        "other": "%d öge seçildi"
+      }
+    },
+    "sent_frequency_per_day": {
+      "en": {
+        "one": "%d notification a day",
+        "other": "%d notifications a day"
+      },
+      "tr": {
+        "one": "Günde %d bildirim",
+        "other": "Günde %d bildirim"
+      }
+    },
+    "sent_frequency_per_week": {
+      "en": {
+        "one": "%d notification a week",
+        "other": "%d notifications a week"
+      },
+      "tr": {
+        "one": "Haftada %d bildirim",
+        "other": "Haftada %d bildirim"
+      }
+    }
+  },
+  "arrays": {
+    "drop_down_menu": {
+      "en": [
+        "Sort by time received",
+        "Sort by number of notifications",
+        "Apps that can show notifications",
+        "Apps that can't show notifications"
+      ],
+      "tr": [
+        "Alınma zamanına göre sırala",
+        "Bildirim sayısına göre sırala",
+        "Bildirimleri gösterebilen uygulamalar",
+        "Bildirimleri gösteremeyen uygulamalar"
+      ]
+    },
+    "guide_des": {
+      "en": [
+        "Tap to quickly switch between multiple items",
+        "Swipe horizontally to show or hide content",
+        "Pull down from the bottom to open a floating window"
+      ],
+      "tr": [
+        "Birden fazla öge arasında hızlıca geçiş yapmak için dokunun",
+        "İçeriği göstermek veya gizlemek için yatay olarak kaydırın",
+        "Kayan bir pencereyi açmak için tuştan aşağı kaydırın"
+      ]
+    },
+    "guide_des_description": {
+      "en": [
+        "Tap to quickly switch between multiple items. Page %1$d of %2$d. Swipe horizontally with two fingers to switch between pages.",
+        "Swipe horizontally to show or hide content. Page %1$d of %2$d. Swipe horizontally with two fingers to switch between pages.",
+        "Pull down from the bottom to open a floating window. Page %1$d of %2$d. Swipe horizontally with two fingers to switch between pages."
+      ],
+      "tr": [
+        "Birden fazla öge arasında hızlıca geçiş yapmak için dokunun. Sayfa %1$d/%2$d. Sayfalar arasında geçiş yapmak için iki parmakla yatay olarak kaydırın.",
+        "İçeriği göstermek veya gizlemek için yatay olarak kaydırın. Sayfa %1$d/%2$d. Sayfalar arasında geçiş yapmak için iki parmakla yatay olarak kaydırın.",
+        "Kayan bir pencereyi açmak için tuştan aşağı kaydırın. Sayfa %1$d/%2$d. Sayfalar arasında geçiş yapmak için iki parmakla yatay olarak kaydırın."
+      ]
+    }
+  },
+  "special_locales": {},
+  "meta": {
+    "key": "notification_center",
+    "phase": "phase2_settings_modules",
+    "label": "Bildirimler & Durum Çubuğu Alt Ayarları",
+    "target_package": "com.miui.notification",
+    "apk_path": "work/hyperos4_apks/notification_center.apk"
+  }
+}
